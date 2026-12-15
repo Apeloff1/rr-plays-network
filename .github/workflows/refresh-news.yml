@@ -20,3 +20,8 @@ jobs:
           git config user.email "newsbot@users.noreply.github.com"
           git add -A
           git diff --cached --quiet || (git commit -m "Refresh news outlets" && git push)
+      - name: Ping WebSub hub for news feeds
+        run: |
+          for f in $(ls news/*/feed.xml */news/feed.xml newsletter/feed.xml 2>/dev/null); do
+            curl -s -o /dev/null -X POST https://pubsubhubbub.appspot.com/ -d hub.mode=publish -d hub.url=https://apeloff1.github.io/rr-plays-network/$f || true
+          done

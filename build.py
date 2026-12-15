@@ -144,7 +144,7 @@ def game_body(fr, meta, r, sibs, idx):
     return "\n".join(parts), intro
 
 def rss(title, link, desc, items, self_url):
-    out=[f'<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>{E(title)}</title><link>{link}</link><description>{E(desc)}</description><language>en</language><atom:link rel="self" type="application/rss+xml" href="{self_url}"/>']
+    out=[f'<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>{E(title)}</title><link>{link}</link><description>{E(desc)}</description><language>en</language><atom:link rel="self" type="application/rss+xml" href="{self_url}"/><atom:link rel="hub" href="https://pubsubhubbub.appspot.com/"/>']
     for it in items:
         out.append(f"<item><title>{E(it['title'])}</title><link>{it['link']}</link><guid isPermaLink=\"true\">{it['link']}</guid><pubDate>{it['date']}</pubDate><description>{E(it['desc'])}</description></item>")
     out.append("</channel></rss>\n")
