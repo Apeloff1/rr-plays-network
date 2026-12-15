@@ -133,6 +133,7 @@ def game_body(fr, meta, r, sibs, idx):
     parts=[f"<h1>{E(t)}</h1>", f"<p>{E(intro)}</p>", f"<h2>At a glance</h2><table>{tbl}</table>"]
     if facts:
         parts.append(f"<h2>{FACT_HEADS[idx % len(FACT_HEADS)]}</h2><ul>" + "".join(f"<li>{E(x)}</li>" for x in facts) + "</ul>")
+    parts.append(cta(f"gh-{fr}-{r['slug']}"[:90], f"Follow @RRendalsvik on X for {f} streams and tips"))
     if sw:
         parts.append(f"<h2>Playing it on Nintendo Switch</h2><p>{E(sw)}</p>")
     if sibs:
@@ -331,6 +332,10 @@ def main():
     write(os.path.join(OUT,"sitemap.xml"), '<?xml version="1.0" encoding="UTF-8"?>\n<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(f"<sitemap><loc>{u}</loc></sitemap>\n" for u in sms) + "</sitemapindex>\n")
     write(os.path.join(OUT,"robots.txt"), f"User-agent: *\nAllow: /\n\nSitemap: {BASE}/sitemap.xml\n")
     write(os.path.join(OUT,".nojekyll"), "")
+    ol=[(m["site"], f"{BASE}/{fr}/feed.xml") for fr,m in FR.items()]+[(f"{n} News", f"{BASE}/news/{s}/feed.xml") for s,n in NEWS.items()]+[("Switch 2 Sunday", f"{BASE}/newsletter/feed.xml")]
+    write(os.path.join(OUT,"opml.xml"), '<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0"><head><title>RR Plays Network feeds</title></head><body>' + "".join(f'<outline type="rss" text="{E(t)}" title="{E(t)}" xmlUrl="{u}"/>' for t,u in ol) + "</body></opml>
+")
     if manifest: json.dump(manifest, open(os.path.join(HERE,"manifest.json"),"w"), indent=0)
     print("built", {k:v for k,v in fr_counts.items()}, news_counts)
 
