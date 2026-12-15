@@ -333,7 +333,8 @@ def main():
     write(os.path.join(OUT,"robots.txt"), f"User-agent: *\nAllow: /\n\nSitemap: {BASE}/sitemap.xml\n")
     write(os.path.join(OUT,".nojekyll"), "")
     ol=[(m["site"], f"{BASE}/{fr}/feed.xml") for fr,m in FR.items()]+[(f"{n} News", f"{BASE}/news/{s}/feed.xml") for s,n in NEWS.items()]+[("Switch 2 Sunday", f"{BASE}/newsletter/feed.xml")]
-    write(os.path.join(OUT,"opml.xml"), '<?xml version="1.0" encoding="UTF-8"?>\n<opml version="2.0"><head><title>RR Plays Network feeds</title></head><body>' + "".join(f'<outline type="rss" text="{E(t)}" title="{E(t)}" xmlUrl="{u}"/>' for t,u in ol) + "</body></opml>")    if manifest: json.dump(manifest, open(os.path.join(HERE,"manifest.json"),"w"), indent=0)
+    write(os.path.join(OUT,"opml.xml"), '<?xml version="1.0" encoding="UTF-8"?>\n<opml version="2.0"><head><title>RR Plays Network feeds</title></head><body>' + "".join(f'<outline type="rss" text="{E(t)}" title="{E(t)}" xmlUrl="{u}"/>' for t,u in ol) + "</body></opml>\n")
+    if manifest: json.dump(manifest, open(os.path.join(HERE,"manifest.json"),"w"), indent=0)
     print("built", {k:v for k,v in fr_counts.items()}, news_counts)
 
 if __name__=="__main__": main()
