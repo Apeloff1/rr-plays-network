@@ -141,7 +141,6 @@ def game_body(fr, meta, r, sibs, idx):
     parts.append(f"<h2>Keep exploring</h2><p>The full game page, with guides and related pages, is on the hub: <a href='{hub_url}?utm_source=ghpages-{fr}'>{E(t)} on RR Plays</a>. Browse every {E(f)} game in the <a href='../'>{E(meta['site'])} index</a>.</p>")
     if srcs:
         parts.append("<h2>Sources</h2><ul>" + "".join(f"<li><a href='{E(u)}' rel='nofollow noopener'>{E(re.sub(r'^https?://(www\\.)?','',u).split('/')[0])}</a></li>" for u in srcs[:6]) + "</ul>")
-    parts.append(cta(f"gh-{fr}-{r['slug']}"[:90]))
     return "\n".join(parts), intro
 
 def rss(title, link, desc, items, self_url):
