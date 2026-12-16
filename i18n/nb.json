@@ -1,0 +1,587 @@
+{
+ "lang": "nb",
+ "locale": "nb_NO",
+ "name": "Norsk (bokmål)",
+ "ui": {
+  "home": "Hjem",
+  "series": "Serier",
+  "news": "Nyheter",
+  "newsletter": "Nyhetsbrev",
+  "search": "Søk",
+  "skip": "Hopp til innholdet",
+  "follow_short": "Følg Ray",
+  "follow_title": "Følg Ray på X",
+  "follow_btn": "Følg @RRendalsvik",
+  "follow_on": "på X",
+  "by": "Av",
+  "updated": "Oppdatert",
+  "min_read": "min lesetid",
+  "share": "Del",
+  "copy": "Kopier lenke",
+  "more": "Mer…",
+  "lang_label": "Språk",
+  "footer_about": "Vennlige Nintendo-guider, spillfakta og hyggelige nyheter for alle aldre, laget av Ray. Uoffisiell fanside, ikke tilknyttet Nintendo eller deres partnere. Spillnavn og grafikk tilhører sine eiere.",
+  "footer_series": "Serieguider",
+  "footer_find": "Finn Ray overalt",
+  "footer_blogs": "Blogger og hub",
+  "ray_on_x": "Ray på X",
+  "all_feeds": "Alle feeder (OPML)",
+  "sitemap": "Nettstedskart",
+  "glance": "kort fortalt",
+  "row_franchise": "Serie",
+  "row_series": "Underserie",
+  "row_platform": "Først utgitt på",
+  "row_year": "Utgivelsesår",
+  "row_developer": "Utvikler",
+  "row_publisher": "Utgiver",
+  "row_genre": "Sjanger",
+  "facts_head": "Visste du dette?",
+  "more_in": "Flere {f}-spill på norsk",
+  "full_en": "den fullstendige engelske guiden",
+  "full_en_text": "Kilder, alle fakta og hele spillisten finner du i {link}.",
+  "all_en": "Alle {n} {f}-spill (engelsk)",
+  "quick": "Raske svar",
+  "key_games": "De viktigste {f}-spillene i en oversikt",
+  "col_game": "Spill",
+  "col_year": "År",
+  "col_platform": "Plattform",
+  "col_genre": "Sjanger",
+  "top_games": "Populære {f}-spill",
+  "series_en": "{f}-underserier (engelsk)",
+  "games_n": "{n} spill",
+  "gallery": "Bilder fra {t}",
+  "in_english": "Engelsk",
+  "regions": {
+   "jp": "Japan",
+   "na": "Nord-Amerika",
+   "eu": "Europa"
+  },
+  "card_by": "RR Plays · av Ray",
+  "card_fact": "Visste du dette?",
+  "card_glance": "Kort fortalt",
+  "sources": "Kilder",
+  "official": "offisiell Nintendo-grafikk",
+  "search_label": "Søk på nettstedet",
+  "alt_title": "Tittelkort: {t}",
+  "alt_fact": "Faktakort: {t}. {x}",
+  "tile_game": "Fakta og Switch-tips om {t}",
+  "tile_hub": [
+   "{n} {f}-spill med fakta og utgivelsesdatoer",
+   "Alt om {f}, for alle aldre"
+  ],
+  "topic_tile": [
+   "Ferske {n}-nyheter fra pålitelige kilder",
+   "{n}-overskrifter med egen RSS-feed"
+  ],
+  "news_kicker": "Tema",
+  "news_en": "Til nyhetssiden",
+  "sw_more": "Les Switch 2 Sunday"
+ },
+ "genres": {
+  "Role-playing": [
+   "et rollespill",
+   "Rollespill"
+  ],
+  "Action role-playing": [
+   "et action-rollespill",
+   "Action-rollespill"
+  ],
+  "Platform": [
+   "et plattformspill",
+   "Plattformspill"
+  ],
+  "Platform, action-adventure": [
+   "et plattformspill med action-eventyr",
+   "Plattformspill, action-eventyr"
+  ],
+  "Kart racing": [
+   "et kart-racingspill",
+   "Kart-racing"
+  ],
+  "Party": [
+   "et selskapsspill",
+   "Selskapsspill"
+  ],
+  "Action-adventure": [
+   "et action-eventyr",
+   "Action-eventyr"
+  ],
+  "Action role-playing, Metroidvania": [
+   "et action-rollespill i Metroidvania-stil",
+   "Action-rollespill, Metroidvania"
+  ],
+  "Compilation": [
+   "en spillsamling",
+   "Spillsamling"
+  ],
+  "Action, platform": [
+   "et action-plattformspill",
+   "Action, plattformspill"
+  ],
+  "Action platformer": [
+   "et action-plattformspill",
+   "Action-plattformspill"
+  ],
+  "Platform, action": [
+   "et action-plattformspill",
+   "Plattformspill, action"
+  ],
+  "_": [
+   "et spill",
+   "Spill"
+  ]
+ },
+ "platforms": [
+  [
+   "arcade",
+   "arkademaskiner"
+  ],
+  [
+   "Mobile phone",
+   "mobiltelefon"
+  ],
+  [
+   "mobile phone",
+   "mobiltelefon"
+  ]
+ ],
+ "sw": {
+  "native": "Spillet er gitt ut på Nintendo Switch.",
+  "native2": "Spillet er laget spesielt for Nintendo Switch 2.",
+  "both": "Spillet finnes til både Nintendo Switch og Nintendo Switch 2.",
+  "nso": "Medlemmer av Nintendo Switch Online spiller det via Nintendo Classics ({x}-biblioteket) på Switch og Switch 2.",
+  "via": "På Nintendo Switch spiller du det via {x}.",
+  "none": "De kontrollerte kildene viser ingen Switch-versjon; følg med i Nintendo eShop for nyheter.",
+  "rb": "Originalene finnes ikke på Switch ifølge de kontrollerte kildene, men Switch-nyversjonene Pokémon: Let’s Go, Pikachu! og Let’s Go, Eevee! (2018) tar deg med tilbake til Kanto."
+ },
+ "tpl": {
+  "lead": [
+   "{t} er {g_art} fra {d}, utgitt i {y} til {p}. Her finner du de viktigste faktaene, utgivelsesdatoene og tips til hvordan du spiller {t} i dag på Nintendo Switch og Switch 2.",
+   "{t} kom ut i {y} til {p} og er fortsatt en ekte favoritt i {f}-serien.",
+   "Alt om {t} samlet på ett sted: utvikler, plattform og morsomme historier bak kulissene.",
+   "Enten du er ny eller har vært fan lenge: {t} er verdt tiden, og Ray viser deg hvorfor."
+  ],
+  "q_when": "Når kom {t} ut?",
+  "a_when": "{t} kom ut i {y} til {p}. {regions}Spillet er utviklet av {d} og utgitt av {pub}. Det hører til «{s}» i {f}-serien og er en fin start for alle som vil oppdage historien til serien.",
+  "q_switch": "Kan man spille {t} på Nintendo Switch 2?",
+  "a_switch": "{sw} Nintendo Switch 2 kan dessuten spille nesten alle spill fra den første Switch, så samlingen din blir med videre. Nytt om oppdateringer og nyversjoner finner du i Nintendo eShop og hos Ray på X: @RRendalsvik.",
+  "title": "{t} ({y}): fakta, utgivelse og Switch 2-guide | RR Plays",
+  "hub_title": "{f}-spill: alle spillene, rekkefølge og Switch 2-tips | RR Plays",
+  "hub_lead": [
+   "Den vennlige {f}-guiden for alle aldre: {n} {f}-spill med utgivelsesdatoer, morsomme fakta og tips til hvordan du spiller dem på Nintendo Switch og Switch 2.",
+   "Alt om {f} på ett hyggelig sted, fra det aller første spillet til det nyeste eventyret.",
+   "Her finner du ditt neste favorittspill i {f}-serien på noen sekunder.",
+   "Rays {f}-hjørne i RR Plays Network: fakta, historie og spilltips."
+  ],
+  "site": "{f}-guide"
+ },
+ "franchises": {
+  "pokemon": {
+   "name": "Pokémon",
+   "qa": [
+    [
+     "Hvor mange Pokémon-spill finnes det?",
+     "Pokémon-guiden til RR Plays dekker {n} Pokémon-spill, fra Pokémon Red og Blue (1996) til de nyeste eventyrene på Nintendo Switch 2. Med i tellingen er hovedserien, Pokémon Legends, Mystery Dungeon, Ranger, Snap, puslespill og mobilspill, så alle Pokémon-fans finner en favoritt."
+    ],
+    [
+     "Hva er det beste Pokémon-spillet til Nintendo Switch 2?",
+     "Pokémon Legends: Z-A er et supert førstevalg, for det finnes en egen Nintendo Switch 2 Edition med kamper i sanntid i Kalos-regionen. Scarlet og Violet, Legends: Arceus og Sword og Shield fungerer også på Switch 2 takket være bakoverkompatibilitet, så det er mye å fange."
+    ],
+    [
+     "I hvilken rekkefølge bør man spille Pokémon-spillene?",
+     "Du kan begynne hvor som helst, for hver generasjon forteller sin egen historie i en ny region. For en myk start passer Pokémon: Let’s Go, Pikachu! eller Let’s Go, Eevee!, deretter Sword og Shield, Scarlet og Violet og Legends-spillene. Liker du historie, begynner du med Red og Blue."
+    ]
+   ]
+  },
+  "mario": {
+   "name": "Mario",
+   "qa": [
+    [
+     "Hva er det beste Mario-spillet til Nintendo Switch 2?",
+     "Mario Kart World, lanseringsspillet til Nintendo Switch 2 fra 2025, er den store favoritten, med en hel åpen verden å kjøre rundt i. Super Mario Party Jamboree og Super Mario Bros. Wonder har egne Switch 2-versjoner, og klassikere som Super Mario Odyssey fungerer også på Switch 2."
+    ],
+    [
+     "Hvor mange Mario-spill finnes det?",
+     "Mario-guiden til RR Plays har {n} spill med Mario og vennene hans: 2D- og 3D-eventyr, Mario Kart, Mario Party, sportsspill, rollespill, Yoshi, Wario, Luigi’s Mansion og mer. Det er en av de største spillseriene noensinne, med noe gøy for alle aldre."
+    ],
+    [
+     "I hvilken rekkefølge bør man spille 3D-Mario-spillene?",
+     "Det er finest i utgivelsesrekkefølge: Super Mario 64 (1996), Super Mario Sunshine (2002), Super Mario Galaxy (2007), Super Mario Galaxy 2 (2010), Super Mario 3D Land (2011), Super Mario 3D World (2013), Super Mario Odyssey (2017) og Bowser’s Fury (2021). Hvert spill står på egne ben, så du kan også hoppe rett inn i Odyssey."
+    ]
+   ]
+  },
+  "donkey-kong": {
+   "name": "Donkey Kong",
+   "qa": [
+    [
+     "Hva er det nyeste Donkey Kong-spillet?",
+     "Donkey Kong Bananza, utgitt i juli 2025 til Nintendo Switch 2, er det nyeste store 3D-eventyret med Donkey Kong i guiden vår. Det er det første 3D-plattformspillet med DK siden Donkey Kong 64, og du slår, graver og knuser deg gjennom enorme underjordiske verdener. Glad moro for hele familien."
+    ],
+    [
+     "I hvilken rekkefølge bør man spille Donkey Kong Country?",
+     "Best i utgivelsesrekkefølge: Donkey Kong Country (1994), Donkey Kong Country 2: Diddy’s Kong Quest (1995) og Donkey Kong Country 3 (1996) på Super Nintendo, deretter Donkey Kong Country Returns (2010) og Tropical Freeze (2014). De tre første finnes i Nintendo Classics, mens Returns og Tropical Freeze finnes til Switch."
+    ],
+    [
+     "Hvor mange Donkey Kong-spill finnes det?",
+     "Donkey Kong-guiden til RR Plays dekker {n} spill, fra arkadeoriginalen fra 1981 til Donkey Kong Bananza på Nintendo Switch 2. Med er Country-serien, Donkey Kong Land, Diddy Kong Racing, puslespillene Mario vs. Donkey Kong og de musikalske Donkey Konga-titlene."
+    ]
+   ]
+  },
+  "kirby": {
+   "name": "Kirby",
+   "qa": [
+    [
+     "Hvilket Kirby-spill bør man begynne med?",
+     "Kirby and the Forgotten Land er en herlig start: et fargerikt 3D-eventyr fra 2022 med enkel styring og mange hemmeligheter. På Nintendo Switch 2 legger Switch 2 Edition til historien «Star-Crossed World». Liker du racing og vennlig konkurranse, suser du av gårde i Kirby Air Riders på Switch 2."
+    ],
+    [
+     "Hvor mange Kirby-spill finnes det?",
+     "Kirby-guiden til RR Plays har {n} Kirby-spill, med start i Kirby’s Dream Land på Game Boy fra 1992. I tillegg til de store eventyrene finnes racing-, flipper-, puslespill- og selskapsspill og nyversjoner som Kirby’s Return to Dream Land Deluxe, så det finnes et Kirby-spill for ethvert humør."
+    ],
+    [
+     "Finnes Kirby Air Riders til Nintendo Switch 2?",
+     "Ja. Kirby Air Riders er laget til Nintendo Switch 2 og kom ut i 2025. Under ledelse av Masahiro Sakurai bygger det videre på GameCube-klassikeren Kirby Air Ride, med raske Air Ride-løp og den livlige City Trial-modusen, der du oppgraderer kjøretøyet ditt før den store finalen."
+    ]
+   ]
+  },
+  "metroid": {
+   "name": "Metroid",
+   "qa": [
+    [
+     "I hvilken rekkefølge bør man spille Metroid-spillene?",
+     "Etter historien: Metroid eller nyversjonen Zero Mission, så Metroid Prime, Prime Hunters, Prime 2: Echoes og Prime 3: Corruption, deretter Metroid II eller Samus Returns, Super Metroid, Metroid Fusion og Metroid Dread. Metroid Prime 4: Beyond følger etter Prime 3. Nykommere kan også bare begynne med Metroid Dread."
+    ],
+    [
+     "Finnes Metroid Prime 4: Beyond til Nintendo Switch 2?",
+     "Ja. Metroid Prime 4: Beyond kom ut i 2025 til Nintendo Switch og som Nintendo Switch 2 Edition. Retro Studios gir Samus psykiske krefter som lar henne styre spesielle mekanismer, avdekke skjulte plattformer og styre skudd: en flott fortsettelse etter Metroid Prime Remastered."
+    ],
+    [
+     "Hvor mange Metroid-spill finnes det?",
+     "Metroid-guiden til RR Plays dekker {n} Metroid-spill, fra originalen fra 1986 til Metroid Prime 4: Beyond. Med er 2D-eventyrene, Prime-serien i førsteperson, nyversjoner som Samus Returns og Prime Remastered og populære sidespor som Metroid Prime Pinball."
+    ]
+   ]
+  },
+  "mega-man": {
+   "name": "Mega Man",
+   "qa": [
+    [
+     "Hvordan spiller man klassisk Mega Man på Nintendo Switch?",
+     "Enklest med samlingene fra Capcom: Mega Man Legacy Collection 1 og 2 har den klassiske serien fra Mega Man til Mega Man 10, og Mega Man X Legacy Collection 1 og 2 har alle de åtte X-spillene. Mega Man 11 finnes også til Switch, i tillegg til Zero/ZX- og Battle Network-samlingene."
+    ],
+    [
+     "I hvilken rekkefølge bør man spille Mega Man-spillene?",
+     "Begynn med den klassiske serien i utgivelsesrekkefølge, altså Mega Man (1987) og fanfavoritten Mega Man 2 (1988). Fortsett så med Mega Man X, som foregår hundre år senere, og deretter Mega Man Zero og ZX. Legends, Battle Network og Star Force er egne historier du kan ta innimellom."
+    ],
+    [
+     "Hvor mange Mega Man-spill finnes det?",
+     "Mega Man-guiden til RR Plays har {n} spill og samlinger fra seriene Classic, X, Zero, ZX, Legends, Battle Network og Star Force. Mange av dem kan du spille på Nintendo Switch takket være Legacy Collection-samlingene fra Capcom, så nå er en fin tid å bli kjent med Blue Bomber."
+    ]
+   ]
+  },
+  "castlevania": {
+   "name": "Castlevania",
+   "qa": [
+    [
+     "Hvordan spiller man Castlevania på Nintendo Switch?",
+     "Samlingene fra Konami gjør det enkelt: Castlevania Anniversary Collection (2019) samler åtte klassikere, Castlevania Advance Collection (2021) samler Game Boy Advance-spillene pluss Dracula X, og Castlevania Dominus Collection (2024) samler de tre Nintendo DS-eventyrene. Til sammen dekker de en stor del av serien."
+    ],
+    [
+     "I hvilken rekkefølge bør man spille Castlevania-spillene?",
+     "I utgivelsesrekkefølge ser du serien vokse: begynn med Castlevania (1986) og Castlevania III, så Super Castlevania IV og deretter utforskningsspillene fra Circle of the Moon til Order of Ecclesia. På Switch følger samlingene Anniversary, Advance og Dominus akkurat den veien."
+    ],
+    [
+     "Hvor mange Castlevania-spill finnes det?",
+     "Castlevania-guiden til RR Plays dekker {n} spill og samlinger, fra originalen fra 1986 til Castlevania Dominus Collection fra 2024. Med er de klassiske actionspillene, utforskningseventyrene til Game Boy Advance og Nintendo DS, Lords of Shadow-spillene og de muntre Kid Dracula-sidesporene."
+    ]
+   ]
+  }
+ },
+ "games": {
+  "pokemon-red-and-blue": {
+   "t": "Pokémon Red og Blue",
+   "f": [
+    "Ideen bak Pokémon kom fra insektsamling, en hobby Satoshi Tajiri elsket som barn.",
+    "Da Shigeru Miyamoto hørte om ideen, foreslo han flere kassetter med ulike Pokémon på hver, slik at bytting skulle bli enda morsommere."
+   ]
+  },
+  "pokemon-gold-and-silver": {
+   "t": "Pokémon Gold og Silver",
+   "f": [
+    "Johto-regionen er inspirert av de japanske regionene Kansai og Tōkai, med mange templer og tradisjonelle japanske elementer.",
+    "Junichi Masuda komponerte musikken på en Amiga-datamaskin, gjorde den om til MIDI-data og overførte den så til Game Boy Color."
+   ]
+  },
+  "pokemon-scarlet-and-violet": {
+   "t": "Pokémon Scarlet og Violet",
+   "f": [
+    "Scarlet og Violet foregår i Paldea-regionen, som er løst basert på Den iberiske halvøy.",
+    "Musikken til Victory Road er komponert av Junichi Masuda; flere låter fra den ruten er laget av Minako Adachi og Hitomi Sato."
+   ]
+  },
+  "pokemon-legends-z-a": {
+   "t": "Pokémon Legends: Z-A",
+   "f": [
+    "Pokémon Legends: Z-A foregår i Kalos-regionen, som ble introdusert i 2013 med Pokémon X og Y.",
+    "I stedet for turbaserte kamper satser Z-A på kamper i sanntid: plassering og timing teller, og Pokémon kan bevege seg og unngå angrep."
+   ]
+  },
+  "pokemon-legends-arceus": {
+   "t": "Pokémon Legends: Arceus",
+   "f": [
+    "Pokémon Legends: Arceus er det første hovedspillet der start-Pokémon fra ulike regioner dukker opp sammen.",
+    "Spillerne kan også ta på seg sideoppdrag fra innbyggerne i spillverdenen og fullføre dem."
+   ]
+  },
+  "pokemon-sword-and-shield": {
+   "t": "Pokémon Sword og Shield",
+   "f": [
+    "Sword og Shield foregår i Galar, en region inspirert av Storbritannia, og noen steder minner om Bath eller York.",
+    "«Å vokse og utvikle seg» er et viktig tema i spillene og preger hele historien."
+   ]
+  },
+  "pokemon-lets-go-pikachu-and-lets-go-eevee": {
+   "t": "Pokémon: Let’s Go, Pikachu! og Let’s Go, Eevee!",
+   "f": [
+    "Spillet har de mystiske Pokémonene Meltan og Melmetal, som kan overføres fra Pokémon GO.",
+    "Med bevegelseskontrollen i Joy-Con eller Poké Ball Plus kaster du bær for å roe ned Pokémon eller Poké Balls for å fange dem."
+   ]
+  },
+  "super-mario-bros": {
+   "t": "Super Mario Bros.",
+   "f": [
+    "Super Mario Bros. fikk plass på en kassett med bare 256 kilobit (32 KiB) til program og data og 64 kilobit (8 KiB) til grafikk.",
+    "Koji Kondo komponerte senere ny Super Mario Bros.-musikk til snø-, ørken- og skogtemaene i Super Mario Maker 2 (2019)."
+   ]
+  },
+  "super-mario-bros-3": {
+   "t": "Super Mario Bros. 3",
+   "f": [
+    "Nytt er power-ups som Superbladet og Tanooki-drakten, som lar Mario fly og sveve.",
+    "Mesteparten av spillet tilbringer du i banene: løpe, hoppe, fly, svømme og lure unna fiender."
+   ]
+  },
+  "super-mario-world": {
+   "t": "Super Mario World",
+   "f": [
+    "I en avstemning fra 2008 ble Yoshi kåret til den tredje mest populære spillfiguren i Japan, etter Mario og Cloud Strife.",
+    "For å nå en hemmelig verden må du finne skjulte nøkler i banene."
+   ]
+  },
+  "super-mario-64": {
+   "t": "Super Mario 64",
+   "f": [
+    "Ifølge Giles Goddard var det først planlagt en isometrisk løsning med faste stier, som i Super Mario RPG; det ble til en 3D-verden du kan utforske fritt.",
+    "I slottet skjuler det seg mange minibaner og hemmeligheter med ekstra Power Stars for deg som vil ta 100 prosent."
+   ]
+  },
+  "super-mario-odyssey": {
+   "t": "Super Mario Odyssey",
+   "f": [
+    "Super Mario Odyssey ble utviklet av Nintendos avdeling Entertainment Planning & Development, med hjelp fra 1-Up Studio.",
+    "I samarbeidsmodus styrer en andre spiller Cappy og kan bevege seg ganske uavhengig av Mario."
+   ]
+  },
+  "super-mario-bros-wonder": {
+   "t": "Super Mario Bros. Wonder",
+   "f": [
+    "Super Mario-veteranen Takashi Tezuka kom tilbake som produsent for Wonder.",
+    "Med merkene ble evner fra tidligere figurer skilt fra selve figurene, så du fritt kan kombinere favorittfiguren med favorittevnen."
+   ]
+  },
+  "mario-kart-8-deluxe": {
+   "t": "Mario Kart 8 Deluxe",
+   "f": [
+    "Mario Kart 8 kom ut i april 2017 som Mario Kart 8 Deluxe til Nintendo Switch, med alt ekstrainnhold og en fornyet Battle-modus.",
+    "Deluxe fikk flere nye sjåfører, blant dem Inklingene fra Splatoon."
+   ]
+  },
+  "mario-kart-world": {
+   "t": "Mario Kart World",
+   "f": [
+    "I motsetning til før består ikke et Grand Prix av fire separate løp: bare det første har tre runder, deretter kjører du ulike ruter gjennom den åpne verdenen til neste bane.",
+    "Av de 50 spillbare figurene har 24 antrekk du kan låse opp ved å plukke opp snacks på banen."
+   ]
+  },
+  "super-mario-party-jamboree": {
+   "t": "Super Mario Party Jamboree",
+   "f": [
+    "I den sentrale huben åpner du lagrede spill og innstillinger, hører på musikk, pynter huben og bytter figur.",
+    "I tillegg til de klassiske reglene finnes «Pro-regler» som fjerner mye av flaksen, perfekt for ivrige runder."
+   ]
+  },
+  "donkey-kong-country": {
+   "t": "Donkey Kong Country",
+   "f": [
+    "Tim Stamper foreslo å lage et plattformspill med forhåndsrendret grafikk, og Nintendo lot Rare bruke Donkey Kong til det.",
+    "Donkey Kong Country var det første Donkey Kong-spillet der Shigeru Miyamoto verken regisserte eller produserte; han jobbet da med Yoshi’s Island."
+   ]
+  },
+  "donkey-kong-bananza": {
+   "t": "Donkey Kong Bananza",
+   "f": [
+    "Bananza er det første 3D-plattformspillet med Donkey Kong siden Donkey Kong 64 (1999), og derfor skulle det ifølge Watanabe fra utviklerteamet føles helt nytt i både spillfølelse og grafikk.",
+    "Lydsporet til Bananza har 229 spor med en samlet spilletid på 8 timer og 36 minutter."
+   ]
+  },
+  "donkey-kong-country-returns": {
+   "t": "Donkey Kong Country Returns",
+   "f": [
+    "Retro Studios lot Donkey og Diddy spille som et lag og innførte muligheten til å henge fast i vegger og tak; undervannsbaner passet ikke tempoet og ble tatt ut.",
+    "Lydsporet består for det meste av nyarrangementer av musikken fra Donkey Kong Country, laget av David Wise og Eveline Novakovic."
+   ]
+  },
+  "kirby-and-the-forgotten-land": {
+   "t": "Kirby and the Forgotten Land",
+   "f": [
+    "Nintendo Switch 2 Edition gir bedre ytelse og den nye tilleggshistorien «Star-Crossed World».",
+    "Etter rulleteksten bruker du sjeldne steiner til å styrke kopievnene dine, slik at de gjør mer skade."
+   ]
+  },
+  "kirby-air-riders": {
+   "t": "Kirby Air Riders",
+   "f": [
+    "Ifølge Masahiro Sakurai startet forproduksjonen i 2021 etter forslag fra Shinya Takahashi (Nintendo EPD) og HAL-president Satoshi Mitsuhara; full produksjon begynte i april 2022.",
+    "I City Trial-kamper sørger tilfeldige hendelser på banen for ekstra power-ups."
+   ]
+  },
+  "kirbys-dream-land": {
+   "t": "Kirby’s Dream Land",
+   "f": [
+    "For at figuren skulle slå an internasjonalt, skulle «Popopo» få et nytt navn, og man ba Nintendo of America om forslag.",
+    "Musikk og lydeffekter er laget av Jun Ishikawa, som siden har vært med på mange Kirby-spill."
+   ]
+  },
+  "super-metroid": {
+   "t": "Super Metroid",
+   "f": [
+    "Lydsporet bygger på Hirokazu Tanakas musikk fra det første Metroid, med arrangementer av Yoshiyuki Ito og Masumi Ito.",
+    "Ifølge Shigeru Miyamoto kom det ikke noe Metroid til N64 fordi teamet ennå ikke hadde konkrete ideer."
+   ]
+  },
+  "metroid-dread": {
+   "t": "Metroid Dread",
+   "f": [
+    "Metroid-produsent Yoshio Sakamoto planla opprinnelig Metroid Dread til Nintendo DS.",
+    "Ideen: Samus blir forfulgt av en mystisk trussel på en fremmed planet, derav navnet «Dread»."
+   ]
+  },
+  "metroid-prime-remastered": {
+   "t": "Metroid Prime Remastered",
+   "f": [
+    "Metroid Prime Remastered, en HD-versjon til Nintendo Switch, kom ut digitalt 9. februar 2023.",
+    "Retro Studios laget nyversjonen med hjelp fra andre studioer, blant dem Iron Galaxy."
+   ]
+  },
+  "metroid-prime-4-beyond": {
+   "t": "Metroid Prime 4: Beyond",
+   "f": [
+    "Lyddesignet ble laget hos Retro Studios i samarbeid med Nintendo, der også lydsporet ble komponert.",
+    "Nytt i Beyond er psykiske krefter: Samus bruker dem til å styre spesielle mekanismer, finne skjulte plattformer og styre skudd presist."
+   ]
+  },
+  "mega-man-2": {
+   "t": "Mega Man 2",
+   "f": [
+    "Lydsporet til Mega Man 2 er blant de mest remiksede i spillhistorien.",
+    "Keiji Inafune, som var grafiker og figurdesigner på det første spillet, var mye tettere involvert i produksjonen av oppfølgeren."
+   ]
+  },
+  "mega-man-x": {
+   "t": "Mega Man X",
+   "f": [
+    "Skjulte Heart Tanks øker den maksimale energien til X, og Sub Tanks lagrer ekstra energi til senere.",
+    "Fordi Zero var så populær, startet den egne serien Mega Man Zero på Game Boy Advance i 2002."
+   ]
+  },
+  "castlevania-symphony-of-the-night": {
+   "t": "Castlevania: Symphony of the Night",
+   "f": [
+    "Midt i utviklingen ble Toru Hagihara forfremmet til avdelingsleder og ba Koji Igarashi fullføre spillet som assisterende regissør.",
+    "Skriver du «Richter» som navn, spiller du som Richter Belmont med pisken og mange sekundærvåpen."
+   ]
+  },
+  "castlevania-dominus-collection": {
+   "t": "Castlevania Dominus Collection",
+   "f": [
+    "Castlevania Dominus Collection samler tre DS-spill: Dawn of Sorrow, Portrait of Ruin og Order of Ecclesia.",
+    "I tillegg får du arkadeklassikeren Haunted Castle og nyversjonen Haunted Castle Revisited."
+   ]
+  }
+ },
+ "home": {
+  "title": "RR Plays Network: Nintendo-guider, spillfakta og Switch 2-nyheter fra Ray",
+  "h1": "Nintendo-guider, spillfakta",
+  "h1b": "og glade nyheter",
+  "lead": [
+   "Nintendo-guider, morsomme fakta og glade Nintendo Switch 2-nyheter på norsk: Pokémon, Mario, Donkey Kong, Kirby, Mega Man, Castlevania og Metroid, laget av Ray fra Norge for spillere i alle aldre.",
+   "Velg en serie, finn et spill og lær noe fint om det på under ett minutt.",
+   "Vennlige Nintendo-sider, hyggelige nyheter og et søndagsbrev, alt på ett koselig sted.",
+   "For nysgjerrige fans: korte fakta, tydelige utgivelsesdatoer og tips til hvordan du spiller i dag."
+  ],
+  "series_h": "Serieguider på norsk",
+  "picks_h": "Populære spill på norsk",
+  "about_h": "Om Ray",
+  "about": "Hei, jeg er Ray! Jeg strømmer Nintendo Switch 2-spill, fra Mario Kart World til Donkey Kong Bananza, og jeg har bygget RR Plays Network som et glad sted for alle aldre. Si hei på X: @RRendalsvik, der finner du strømmer og avstemninger.",
+  "en_note": "Enda flere spill, nyheter og guider finner du på den engelske siden."
+ },
+ "newsletter": {
+  "title": "Switch 2 Sunday: gratis Nintendo-nyhetsbrev fra Ray | RR Plays",
+  "h1": "Switch 2 Sunday",
+  "lead": [
+   "Switch 2 Sunday er Rays gratis ukentlige Nintendo-nyhetsbrev: de hyggeligste Nintendo Switch 2-nyhetene, nye spill og høydepunkter fra Nintendo Direct, hver søndag.",
+   "En glad oppsummering av Nintendo-uken, perfekt til søndagsfrokosten.",
+   "Nye spill, gode oppdateringer og Switch 2-tips, samlet hver uke.",
+   "Kort, vennlig og for alle aldre: det beste fra Nintendo-uken på noen få minutter."
+  ],
+  "sub_h": "Les det hver søndag",
+  "sub": "Les hver utgave på huben eller følg den i en feedleser. Gratis, og du kan avslutte når du vil. Utgavene kommer på engelsk.",
+  "btn": "Få Switch 2 Sunday",
+  "rss": "Nyhetsbrev-RSS",
+  "consent": "Vi sender bare det ukentlige Nintendo-nyhetsbrevet, og du kan melde deg av når som helst."
+ },
+ "newsindex": {
+  "title": "Nintendo-nyheter i dag: Switch 2, Pokémon, Zelda og mer | RR Plays",
+  "h1": "RR Plays Newsstand",
+  "lead": [
+   "Nintendo-nyheter etter tema: Switch 2, Pokémon, Zelda, Kirby, Metroid, Nintendo Direct, utgivelsesdatoer, eShop-tilbud og mer, og hver overskrift lenker til kilden.",
+   "Velg et tema og les de hyggeligste Nintendo-sakene på ett minutt.",
+   "Tolv oversiktlige nyhetstemaer, hvert med sin egen RSS-feed.",
+   "Din Nintendo-forside, oppdatert flere ganger om dagen."
+  ],
+  "note": "Overskriftene er på engelsk og lenker rett til den opprinnelige kilden.",
+  "topics_h": "Temaer"
+ },
+ "topics": {
+  "pokemon": "Pokémon",
+  "kirby": "Kirby",
+  "metroid": "Metroid",
+  "zelda-series": "Zelda",
+  "switch-2-hardware": "Switch 2",
+  "nintendo-direct": "Nintendo Direct",
+  "release-calendar": "Utgivelseskalender",
+  "retro-nso": "Retro og Nintendo Classics",
+  "eshop-deals": "eShop-tilbud",
+  "family-gaming": "Familiespill",
+  "kid-friendly": "Spill for barn",
+  "game-music": "Spillmusikk"
+ },
+ "follow": [
+  "Direktestrømmer, {x}-tips og glade Nintendo-nyheter rett fra Ray.",
+  "Ray strømmer Nintendo Switch 2-spill direkte. Si hei og prat om {x}!",
+  "Daglig {x}-moro, avstemninger og strømmevarsler på Rays X.",
+  "Bli med i den vennlige RR Plays-gjengen for {x}-prat og direktespill."
+ ],
+ "nl_ui": {
+  "k": "Gratis ukentlig nyhetsbrev",
+  "t": "Få Switch 2 Sunday",
+  "d": "Ukens gladeste Nintendo-nyheter, samlet av Ray hver søndag: nye spill, Switch 2-tips og oppsummeringer av Nintendo Direct.",
+  "email": "E-postadressen din",
+  "btn": "Meld meg på",
+  "sending": "Sender…",
+  "ok": "Takk! Sjekk innboksen din for å bekrefte påmeldingen.",
+  "err": "Beklager, påmeldingen gikk ikke gjennom. Du kan melde deg på via nyhetsbrevsiden i stedet:",
+  "link": "Åpne nyhetsbrevsiden",
+  "consent": "Vi sender bare det ukentlige Nintendo-nyhetsbrevet, og du kan melde deg av når som helst.",
+  "close": "Lukk tilbudet om nyhetsbrev"
+ }
+}

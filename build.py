@@ -127,7 +127,7 @@ NL_UI = {
   "ok": "Thanks! Please check your inbox to confirm your subscription.",
   "err": "Sorry, the sign-up didn't go through. You can subscribe on the newsletter page instead:",
   "link": "Open the newsletter page",
-  "consent": "Vi sender bare det ukentlige Nintendo-nyhetsbrevet, og du kan melde deg av når som helst. We only send the weekly Nintendo newsletter, unsubscribe anytime.",
+  "consent": "We only send the weekly Nintendo newsletter, and you can unsubscribe anytime.",
   "close": "Close newsletter offer"
  },
  "de": {
@@ -281,7 +281,15 @@ def _i18n():
     return out
 I18N = _i18n()
 EN = I18N.get("en", {})
-LANGS = [l for l in ("de", "pl", "ru", "es", "fr", "it", "pt-BR", "ja") if l in I18N]
+LANGS = [l for l in ("de", "pl", "ru", "es", "es-MX", "fr", "it", "pt-BR", "nl", "nb", "af", "ja", "zh-Hans") if l in I18N]
+# Geo-to-SEO: extra hreflang codes that point at the same localized URL (regional / legacy codes searchers use)
+HREF_ALIASES = {"es-MX": ["es-419", "es-US"], "pt-BR": ["pt"], "nb": ["no", "nn"], "zh-Hans": ["zh-CN", "zh-SG"]}
+LANG_BADGE = {"es-MX": "MX", "pt-BR": "PT", "zh-Hans": "中文", "nb": "NO"}
+for _l in LANGS:
+    if I18N[_l].get("nl_ui"): NL_UI.setdefault(_l, I18N[_l]["nl_ui"])
+def LF(lang, fr):
+    """Localized series name (e.g. 宝可梦 for Chinese); falls back to the English brand name."""
+    return (I18N.get(lang, {}).get("franchises", {}).get(fr, {}).get("name") if lang != "en" else None) or FR[fr]["name"]
 TOP = EN.get("top", {})
 LANG_NAMES = dict([("en", "English")] + [(l, I18N[l]["name"]) for l in LANGS])
 OG_LOCALE = dict([("en", "en_US")] + [(l, I18N[l]["locale"]) for l in LANGS])
@@ -300,6 +308,20 @@ def lurl(lang, path): return BASE + ("" if lang == "en" else "/" + lang) + path
 def alternates(path):
     if path not in LOC_PATHS: return [("en", lurl("en", path))]
     return [("en", lurl("en", path))] + [(l, lurl(l, path)) for l in LANGS]
+
+def hreflang_codes(alts):
+    """(code, url) pairs for hreflang tags: every real language plus its regional aliases, then x-default (English)."""
+    out = []
+    for l, h in alts:
+        out.append((l, h)); out += [(a, h) for a in HREF_ALIASES.get(l, [])]
+    return out + [("x-default", alts[0][1])]
+
+def split_lang(u):
+    """Absolute URL -> (lang, language-neutral path)."""
+    rest = u[len(BASE):] if u.startswith(BASE) else u
+    for l in LANGS:
+        if rest.startswith("/" + l + "/"): return l, rest[len(l) + 1:]
+    return "en", rest or "/"
 
 UIEN = dict(home="Home", series="Series", news="News", newsletter="Newsletter", search="Search", search_label="Search the site", skip="Skip to content",
     follow_short="Follow Ray", follow_title="Follow Ray on X", follow_btn="Follow @RRendalsvik", follow_on="on X", by="By", updated="Updated", min_read="min read",
@@ -327,7 +349,7 @@ def L_plat(L, p):
     return p
 
 def nice_date(lang):
-    return TODAY.strftime("%Y年%m月%d日") if lang == "ja" else (TODAY.strftime("%d %b %Y") if lang == "en" else TODAY.strftime("%d.%m.%Y"))
+    return TODAY.strftime("%Y年%m月%d日") if lang in ("ja", "zh-Hans") else (TODAY.strftime("%d %b %Y") if lang == "en" else TODAY.strftime("%d.%m.%Y"))
 
 def byline(lang, src, rt=True):
     u = ui(lang)
@@ -447,7 +469,7 @@ def ld_base(crumbs):
     person = {"@type": "Person", "@id": f"{BASE}/#ray", "name": "Ray", "alternateName": "RRendalsvik", "url": "https://x.com/RRendalsvik",
               "description": "Nintendo streamer and creator of the RR Plays fan network.", "sameAs": SAMEAS}
     org = {"@type": "Organization", "@id": f"{BASE}/#org", "name": "RR Plays", "url": HUB, "logo": f"{BASE}/media/cards/home.webp", "founder": {"@id": f"{BASE}/#ray"}, "sameAs": SAMEAS}
-    site = {"@type": "WebSite", "@id": f"{BASE}/#website", "url": f"{BASE}/", "name": "RR Plays Network", "inLanguage": "en",
+    site = {"@type": "WebSite", "@id": f"{BASE}/#website", "url": f"{BASE}/", "name": "RR Plays Network", "inLanguage": ["en"] + LANGS,
             "description": "All-ages Nintendo fan guides, game facts and friendly news by Ray.", "publisher": {"@id": f"{BASE}/#org"},
             "potentialAction": {"@type": "SearchAction", "target": {"@type": "EntryPoint", "urlTemplate": f"{BASE}/?q={{search_term_string}}"}, "query-input": "required name=search_term_string"}}
     bc = {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": n, "item": (u if u.startswith("http") else BASE + u[len(P):])} for i, (n, u) in enumerate(crumbs)]}
@@ -465,13 +487,18 @@ BOOT = ("(function(){var h=document.documentElement;try{var t=localStorage.getIt
         "if(!t)t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';h.dataset.theme=t}catch(e){h.dataset.theme='light'}"
         "h.classList.add('js')})();")
 
+# Geo + language landing: on an English page, send first-time human visitors to their own language version
+# (browser language first, then the time-zone region as the location signal). Crawlers, a remembered manual
+# choice (rr-lang) and in-site navigation are never redirected. Source: tools/geo_redirect.js
+GEO = open(os.path.join(HERE, "tools", "geo_redirect.js"), encoding="utf-8").read().strip()
+
 def page(title, desc, canonical, body, crumbs, og_img=None, kind="website", graph=None, section="", feed=None, feed_title=None, article=False, subnav="", images=None, lastmod=None, index=True, lang="en"):
     u = ui(lang)
     og = og_img or card("media/cards/home.webp", "RR Plays Network by Ray")
     path = canonical[len(BASE):] if canonical.startswith(BASE) else "/"
     if lang != "en" and path.startswith(f"/{lang}/"): path = path[len(lang) + 1:]
     alts = alternates(path) if index else [(lang, canonical)]
-    hreflang = "".join(f'<link rel="alternate" hreflang="{l}" href="{h}">' for l, h in alts) + f'<link rel="alternate" hreflang="x-default" href="{alts[0][1]}">'
+    hreflang = "".join(f'<link rel="alternate" hreflang="{l}" href="{h}">' for l, h in hreflang_codes(alts))
     ogalt = "".join(f'<meta property="og:locale:alternate" content="{OG_LOCALE[l]}">' for l, _ in alts if l != lang)
     webpage = {"@type": "WebPage", "@id": canonical + "#webpage", "url": canonical, "name": title, "description": desc, "inLanguage": lang,
                "isPartOf": {"@id": f"{BASE}/#website"}, "dateModified": lastmod or TODAY.isoformat()}
@@ -480,18 +507,18 @@ def page(title, desc, canonical, body, crumbs, og_img=None, kind="website", grap
     nav_items = [(u["home"], root, "home"), (u["series"], root + "#series", "series"), (u["news"], root + "news/", "news"), (u["newsletter"], root + "newsletter/", "newsletter")]
     nav = "".join(f'<a href="{u2}"' + (' aria-current="page"' if section == k else "") + f">{E(n)}</a>" for n, u2, k in nav_items)
     feedlink = f'<link rel="alternate" type="application/rss+xml" title="{E(feed_title or title)}" href="{feed}">' if feed else ""
-    robots = "index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1" if index else "noindex,follow"
+    robots = "index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1"
     accounts = "".join(f'<li><a href="{u2}" rel="me noopener" target="_blank">{E(n)}</a></li>' for n, u2 in ACCOUNTS)
     blogs = "".join(f'<li><a href="{u2}" rel="noopener" target="_blank">{E(n)}</a></li>' for n, u2 in BLOGS)
     if lang == "en":
         series = "".join(f'<li><a href="{P}/{fr}/">{E(m["site"])}</a></li>' for fr, m in FR.items())
     else:
         series = "".join(f'<li><a href="{P}/{lang}/{fr}/">{E(_fmt(I18N[lang]["tpl"]["site"], f=m["name"]))}</a></li>' for fr, m in FR.items())
-    langlinks = " · ".join(f'<a href="{P}/{"" if l == "en" else l + "/"}" hreflang="{l}" lang="{l}">{E(n)}</a>' for l, n in LANG_NAMES.items())
+    langlinks = " · ".join(f'<a href="{P}/{"" if l == "en" else l + "/"}" hreflang="{l}" lang="{l}" data-lang-pick>{E(n)}</a>' for l, n in LANG_NAMES.items())
     langsw = ""
     if len(alts) > 1:
-        items = "".join(f'<a href="{E(rel_url(h))}" hreflang="{l}" lang="{l}"' + (' aria-current="true"' if l == lang else "") + f">{E(LANG_NAMES[l])}</a>" for l, h in alts)
-        langsw = f'<details class="langsw"><summary class="ibtn"><span aria-hidden="true">{lang[:2].upper()}</span><span class="vh">{E(u["lang_label"])}: {E(LANG_NAMES[lang])}</span></summary><div class="langmenu">{items}</div></details>'
+        items = "".join(f'<a href="{E(rel_url(h))}" hreflang="{l}" lang="{l}"' + (' aria-current="true"' if l == lang else "") + f" data-lang-pick>{E(LANG_NAMES[l])}</a>" for l, h in alts)
+        langsw = f'<details class="langsw"><summary class="ibtn"><span aria-hidden="true">{LANG_BADGE.get(lang, lang[:2].upper())}</span><span class="vh">{E(u["lang_label"])}: {E(LANG_NAMES[lang])}</span></summary><div class="langmenu">{items}</div></details>'
     cfg = json.dumps({"nlEndpoint": NEWSLETTER_ENDPOINT, "nlPage": NEWSLETTER_PAGE, "nlFeed": f"{P}/newsletter/feed.xml", "lang": lang, "nl": NL_UI.get(lang, NL_UI["en"])})
     if images is not None: SEEN_IMG[canonical] = images
     return f"""<!doctype html>
@@ -504,6 +531,7 @@ def page(title, desc, canonical, body, crumbs, og_img=None, kind="website", grap
 <meta name="description" content="{E(desc)}">
 <link rel="canonical" href="{canonical}">
 {hreflang}
+<script>{GEO}</script>
 <meta name="robots" content="{robots}">
 <meta name="author" content="Ray">
 <meta name="theme-color" content="#e0242b" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#120a0c" media="(prefers-color-scheme: dark)">
@@ -786,12 +814,15 @@ def rss(title, link, desc, items, self_url):
     return "".join(out)
 
 def sitemap(entries):
-    out = ['<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">\n']
+    out = ['<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n']
     for e in entries:
         if isinstance(e, str): e = (e, TODAY.strftime("%Y-%m-%d"), [])
         u, lm, imgs = e
         im = "".join(f"<image:image><image:loc>{E(i['abs'])}</image:loc></image:image>" for i in (imgs or []))
-        out.append(f"<url><loc>{u}</loc><lastmod>{lm}</lastmod>{im}</url>\n")
+        _l, _p = split_lang(u)
+        alts = alternates(_p) if u in (lurl(_l, _p),) else [("en", u)]
+        xl = "".join(f'<xhtml:link rel="alternate" hreflang="{c}" href="{h}"/>' for c, h in hreflang_codes(alts)) if len(alts) > 1 else ""
+        out.append(f"<url><loc>{u}</loc><lastmod>{lm}</lastmod>{xl}{im}</url>\n")
     out.append("</urlset>\n")
     return "".join(out)
 
@@ -818,7 +849,7 @@ def build_newsletter(archive):
     wk = [i for i in top if ok_item(i)]
     if wk:
         body.append("<section class='reveal'><h2>This week's top stories</h2><ul class='news-list'>" + "".join(f"<li><a class='news-item sel' href='{E(i['source'])}' rel='noopener nofollow' target='_blank'><b>{E(i['title'])}</b><span class='o'>Opens the original story</span></a></li>" for i in wk[:10]) + "</ul></section>")
-    body.append(f"<section class='reveal' id='subscribe'><h2>Get it every Sunday</h2><div class='panel'><p>Read each issue on the hub or follow it with any feed reader. It is free, and you can stop anytime.</p><p><a class='btn sel' href='{NEWSLETTER_PAGE}'>Get Switch 2 Sunday</a> <a class='btn ghost sel' href='{P}/newsletter/feed.xml'>Newsletter RSS</a></p><p class='sources'>Vi sender bare det ukentlige Nintendo-nyhetsbrevet. We only send the weekly Nintendo newsletter, unsubscribe anytime.</p></div></section>")
+    body.append(f"<section class='reveal' id='subscribe'><h2>Get it every Sunday</h2><div class='panel'><p>Read each issue on the hub or follow it with any feed reader. It is free, and you can stop anytime.</p><p><a class='btn sel' href='{NEWSLETTER_PAGE}'>Get Switch 2 Sunday</a> <a class='btn ghost sel' href='{P}/newsletter/feed.xml'>Newsletter RSS</a></p><p class='sources'>We only send the weekly Nintendo newsletter, and you can unsubscribe anytime.</p></div></section>")
     body.append("<section class='reveal'><h2>Newsletters by topic</h2><div class='grid'>" + "".join(tile(f"{P}/news/{s}/", f"{n} news", "Topic feed", [f"{NEWS_ABOUT[s][0].upper() + NEWS_ABOUT[s][1:]}", f"Follow {n} news by RSS", f"{n} headlines, updated daily", f"The friendliest {n} stories"]) for s, n in NEWS.items()) + "</div></section>")
     body.append(follow_box(follow_lines("Switch 2")))
     crumbs = [("Home", f"{P}/"), ("Newsletter", f"{P}/newsletter/")]
@@ -851,6 +882,10 @@ def build_root(fr_counts, news_counts, groups_by_fr):
             "<section class='reveal'><h2>News by topic</h2><div class='grid'>" + tile(f"{P}/news/", "RR Plays Newsstand", "All topics", ["Every Nintendo news topic on one friendly front page", "All the happy headlines, sorted by topic", "Start your Nintendo news day here", "Switch 2, Zelda, Pokémon and more"], big=True) + news_tiles + "</div></section>",
             f"<section class='reveal'><h2>Switch 2 Sunday</h2><div class='panel'>" + blurb("p", ["Ray's free weekly Nintendo newsletter with the happiest Switch 2 news of the week.", "One cheerful round-up of the Nintendo week, every Sunday.", "New games, sweet updates and tips, gathered for you weekly.", "The best of the Nintendo week in a few friendly minutes."]) + f"<p><a class='btn sel' href='{P}/newsletter/'>Read Switch 2 Sunday</a></p></div></section>",
             f"<section class='reveal'><h2>About Ray</h2><div class='panel'><p>Hi, I'm Ray. I stream Nintendo Switch 2 games, from Mario Kart World to Donkey Kong Bananza, and I built the RR Plays Network as a happy, all-ages place to learn about the games we love. Come say hi on <a href='{gox('gh-root-about')}' rel='noopener'>X @RRendalsvik</a>, where the streams and polls happen.</p><p>The main hub with guides, a wiki and tools is <a href='{HUB}/en?utm_source=ghpages-root'>rr-plays.apps.grok.bot</a>.</p></div></section>"]
+    langs = "".join(f"<a class='chip sel' href='{P}/{l}/' hreflang='{l}' lang='{l}' data-lang-pick>{E(LANG_NAMES[l])}</a>" for l in LANGS)
+    body.insert(4, "<section class='reveal' id='languages'><h2>Ray's guides in your language</h2><div class='panel'><p>Every series guide, the most-loved game pages, the newsstand and Switch 2 Sunday are written for players in "
+                + str(len(LANGS)) + " more languages. Visitors land on their own language automatically, and you can switch anytime with the language button at the top of every page.</p>"
+                + f"<div class='subnav' role='group' aria-label='Languages'>{langs}</div></div></section>")
     write(os.path.join(OUT, "index.html"), page("RR Plays Network: Nintendo Game Guides, Facts & Switch 2 News by Ray", clip(v[0]), base, "\n".join(body), [("Home", f"{P}/")], og_img=hc, section="home", feed=f"{P}/news/feed.xml", images=imgs))
     reg("RR Plays Network home", base, "Home", "", 3)
     return imgs
@@ -881,7 +916,7 @@ def build_404():
 
 def redirect_page(rel, target, label):
     t = f"{BASE}{target}"
-    write(os.path.join(OUT, rel, "index.html"), f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Moved to {E(label)}</title><meta name="robots" content="noindex,follow"><link rel="canonical" href="{t}"><meta http-equiv="refresh" content="0; url={P}{target}"><script>location.replace("{P}{target}")</script></head><body><p>This page moved to <a href="{P}{target}">{E(label)}</a>.</p></body></html>""")
+    write(os.path.join(OUT, rel, "index.html"), f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Moved to {E(label)}</title><meta name="robots" content="index,follow"><link rel="canonical" href="{t}"><meta http-equiv="refresh" content="0; url={P}{target}"><script>location.replace("{P}{target}")</script></head><body><p>This page moved to <a href="{P}{target}">{E(label)}</a>.</p></body></html>""")
 
 
 def write_all_news(archive):
@@ -931,7 +966,7 @@ def key_table(lang, L, fr, rows, link_lang=None):
             href = f"{P}/{lang}/{fr}/{sl}/" if f"/{fr}/{sl}/" in LOC_PATHS else f"{P}/{fr}/{sl}/"
         out.append(f"<tr><th scope='row'><a href='{href}'>{E(t)}</a></th><td>{E(year(r))}</td><td>{E(plat)}</td><td>{E(gen)}</td></tr>")
     if not out: return ""
-    f = FR[fr]["name"]
+    f = LF(lang, fr)
     return (f"<section class='reveal'><h2>{E(_fmt(u['key_games'], f=f))}</h2><div class='tscroll'><table class='keyg'><thead><tr><th scope='col'>{E(u['col_game'])}</th><th scope='col'>{E(u['col_year'])}</th>"
             f"<th scope='col'>{E(u['col_platform'])}</th><th scope='col'>{E(u['col_genre'])}</th></tr></thead><tbody>" + "".join(out) + "</tbody></table></div></section>")
 
@@ -950,7 +985,7 @@ def L_pool(lang, keys, seed, n):
 def L_game_tile(lang, L, fr, r):
     G = L["games"][r["slug"]]; y = year(r)
     v1 = " · ".join(x for x in [y, L_plat(L, r["platforms_original"]), L_genre(L, r["genre"])[1]] if x)
-    return tile(f"{P}/{lang}/{fr}/{r['slug']}/", G["t"], FR[fr]["name"], [v1, _fmt(L["ui"]["tile_game"], t=G["t"])], fr=fr)
+    return tile(f"{P}/{lang}/{fr}/{r['slug']}/", G["t"], LF(lang, fr), [v1, _fmt(L["ui"]["tile_game"], t=G["t"])], fr=fr)
 
 def L_sw(L, code):
     k, _, x = (code or "none").partition(":")
@@ -965,7 +1000,7 @@ def sources_html(lang, srcs):
     return (f"<section class='sources'><h2>{E(ui(lang)['sources'])}</h2><ul>" + "".join(f"<li><a href='{E(x)}' rel='nofollow noopener'>{E(re.sub(r'^https?://(www[.])?', '', x).split('/')[0])}</a></li>" for x in srcs[:6]) + "</ul></section>")
 
 def L_game(lang, L, fr, r, tops):
-    u = ui(lang); f = FR[fr]["name"]; sl = r["slug"]; G = L["games"][sl]; t = G["t"]; T = L["tpl"]
+    u = ui(lang); f = LF(lang, fr); sl = r["slug"]; G = L["games"][sl]; t = G["t"]; T = L["tpl"]
     y = year(r) or ""; p = L_plat(L, r["platforms_original"]); d = r["developer"] or "Nintendo"; pub = r["publisher"] or d; s = r["subseries"]
     ga, gp = L_genre(L, r["genre"])
     canon = lurl(lang, f"/{fr}/{sl}/")
@@ -1010,7 +1045,7 @@ def L_game(lang, L, fr, r, tops):
     reg(t, canon, f"{f} · {LANG_NAMES[lang]}", r["title"], 0); addpage("lang:" + lang, canon, imgs)
 
 def L_hub(lang, L, fr, rows, groups, tops):
-    u = ui(lang); f = FR[fr]["name"]; T = L["tpl"]; n = len(rows); canon = lurl(lang, f"/{fr}/")
+    u = ui(lang); f = LF(lang, fr); T = L["tpl"]; n = len(rows); canon = lurl(lang, f"/{fr}/")
     h1 = _fmt(T["site"], f=f)
     lead = [_fmt(x, f=f, n=n) for x in T["hub_lead"]]
     ic = card(f"media/cards/{lang}/{fr}/index.webp", f"{h1}: {_fmt(u['games_n'], n=n)}", h1)
@@ -1036,7 +1071,7 @@ def L_home(lang, L, fr_counts, tops_by_fr):
     tiles = []
     for fr, m in FR.items():
         ic = card(f"media/cards/{lang}/{fr}/index.webp", "")
-        tiles.append(tile(f"{P}/{lang}/{fr}/", _fmt(T["site"], f=m["name"]), m["name"], [_fmt(x, f=m["name"], n=fr_counts[fr]) for x in u["tile_hub"]], n=_fmt(u["games_n"], n=fr_counts[fr]), fr=fr, img=ic))
+        tiles.append(tile(f"{P}/{lang}/{fr}/", _fmt(T["site"], f=LF(lang, fr)), LF(lang, fr), [_fmt(x, f=LF(lang, fr), n=fr_counts[fr]) for x in u["tile_hub"]], n=_fmt(u["games_n"], n=fr_counts[fr]), fr=fr, img=ic))
     picks = [L_game_tile(lang, L, fr, x) for fr in FR for x in tops_by_fr.get(fr, [])[:2]]
     nl = L["newsletter"]
     body = [f"<section class='hero'><h1>{E(H['h1'])} <span class='accent'>{E(H['h1b'])}</span></h1>", blurb("p", H["lead"], cls="lead blurb"), "</section>", gallery(imgs, "RR Plays Network"),

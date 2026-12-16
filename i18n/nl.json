@@ -1,0 +1,587 @@
+{
+ "lang": "nl",
+ "locale": "nl_NL",
+ "name": "Nederlands",
+ "ui": {
+  "home": "Home",
+  "series": "Series",
+  "news": "Nieuws",
+  "newsletter": "Nieuwsbrief",
+  "search": "Zoeken",
+  "skip": "Naar de inhoud",
+  "follow_short": "Volg Ray",
+  "follow_title": "Volg Ray op X",
+  "follow_btn": "Volg @RRendalsvik",
+  "follow_on": "op X",
+  "by": "Door",
+  "updated": "Bijgewerkt",
+  "min_read": "min. leestijd",
+  "share": "Delen",
+  "copy": "Link kopiëren",
+  "more": "Meer…",
+  "lang_label": "Taal",
+  "footer_about": "Vriendelijke Nintendo-gidsen, spelweetjes en vrolijk nieuws voor alle leeftijden, gemaakt door Ray. Onofficiële fansite, niet verbonden aan Nintendo of zijn partners. Spelnamen en artwork zijn van hun eigenaren.",
+  "footer_series": "Seriegidsen",
+  "footer_find": "Vind Ray overal",
+  "footer_blogs": "Blogs en hub",
+  "ray_on_x": "Ray op X",
+  "all_feeds": "Alle feeds (OPML)",
+  "sitemap": "Sitemap",
+  "glance": "in één oogopslag",
+  "row_franchise": "Reeks",
+  "row_series": "Subreeks",
+  "row_platform": "Eerst verschenen op",
+  "row_year": "Jaar van uitgave",
+  "row_developer": "Ontwikkelaar",
+  "row_publisher": "Uitgever",
+  "row_genre": "Genre",
+  "facts_head": "Wist je dat?",
+  "more_in": "Meer {f}-games in het Nederlands",
+  "full_en": "uitgebreide Engelstalige gids",
+  "full_en_text": "Bronnen, alle weetjes en de complete spellenlijst vind je in de {link}.",
+  "all_en": "Alle {n} {f}-games (Engels)",
+  "quick": "Snelle antwoorden",
+  "key_games": "De belangrijkste {f}-games op een rij",
+  "col_game": "Game",
+  "col_year": "Jaar",
+  "col_platform": "Platform",
+  "col_genre": "Genre",
+  "top_games": "Populaire {f}-games",
+  "series_en": "{f}-subreeksen (Engels)",
+  "games_n": "{n} games",
+  "gallery": "Afbeeldingen van {t}",
+  "in_english": "Engels",
+  "regions": {
+   "jp": "Japan",
+   "na": "Noord-Amerika",
+   "eu": "Europa"
+  },
+  "card_by": "RR Plays · door Ray",
+  "card_fact": "Wist je dat?",
+  "card_glance": "In één oogopslag",
+  "sources": "Bronnen",
+  "official": "officieel Nintendo-artwork",
+  "search_label": "Zoek op de site",
+  "alt_title": "Titelkaart: {t}",
+  "alt_fact": "Weetjeskaart: {t}. {x}",
+  "tile_game": "Weetjes en Switch-tips over {t}",
+  "tile_hub": [
+   "{n} {f}-games met weetjes en releasedata",
+   "Alles over {f}, voor elke leeftijd"
+  ],
+  "topic_tile": [
+   "Het laatste {n}-nieuws uit betrouwbare bronnen",
+   "{n}-koppen met eigen RSS-feed"
+  ],
+  "news_kicker": "Onderwerp",
+  "news_en": "Naar de nieuwspagina",
+  "sw_more": "Lees Switch 2 Sunday"
+ },
+ "genres": {
+  "Role-playing": [
+   "een rollenspel",
+   "Rollenspel"
+  ],
+  "Action role-playing": [
+   "een actie-rollenspel",
+   "Actie-rollenspel"
+  ],
+  "Platform": [
+   "een platformgame",
+   "Platformgame"
+  ],
+  "Platform, action-adventure": [
+   "een platformgame met actie-avontuur",
+   "Platformgame, actie-avontuur"
+  ],
+  "Kart racing": [
+   "een kartracer",
+   "Kartracer"
+  ],
+  "Party": [
+   "een partygame",
+   "Partygame"
+  ],
+  "Action-adventure": [
+   "een actie-avontuur",
+   "Actie-avontuur"
+  ],
+  "Action role-playing, Metroidvania": [
+   "een actie-rollenspel in Metroidvania-stijl",
+   "Actie-rollenspel, Metroidvania"
+  ],
+  "Compilation": [
+   "een verzameling games",
+   "Verzameling"
+  ],
+  "Action, platform": [
+   "een actieplatformgame",
+   "Actie, platformgame"
+  ],
+  "Action platformer": [
+   "een actieplatformgame",
+   "Actieplatformgame"
+  ],
+  "Platform, action": [
+   "een actieplatformgame",
+   "Platformgame, actie"
+  ],
+  "_": [
+   "een game",
+   "Game"
+  ]
+ },
+ "platforms": [
+  [
+   "arcade",
+   "arcadekasten"
+  ],
+  [
+   "Mobile phone",
+   "mobiele telefoon"
+  ],
+  [
+   "mobile phone",
+   "mobiele telefoon"
+  ]
+ ],
+ "sw": {
+  "native": "Het spel is uitgekomen voor Nintendo Switch.",
+  "native2": "Het spel is speciaal gemaakt voor Nintendo Switch 2.",
+  "both": "Het spel is verkrijgbaar voor Nintendo Switch en Nintendo Switch 2.",
+  "nso": "Leden van Nintendo Switch Online spelen het via Nintendo Classics (de {x}-bibliotheek) op Switch en Switch 2.",
+  "via": "Op Nintendo Switch speel je het via {x}.",
+  "none": "In de gecontroleerde bronnen staat geen Switch-versie; houd de Nintendo eShop in de gaten voor nieuws.",
+  "rb": "De originelen staan volgens de gecontroleerde bronnen niet op Switch, maar de Switch-remakes Pokémon: Let’s Go, Pikachu! en Let’s Go, Eevee! (2018) brengen je terug naar Kanto."
+ },
+ "tpl": {
+  "lead": [
+   "{t} is {g_art} van {d}, uitgebracht in {y} voor {p}. Hier vind je de belangrijkste weetjes, releasedata en tips om {t} vandaag te spelen op Nintendo Switch en Switch 2.",
+   "{t} verscheen in {y} voor {p} en is nog altijd een echte favoriet binnen de {f}-reeks.",
+   "Alles over {t} op één plek: ontwikkelaar, platform en leuke verhalen achter de schermen.",
+   "Of je nu nieuw bent of al jaren fan: {t} is de moeite waard, en Ray laat je zien waarom."
+  ],
+  "q_when": "Wanneer is {t} uitgekomen?",
+  "a_when": "{t} verscheen in {y} voor {p}. {regions}Het spel is ontwikkeld door {d} en uitgegeven door {pub}. Het hoort bij het onderdeel ‘{s}’ van de {f}-reeks en is een fijne start voor iedereen die de geschiedenis van de serie wil ontdekken.",
+  "q_switch": "Kun je {t} spelen op Nintendo Switch 2?",
+  "a_switch": "{sw} De Nintendo Switch 2 speelt bovendien bijna alle games van de eerste Switch af, dus je verzameling groeit gewoon mee. Nieuws over updates en nieuwe versies vind je in de Nintendo eShop en bij Ray op X: @RRendalsvik.",
+  "title": "{t} ({y}): weetjes, release en Switch 2-gids | RR Plays",
+  "hub_title": "{f}-games: alle spellen, volgorde en Switch 2-tips | RR Plays",
+  "hub_lead": [
+   "De vriendelijke {f}-gids voor alle leeftijden: {n} {f}-games met releasedata, leuke weetjes en tips om ze te spelen op Nintendo Switch en Switch 2.",
+   "Alles over {f} op één vrolijke plek, van het allereerste spel tot het nieuwste avontuur.",
+   "Vind hier in een paar seconden je volgende favoriete {f}-game.",
+   "Rays {f}-hoekje in het RR Plays Network: weetjes, geschiedenis en speltips."
+  ],
+  "site": "{f}-gids"
+ },
+ "franchises": {
+  "pokemon": {
+   "name": "Pokémon",
+   "qa": [
+    [
+     "Hoeveel Pokémon-games zijn er?",
+     "De Pokémon-gids van RR Plays telt {n} Pokémon-games, van Pokémon Red en Blue (1996) tot de nieuwste avonturen op Nintendo Switch 2. Daar horen de hoofdreeks, Pokémon Legends, Mystery Dungeon, Ranger, Snap, puzzelspellen en mobiele games bij, dus elke Pokémon-fan vindt een favoriet."
+    ],
+    [
+     "Wat is de beste Pokémon-game voor Nintendo Switch 2?",
+     "Pokémon Legends: Z-A is een geweldige eerste keuze, want er is een eigen Nintendo Switch 2 Edition met realtime gevechten in de regio Kalos. Ook Scarlet en Violet, Legends: Arceus en Sword en Shield werken dankzij achterwaartse compatibiliteit op de Switch 2, dus er valt genoeg te vangen."
+    ],
+    [
+     "In welke volgorde speel je de Pokémon-games?",
+     "Je kunt overal beginnen, want elke generatie vertelt een eigen verhaal in een nieuwe regio. Voor een zachte start kies je Pokémon: Let’s Go, Pikachu! of Let’s Go, Eevee!, daarna Sword en Shield, Scarlet en Violet en de Legends-games. Hou je van geschiedenis, begin dan bij Red en Blue."
+    ]
+   ]
+  },
+  "mario": {
+   "name": "Mario",
+   "qa": [
+    [
+     "Wat is de beste Mario-game voor Nintendo Switch 2?",
+     "Mario Kart World, de launchgame van de Nintendo Switch 2 uit 2025, is de grote favoriet, met een complete open wereld om doorheen te racen. Super Mario Party Jamboree en Super Mario Bros. Wonder hebben Switch 2-versies, en klassiekers als Super Mario Odyssey draaien ook op de Switch 2."
+    ],
+    [
+     "Hoeveel Mario-games zijn er?",
+     "De Mario-gids van RR Plays bevat {n} games met Mario en zijn vrienden: 2D- en 3D-avonturen, Mario Kart, Mario Party, sportgames, rollenspellen, Yoshi, Wario, Luigi’s Mansion en meer. Het is een van de grootste gamereeksen ooit, met iets leuks voor elke leeftijd."
+    ],
+    [
+     "In welke volgorde speel je de 3D-Mario-games?",
+     "Het leukst op volgorde van verschijnen: Super Mario 64 (1996), Super Mario Sunshine (2002), Super Mario Galaxy (2007), Super Mario Galaxy 2 (2010), Super Mario 3D Land (2011), Super Mario 3D World (2013), Super Mario Odyssey (2017) en Bowser’s Fury (2021). Elk spel staat op zichzelf, dus je kunt ook meteen met Odyssey beginnen."
+    ]
+   ]
+  },
+  "donkey-kong": {
+   "name": "Donkey Kong",
+   "qa": [
+    [
+     "Wat is de nieuwste Donkey Kong-game?",
+     "Donkey Kong Bananza, verschenen in juli 2025 voor Nintendo Switch 2, is het nieuwste grote 3D-avontuur met Donkey Kong in onze gids. Het is de eerste 3D-platformgame met DK sinds Donkey Kong 64, en je slaat, graaft en beukt je een weg door enorme ondergrondse werelden. Vrolijke pret voor het hele gezin."
+    ],
+    [
+     "In welke volgorde speel je Donkey Kong Country?",
+     "Het beste op volgorde van verschijnen: Donkey Kong Country (1994), Donkey Kong Country 2: Diddy’s Kong Quest (1995) en Donkey Kong Country 3 (1996) op de Super Nintendo, daarna Donkey Kong Country Returns (2010) en Tropical Freeze (2014). De eerste drie staan in Nintendo Classics, Returns en Tropical Freeze zijn er voor Switch."
+    ],
+    [
+     "Hoeveel Donkey Kong-games zijn er?",
+     "De Donkey Kong-gids van RR Plays telt {n} games, van het arcade-origineel uit 1981 tot Donkey Kong Bananza op Nintendo Switch 2. Daar horen de Country-reeks, Donkey Kong Land, Diddy Kong Racing, de puzzelgames Mario vs. Donkey Kong en de muzikale Donkey Konga-titels bij."
+    ]
+   ]
+  },
+  "kirby": {
+   "name": "Kirby",
+   "qa": [
+    [
+     "Met welke Kirby-game kun je het beste beginnen?",
+     "Kirby and the Forgotten Land is een heerlijke start: een kleurrijk 3D-avontuur uit 2022 met eenvoudige besturing en veel geheimen. Op Nintendo Switch 2 voegt de Switch 2 Edition het verhaal ‘Star-Crossed World’ toe. Hou je van racen en vriendelijke competitie, dan scheur je weg in Kirby Air Riders op de Switch 2."
+    ],
+    [
+     "Hoeveel Kirby-games zijn er?",
+     "De Kirby-gids van RR Plays bevat {n} Kirby-games, te beginnen met Kirby’s Dream Land op de Game Boy uit 1992. Naast de grote avonturen zijn er race-, flipper-, puzzel- en partygames en nieuwe versies zoals Kirby’s Return to Dream Land Deluxe: voor elke stemming een passende Kirby-game."
+    ],
+    [
+     "Is Kirby Air Riders er voor Nintendo Switch 2?",
+     "Ja. Kirby Air Riders is gemaakt voor Nintendo Switch 2 en verscheen in 2025. Onder leiding van Masahiro Sakurai bouwt het voort op de GameCube-klassieker Kirby Air Ride, met vlotte Air Ride-races en de levendige City Trial-modus, waarin je je voertuig opwaardeert voor de grote finale."
+    ]
+   ]
+  },
+  "metroid": {
+   "name": "Metroid",
+   "qa": [
+    [
+     "In welke volgorde speel je de Metroid-games?",
+     "Volgens het verhaal: Metroid of de remake Zero Mission, dan Metroid Prime, Prime Hunters, Prime 2: Echoes en Prime 3: Corruption, daarna Metroid II of Samus Returns, Super Metroid, Metroid Fusion en Metroid Dread. Metroid Prime 4: Beyond volgt op Prime 3. Nieuwkomers kunnen ook gewoon met Metroid Dread beginnen."
+    ],
+    [
+     "Is Metroid Prime 4: Beyond er voor Nintendo Switch 2?",
+     "Ja. Metroid Prime 4: Beyond verscheen in 2025 voor Nintendo Switch en als Nintendo Switch 2 Edition. Retro Studios geeft Samus psychische krachten waarmee ze speciale mechanismen bedient, verborgen platforms zichtbaar maakt en schoten stuurt: een prachtig vervolg na Metroid Prime Remastered."
+    ],
+    [
+     "Hoeveel Metroid-games zijn er?",
+     "De Metroid-gids van RR Plays telt {n} Metroid-games, van het origineel uit 1986 tot Metroid Prime 4: Beyond. Daar horen de 2D-avonturen, de Prime-reeks in first-person, remakes zoals Samus Returns en Prime Remastered en geliefde zijsprongen als Metroid Prime Pinball bij."
+    ]
+   ]
+  },
+  "mega-man": {
+   "name": "Mega Man",
+   "qa": [
+    [
+     "Hoe speel je klassieke Mega Man op Nintendo Switch?",
+     "Het makkelijkst met de verzamelingen van Capcom: Mega Man Legacy Collection 1 en 2 bevatten de klassieke reeks van Mega Man tot en met Mega Man 10, de Mega Man X Legacy Collection 1 en 2 alle acht X-games. Mega Man 11 is er ook voor Switch, plus de Zero/ZX- en Battle Network-verzamelingen."
+    ],
+    [
+     "In welke volgorde speel je de Mega Man-games?",
+     "Begin met de klassieke reeks op volgorde van verschijnen, dus met Mega Man (1987) en fanfavoriet Mega Man 2 (1988). Ga daarna door met Mega Man X, dat honderd jaar later speelt, gevolgd door Mega Man Zero en ZX. Legends, Battle Network en Star Force zijn losse verhalen voor tussendoor."
+    ],
+    [
+     "Hoeveel Mega Man-games zijn er?",
+     "De Mega Man-gids van RR Plays bevat {n} games en verzamelingen uit de reeksen Classic, X, Zero, ZX, Legends, Battle Network en Star Force. Veel daarvan speel je dankzij de Legacy Collections van Capcom op Nintendo Switch: een prima moment om de Blue Bomber te leren kennen."
+    ]
+   ]
+  },
+  "castlevania": {
+   "name": "Castlevania",
+   "qa": [
+    [
+     "Hoe speel je Castlevania op Nintendo Switch?",
+     "De verzamelingen van Konami maken het makkelijk: de Castlevania Anniversary Collection (2019) bundelt acht klassiekers, de Castlevania Advance Collection (2021) de Game Boy Advance-games plus Dracula X, en de Castlevania Dominus Collection (2024) de drie Nintendo DS-avonturen. Samen beslaan ze een groot deel van de reeks."
+    ],
+    [
+     "In welke volgorde speel je de Castlevania-games?",
+     "Op volgorde van verschijnen zie je de reeks groeien: begin met Castlevania (1986) en Castlevania III, dan Super Castlevania IV en daarna de verkenningsgames van Circle of the Moon tot Order of Ecclesia. Op de Switch volgen de Anniversary-, Advance- en Dominus-verzamelingen precies die route."
+    ],
+    [
+     "Hoeveel Castlevania-games zijn er?",
+     "De Castlevania-gids van RR Plays telt {n} games en verzamelingen, van het origineel uit 1986 tot de Castlevania Dominus Collection uit 2024. Daar horen de klassieke actiegames, de verkenningsavonturen voor Game Boy Advance en Nintendo DS, de Lords of Shadow-games en de vrolijke Kid Dracula-zijsprongen bij."
+    ]
+   ]
+  }
+ },
+ "games": {
+  "pokemon-red-and-blue": {
+   "t": "Pokémon Red en Blue",
+   "f": [
+    "Het idee voor Pokémon kwam voort uit het verzamelen van insecten, een hobby waar Satoshi Tajiri als kind dol op was.",
+    "Toen Shigeru Miyamoto over het idee hoorde, stelde hij meerdere cartridges voor met elk andere Pokémon, zodat ruilen nog leuker zou worden."
+   ]
+  },
+  "pokemon-gold-and-silver": {
+   "t": "Pokémon Gold en Silver",
+   "f": [
+    "De regio Johto is geïnspireerd op de Japanse regio’s Kansai en Tōkai, met veel tempels en traditionele Japanse elementen.",
+    "Junichi Masuda componeerde de muziek op een Amiga-computer, zette die om naar MIDI-data en bracht die daarna over naar de Game Boy Color."
+   ]
+  },
+  "pokemon-scarlet-and-violet": {
+   "t": "Pokémon Scarlet en Violet",
+   "f": [
+    "Scarlet en Violet spelen zich af in de regio Paldea, die losjes gebaseerd is op het Iberisch Schiereiland.",
+    "De muziek voor Victory Road is gecomponeerd door Junichi Masuda; andere nummers van die route zijn van Minako Adachi en Hitomi Sato."
+   ]
+  },
+  "pokemon-legends-z-a": {
+   "t": "Pokémon Legends: Z-A",
+   "f": [
+    "Pokémon Legends: Z-A speelt zich af in de regio Kalos, die in 2013 werd geïntroduceerd met Pokémon X en Y.",
+    "In plaats van beurtgebaseerde gevechten kiest Z-A voor realtime gevechten: positie en timing tellen, en Pokémon kunnen bewegen en aanvallen ontwijken."
+   ]
+  },
+  "pokemon-legends-arceus": {
+   "t": "Pokémon Legends: Arceus",
+   "f": [
+    "Pokémon Legends: Arceus is de eerste hoofdgame waarin starter-Pokémon uit verschillende regio’s samen verschijnen.",
+    "Spelers kunnen ook zijopdrachten aannemen van de bewoners van de spelwereld en die voltooien."
+   ]
+  },
+  "pokemon-sword-and-shield": {
+   "t": "Pokémon Sword en Shield",
+   "f": [
+    "Sword en Shield spelen zich af in Galar, een regio geïnspireerd op het Verenigd Koninkrijk; sommige plekken doen denken aan Bath of York.",
+    "‘Groeien en je ontwikkelen’ is een belangrijk thema van de games en kleurt het hele verhaal."
+   ]
+  },
+  "pokemon-lets-go-pikachu-and-lets-go-eevee": {
+   "t": "Pokémon: Let’s Go, Pikachu! en Let’s Go, Eevee!",
+   "f": [
+    "In het spel zitten de mysterieuze Pokémon Meltan en Melmetal, die je kunt overzetten vanuit Pokémon GO.",
+    "Met de bewegingsbesturing van de Joy-Con of de Poké Ball Plus gooi je bessen om Pokémon te kalmeren of Poké Balls om ze te vangen."
+   ]
+  },
+  "super-mario-bros": {
+   "t": "Super Mario Bros.",
+   "f": [
+    "Super Mario Bros. paste op een cartridge met maar 256 kilobit (32 KiB) voor programma en data en 64 kilobit (8 KiB) voor graphics.",
+    "Koji Kondo componeerde later nieuwe Super Mario Bros.-muziek voor de sneeuw-, woestijn- en bosthema’s in Super Mario Maker 2 (2019)."
+   ]
+  },
+  "super-mario-bros-3": {
+   "t": "Super Mario Bros. 3",
+   "f": [
+    "Nieuw zijn power-ups zoals het Superblad en het Tanooki-pak, waarmee Mario kan vliegen en zweven.",
+    "Het grootste deel van het spel ben je in de levels bezig: rennen, springen, vliegen, zwemmen en handig vijanden ontwijken."
+   ]
+  },
+  "super-mario-world": {
+   "t": "Super Mario World",
+   "f": [
+    "In een peiling uit 2008 werd Yoshi in Japan verkozen tot derde populairste gamefiguur, na Mario en Cloud Strife.",
+    "Om een geheime wereld te bereiken, moet je verborgen sleutels in de levels vinden."
+   ]
+  },
+  "super-mario-64": {
+   "t": "Super Mario 64",
+   "f": [
+    "Volgens Giles Goddard was eerst een isometrische aanpak met vaste paden gepland, zoals in Super Mario RPG; daaruit groeide een vrij te verkennen 3D-wereld.",
+    "In het kasteel liggen veel minilevels en geheimen verstopt, met extra Power Stars voor wie 100 procent wil halen."
+   ]
+  },
+  "super-mario-odyssey": {
+   "t": "Super Mario Odyssey",
+   "f": [
+    "Super Mario Odyssey is ontwikkeld door Nintendo’s afdeling Entertainment Planning & Development, met hulp van 1-Up Studio.",
+    "In de coöpmodus bestuurt een tweede speler Cappy, die vrij onafhankelijk van Mario kan bewegen."
+   ]
+  },
+  "super-mario-bros-wonder": {
+   "t": "Super Mario Bros. Wonder",
+   "f": [
+    "Super Mario-veteraan Takashi Tezuka keerde voor Wonder terug als producent.",
+    "Met de badges zijn vaardigheden van eerdere personages losgemaakt van de figuren zelf, zodat je je favoriete personage vrij combineert met je favoriete vaardigheid."
+   ]
+  },
+  "mario-kart-8-deluxe": {
+   "t": "Mario Kart 8 Deluxe",
+   "f": [
+    "Mario Kart 8 verscheen in april 2017 als Mario Kart 8 Deluxe voor Nintendo Switch, met alle extra content en een vernieuwde Battle-modus.",
+    "In Deluxe kwamen er nieuwe coureurs bij, waaronder de Inklings uit Splatoon."
+   ]
+  },
+  "mario-kart-world": {
+   "t": "Mario Kart World",
+   "f": [
+    "Anders dan vroeger bestaat een Grand Prix niet uit vier losse races: alleen de eerste heeft drie rondes, daarna rijd je via verschillende routes door de open wereld naar het volgende circuit.",
+    "Van de 50 speelbare personages hebben er 24 vrij te spelen outfits, die je krijgt door snacks op het circuit te pakken."
+   ]
+  },
+  "super-mario-party-jamboree": {
+   "t": "Super Mario Party Jamboree",
+   "f": [
+    "In de centrale hub open je opgeslagen spellen en instellingen, luister je muziek, richt je de hub in en wissel je van personage.",
+    "Naast de klassieke regels zijn er ‘Pro-regels’ die veel geluksfactoren weghalen, ideaal voor fanatieke potjes."
+   ]
+  },
+  "donkey-kong-country": {
+   "t": "Donkey Kong Country",
+   "f": [
+    "Tim Stamper stelde voor een platformgame met vooraf gerenderde graphics te maken, en Nintendo gaf Rare toestemming om daarvoor Donkey Kong te gebruiken.",
+    "Donkey Kong Country was de eerste Donkey Kong-game waarbij Shigeru Miyamoto geen regisseur of producent was; hij werkte toen aan Yoshi’s Island."
+   ]
+  },
+  "donkey-kong-bananza": {
+   "t": "Donkey Kong Bananza",
+   "f": [
+    "Bananza is de eerste 3D-platformgame met Donkey Kong sinds Donkey Kong 64 (1999); daarom moest het volgens Watanabe van het ontwikkelteam in gevoel en graphics helemaal nieuw aanvoelen.",
+    "De soundtrack van Bananza telt 229 nummers met een totale speelduur van 8 uur en 36 minuten."
+   ]
+  },
+  "donkey-kong-country-returns": {
+   "t": "Donkey Kong Country Returns",
+   "f": [
+    "Retro Studios liet Donkey en Diddy samen als team spelen en voegde het vastgrijpen aan muren en plafonds toe; onderwaterlevels pasten niet bij het tempo en vielen af.",
+    "De soundtrack bestaat grotendeels uit nieuwe arrangementen van de muziek van Donkey Kong Country, gemaakt door David Wise en Eveline Novakovic."
+   ]
+  },
+  "kirby-and-the-forgotten-land": {
+   "t": "Kirby and the Forgotten Land",
+   "f": [
+    "De Nintendo Switch 2 Edition biedt betere prestaties en het nieuwe extra verhaal ‘Star-Crossed World’.",
+    "Na de aftiteling versterk je met zeldzame stenen je kopieerkrachten, zodat ze meer schade doen."
+   ]
+  },
+  "kirby-air-riders": {
+   "t": "Kirby Air Riders",
+   "f": [
+    "Volgens Masahiro Sakurai begon de voorproductie in 2021 op voorstel van Shinya Takahashi (Nintendo EPD) en HAL-president Satoshi Mitsuhara; de volledige productie startte in april 2022.",
+    "In City Trial-potjes zorgen willekeurige gebeurtenissen op het veld voor extra power-ups."
+   ]
+  },
+  "kirbys-dream-land": {
+   "t": "Kirby’s Dream Land",
+   "f": [
+    "Om het personage internationaal goed te laten aanslaan, moest ‘Popopo’ een nieuwe naam krijgen; daarvoor vroeg men Nintendo of America om ideeën.",
+    "Muziek en geluidseffecten zijn van Jun Ishikawa, die sindsdien aan veel Kirby-games heeft meegewerkt."
+   ]
+  },
+  "super-metroid": {
+   "t": "Super Metroid",
+   "f": [
+    "De soundtrack bouwt voort op Hirokazu Tanaka’s muziek uit de eerste Metroid, aangevuld met arrangementen van Yoshiyuki Ito en Masumi Ito.",
+    "Volgens Shigeru Miyamoto kwam er geen Metroid voor de N64 omdat het team toen nog geen concrete ideeën had."
+   ]
+  },
+  "metroid-dread": {
+   "t": "Metroid Dread",
+   "f": [
+    "Metroid-producent Yoshio Sakamoto had Metroid Dread oorspronkelijk gepland voor de Nintendo DS.",
+    "Het idee: Samus wordt op een vreemde planeet achtervolgd door een mysterieuze dreiging, vandaar de naam ‘Dread’."
+   ]
+  },
+  "metroid-prime-remastered": {
+   "t": "Metroid Prime Remastered",
+   "f": [
+    "Metroid Prime Remastered, een HD-versie voor Nintendo Switch, verscheen op 9 februari 2023 digitaal.",
+    "Retro Studios maakte de nieuwe versie met hulp van andere studio’s, waaronder Iron Galaxy."
+   ]
+  },
+  "metroid-prime-4-beyond": {
+   "t": "Metroid Prime 4: Beyond",
+   "f": [
+    "Het geluidsontwerp ontstond bij Retro Studios in overleg met Nintendo, waar ook de soundtrack is gecomponeerd.",
+    "Nieuw in Beyond zijn psychische krachten: Samus bedient er speciale mechanismen mee, ontdekt verborgen platforms en stuurt schoten precies."
+   ]
+  },
+  "mega-man-2": {
+   "t": "Mega Man 2",
+   "f": [
+    "De soundtrack van Mega Man 2 is een van de vaakst geremixte uit de gamegeschiedenis.",
+    "Keiji Inafune, bij het eerste deel grafisch ontwerper en personageontwerper, was bij het vervolg veel nauwer betrokken bij de productie."
+   ]
+  },
+  "mega-man-x": {
+   "t": "Mega Man X",
+   "f": [
+    "Verborgen Heart Tanks verhogen de maximale energie van X, en Sub Tanks bewaren extra energie voor later.",
+    "Omdat Zero zo populair was, startte in 2002 op de Game Boy Advance de eigen reeks Mega Man Zero."
+   ]
+  },
+  "castlevania-symphony-of-the-night": {
+   "t": "Castlevania: Symphony of the Night",
+   "f": [
+    "Midden in de ontwikkeling werd Toru Hagihara gepromoveerd tot afdelingshoofd en vroeg hij Koji Igarashi het spel als assistent-regisseur af te maken.",
+    "Vul je als naam ‘Richter’ in, dan speel je als Richter Belmont met zijn zweep en veel subwapens."
+   ]
+  },
+  "castlevania-dominus-collection": {
+   "t": "Castlevania Dominus Collection",
+   "f": [
+    "De Castlevania Dominus Collection bundelt drie DS-games: Dawn of Sorrow, Portrait of Ruin en Order of Ecclesia.",
+    "Daarbij krijg je de arcadeklassieker Haunted Castle en de nieuwe versie Haunted Castle Revisited."
+   ]
+  }
+ },
+ "home": {
+  "title": "RR Plays Network: Nintendo-gidsen, spelweetjes en Switch 2-nieuws van Ray",
+  "h1": "Nintendo-gidsen, spelweetjes",
+  "h1b": "en vrolijk nieuws",
+  "lead": [
+   "Nintendo-gidsen, leuke weetjes en vrolijk Nintendo Switch 2-nieuws in het Nederlands: Pokémon, Mario, Donkey Kong, Kirby, Mega Man, Castlevania en Metroid, gemaakt door Ray voor spelers van elke leeftijd, in Nederland en Vlaanderen.",
+   "Kies een serie, vind een game en leer er binnen een minuut iets leuks over.",
+   "Vriendelijke Nintendo-pagina’s, fijn nieuws en een zondagse nieuwsbrief, allemaal op één gezellige plek.",
+   "Voor nieuwsgierige fans: korte weetjes, duidelijke releasedata en tips om te spelen."
+  ],
+  "series_h": "Seriegidsen in het Nederlands",
+  "picks_h": "Populaire games in het Nederlands",
+  "about_h": "Over Ray",
+  "about": "Hoi, ik ben Ray! Ik stream Nintendo Switch 2-games, van Mario Kart World tot Donkey Kong Bananza, en ik heb het RR Plays Network gebouwd als een vrolijke plek voor alle leeftijden. Zeg hallo op X via @RRendalsvik, daar vind je streams en polls.",
+  "en_note": "Nog meer games, nieuws en gidsen vind je op de Engelstalige site."
+ },
+ "newsletter": {
+  "title": "Switch 2 Sunday: gratis Nintendo-nieuwsbrief van Ray | RR Plays",
+  "h1": "Switch 2 Sunday",
+  "lead": [
+   "Switch 2 Sunday is Rays gratis wekelijkse Nintendo-nieuwsbrief: het leukste Nintendo Switch 2-nieuws, nieuwe games en hoogtepunten uit Nintendo Directs, elke zondag.",
+   "Een vrolijk weekoverzicht van alles rond Nintendo, precies goed bij het zondagsontbijt.",
+   "Nieuwe games, fijne updates en Switch 2-tips, elke week verzameld.",
+   "Kort, vriendelijk en voor alle leeftijden: het beste van de Nintendo-week in een paar minuten."
+  ],
+  "sub_h": "Lees hem elke zondag",
+  "sub": "Lees elke editie op de hub of volg hem met een feedlezer. Gratis en altijd opzegbaar. De edities verschijnen in het Engels.",
+  "btn": "Ontvang Switch 2 Sunday",
+  "rss": "Nieuwsbrief-RSS",
+  "consent": "We sturen alleen de wekelijkse Nintendo-nieuwsbrief, en je kunt je altijd afmelden."
+ },
+ "newsindex": {
+  "title": "Nintendo-nieuws vandaag: Switch 2, Pokémon, Zelda en meer | RR Plays",
+  "h1": "RR Plays Newsstand",
+  "lead": [
+   "Nintendo-nieuws per onderwerp: Switch 2, Pokémon, Zelda, Kirby, Metroid, Nintendo Direct, releasedata, eShop-aanbiedingen en meer, met bij elke kop een link naar de bron.",
+   "Kies een onderwerp en lees binnen een minuut de vrolijkste Nintendo-verhalen.",
+   "Twaalf overzichtelijke nieuwsonderwerpen, elk met een eigen RSS-feed.",
+   "Jouw Nintendo-voorpagina, meerdere keren per dag bijgewerkt."
+  ],
+  "note": "De koppen verschijnen in het Engels en linken rechtstreeks naar de oorspronkelijke bron.",
+  "topics_h": "Onderwerpen"
+ },
+ "topics": {
+  "pokemon": "Pokémon",
+  "kirby": "Kirby",
+  "metroid": "Metroid",
+  "zelda-series": "Zelda",
+  "switch-2-hardware": "Switch 2",
+  "nintendo-direct": "Nintendo Direct",
+  "release-calendar": "Releasekalender",
+  "retro-nso": "Retro en Nintendo Classics",
+  "eshop-deals": "eShop-aanbiedingen",
+  "family-gaming": "Gezinsgames",
+  "kid-friendly": "Games voor kinderen",
+  "game-music": "Gamemuziek"
+ },
+ "follow": [
+  "Livestreams, {x}-tips en vrolijk Nintendo-nieuws, rechtstreeks van Ray.",
+  "Ray streamt Nintendo Switch 2-games live. Zeg hallo en klets mee over {x}!",
+  "Elke dag {x}-plezier, polls en streammeldingen op Rays X.",
+  "Word lid van de vriendelijke RR Plays-crew voor {x}-praat en live spelen."
+ ],
+ "nl_ui": {
+  "k": "Gratis wekelijkse nieuwsbrief",
+  "t": "Ontvang Switch 2 Sunday",
+  "d": "Het vrolijkste Nintendo-nieuws van de week, elke zondag verzameld door Ray: nieuwe games, Switch 2-tips en samenvattingen van Nintendo Directs.",
+  "email": "Je e-mailadres",
+  "btn": "Meld me aan",
+  "sending": "Bezig met versturen…",
+  "ok": "Bedankt! Kijk in je inbox om je aanmelding te bevestigen.",
+  "err": "Sorry, de aanmelding is niet gelukt. Je kunt je ook aanmelden op de nieuwsbriefpagina:",
+  "link": "Open de nieuwsbriefpagina",
+  "consent": "We sturen alleen de wekelijkse Nintendo-nieuwsbrief, en je kunt je altijd afmelden.",
+  "close": "Nieuwsbriefaanbod sluiten"
+ }
+}

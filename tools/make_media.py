@@ -25,6 +25,7 @@ def big(size, lang="en"):
     """Display font: Anton for Latin scripts, Inter Black where Anton has no glyphs (Cyrillic)."""
     if lang == "ru": return font("Inter-VariableFont_opsz,wght.ttf", int(size * 0.86), "Black")
     if lang == "ja": return jfont(int(size * 0.8), 0)
+    if lang == "zh-Hans": return jfont(int(size * 0.8), 2)
     return font("Anton-Regular.ttf", size)
 
 CJK = "/usr/share/fonts/opentype/noto/NotoSansCJK-Bold.ttc"
@@ -34,6 +35,7 @@ def jfont(size, index=0):
 def ui_font(size, lang, var="Bold"):
     """Small text font: Noto Sans CJK JP for Japanese, Inter otherwise."""
     if lang == "ja": return jfont(size, 0)
+    if lang == "zh-Hans": return jfont(size, 2)
     return font("Inter-VariableFont_opsz,wght.ttf", size, var)
 
 def save_small(im, stem, avif=False):
@@ -105,15 +107,15 @@ def wrap(draw, text, fnt, maxw, maxlines):
     if text and (" " not in text.strip() or any("\u3000" <= c <= "\u9fff" or "\uff00" <= c <= "\uffef" for c in text)):
         lines=[]; cur=""
         for ch in text:
-            if draw.textlength(cur + ch, font=fnt) <= maxw or not cur: cur += ch
+            if draw.textlength(cur + ch, font=fnt) <= maxw or not cur or ch in "、。，）」』》；：！？": cur += ch
             else:
-                k = max(cur.rfind(p) for p in "・、。）」』")
-                if k >= len(cur) // 2 and ch not in "・、。）」』":
+                k = max(cur.rfind(p) for p in "・、。）」』，；：》")
+                if k >= len(cur) // 2 and ch not in "・、。）」』，；：》":
                     lines.append(cur[:k+1]); cur = cur[k+1:] + ch
                 else: lines.append(cur); cur = ch
         if cur: lines.append(cur)
         if len(lines) > maxlines:
-            lines = lines[:maxlines]; lines[-1] = lines[-1].rstrip("、。") + "…"
+            lines = lines[:maxlines]; lines[-1] = lines[-1].rstrip("、。，") + "…"
         return lines
     words = text.split(); lines=[]; cur=""
     for w in words:
@@ -156,7 +158,7 @@ def title_card(path, kicker, title, meta, accent, lang="en"):
     while True:
         ft = big(size, lang)
         lines = wrap(d, title, ft, W-150, 3)
-        if (len(lines) <= 2 or size <= 70) and all(d.textlength(l, font=ft) <= W-150 for l in lines) and not (lang == "ja" and len(lines) > 1 and len(lines[-1]) <= 2 and size > 56): break
+        if (len(lines) <= 2 or size <= 70) and all(d.textlength(l, font=ft) <= W-150 for l in lines) and not (lang in ("ja", "zh-Hans") and len(lines) > 1 and len(lines[-1]) <= 2 and size > 56): break
         size -= 8
     y = 150
     for l in lines:
