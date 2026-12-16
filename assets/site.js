@@ -125,14 +125,13 @@ const showNL=()=>{if(ls.g(NL)||d.querySelector("dialog[open]"))return;
  const close=()=>{done("dismissed");dl.close()};
  dl.querySelector(".x").addEventListener("click",close);dl.addEventListener("cancel",()=>done("dismissed"));dl.addEventListener("click",e=>{if(e.target===dl)close()});
  $$("[data-nl-go]",dl).forEach(a=>a.addEventListener("click",()=>done("signup")));
- const f=dl.querySelector("form");if(f)f.addEventListener("submit",async e=>{e.preventDefault();
-  const inp=f.querySelector("input[type=email]");if(!inp.checkValidity()||!inp.value.trim()){inp.reportValidity();return}
-  const btn=f.querySelector("button"),msg=dl.querySelector(".nl-msg");btn.disabled=true;btn.textContent=T.sending||"Sending…";
-  try{const r=await fetch(ep,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({email:inp.value.trim(),consent:true,source:"network-popup:"+location.pathname,company:f.querySelector(".nl-hp").value||""})});
-   if(!r.ok)throw new Error(r.status);
-   done("signup");f.hidden=true;msg.hidden=false;msg.className="nl-msg ok";msg.textContent=T.ok||"Thanks! Please check your inbox to confirm your subscription.";
-  }catch(err){btn.disabled=false;btn.textContent=T.btn||"Sign me up";msg.hidden=false;msg.className="nl-msg err";msg.innerHTML=esc(T.err||"Sorry, the sign-up didn't go through. You can subscribe on the newsletter page instead:")+" <a href='"+esc(page)+"'>"+esc(T.link||"Open the newsletter page")+"</a>"}
- });
+  const fit="https://api.follow.it/subscription-form/T3d1ZW5GQkh6WEUzLzlkRGNPTnFDY0xEdGhwOTRFa09NZFl4dytFYk42bm1VOEZNeTh6VWxRSVFPVWRpZjc4a0RQOU1BaVRCL2RrSzg2NjQ0Y0E1dnZ2NzIyQitTQXMzeVd3VWk4NEZ4dXhDdjZvY0VKTmpSMjRyWlYxejRnT3p8SDludW4rR0U4Sm11T1B0bTcweExzOXVOb0Jqdm5iZ1czZXJGNU5YOTNRaz0=/8";
+  const f=dl.querySelector("form");if(f){f.action=fit;f.method="post";f.addEventListener("submit",e=>{
+  const inp=f.querySelector("input[type=email]");if(!inp.checkValidity()||!inp.value.trim()){e.preventDefault();inp.reportValidity();return}
+  const hp=f.querySelector(".nl-hp");if(hp&&hp.value){e.preventDefault();return}
+  if(hp)hp.disabled=true;
+  done("signup");
+ });}
  dl.showModal();(dl.querySelector("input,a.btn")||dl.querySelector(".x")).focus()};
 if(depth>=3&&!ls.g(NL)&&!location.pathname.includes("/newsletter/"))setTimeout(showNL,1400);
 })();
