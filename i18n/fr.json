@@ -1,0 +1,574 @@
+{
+ "lang": "fr",
+ "locale": "fr_FR",
+ "name": "Français",
+ "ui": {
+  "home": "Accueil",
+  "series": "Séries",
+  "news": "Actus",
+  "newsletter": "Newsletter",
+  "search": "Rechercher",
+  "search_label": "Rechercher sur le site",
+  "skip": "Aller au contenu",
+  "follow_short": "Suivre Ray",
+  "follow_title": "Suivez Ray sur X",
+  "follow_btn": "Suivre @RRendalsvik",
+  "follow_on": "sur X",
+  "by": "Par",
+  "updated": "Mis à jour",
+  "min_read": "min de lecture",
+  "share": "Partager",
+  "copy": "Copier le lien",
+  "more": "Plus…",
+  "lang_label": "Langue",
+  "footer_about": "Des guides Nintendo bienveillants, des anecdotes de jeux et de bonnes nouvelles pour les joueurs de tous âges, par Ray. Site de fans non officiel, sans lien avec Nintendo ou ses partenaires. Les noms de jeux et les illustrations appartiennent à leurs propriétaires.",
+  "footer_series": "Guides des séries",
+  "footer_find": "Retrouvez Ray partout",
+  "footer_blogs": "Blogs et hub",
+  "ray_on_x": "Ray sur X",
+  "all_feeds": "Tous les flux (OPML)",
+  "sitemap": "Plan du site",
+  "glance": "en bref",
+  "row_franchise": "Licence",
+  "row_series": "Série",
+  "row_platform": "Plateforme d'origine",
+  "row_year": "Année de sortie",
+  "row_developer": "Développeur",
+  "row_publisher": "Éditeur",
+  "row_genre": "Genre",
+  "facts_head": "Le saviez-vous ?",
+  "more_in": "D'autres jeux {f} en français",
+  "full_en": "guide complet en anglais",
+  "full_en_text": "Vous trouverez les sources, toutes les anecdotes et la liste complète des jeux dans le {link}.",
+  "all_en": "Tous les jeux {f} ({n}, en anglais)",
+  "quick": "Réponses rapides",
+  "key_games": "Les jeux {f} incontournables en un coup d'œil",
+  "col_game": "Jeu",
+  "col_year": "Année",
+  "col_platform": "Plateforme",
+  "col_genre": "Genre",
+  "top_games": "Jeux {f} populaires",
+  "series_en": "Séries {f} (en anglais)",
+  "games_n": "{n} jeux",
+  "gallery": "Images de {t}",
+  "in_english": "en anglais",
+  "regions": {
+   "jp": "Japon",
+   "na": "Amérique du Nord",
+   "eu": "Europe"
+  },
+  "card_by": "RR Plays · par Ray",
+  "card_fact": "Le saviez-vous ?",
+  "card_glance": "En bref",
+  "sources": "Sources",
+  "official": "illustration officielle Nintendo",
+  "alt_title": "Carte de présentation : {t}",
+  "alt_fact": "Carte anecdote : {t}. {x}",
+  "tile_game": "Anecdotes et conseils Switch : {t}",
+  "tile_hub": [
+   "{n} jeux {f} avec anecdotes et dates de sortie",
+   "Tout sur {f} pour tous les âges"
+  ],
+  "topic_tile": [
+   "Les dernières actus {n} issues de sources fiables",
+   "Titres {n} avec flux RSS"
+  ],
+  "news_kicker": "Thème",
+  "news_en": "Voir les actus",
+  "sw_more": "Lire Switch 2 Sunday"
+ },
+ "genres": {
+  "Role-playing": [
+   "un jeu de rôle",
+   "jeu de rôle"
+  ],
+  "Action role-playing": [
+   "un jeu de rôle et d'action",
+   "jeu de rôle et d'action"
+  ],
+  "Platform": [
+   "un jeu de plates-formes",
+   "plates-formes"
+  ],
+  "Platform, action-adventure": [
+   "un jeu de plates-formes et d'action-aventure",
+   "plates-formes, action-aventure"
+  ],
+  "Kart racing": [
+   "un jeu de course de karts",
+   "course de karts"
+  ],
+  "Party": [
+   "un jeu de fête",
+   "jeu de fête"
+  ],
+  "Action-adventure": [
+   "un jeu d'action-aventure",
+   "action-aventure"
+  ],
+  "Action role-playing, Metroidvania": [
+   "un jeu de rôle et d'action de type metroidvania",
+   "jeu de rôle et d'action, metroidvania"
+  ],
+  "Compilation": [
+   "une compilation de jeux",
+   "compilation"
+  ],
+  "Action, platform": [
+   "un jeu d'action et de plates-formes",
+   "action, plates-formes"
+  ],
+  "Action platformer": [
+   "un jeu de plates-formes et d'action",
+   "plates-formes et action"
+  ],
+  "Platform, action": [
+   "un jeu de plates-formes et d'action",
+   "plates-formes, action"
+  ],
+  "_": [
+   "un jeu",
+   "jeu"
+  ]
+ },
+ "platforms": [
+  [
+   "arcade",
+   "bornes d'arcade"
+  ],
+  [
+   "Mobile phone",
+   "téléphones mobiles"
+  ],
+  [
+   "mobile phone",
+   "téléphones mobiles"
+  ]
+ ],
+ "sw": {
+  "native": "Le jeu est sorti sur Nintendo Switch.",
+  "native2": "Le jeu a été conçu spécialement pour la Nintendo Switch 2.",
+  "both": "Le jeu est disponible sur Nintendo Switch et Nintendo Switch 2.",
+  "nso": "Les abonnés Nintendo Switch Online peuvent y jouer via Nintendo Classics (ludothèque {x}) sur Switch et Switch 2.",
+  "via": "Sur Nintendo Switch, vous pouvez y jouer grâce à {x}.",
+  "none": "Les sources consultées ne mentionnent pas de version Switch ; suivez les nouveautés sur le Nintendo eShop.",
+  "rb": "Les originaux ne sont pas sur Switch, mais les remakes Pokémon : Let's Go, Pikachu ! et Let's Go, Évoli ! (2018) vous ramènent à Kanto."
+ },
+ "tpl": {
+  "lead": [
+   "{t} est {g_art} développé par {d} et sorti en {y} sur {p}. Découvrez les faits essentiels, les dates de sortie et comment jouer à {t} sur Nintendo Switch et Switch 2.",
+   "{t} est arrivé sur {p} en {y} et reste un grand favori des fans de {f}.",
+   "Tout l'essentiel sur {t} en un coup d'œil : développeur, plateforme et anecdotes.",
+   "Débutant ou vétéran, {t} vaut le détour. Ray vous explique pourquoi."
+  ],
+  "q_when": "Quand {t} est-il sorti ?",
+  "a_when": "{t} est sorti en {y} sur {p}. {regions}Le jeu a été développé par {d} et édité par {pub}. Il appartient à la série « {s} » de la licence {f} et constitue une belle porte d'entrée pour découvrir l'histoire de la série.",
+  "q_switch": "Peut-on jouer à {t} sur Nintendo Switch 2 ?",
+  "a_switch": "{sw} De plus, la Nintendo Switch 2 est compatible avec presque tous les jeux de la première Switch : votre collection vous suit. Pour les mises à jour et les rééditions, consultez le Nintendo eShop et suivez Ray sur X : @RRendalsvik.",
+  "title": "{t} ({y}) : anecdotes, sortie et guide Switch 2 | RR Plays",
+  "hub_title": "Jeux {f} : tous les jeux, l'ordre et les conseils Switch 2 | RR Plays",
+  "hub_lead": [
+   "Le guide {f} bienveillant pour tous les âges : {n} jeux avec dates de sortie, anecdotes et conseils pour y jouer sur Nintendo Switch et Switch 2.",
+   "Tout sur {f} dans un endroit joyeux, du tout premier jeu à la dernière aventure.",
+   "Trouvez votre prochain jeu {f} préféré en quelques secondes.",
+   "Le coin {f} de Ray sur RR Plays Network : anecdotes, histoire et conseils."
+  ],
+  "site": "Guide {f}"
+ },
+ "franchises": {
+  "pokemon": {
+   "name": "Pokémon",
+   "qa": [
+    [
+     "Combien y a-t-il de jeux Pokémon ?",
+     "Le guide Pokémon de RR Plays compte {n} jeux, de Pokémon Rouge et Bleu (1996) aux aventures les plus récentes sur Nintendo Switch 2. On y trouve la série principale, Légendes Pokémon, Mystery Dungeon, Ranger, Snap, les jeux de réflexion et les jeux mobiles : chaque fan de Pokémon y trouve son préféré."
+    ],
+    [
+     "Quel est le meilleur jeu Pokémon sur Nintendo Switch 2 ?",
+     "Légendes Pokémon : Z-A est un excellent premier choix, car il existe en édition Nintendo Switch 2 avec des combats en temps réel dans la région de Kalos. Pokémon Écarlate et Violet, Légendes Arceus ainsi qu'Épée et Bouclier fonctionnent aussi sur Switch 2 grâce à la rétrocompatibilité."
+    ],
+    [
+     "Dans quel ordre jouer aux jeux Pokémon ?",
+     "Vous pouvez commencer par n'importe quel épisode, car chaque génération raconte sa propre histoire dans une nouvelle région. Pour un début en douceur, essayez Pokémon : Let's Go, Pikachu ! ou Let's Go, Évoli !, puis Épée et Bouclier, Écarlate et Violet et les jeux Légendes. Les amateurs d'histoire peuvent commencer par Rouge et Bleu."
+    ]
+   ]
+  },
+  "mario": {
+   "name": "Mario",
+   "qa": [
+    [
+     "Quel est le meilleur jeu Mario sur Nintendo Switch 2 ?",
+     "Mario Kart World, jeu de lancement de la Nintendo Switch 2 en 2025, est le grand favori, avec tout un monde ouvert à parcourir. Super Mario Party Jamboree et Super Mario Bros. Wonder existent en version Switch 2, et des classiques comme Super Mario Odyssey fonctionnent aussi sur la nouvelle console."
+    ],
+    [
+     "Combien y a-t-il de jeux Mario ?",
+     "Le guide Mario de RR Plays compte {n} jeux avec Mario et ses amis : aventures en 2D et 3D, Mario Kart, Mario Party, jeux de sport, jeux de rôle, Yoshi, Wario, Luigi's Mansion et bien plus. C'est l'une des plus grandes licences de l'histoire du jeu vidéo, avec de quoi plaire aux joueurs de tous âges."
+    ],
+    [
+     "Dans quel ordre jouer aux jeux Mario en 3D ?",
+     "Le mieux est de suivre l'ordre de sortie : Super Mario 64 (1996), Super Mario Sunshine (2002), Super Mario Galaxy (2007), Super Mario Galaxy 2 (2010), Super Mario 3D Land (2011), Super Mario 3D World (2013), Super Mario Odyssey (2017) et Bowser's Fury (2021). Chaque jeu se suffit à lui-même, vous pouvez donc aussi commencer par Odyssey."
+    ]
+   ]
+  },
+  "donkey-kong": {
+   "name": "Donkey Kong",
+   "qa": [
+    [
+     "Quel est le dernier jeu Donkey Kong ?",
+     "Donkey Kong Bananza, sorti en juillet 2025 sur Nintendo Switch 2, est la plus récente grande aventure 3D de Donkey Kong dans notre guide. C'est le premier jeu de plates-formes 3D de DK depuis Donkey Kong 64 : on y frappe, creuse et fracasse son chemin à travers d'immenses mondes souterrains. Un plaisir pour toute la famille."
+    ],
+    [
+     "Dans quel ordre jouer à Donkey Kong Country ?",
+     "Dans l'ordre de sortie : Donkey Kong Country (1994), Donkey Kong Country 2 : Diddy's Kong Quest (1995) et Donkey Kong Country 3 (1996) sur Super Nintendo, puis Donkey Kong Country Returns (2010) et Tropical Freeze (2014). Les trois premiers sont dans Nintendo Classics, et Returns et Tropical Freeze sur Switch."
+    ],
+    [
+     "Combien y a-t-il de jeux Donkey Kong ?",
+     "Le guide Donkey Kong de RR Plays compte {n} jeux, de l'original d'arcade de 1981 à Donkey Kong Bananza sur Nintendo Switch 2. On y trouve la série Country, Donkey Kong Land, Diddy Kong Racing, les jeux de réflexion Mario vs. Donkey Kong et les jeux musicaux Donkey Konga."
+    ]
+   ]
+  },
+  "kirby": {
+   "name": "Kirby",
+   "qa": [
+    [
+     "Par quel jeu Kirby commencer ?",
+     "Kirby et le monde oublié est un excellent point de départ : une aventure 3D colorée de 2022, aux commandes simples et pleine de secrets. Sur Nintendo Switch 2, l'édition Switch 2 ajoute l'histoire Star-Crossed World. Les fans de course et de compétition amicale peuvent aussi se lancer dans Kirby Air Riders sur Switch 2."
+    ],
+    [
+     "Combien y a-t-il de jeux Kirby ?",
+     "Le guide Kirby de RR Plays compte {n} jeux, à commencer par Kirby's Dream Land sur Game Boy en 1992. En plus des aventures principales, on y trouve des jeux de course, de flipper, de réflexion et de fête, ainsi que des versions revisitées comme Kirby's Return to Dream Land Deluxe : il y a un Kirby pour chaque envie."
+    ],
+    [
+     "Kirby Air Riders est-il disponible sur Nintendo Switch 2 ?",
+     "Oui. Kirby Air Riders a été conçu pour la Nintendo Switch 2 et est sorti en 2025. Le jeu est réalisé par Masahiro Sakurai et puise ses racines dans le classique GameCube Kirby Air Ride : on y retrouve les courses rapides d'Air Ride et le mode City Trial animé, où l'on améliore son véhicule avant l'épreuve finale."
+    ]
+   ]
+  },
+  "metroid": {
+   "name": "Metroid",
+   "qa": [
+    [
+     "Dans quel ordre jouer aux jeux Metroid ?",
+     "Dans l'ordre de l'histoire : Metroid ou le remake Zero Mission, puis Metroid Prime, Prime Hunters, Prime 2 : Echoes et Prime 3 : Corruption, ensuite Metroid II ou Samus Returns, Super Metroid, Metroid Fusion et Metroid Dread. Metroid Prime 4 : Beyond se déroule après Prime 3. Les débutants peuvent aussi commencer directement par Metroid Dread."
+    ],
+    [
+     "Metroid Prime 4 : Beyond est-il disponible sur Nintendo Switch 2 ?",
+     "Oui. Metroid Prime 4 : Beyond est sorti en 2025 sur Nintendo Switch, ainsi qu'en édition Nintendo Switch 2. Retro Studios a donné à Samus des pouvoirs psychiques pour actionner des mécanismes spéciaux, révéler des plates-formes cachées et diriger ses tirs : une très belle suite après Metroid Prime Remastered."
+    ],
+    [
+     "Combien y a-t-il de jeux Metroid ?",
+     "Le guide Metroid de RR Plays compte {n} jeux, de l'original de 1986 à Metroid Prime 4 : Beyond. On y trouve les aventures en 2D, la série Prime à la première personne, des remakes comme Samus Returns et Prime Remastered, ainsi que des spin-offs comme Metroid Prime Pinball."
+    ]
+   ]
+  },
+  "mega-man": {
+   "name": "Mega Man",
+   "qa": [
+    [
+     "Comment jouer au Mega Man classique sur Nintendo Switch ?",
+     "Le plus simple est de passer par les compilations de Capcom : Mega Man Legacy Collection 1 et 2 regroupent la série classique de Mega Man à Mega Man 10, et Mega Man X Legacy Collection 1 et 2 contiennent les huit jeux X. On trouve aussi sur Switch Mega Man 11 et les compilations Zero/ZX et Battle Network."
+    ],
+    [
+     "Dans quel ordre jouer à Mega Man ?",
+     "Commencez par la série classique dans l'ordre de sortie : Mega Man (1987) puis le très apprécié Mega Man 2 (1988). Passez ensuite à Mega Man X, qui se déroule cent ans plus tard, puis à Mega Man Zero et ZX. Legends, Battle Network et Star Force sont des histoires indépendantes à découvrir quand vous voulez."
+    ],
+    [
+     "Combien y a-t-il de jeux Mega Man ?",
+     "Le guide Mega Man de RR Plays recense {n} jeux et compilations des séries Classic, X, Zero, ZX, Legends, Battle Network et Star Force. Beaucoup sont jouables sur Nintendo Switch grâce aux compilations Legacy de Capcom : une belle occasion de découvrir le Bombardier bleu."
+    ]
+   ]
+  },
+  "castlevania": {
+   "name": "Castlevania",
+   "qa": [
+    [
+     "Comment jouer à Castlevania sur Nintendo Switch ?",
+     "Les compilations de Konami simplifient tout : Castlevania Anniversary Collection (2019) réunit huit classiques, Castlevania Advance Collection (2021) les jeux Game Boy Advance et Dracula X, et Castlevania Dominus Collection (2024) trois aventures Nintendo DS. Ensemble, elles couvrent une grande partie de la série sur une seule console."
+    ],
+    [
+     "Dans quel ordre jouer à Castlevania ?",
+     "L'ordre de sortie montre très bien l'évolution de la série : commencez par Castlevania (1986) et Castlevania III, poursuivez avec Super Castlevania IV, puis les jeux d'exploration, de Circle of the Moon à Order of Ecclesia. Sur Switch, les compilations Anniversary, Advance et Dominus suivent exactement ce chemin."
+    ],
+    [
+     "Combien y a-t-il de jeux Castlevania ?",
+     "Le guide Castlevania de RR Plays compte {n} jeux et compilations, de l'original de 1986 à Castlevania Dominus Collection de 2024. On y trouve les jeux d'action classiques, les aventures d'exploration Game Boy Advance et Nintendo DS, la série Lords of Shadow et les joyeux spin-offs Kid Dracula."
+    ]
+   ]
+  }
+ },
+ "games": {
+  "pokemon-red-and-blue": {
+   "t": "Pokémon Rouge et Bleu",
+   "f": [
+    "L'idée de Pokémon vient de la collection d'insectes, un loisir très populaire que Satoshi Tajiri adorait enfant.",
+    "En découvrant le concept, Shigeru Miyamoto a suggéré de créer plusieurs cartouches avec des Pokémon différents, afin d'encourager les échanges entre joueurs."
+   ]
+  },
+  "pokemon-gold-and-silver": {
+   "t": "Pokémon Or et Argent",
+   "f": [
+    "La région de Johto s'inspire des régions japonaises du Kansai et du Tōkai, d'où ses nombreux temples et son esthétique japonaise traditionnelle.",
+    "Junichi Masuda a composé la musique sur un ordinateur Amiga, l'a convertie en données MIDI puis l'a adaptée pour la Game Boy Color."
+   ]
+  },
+  "pokemon-scarlet-and-violet": {
+   "t": "Pokémon Écarlate et Violet",
+   "f": [
+    "Écarlate et Violet se déroulent dans la région de Paldea, librement inspirée de la péninsule Ibérique.",
+    "La musique de la route de la Victoire a été composée par Junichi Masuda, et les autres morceaux de ce parcours par Minako Adachi et Hitomi Sato."
+   ]
+  },
+  "pokemon-legends-z-a": {
+   "t": "Légendes Pokémon : Z-A",
+   "f": [
+    "Légendes Pokémon : Z-A se déroule dans la région de Kalos, apparue pour la première fois en 2013 dans Pokémon X et Y.",
+    "Contrairement aux combats au tour par tour, Z-A propose des combats en temps réel où la position et le timing comptent, et où les Pokémon peuvent se déplacer et esquiver les attaques."
+   ]
+  },
+  "pokemon-legends-arceus": {
+   "t": "Légendes Pokémon : Arceus",
+   "f": [
+    "Légendes Pokémon : Arceus est le premier jeu de la série principale à réunir des Pokémon de départ issus de régions différentes.",
+    "Les joueurs peuvent aussi accepter et accomplir des quêtes secondaires confiées par les habitants du monde du jeu."
+   ]
+  },
+  "pokemon-sword-and-shield": {
+   "t": "Pokémon Épée et Bouclier",
+   "f": [
+    "Épée et Bouclier se déroulent à Galar, une région inspirée du Royaume-Uni où certains lieux rappellent Bath ou York.",
+    "L'idée de « grandir et évoluer » est un thème important de ces jeux, très présent tout au long de l'histoire."
+   ]
+  },
+  "pokemon-lets-go-pikachu-and-lets-go-eevee": {
+   "t": "Pokémon : Let's Go, Pikachu ! et Let's Go, Évoli !",
+   "f": [
+    "Le jeu met aussi en scène les Pokémon fabuleux Meltan et Melmetal, que l'on peut transférer depuis Pokémon GO.",
+    "Grâce aux commandes de mouvement des Joy-Con ou à l'accessoire Poké Ball Plus, vous lancez des baies pour calmer un Pokémon ou des Poké Balls pour tenter de le capturer."
+   ]
+  },
+  "super-mario-bros": {
+   "t": "Super Mario Bros.",
+   "f": [
+    "Super Mario Bros. tenait sur une cartouche de seulement 256 kilobits (32 Kio) de code et de données et 64 kilobits (8 Kio) de graphismes.",
+    "Plus tard, Koji Kondo a composé de nouvelles musiques dans le style de Super Mario Bros. pour les thèmes neige, désert et forêt de Super Mario Maker 2 (2019)."
+   ]
+  },
+  "super-mario-bros-3": {
+   "t": "Super Mario Bros. 3",
+   "f": [
+    "Le jeu introduit de nouveaux bonus, dont la Super feuille et le costume Tanuki, qui permettent à Mario de voler et de planer.",
+    "La majeure partie du jeu se déroule dans des niveaux que l'on traverse en courant, sautant, volant, nageant et en évitant ou battant les ennemis."
+   ]
+  },
+  "super-mario-world": {
+   "t": "Super Mario World",
+   "f": [
+    "Lors d'un sondage japonais de 2008, Yoshi a été élu troisième personnage de jeu vidéo préféré, derrière Mario et Cloud Strife.",
+    "Pour accéder à un monde caché, il faut trouver des clés disséminées dans les niveaux."
+   ]
+  },
+  "super-mario-64": {
+   "t": "Super Mario 64",
+   "f": [
+    "Selon Giles Goddard, le concept de départ était un jeu isométrique aux parcours fixes, comme Super Mario RPG ; il est devenu un monde 3D en liberté.",
+    "Le château cache de nombreux mini-parcours et secrets, qui peuvent contenir des étoiles de puissance supplémentaires pour tout terminer."
+   ]
+  },
+  "super-mario-odyssey": {
+   "t": "Super Mario Odyssey",
+   "f": [
+    "Super Mario Odyssey a été développé par la division Entertainment Planning & Development de Nintendo, avec l'aide de 1-Up Studio.",
+    "Le jeu propose aussi un mode coopératif où un second joueur contrôle Cappy et peut se déplacer assez librement par rapport à Mario."
+   ]
+  },
+  "super-mario-bros-wonder": {
+   "t": "Super Mario Bros. Wonder",
+   "f": [
+    "Takashi Tezuka, vétéran de la série, est revenu sur Wonder en tant que producteur.",
+    "En concevant les badges, l'équipe a séparé les capacités des personnages des jeux précédents : on peut ainsi associer son personnage préféré à sa capacité préférée."
+   ]
+  },
+  "mario-kart-8-deluxe": {
+   "t": "Mario Kart 8 Deluxe",
+   "f": [
+    "En avril 2017, Mario Kart 8 est arrivé sur Switch sous le nom de Mario Kart 8 Deluxe, avec les contenus additionnels et un mode bataille revisité.",
+    "La version Deluxe a ajouté plusieurs nouveaux personnages, dont les Inklings de Splatoon."
+   ]
+  },
+  "mario-kart-world": {
+   "t": "Mario Kart World",
+   "f": [
+    "Contrairement aux épisodes précédents, le Grand Prix ne compte pas quatre courses classiques : seule la première se court en trois tours, puis on roule vers les circuits suivants à travers le monde ouvert.",
+    "Sur les 50 personnages jouables, 24 ont des tenues supplémentaires à débloquer en ramassant de la nourriture pendant les courses."
+   ]
+  },
+  "super-mario-party-jamboree": {
+   "t": "Super Mario Party Jamboree",
+   "f": [
+    "Dans le hub central, vous pouvez ouvrir les sauvegardes et les réglages, écouter la musique, décorer les lieux et changer de personnage.",
+    "En plus des règles classiques, des « règles pro » suppriment la plupart des éléments de hasard : parfait pour les joueurs qui aiment la compétition."
+   ]
+  },
+  "donkey-kong-country": {
+   "t": "Donkey Kong Country",
+   "f": [
+    "Tim Stamper a proposé un jeu de plates-formes aux graphismes précalculés, et Nintendo a permis à Rare d'y utiliser Donkey Kong.",
+    "C'est le premier jeu Donkey Kong que Shigeru Miyamoto n'a ni réalisé ni produit, car il travaillait alors sur Yoshi's Island."
+   ]
+  },
+  "donkey-kong-bananza": {
+   "t": "Donkey Kong Bananza",
+   "f": [
+    "Bananza est le premier jeu de plates-formes 3D de Donkey Kong depuis Donkey Kong 64 (1999) ; selon Watanabe, de l'équipe de développement, il devait donc être novateur dans son gameplay et son style visuel.",
+    "La bande-son de Bananza compte 229 morceaux pour une durée de 8 heures et 36 minutes."
+   ]
+  },
+  "donkey-kong-country-returns": {
+   "t": "Donkey Kong Country Returns",
+   "f": [
+    "Retro Studios a réuni Donkey et Diddy en équipe et ajouté l'escalade des murs et des plafonds ; les niveaux sous-marins ont été écartés, car ils ne collaient pas au rythme du jeu.",
+    "La bande-son est surtout composée de nouveaux arrangements des musiques de Donkey Kong Country signées David Wise et Eveline Novakovic."
+   ]
+  },
+  "kirby-and-the-forgotten-land": {
+   "t": "Kirby et le monde oublié",
+   "f": [
+    "L'édition Nintendo Switch 2 offre de meilleures performances et ajoute la campagne Star-Crossed World.",
+    "Une fois le jeu terminé, les pierres rares permettent d'améliorer les capacités de copie pour qu'elles infligent plus de dégâts."
+   ]
+  },
+  "kirby-air-riders": {
+   "t": "Kirby Air Riders",
+   "f": [
+    "Selon Masahiro Sakurai, la préproduction a démarré en 2021 à l'initiative de Shinya Takahashi (Nintendo EPD) et du président de HAL Laboratory, Satoshi Mitsuhara, et la production complète en avril 2022.",
+    "Dans les parties City Trial, des événements aléatoires sur la carte permettent d'obtenir des bonus supplémentaires."
+   ]
+  },
+  "kirbys-dream-land": {
+   "t": "Kirby's Dream Land",
+   "f": [
+    "Pour que le personnage plaise partout dans le monde, le nom « Popopo » a été changé et Nintendo of America a été sollicité pour des propositions.",
+    "La musique et les effets sonores sont l'œuvre de Jun Ishikawa, qui a depuis travaillé sur de nombreux jeux Kirby."
+   ]
+  },
+  "super-metroid": {
+   "t": "Super Metroid",
+   "f": [
+    "La bande-son reprend la musique originale de Metroid composée par Hirokazu Tanaka, ainsi que des morceaux supplémentaires arrangés par Yoshiyuki Ito et Masumi Ito.",
+    "Selon Shigeru Miyamoto, aucun Metroid n'est sorti sur N64 parce que l'équipe n'avait pas encore d'idée précise."
+   ]
+  },
+  "metroid-dread": {
+   "t": "Metroid Dread",
+   "f": [
+    "Yoshio Sakamoto, producteur de la série, avait d'abord imaginé Metroid Dread pour la Nintendo DS.",
+    "L'idée venait d'une vision de Samus poursuivie par une menace mystérieuse sur une planète inconnue, d'où le nom « Dread »."
+   ]
+  },
+  "metroid-prime-remastered": {
+   "t": "Metroid Prime Remastered",
+   "f": [
+    "Metroid Prime Remastered, la version HD remastérisée pour Nintendo Switch, est sorti en version numérique le 9 février 2023.",
+    "La remasterisation a été réalisée par Retro Studios avec l'aide d'autres studios, dont Iron Galaxy."
+   ]
+  },
+  "metroid-prime-4-beyond": {
+   "t": "Metroid Prime 4 : Beyond",
+   "f": [
+    "La conception sonore a été assurée par Retro Studios avec Nintendo, dont l'équipe a composé la musique.",
+    "La nouveauté de Beyond, ce sont les pouvoirs psychiques : Samus s'en sert pour actionner des mécanismes spéciaux, révéler des plates-formes cachées et diriger ses tirs."
+   ]
+  },
+  "mega-man-2": {
+   "t": "Mega Man 2",
+   "f": [
+    "La bande-son de Mega Man 2 est l'une des plus remixées de l'histoire du jeu vidéo.",
+    "Keiji Inafune, graphiste et designer de personnages sur le premier épisode, s'est beaucoup plus impliqué dans la production de la suite."
+   ]
+  },
+  "mega-man-x": {
+   "t": "Mega Man X",
+   "f": [
+    "Les Heart Tanks cachés augmentent l'énergie maximale de X, et les Sub-Tanks stockent de l'énergie pour plus tard.",
+    "Face à l'immense popularité de Zero, une série à part, Mega Man Zero, a débuté en 2002 sur Game Boy Advance."
+   ]
+  },
+  "castlevania-symphony-of-the-night": {
+   "t": "Castlevania : Symphony of the Night",
+   "f": [
+    "En cours de développement, Toru Hagihara est devenu chef de département et a demandé à Koji Igarashi de terminer le jeu comme assistant réalisateur.",
+    "En saisissant « Richter » comme nom, vous jouez Richter Belmont, qui combat avec son fouet et diverses armes secondaires."
+   ]
+  },
+  "castlevania-dominus-collection": {
+   "t": "Castlevania Dominus Collection",
+   "f": [
+    "Castlevania Dominus Collection réunit trois jeux Nintendo DS : Dawn of Sorrow, Portrait of Ruin et Order of Ecclesia.",
+    "On y trouve aussi le classique d'arcade Haunted Castle et son remake Haunted Castle Revisited."
+   ]
+  }
+ },
+ "home": {
+  "title": "RR Plays Network : guides Nintendo, anecdotes et actus Switch 2 par Ray",
+  "h1": "Guides Nintendo, anecdotes",
+  "h1b": "et bonnes nouvelles",
+  "lead": [
+   "Guides Nintendo, anecdotes de jeux et joyeuses nouvelles de la Nintendo Switch 2 en français : Pokémon, Mario, Donkey Kong, Kirby, Mega Man, Castlevania et Metroid, par Ray pour les joueurs de tous âges.",
+   "Choisissez une série, trouvez un jeu et apprenez quelque chose de sympa en moins d'une minute.",
+   "Des pages Nintendo bienveillantes, de bonnes nouvelles et une newsletter du dimanche, au même endroit.",
+   "Pour les joueurs curieux : des infos rapides, des dates de sortie claires et où jouer."
+  ],
+  "series_h": "Guides des séries en français",
+  "picks_h": "Jeux populaires en français",
+  "about_h": "À propos de Ray",
+  "about": "Salut, moi c'est Ray ! Je fais des streams de jeux Nintendo Switch 2, de Mario Kart World à Donkey Kong Bananza, et j'ai créé RR Plays Network comme un endroit joyeux pour les joueurs de tous âges. Venez me dire bonjour sur X : @RRendalsvik, là où se passent les streams et les sondages.",
+  "en_note": "Vous trouverez encore plus de jeux, d'actus et de guides dans la version anglaise."
+ },
+ "newsletter": {
+  "title": "Switch 2 Sunday : la newsletter Nintendo gratuite de Ray | RR Plays",
+  "h1": "Switch 2 Sunday",
+  "lead": [
+   "Switch 2 Sunday est la newsletter Nintendo hebdomadaire et gratuite de Ray : les meilleures nouvelles de la Nintendo Switch 2, les nouveaux jeux et les temps forts des Nintendo Direct, chaque dimanche.",
+   "Un joyeux récapitulatif de la semaine Nintendo, parfait avec le petit-déjeuner du dimanche.",
+   "Nouveaux jeux, belles mises à jour et conseils Switch 2, chaque semaine au même endroit.",
+   "Court, bienveillant et pour tous les âges : le meilleur de la semaine Nintendo en quelques minutes."
+  ],
+  "sub_h": "À lire chaque dimanche",
+  "sub": "Lisez chaque numéro sur le hub ou suivez-le avec un lecteur de flux. C'est gratuit et vous pouvez vous désabonner à tout moment. Les numéros paraissent en anglais.",
+  "btn": "Recevoir Switch 2 Sunday",
+  "rss": "Flux RSS de la newsletter",
+  "consent": "Nous n'envoyons que la newsletter Nintendo hebdomadaire, et vous pouvez vous désabonner à tout moment."
+ },
+ "newsindex": {
+  "title": "Actus Nintendo : Switch 2, Pokémon, Zelda et plus | RR Plays",
+  "h1": "RR Plays Newsstand",
+  "lead": [
+   "Les actus Nintendo par thème : Switch 2, Pokémon, Zelda, Kirby, Metroid, Nintendo Direct, dates de sortie, offres de l'eShop et plus encore, chaque titre renvoyant à sa source.",
+   "Choisissez un thème et rattrapez les histoires Nintendo les plus sympas en une minute.",
+   "Douze thèmes d'actus bien rangés, chacun avec son propre flux RSS.",
+   "Votre page d'accueil Nintendo, actualisée plusieurs fois par jour."
+  ],
+  "note": "Les titres sont en anglais et renvoient directement à la source d'origine.",
+  "topics_h": "Thèmes"
+ },
+ "topics": {
+  "pokemon": "Pokémon",
+  "kirby": "Kirby",
+  "metroid": "Metroid",
+  "zelda-series": "Zelda",
+  "switch-2-hardware": "Switch 2",
+  "nintendo-direct": "Nintendo Direct",
+  "release-calendar": "Calendrier des sorties",
+  "retro-nso": "Rétro et Nintendo Classics",
+  "eshop-deals": "Offres eShop",
+  "family-gaming": "Jeux en famille",
+  "kid-friendly": "Jeux pour enfants",
+  "game-music": "Musique de jeux vidéo"
+ },
+ "follow": [
+  "Streams en direct, astuces {x} et bonnes nouvelles Nintendo, directement de Ray.",
+  "Ray streame des jeux Nintendo Switch 2 en direct. Venez dire bonjour et parler de {x} !",
+  "Chaque jour, {x}, des sondages et des alertes de stream sur le X de Ray.",
+  "Rejoignez l'équipe sympa de RR Plays pour parler de {x} et jouer en direct."
+ ]
+}

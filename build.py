@@ -116,7 +116,126 @@ OPINION = re.compile(r"\breview|impressions|ranked|rumou?r|reportedly|allegedly|
 # ---------------- shared settings ----------------
 P = "/rr-plays-network"                      # site root path on GitHub Pages
 FOLLOW = "https://x.com/intent/follow?screen_name=RRendalsvik"
-NEWSLETTER_ENDPOINT = ""                     # set to a form endpoint to show an email field in the popup
+NL_UI = {
+ "en": {
+  "k": "Free weekly newsletter",
+  "t": "Get Switch 2 Sunday",
+  "d": "The happiest Nintendo news of the week, gathered by Ray every Sunday: new games, Switch 2 tips and Nintendo Direct recaps.",
+  "email": "Your email",
+  "btn": "Sign me up",
+  "sending": "Sending…",
+  "ok": "Thanks! Please check your inbox to confirm your subscription.",
+  "err": "Sorry, the sign-up didn't go through. You can subscribe on the newsletter page instead:",
+  "link": "Open the newsletter page",
+  "consent": "Vi sender bare det ukentlige Nintendo-nyhetsbrevet, og du kan melde deg av når som helst. We only send the weekly Nintendo newsletter, unsubscribe anytime.",
+  "close": "Close newsletter offer"
+ },
+ "de": {
+  "k": "Kostenloser Wochen-Newsletter",
+  "t": "Switch 2 Sunday holen",
+  "d": "Die schönsten Nintendo-News der Woche, jeden Sonntag von Ray gesammelt: neue Spiele, Switch-2-Tipps und Nintendo-Direct-Rückblicke.",
+  "email": "Deine E-Mail-Adresse",
+  "btn": "Anmelden",
+  "sending": "Wird gesendet…",
+  "ok": "Danke! Bitte bestätige deine Anmeldung in deinem Posteingang.",
+  "err": "Leider hat die Anmeldung nicht geklappt. Du kannst dich stattdessen auf der Newsletter-Seite anmelden:",
+  "link": "Zur Newsletter-Seite",
+  "consent": "Wir senden nur den wöchentlichen Nintendo-Newsletter, Abmeldung jederzeit möglich.",
+  "close": "Newsletter-Angebot schließen"
+ },
+ "pl": {
+  "k": "Darmowy cotygodniowy newsletter",
+  "t": "Odbierz Switch 2 Sunday",
+  "d": "Najprzyjemniejsze wiadomości Nintendo z tygodnia, zbierane przez Raya w każdą niedzielę: nowe gry, porady do Switcha 2 i podsumowania Nintendo Direct.",
+  "email": "Twój adres e-mail",
+  "btn": "Zapisz mnie",
+  "sending": "Wysyłanie…",
+  "ok": "Dziękujemy! Sprawdź skrzynkę odbiorczą i potwierdź zapis.",
+  "err": "Niestety zapis się nie powiódł. Możesz zapisać się na stronie newslettera:",
+  "link": "Otwórz stronę newslettera",
+  "consent": "Wysyłamy tylko cotygodniowy newsletter o Nintendo, z którego możesz zrezygnować w każdej chwili.",
+  "close": "Zamknij ofertę newslettera"
+ },
+ "ru": {
+  "k": "Бесплатная еженедельная рассылка",
+  "t": "Получать Switch 2 Sunday",
+  "d": "Самые приятные новости Nintendo за неделю, которые Ray собирает каждое воскресенье: новые игры, советы по Switch 2 и обзоры Nintendo Direct.",
+  "email": "Ваш адрес электронной почты",
+  "btn": "Подписаться",
+  "sending": "Отправка…",
+  "ok": "Спасибо! Проверьте почту и подтвердите подписку.",
+  "err": "К сожалению, подписаться не удалось. Вы можете оформить подписку на странице рассылки:",
+  "link": "Открыть страницу рассылки",
+  "consent": "Мы отправляем только еженедельную рассылку о Nintendo; отписаться можно в любой момент.",
+  "close": "Закрыть предложение рассылки"
+ },
+ "es": {
+  "k": "Boletín semanal gratuito",
+  "t": "Recibe Switch 2 Sunday",
+  "d": "Las noticias más alegres de Nintendo de la semana, reunidas por Ray cada domingo: nuevos juegos, consejos de Switch 2 y resúmenes de los Nintendo Direct.",
+  "email": "Tu correo electrónico",
+  "btn": "Quiero recibirlo",
+  "sending": "Enviando…",
+  "ok": "¡Gracias! Revisa tu bandeja de entrada para confirmar la suscripción.",
+  "err": "Lo sentimos, no se pudo completar la suscripción. Puedes suscribirte en la página del boletín:",
+  "link": "Abrir la página del boletín",
+  "consent": "Solo enviamos el boletín semanal de Nintendo y puedes darte de baja cuando quieras.",
+  "close": "Cerrar la oferta del boletín"
+ },
+ "fr": {
+  "k": "Newsletter hebdo gratuite",
+  "t": "Recevoir Switch 2 Sunday",
+  "d": "Les meilleures nouvelles Nintendo de la semaine, réunies par Ray chaque dimanche : nouveaux jeux, astuces Switch 2 et résumés des Nintendo Direct.",
+  "email": "Votre adresse e-mail",
+  "btn": "Je m'inscris",
+  "sending": "Envoi…",
+  "ok": "Merci ! Consultez votre boîte mail pour confirmer votre inscription.",
+  "err": "Désolé, l'inscription n'a pas abouti. Vous pouvez vous inscrire depuis la page de la newsletter :",
+  "link": "Ouvrir la page de la newsletter",
+  "consent": "Nous n'envoyons que la newsletter Nintendo hebdomadaire, et vous pouvez vous désabonner à tout moment.",
+  "close": "Fermer l'offre de newsletter"
+ },
+ "it": {
+  "k": "Newsletter settimanale gratuita",
+  "t": "Ricevi Switch 2 Sunday",
+  "d": "Le notizie Nintendo più belle della settimana, raccolte da Ray ogni domenica: nuovi giochi, consigli per Switch 2 e riassunti dei Nintendo Direct.",
+  "email": "La tua email",
+  "btn": "Iscrivimi",
+  "sending": "Invio in corso…",
+  "ok": "Grazie! Controlla la posta per confermare l'iscrizione.",
+  "err": "Spiacenti, l'iscrizione non è andata a buon fine. Puoi iscriverti dalla pagina della newsletter:",
+  "link": "Apri la pagina della newsletter",
+  "consent": "Inviamo solo la newsletter settimanale su Nintendo e puoi annullare l'iscrizione quando vuoi.",
+  "close": "Chiudi l'offerta della newsletter"
+ },
+ "pt-BR": {
+  "k": "Newsletter semanal gratuita",
+  "t": "Receba Switch 2 Sunday",
+  "d": "As notícias mais alegres da Nintendo na semana, reunidas por Ray todo domingo: jogos novos, dicas de Switch 2 e resumos dos Nintendo Direct.",
+  "email": "Seu e-mail",
+  "btn": "Quero receber",
+  "sending": "Enviando…",
+  "ok": "Obrigado! Confira sua caixa de entrada para confirmar a inscrição.",
+  "err": "Desculpe, não foi possível concluir a inscrição. Você pode se inscrever na página da newsletter:",
+  "link": "Abrir a página da newsletter",
+  "consent": "Enviamos apenas a newsletter semanal de Nintendo, e você pode cancelar quando quiser.",
+  "close": "Fechar a oferta da newsletter"
+ },
+ "ja": {
+  "k": "無料の週刊ニュースレター",
+  "t": "Switch 2 Sundayを受け取る",
+  "d": "Rayが毎週日曜日にまとめる、その週のうれしいNintendoニュース。新作ゲーム、Switch 2のヒント、Nintendo Directの振り返りをお届けします。",
+  "email": "メールアドレス",
+  "btn": "登録する",
+  "sending": "送信中…",
+  "ok": "ありがとうございます！受信トレイを確認して、登録を完了してください。",
+  "err": "申し訳ありません、登録できませんでした。ニュースレターのページから登録できます：",
+  "link": "ニュースレターのページを開く",
+  "consent": "お送りするのは週1回のNintendoニュースレターだけで、いつでも配信を止められます。",
+  "close": "ニュースレターのお知らせを閉じる"
+ }
+}
+NEWSLETTER_ENDPOINT = "https://rr-plays.apps.grok.bot/api/newsletter"   # JSON POST {email, consent, source, company}
 NEWSLETTER_PAGE = HUB + "/newsletter?utm_source=ghpages-popup#subscribe"
 TODAY = datetime.now(timezone.utc)
 ASSET_V = TODAY.strftime("%Y%m%d%H")
@@ -208,7 +327,7 @@ def L_plat(L, p):
     return p
 
 def nice_date(lang):
-    return TODAY.strftime("%d %b %Y") if lang == "en" else TODAY.strftime("%d.%m.%Y")
+    return TODAY.strftime("%Y年%m月%d日") if lang == "ja" else (TODAY.strftime("%d %b %Y") if lang == "en" else TODAY.strftime("%d.%m.%Y"))
 
 def byline(lang, src, rt=True):
     u = ui(lang)
@@ -373,7 +492,7 @@ def page(title, desc, canonical, body, crumbs, og_img=None, kind="website", grap
     if len(alts) > 1:
         items = "".join(f'<a href="{E(rel_url(h))}" hreflang="{l}" lang="{l}"' + (' aria-current="true"' if l == lang else "") + f">{E(LANG_NAMES[l])}</a>" for l, h in alts)
         langsw = f'<details class="langsw"><summary class="ibtn"><span aria-hidden="true">{lang[:2].upper()}</span><span class="vh">{E(u["lang_label"])}: {E(LANG_NAMES[lang])}</span></summary><div class="langmenu">{items}</div></details>'
-    cfg = json.dumps({"nlEndpoint": NEWSLETTER_ENDPOINT, "nlPage": NEWSLETTER_PAGE, "nlFeed": f"{P}/newsletter/feed.xml", "lang": lang})
+    cfg = json.dumps({"nlEndpoint": NEWSLETTER_ENDPOINT, "nlPage": NEWSLETTER_PAGE, "nlFeed": f"{P}/newsletter/feed.xml", "lang": lang, "nl": NL_UI.get(lang, NL_UI["en"])})
     if images is not None: SEEN_IMG[canonical] = images
     return f"""<!doctype html>
 <html lang="{lang}" data-root="{P}" data-theme="light">

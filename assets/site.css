@@ -175,3 +175,6 @@ table.keyg{border-collapse:collapse;width:100%;min-width:480px;background:var(--
 .foot .langs a{display:inline-block;padding:.35rem 0}
 .sources li a{display:inline-block;padding:.4rem 0;min-height:24px}
 .sources ul{display:flex;flex-wrap:wrap;gap:.25rem 1.1rem;padding-left:1.1rem}
+.nl .nl-hp{position:absolute!important;left:-9999px;width:1px;height:1px;opacity:0}
+.nl-msg{margin:.8rem 0 0;font-weight:700}
+.nl-msg.err{color:var(--red)}

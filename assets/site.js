@@ -118,14 +118,21 @@ const NL="rr-nl-done";
 const done=v=>ls.s(NL,v||"1");
 const showNL=()=>{if(ls.g(NL)||d.querySelector("dialog[open]"))return;
  const dl=d.createElement("dialog");dl.className="nl";dl.setAttribute("aria-labelledby","nl-t");dl.setAttribute("aria-describedby","nl-d");
- const ep=CFG.nlEndpoint,page=CFG.nlPage||(R+"/newsletter/"),feed=CFG.nlFeed||(R+"/newsletter/feed.xml");
- const form=ep?"<form method='post' action='"+esc(ep)+"' class='row'><label for='nl-e' class='k' style='flex-basis:100%'>Your email</label><input id='nl-e' name='email' type='email' required class='s-in' placeholder='you@example.com'><button class='btn' type='submit'>Sign me up</button></form>":"<div class='row'><a class='btn sel' href='"+esc(page)+"' data-nl-go>Get Switch 2 Sunday</a><a class='btn ghost sel' href='"+esc(feed)+"' data-nl-go>Follow by RSS</a></div>";
- dl.innerHTML="<div class='dlg framed'><button class='x' type='button' aria-label='Close newsletter offer'>×</button><p class='k'>Free weekly newsletter</p><h2 id='nl-t'>Get Switch 2 Sunday</h2><p id='nl-d'>The happiest Nintendo news of the week, gathered by Ray every Sunday: new games, Switch 2 tips and Nintendo Direct recaps.</p>"+form+"<p class='consent'>Vi sender bare det ukentlige Nintendo-nyhetsbrevet, og du kan melde deg av når som helst. We only send the weekly Nintendo newsletter, unsubscribe anytime.</p></div>";
+ const T=CFG.nl||{},ep=CFG.nlEndpoint,page=CFG.nlPage||(R+"/newsletter/"),feed=CFG.nlFeed||(R+"/newsletter/feed.xml");
+ const form=ep?"<form class='row nl-form' novalidate><label for='nl-e' class='k' style='flex-basis:100%'>"+esc(T.email||"Your email")+"</label><input id='nl-e' name='email' type='email' required autocomplete='email' class='s-in' placeholder='you@example.com'><input class='nl-hp' name='company' type='text' tabindex='-1' autocomplete='off' aria-hidden='true'><button class='btn' type='submit'>"+esc(T.btn||"Sign me up")+"</button></form><p class='nl-msg' role='status' aria-live='polite' hidden></p>":"<div class='row'><a class='btn sel' href='"+esc(page)+"' data-nl-go>Get Switch 2 Sunday</a><a class='btn ghost sel' href='"+esc(feed)+"' data-nl-go>Follow by RSS</a></div>";
+ dl.innerHTML="<div class='dlg framed'><button class='x' type='button' aria-label='"+esc(T.close||"Close newsletter offer")+"'>×</button><p class='k'>"+esc(T.k||"Free weekly newsletter")+"</p><h2 id='nl-t'>"+esc(T.t||"Get Switch 2 Sunday")+"</h2><p id='nl-d'>"+esc(T.d||"")+"</p>"+form+"<p class='consent'>"+esc(T.consent||"We only send the weekly Nintendo newsletter, unsubscribe anytime.")+"</p></div>";
  d.body.appendChild(dl);trap(dl);
  const close=()=>{done("dismissed");dl.close()};
  dl.querySelector(".x").addEventListener("click",close);dl.addEventListener("cancel",()=>done("dismissed"));dl.addEventListener("click",e=>{if(e.target===dl)close()});
  $$("[data-nl-go]",dl).forEach(a=>a.addEventListener("click",()=>done("signup")));
- const f=dl.querySelector("form");if(f)f.addEventListener("submit",()=>done("signup"));
+ const f=dl.querySelector("form");if(f)f.addEventListener("submit",async e=>{e.preventDefault();
+  const inp=f.querySelector("input[type=email]");if(!inp.checkValidity()||!inp.value.trim()){inp.reportValidity();return}
+  const btn=f.querySelector("button"),msg=dl.querySelector(".nl-msg");btn.disabled=true;btn.textContent=T.sending||"Sending…";
+  try{const r=await fetch(ep,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({email:inp.value.trim(),consent:true,source:"network-popup:"+location.pathname,company:f.querySelector(".nl-hp").value||""})});
+   if(!r.ok)throw new Error(r.status);
+   done("signup");f.hidden=true;msg.hidden=false;msg.className="nl-msg ok";msg.textContent=T.ok||"Thanks! Please check your inbox to confirm your subscription.";
+  }catch(err){btn.disabled=false;btn.textContent=T.btn||"Sign me up";msg.hidden=false;msg.className="nl-msg err";msg.innerHTML=esc(T.err||"Sorry, the sign-up didn't go through. You can subscribe on the newsletter page instead:")+" <a href='"+esc(page)+"'>"+esc(T.link||"Open the newsletter page")+"</a>"}
+ });
  dl.showModal();(dl.querySelector("input,a.btn")||dl.querySelector(".x")).focus()};
 if(depth>=3&&!ls.g(NL)&&!location.pathname.includes("/newsletter/"))setTimeout(showNL,1400);
 })();

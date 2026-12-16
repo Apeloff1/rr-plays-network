@@ -24,7 +24,17 @@ def font(name, size, var=None):
 def big(size, lang="en"):
     """Display font: Anton for Latin scripts, Inter Black where Anton has no glyphs (Cyrillic)."""
     if lang == "ru": return font("Inter-VariableFont_opsz,wght.ttf", int(size * 0.86), "Black")
+    if lang == "ja": return jfont(int(size * 0.8), 0)
     return font("Anton-Regular.ttf", size)
+
+CJK = "/usr/share/fonts/opentype/noto/NotoSansCJK-Bold.ttc"
+def jfont(size, index=0):
+    return ImageFont.truetype(CJK, size, index=index)
+
+def ui_font(size, lang, var="Bold"):
+    """Small text font: Noto Sans CJK JP for Japanese, Inter otherwise."""
+    if lang == "ja": return jfont(size, 0)
+    return font("Inter-VariableFont_opsz,wght.ttf", size, var)
 
 def save_small(im, stem, avif=False):
     """640 px wide WebP (and optionally AVIF) variant for srcset."""
@@ -92,6 +102,19 @@ def grad(c1, c2):
     return Image.composite(top, base, mask)
 
 def wrap(draw, text, fnt, maxw, maxlines):
+    if text and (" " not in text.strip() or any("\u3000" <= c <= "\u9fff" or "\uff00" <= c <= "\uffef" for c in text)):
+        lines=[]; cur=""
+        for ch in text:
+            if draw.textlength(cur + ch, font=fnt) <= maxw or not cur: cur += ch
+            else:
+                k = max(cur.rfind(p) for p in "・、。）」』")
+                if k >= len(cur) // 2 and ch not in "・、。）」』":
+                    lines.append(cur[:k+1]); cur = cur[k+1:] + ch
+                else: lines.append(cur); cur = ch
+        if cur: lines.append(cur)
+        if len(lines) > maxlines:
+            lines = lines[:maxlines]; lines[-1] = lines[-1].rstrip("、。") + "…"
+        return lines
     words = text.split(); lines=[]; cur=""
     for w in words:
         t = (cur+" "+w).strip()
@@ -105,7 +128,7 @@ def wrap(draw, text, fnt, maxw, maxlines):
     return lines
 
 def footer(d, dark=False, lang="en"):
-    f = font("Inter-VariableFont_opsz,wght.ttf", 26, "Bold")
+    f = ui_font(26, lang)
     col = (40,20,24) if dark else (255,255,255)
     u = B.ui(lang)
     d.text((64, H-74), u.get("card_by", "RR Plays · by Ray"), font=f, fill=col)
@@ -126,19 +149,19 @@ def title_card(path, kicker, title, meta, accent, lang="en"):
     od.ellipse((W-330,-170,W+130,290), fill=tuple(int(accent.lstrip('#')[j:j+2],16) for j in (0,2,4))+(120,))
     im = Image.alpha_composite(im, ov); d = ImageDraw.Draw(im)
     frame(d)
-    fk = font("Inter-VariableFont_opsz,wght.ttf", 30, "Bold")
+    fk = ui_font(30, lang)
     d.text((64,70), kicker.upper()[:60], font=fk, fill=(255,240,240))
     d.rounded_rectangle((64,116,184,126), radius=5, fill=BLUE)
     size = 112
     while True:
         ft = big(size, lang)
         lines = wrap(d, title, ft, W-150, 3)
-        if (len(lines) <= 2 or size <= 70) and all(d.textlength(l, font=ft) <= W-150 for l in lines): break
+        if (len(lines) <= 2 or size <= 70) and all(d.textlength(l, font=ft) <= W-150 for l in lines) and not (lang == "ja" and len(lines) > 1 and len(lines[-1]) <= 2 and size > 56): break
         size -= 8
     y = 150
     for l in lines:
         d.text((64,y), l, font=ft, fill=(255,255,255)); y += int(size*1.12)
-    fm = font("Inter-VariableFont_opsz,wght.ttf", 32, "Medium")
+    fm = ui_font(32, lang, "Medium")
     if meta: d.text((64, min(y+12, H-150)), meta[:70], font=fm, fill=(255,232,232))
     footer(d, lang=lang)
     im = im.convert("RGB"); im.save(path, "WEBP", quality=78, method=5); save_small(im, path[:-5])
@@ -149,12 +172,12 @@ def fact_card(path, head, text, sub, lang="en"):
     d.rectangle((0,0,W,128), fill=RED); d.rectangle((0,128,W,136), fill=BLUE)
     fk = big(64, lang)
     d.text((64,28), head.upper(), font=fk, fill=(255,255,255))
-    fs = font("Inter-VariableFont_opsz,wght.ttf", 26, "Bold")
+    fs = ui_font(26, lang)
     tw = d.textlength(sub[:40], font=fs); d.text((W-64-tw, 52), sub[:40], font=fs, fill=(255,232,232))
     d.text((52,150), "“", font=font("Anton-Regular.ttf", 120), fill=BLUE)
     size = 46
     while size >= 30:
-        fb = font("Inter-VariableFont_opsz,wght.ttf", size, "Medium")
+        fb = ui_font(size, lang, "Medium")
         lines = wrap(d, text, fb, W-200, 99)
         if len(lines)*size*1.35 <= H-330: break
         size -= 4
@@ -205,7 +228,7 @@ def main():
                 title_card(os.path.join(lc, fr, f"{sl}-1.webp"), f"{m['name']} · {r['subseries']}", G["t"], meta, m["accent2"], lang)
                 fact_card(os.path.join(lc, fr, f"{sl}-2.webp"), u["card_fact"], G["f"][0], G["t"], lang); n += 2
             title_card(os.path.join(lc, fr, "index.webp"), "RR Plays Network", site, B._fmt(u["games_n"], n=len(rows)), m["accent2"], lang); n += 1
-        title_card(os.path.join(lc, "home.webp"), "RR Plays Network · Ray", L["home"]["h1"] + " " + L["home"]["h1b"], "Pokémon · Mario · Donkey Kong · Kirby · Metroid", "#2a6df4", lang)
+        title_card(os.path.join(lc, "home.webp"), "RR Plays Network · Ray", (L["home"]["h1"].rstrip("、") + " " + L["home"]["h1b"]), "Pokémon · Mario · Donkey Kong · Kirby · Metroid", "#2a6df4", lang)
         title_card(os.path.join(lc, "newsletter.webp"), u["newsletter"], "Switch 2 Sunday", L["newsletter"]["lead"][1][:68], "#2a6df4", lang)
         title_card(os.path.join(lc, "news.webp"), "RR Plays Network", "RR Plays Newsstand", u["news"], "#2a6df4", lang); n += 3
     # 640 px variants for every existing card (srcset)
