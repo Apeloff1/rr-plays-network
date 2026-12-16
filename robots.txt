@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://apeloff1.github.io/rr-plays-network/sitemap.xml
+Sitemap: https://apeloff1.github.io/rr-plays-network/image-sitemap.xml
