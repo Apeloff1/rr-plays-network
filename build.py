@@ -811,6 +811,10 @@ def build_newsletter(archive):
     issues = [i for i in got if ok_item(i)]
     if issues:
         body.append("<section class='reveal'><h2>Issues</h2><ul class='news-list'>" + "".join(f"<li><a class='news-item sel' href='{E(i['link'])}'><b>{E(i['title'])}</b><span class='o'>{E(i['dt'].strftime('%d %b %Y'))}</span></a></li>" for i in issues) + "</ul></section>")
+    # Switch 2 Sunday pro-template issue preview (page only; never added to newsletter/feed.xml before the Sunday 04:30 publish)
+    _prev = os.path.join(HERE, "newsletter", "issues", "2026-12-20.fragment.html")
+    if os.path.exists(_prev):
+        body.append("<section class='reveal' id='issue-preview'>" + open(_prev, encoding="utf-8").read() + "</section>")
     wk = [i for i in top if ok_item(i)]
     if wk:
         body.append("<section class='reveal'><h2>This week's top stories</h2><ul class='news-list'>" + "".join(f"<li><a class='news-item sel' href='{E(i['source'])}' rel='noopener nofollow' target='_blank'><b>{E(i['title'])}</b><span class='o'>Opens the original story</span></a></li>" for i in wk[:10]) + "</ul></section>")
