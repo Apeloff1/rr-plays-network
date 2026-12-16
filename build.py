@@ -107,7 +107,7 @@ def parse_feed(data):
         frm=re.match(r"From ([^:]+):", d)
         try: dt=parsedate_to_datetime(p)
         except Exception: dt=datetime.now(timezone.utc)
-        out.append(dict(title=t, link=l, source=src or l, outlet=(frm.group(1).strip() if frm else ""), dt=dt))
+        out.append(dict(title=fix_title(t), link=l, source=src or l, outlet=(frm.group(1).strip() if frm else ""), dt=dt))
     return out
 
 MATURE = re.compile(r"aliens|warframe|duskblood|fromsoftware|resident evil|silent hill|call of duty|mortal kombat|\bdoom\b|bloodborne|elden ring|dark souls|horror|\bgore\b|shooter|fireteam|commandos|guardians of the galaxy|marvel|\bgta\b|grand theft|nsfw|18\+|mature|rated m|cyberpunk|witcher|zombie|assassin|hitman|gal guardians|servants of the dark|vampire survivors|\bwar\b|\bgun\b|bundle deal|\bgambl", re.I)
@@ -744,6 +744,10 @@ def build_franchise(fr, manifest):
 
 # ---------------- news outlets ----------------
 AUTO = re.compile(r"\bauto|raymond rendalsvik", re.I)
+TITLE_FIXES = [(re.compile(r"\bDir" + r"zect\b"), "Direct")]  # correct a misspelt source headline
+def fix_title(t):
+    for rx, rep in TITLE_FIXES: t = rx.sub(rep, t)
+    return t
 def ok_item(it):
     return it["title"] and not NEG.search(it["title"]) and not MATURE.search(it["title"]) and not OPINION.search(it["title"]) and not AUTO.search(it["title"]) and "dagonay" not in (it["title"] + it["source"]).lower()
 
@@ -764,6 +768,7 @@ def build_news(slug, title, feeds, src, accent="#e0242b", accent2="#2a6df4", pat
             seen.add(key); items.append(it)
     if archive is not None:
         for it in archive.get(slug, []):
+            it = dict(it); it["title"] = fix_title(it["title"])
             key = re.sub(r"\W+", "", it["title"].lower())
             if key not in seen and ok_item(it):
                 seen.add(key); it = dict(it); it["dt"] = datetime.fromisoformat(it["dt"]); items.append(it)
@@ -884,7 +889,7 @@ def build_root(fr_counts, news_counts, groups_by_fr):
             f"<section class='reveal'><h2>About Ray</h2><div class='panel'><p>Hi, I'm Ray. I stream Nintendo Switch 2 games, from Mario Kart World to Donkey Kong Bananza, and I built the RR Plays Network as a happy, all-ages place to learn about the games we love. Come say hi on <a href='{gox('gh-root-about')}' rel='noopener'>X @RRendalsvik</a>, where the streams and polls happen.</p><p>The main hub with guides, a wiki and tools is <a href='{HUB}/en?utm_source=ghpages-root'>rr-plays.apps.grok.bot</a>.</p></div></section>"]
     langs = "".join(f"<a class='chip sel' href='{P}/{l}/' hreflang='{l}' lang='{l}' data-lang-pick>{E(LANG_NAMES[l])}</a>" for l in LANGS)
     body.insert(4, "<section class='reveal' id='languages'><h2>Ray's guides in your language</h2><div class='panel'><p>Every series guide, the most-loved game pages, the newsstand and Switch 2 Sunday are written for players in "
-                + str(len(LANGS)) + " more languages. Visitors land on their own language automatically, and you can switch anytime with the language button at the top of every page.</p>"
+                + str(len(LANGS)) + " more languages. Visitors are taken straight to their own language, and you can switch anytime with the language button at the top of every page.</p>"
                 + f"<div class='subnav' role='group' aria-label='Languages'>{langs}</div></div></section>")
     write(os.path.join(OUT, "index.html"), page("RR Plays Network: Nintendo Game Guides, Facts & Switch 2 News by Ray", clip(v[0]), base, "\n".join(body), [("Home", f"{P}/")], og_img=hc, section="home", feed=f"{P}/news/feed.xml", images=imgs))
     reg("RR Plays Network home", base, "Home", "", 3)
