@@ -67,8 +67,12 @@ const bl=$$("[data-alt]");
 if(bl.length){
  let visit=+ss.g("rr-visit")||0;if(!visit){visit=(+ls.g("rr-visits")||0)+1;ls.s("rr-visits",visit);ss.s("rr-visit",visit)}
  bl.forEach(el=>{let v=[el.textContent];try{v=v.concat(JSON.parse(el.dataset.alt))}catch(e){}el._v=v;
-  const w=el.style.minHeight;let mx=0;const o=el.textContent;for(const t of v){el.textContent=t;mx=Math.max(mx,el.offsetHeight)}el.textContent=o;if(mx)el.style.minHeight=mx+"px";
-  el._i=0;const start=(visit-1)%v.length;if(start&&!RM){el._i=start;el.textContent=v[start]}});
+  
+  el._i=0});
+ /* measure variant heights off the critical path so long blurbs never jump */
+ const idle=window.requestIdleCallback||(f=>setTimeout(f,400));
+ idle(()=>{bl.forEach(el=>{const v=el._v;let mx=0;const o=el.textContent;for(const t of v){el.textContent=t;mx=Math.max(mx,el.offsetHeight)}el.textContent=o;if(mx)el.style.minHeight=mx+"px";
+  const start=(visit-1)%v.length;if(start&&!RM){el._i=start;el.textContent=v[start]}})});
  if(!RM){const seen=new Set();const io=("IntersectionObserver" in window)?new IntersectionObserver(es=>es.forEach(en=>en.isIntersecting?seen.add(en.target):seen.delete(en.target))):null;
   if(io)bl.forEach(x=>io.observe(x));
   setInterval(()=>{if(d.hidden)return;bl.forEach((el,j)=>{if(io&&!seen.has(el))return;if(el.closest(".sel:hover"))return;

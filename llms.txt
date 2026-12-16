@@ -1,0 +1,83 @@
+# RR Plays Network
+
+> All-ages Nintendo fan guides by Ray (@RRendalsvik on X): 438 games across Pokémon, Mario, Donkey Kong, Kirby, Metroid, Mega Man and Castlevania, with release years, original platforms, genres, developers, fun facts and Nintendo Switch / Switch 2 play tips. Unofficial fan site, not affiliated with Nintendo.
+
+Updated 2026-12-16. Each game page lists its sources at the bottom. Guides are also available in Deutsch, Polski, Русский.
+
+## Series guides
+- [Pokémon Pages](https://apeloff1.github.io/rr-plays-network/pokemon/): every Pokémon game (77), with release dates, facts and Switch tips
+- [Donkey Kong Pages](https://apeloff1.github.io/rr-plays-network/donkey-kong/): every Donkey Kong game (30), with release dates, facts and Switch tips
+- [Mario Pages](https://apeloff1.github.io/rr-plays-network/mario/): every Mario game (160), with release dates, facts and Switch tips
+- [Kirby Pages](https://apeloff1.github.io/rr-plays-network/kirby/): every Kirby game (39), with release dates, facts and Switch tips
+- [Mega Man Pages](https://apeloff1.github.io/rr-plays-network/mega-man/): every Mega Man game (72), with release dates, facts and Switch tips
+- [Castlevania Pages](https://apeloff1.github.io/rr-plays-network/castlevania/): every Castlevania game (43), with release dates, facts and Switch tips
+- [Metroid Pages](https://apeloff1.github.io/rr-plays-network/metroid/): every Metroid game (17), with release dates, facts and Switch tips
+
+## Quick answers
+- How many Pokémon games are there? The RR Plays Pokémon guide covers 77 Pokémon games, from Pokémon Red and Blue (1996) to the newest Nintendo Switch 2 adventures. That count includes the main series, Pokémon Legends, Mystery Dungeon, Ranger, Snap, puzzle games and mobile games, so every kind of Pokémon fan can find a favourite. (https://apeloff1.github.io/rr-plays-network/pokemon/)
+- What is the best Pokémon game to play on Nintendo Switch 2? Pokémon Legends: Z-A is a great first pick, because it has a dedicated Nintendo Switch 2 Edition with real-time battles in the Kalos region. Pokémon Scarlet and Violet, Legends: Arceus and Sword and Shield also play on Switch 2 thanks to backward compatibility, so there is plenty to catch. (https://apeloff1.github.io/rr-plays-network/pokemon/)
+- In what order should I play the Pokémon games? You can start anywhere, because each main Pokémon generation tells its own story in a new region. For a gentle start, try Pokémon: Let's Go, Pikachu! or Let's Go, Eevee!, then Sword and Shield, Scarlet and Violet and the Legends games. History fans can go in release order from Red and Blue. (https://apeloff1.github.io/rr-plays-network/pokemon/)
+- What is the newest Donkey Kong game? Donkey Kong Bananza, released in July 2025 for Nintendo Switch 2, is the latest big 3D Donkey Kong adventure in our guide. It is the first 3D Donkey Kong platformer since Donkey Kong 64, and it lets DK punch, dig and smash through huge underground worlds. It is a joyful pick for the whole family. (https://apeloff1.github.io/rr-plays-network/donkey-kong/)
+- In what order should I play the Donkey Kong Country games? Play them in release order: Donkey Kong Country (1994), Donkey Kong Country 2: Diddy's Kong Quest (1995) and Donkey Kong Country 3 (1996) on the Super Nintendo, then Donkey Kong Country Returns (2010) and Tropical Freeze (2014). The first three are in Nintendo Classics, and Returns and Tropical Freeze are on Switch. (https://apeloff1.github.io/rr-plays-network/donkey-kong/)
+- How many Donkey Kong games are there? The RR Plays Donkey Kong guide covers 30 games, from the 1981 arcade original to Donkey Kong Bananza on Nintendo Switch 2. It includes the Country series, Donkey Kong Land, Diddy Kong Racing, the Mario vs. Donkey Kong puzzle games and the musical Donkey Konga games, so there is a DK game for every kind of player. (https://apeloff1.github.io/rr-plays-network/donkey-kong/)
+- What is the best Mario game on Nintendo Switch 2? Mario Kart World, the 2025 Nintendo Switch 2 launch game, is the big favourite, with a whole open world to drive across. Super Mario Party Jamboree and Super Mario Bros. Wonder have Nintendo Switch 2 versions, and Switch classics like Super Mario Odyssey play on Switch 2 too, so every Mario fan is covered. (https://apeloff1.github.io/rr-plays-network/mario/)
+- How many Mario games are there? The RR Plays Mario guide lists 160 games starring Mario and friends: the 2D and 3D Super Mario adventures, Mario Kart, Mario Party, sports games, RPGs, Yoshi, Wario, Luigi's Mansion and more. It is one of the biggest series in gaming, with something fun for players of every age. (https://apeloff1.github.io/rr-plays-network/mario/)
+- In what order should I play the 3D Mario games? Release order works beautifully: Super Mario 64 (1996), Super Mario Sunshine (2002), Super Mario Galaxy (2007), Super Mario Galaxy 2 (2010), Super Mario 3D Land (2011), Super Mario 3D World (2013), Super Mario Odyssey (2017) and Bowser's Fury (2021). Each game stands alone, so jumping straight into Odyssey is perfectly fine too. (https://apeloff1.github.io/rr-plays-network/mario/)
+- What is the best Kirby game to start with? Kirby and the Forgotten Land is a wonderful place to start: a bright 3D adventure from 2022 with simple controls and lots of secrets. On Nintendo Switch 2, its Switch 2 Edition adds the Star-Crossed World story. Fans of racing and friendly competition can also jump into Kirby Air Riders on Switch 2. (https://apeloff1.github.io/rr-plays-network/kirby/)
+- How many Kirby games are there? The RR Plays Kirby guide lists 39 Kirby games, starting with Kirby's Dream Land on Game Boy in 1992. Alongside the main adventures there are racing, pinball, puzzle and party games, plus remakes like Kirby's Return to Dream Land Deluxe, so there is a cosy Kirby game for every mood. (https://apeloff1.github.io/rr-plays-network/kirby/)
+- Is Kirby Air Riders on Nintendo Switch 2? Yes. Kirby Air Riders was made for Nintendo Switch 2 and released in 2025. Directed by Masahiro Sakurai, it builds on the GameCube classic Kirby Air Ride, with fast Air Ride races and the lively City Trial mode, where players power up their machines before a final event. (https://apeloff1.github.io/rr-plays-network/kirby/)
+- How can I play classic Mega Man on Nintendo Switch? The easiest way is Capcom's collections: Mega Man Legacy Collection 1 and 2 hold the classic series from Mega Man to Mega Man 10, and Mega Man X Legacy Collection 1 and 2 bring all eight X games. Mega Man 11 is on Switch too, and the Zero/ZX and Battle Network Legacy Collections round things out. (https://apeloff1.github.io/rr-plays-network/mega-man/)
+- In what order should I play the Mega Man games? Start with the classic series in release order, beginning with Mega Man (1987) and the fan favourite Mega Man 2 (1988). Then move to Mega Man X, which starts a new story a century later, followed by Mega Man Zero and ZX. Legends, Battle Network and Star Force are separate stories you can enjoy anytime. (https://apeloff1.github.io/rr-plays-network/mega-man/)
+- How many Mega Man games are there? The RR Plays Mega Man guide lists 72 games and collections across the classic, X, Zero, ZX, Legends, Battle Network and Star Force series. Many are available on Nintendo Switch through Capcom's Legacy Collections, which makes this a great time to discover the Blue Bomber and his friends. (https://apeloff1.github.io/rr-plays-network/mega-man/)
+- How can I play Castlevania on Nintendo Switch? Konami's collections make it easy: Castlevania Anniversary Collection (2019) gathers eight classics, Castlevania Advance Collection (2021) holds the Game Boy Advance games plus Dracula X, and Castlevania Dominus Collection (2024) brings the three Nintendo DS adventures. Together they cover much of the series on one console. (https://apeloff1.github.io/rr-plays-network/castlevania/)
+- In what order should I play the Castlevania games? Release order is a lovely way to watch the series grow: begin with Castlevania (1986) and Castlevania III, then Super Castlevania IV, then the exploration-focused games from Circle of the Moon to Order of Ecclesia. On Switch, the Anniversary, Advance and Dominus collections follow that path neatly. (https://apeloff1.github.io/rr-plays-network/castlevania/)
+- How many Castlevania games are there? The RR Plays Castlevania guide covers 43 Castlevania games and collections, from the 1986 original to Castlevania Dominus Collection in 2024. That includes the classic action games, the exploration-focused Game Boy Advance and Nintendo DS adventures, the Lords of Shadow games and the cheerful Kid Dracula spin-offs. (https://apeloff1.github.io/rr-plays-network/castlevania/)
+- In what order should I play the Metroid games? By story: Metroid or its remake Zero Mission, then Metroid Prime, Prime Hunters, Prime 2: Echoes and Prime 3: Corruption, then Metroid II or Samus Returns, Super Metroid, Metroid Fusion and Metroid Dread. Metroid Prime 4: Beyond follows Prime 3. Newcomers can also simply start with Metroid Dread. (https://apeloff1.github.io/rr-plays-network/metroid/)
+- Is Metroid Prime 4: Beyond on Nintendo Switch 2? Yes. Metroid Prime 4: Beyond released in 2025 for Nintendo Switch, with a Nintendo Switch 2 Edition. Developed by Retro Studios, it gives Samus psychic powers to use special devices, reveal hidden platforms and guide her shots, and it is a great follow-up to Metroid Prime Remastered. (https://apeloff1.github.io/rr-plays-network/metroid/)
+- How many Metroid games are there? The RR Plays Metroid guide covers 17 Metroid games, from the 1986 original to Metroid Prime 4: Beyond. That includes the 2D adventures, the first-person Prime series, remakes like Samus Returns and Prime Remastered, and spin-offs such as Metroid Prime Pinball, so every bounty hunter has a mission waiting. (https://apeloff1.github.io/rr-plays-network/metroid/)
+
+## Popular game pages
+- [Pokémon Red and Blue](https://apeloff1.github.io/rr-plays-network/pokemon/pokemon-red-and-blue/): 1996, Game Boy, Role-playing
+- [Pokémon Gold and Silver](https://apeloff1.github.io/rr-plays-network/pokemon/pokemon-gold-and-silver/): 1999, Game Boy Color, Role-playing
+- [Pokémon Scarlet and Violet](https://apeloff1.github.io/rr-plays-network/pokemon/pokemon-scarlet-and-violet/): 2022, Nintendo Switch, Role-playing
+- [Pokémon Legends: Z-A](https://apeloff1.github.io/rr-plays-network/pokemon/pokemon-legends-z-a/): 2025, Nintendo Switch, Nintendo Switch 2, Action role-playing
+- [Pokémon Legends: Arceus](https://apeloff1.github.io/rr-plays-network/pokemon/pokemon-legends-arceus/): 2022, Nintendo Switch, Action role-playing
+- [Pokémon Sword and Shield](https://apeloff1.github.io/rr-plays-network/pokemon/pokemon-sword-and-shield/): 2019, Nintendo Switch, Role-playing
+- [Pokémon: Let's Go, Pikachu! and Let's Go, Eevee!](https://apeloff1.github.io/rr-plays-network/pokemon/pokemon-lets-go-pikachu-and-lets-go-eevee/): 2018, Nintendo Switch, Role-playing
+- [Donkey Kong Country](https://apeloff1.github.io/rr-plays-network/donkey-kong/donkey-kong-country/): 1994, Super Nintendo Entertainment System, Platform
+- [Donkey Kong Bananza](https://apeloff1.github.io/rr-plays-network/donkey-kong/donkey-kong-bananza/): 2025, Nintendo Switch 2, Platform, action-adventure
+- [Donkey Kong Country Returns](https://apeloff1.github.io/rr-plays-network/donkey-kong/donkey-kong-country-returns/): 2010, Wii, Nintendo 3DS, Nvidia Shield TV, Nintendo Switch, Platform
+- [Super Mario Bros.](https://apeloff1.github.io/rr-plays-network/mario/super-mario-bros/): 1985, Nintendo Entertainment System, Platform
+- [Super Mario Bros. 3](https://apeloff1.github.io/rr-plays-network/mario/super-mario-bros-3/): 1988, NES, arcade, Platform
+- [Super Mario World](https://apeloff1.github.io/rr-plays-network/mario/super-mario-world/): 1990, Super NES, Game Boy Advance, Platform
+- [Super Mario 64](https://apeloff1.github.io/rr-plays-network/mario/super-mario-64/): 1996, Nintendo 64, iQue Player, Platform, action-adventure
+- [Super Mario Odyssey](https://apeloff1.github.io/rr-plays-network/mario/super-mario-odyssey/): 2017, Nintendo Switch, Platform, action-adventure
+- [Super Mario Bros. Wonder](https://apeloff1.github.io/rr-plays-network/mario/super-mario-bros-wonder/): 2023, Nintendo Switch, Nintendo Switch 2, Platform
+- [Mario Kart 8 Deluxe](https://apeloff1.github.io/rr-plays-network/mario/mario-kart-8-deluxe/): 2017, Nintendo Switch, Kart racing
+- [Mario Kart World](https://apeloff1.github.io/rr-plays-network/mario/mario-kart-world/): 2025, Nintendo Switch 2, Kart racing
+- [Super Mario Party Jamboree](https://apeloff1.github.io/rr-plays-network/mario/super-mario-party-jamboree/): 2024, Nintendo Switch, Nintendo Switch 2, Party
+- [Kirby and the Forgotten Land](https://apeloff1.github.io/rr-plays-network/kirby/kirby-and-the-forgotten-land/): 2022, Nintendo Switch, Nintendo Switch 2, Platform
+- [Kirby Air Riders](https://apeloff1.github.io/rr-plays-network/kirby/kirby-air-riders/): 2025, Nintendo Switch 2, Kart racing
+- [Kirby's Dream Land](https://apeloff1.github.io/rr-plays-network/kirby/kirbys-dream-land/): 1992, Game Boy, Platform
+- [Mega Man 2](https://apeloff1.github.io/rr-plays-network/mega-man/mega-man-2/): 1988, Nintendo Entertainment System, PlayStation, Mobile phone (BREW), iOS, Android, Platform
+- [Mega Man X](https://apeloff1.github.io/rr-plays-network/mega-man/mega-man-x/): 1993, Super NES, MS-DOS, Windows, mobile phone, Android, iOS, Platform
+- [Castlevania: Symphony of the Night](https://apeloff1.github.io/rr-plays-network/castlevania/castlevania-symphony-of-the-night/): 1997, PlayStation, Sega Saturn, Xbox 360, Action role-playing, Metroidvania
+- [Castlevania Dominus Collection](https://apeloff1.github.io/rr-plays-network/castlevania/castlevania-dominus-collection/): 2024, Nintendo Switch, PlayStation 5, Xbox Series X/S, Windows (2024), Compilation
+- [Super Metroid](https://apeloff1.github.io/rr-plays-network/metroid/super-metroid/): 1994, Super Nintendo Entertainment System, Action-adventure
+- [Metroid Dread](https://apeloff1.github.io/rr-plays-network/metroid/metroid-dread/): 2021, Nintendo Switch, Action-adventure
+- [Metroid Prime Remastered](https://apeloff1.github.io/rr-plays-network/metroid/metroid-prime-remastered/): 2023, Nintendo Switch, Action-adventure
+- [Metroid Prime 4: Beyond](https://apeloff1.github.io/rr-plays-network/metroid/metroid-prime-4-beyond/): 2025, Nintendo Switch, Nintendo Switch 2, Action-adventure
+
+## Other languages
+- [Deutsch](https://apeloff1.github.io/rr-plays-network/de/)
+- [Polski](https://apeloff1.github.io/rr-plays-network/pl/)
+- [Русский](https://apeloff1.github.io/rr-plays-network/ru/)
+
+## News and newsletter
+- [RR Plays Newsstand](https://apeloff1.github.io/rr-plays-network/news/): Nintendo news by topic, each headline links to its original source
+- [Switch 2 Sunday](https://apeloff1.github.io/rr-plays-network/newsletter/): Ray's free weekly Nintendo newsletter
+- [Ray on X](https://x.com/RRendalsvik): live Nintendo streams and polls
+
+## Optional
+- [Full game list for language models](https://apeloff1.github.io/rr-plays-network/llms-full.txt)
+- [Sitemap](https://apeloff1.github.io/rr-plays-network/sitemap.xml)

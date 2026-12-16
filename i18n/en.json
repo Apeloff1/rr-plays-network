@@ -1,0 +1,241 @@
+{
+ "key_games": {
+  "pokemon": [
+   "pokemon-red-and-blue",
+   "pokemon-gold-and-silver",
+   "pokemon-lets-go-pikachu-and-lets-go-eevee",
+   "pokemon-sword-and-shield",
+   "pokemon-legends-arceus",
+   "pokemon-scarlet-and-violet",
+   "pokemon-legends-z-a"
+  ],
+  "mario": [
+   "super-mario-bros",
+   "super-mario-bros-3",
+   "super-mario-world",
+   "super-mario-64",
+   "super-mario-odyssey",
+   "mario-kart-8-deluxe",
+   "super-mario-bros-wonder",
+   "super-mario-party-jamboree",
+   "mario-kart-world"
+  ],
+  "donkey-kong": [
+   "donkey-kong-arcade",
+   "donkey-kong-country",
+   "donkey-kong-64",
+   "donkey-kong-country-returns",
+   "donkey-kong-country-tropical-freeze",
+   "donkey-kong-bananza"
+  ],
+  "kirby": [
+   "kirbys-dream-land",
+   "kirby-super-star",
+   "kirbys-return-to-dream-land",
+   "kirby-and-the-forgotten-land",
+   "kirby-air-riders"
+  ],
+  "metroid": [
+   "metroid",
+   "super-metroid",
+   "metroid-prime",
+   "metroid-dread",
+   "metroid-prime-remastered",
+   "metroid-prime-4-beyond"
+  ],
+  "mega-man": [
+   "mega-man",
+   "mega-man-2",
+   "mega-man-x",
+   "mega-man-11",
+   "mega-man-legacy-collection",
+   "mega-man-x-legacy-collection"
+  ],
+  "castlevania": [
+   "castlevania",
+   "super-castlevania-iv",
+   "castlevania-symphony-of-the-night",
+   "castlevania-anniversary-collection",
+   "castlevania-advance-collection",
+   "castlevania-dominus-collection"
+  ]
+ },
+ "top": {
+  "pokemon": [
+   "pokemon-red-and-blue",
+   "pokemon-gold-and-silver",
+   "pokemon-scarlet-and-violet",
+   "pokemon-legends-z-a",
+   "pokemon-legends-arceus",
+   "pokemon-sword-and-shield",
+   "pokemon-lets-go-pikachu-and-lets-go-eevee"
+  ],
+  "mario": [
+   "super-mario-bros",
+   "super-mario-bros-3",
+   "super-mario-world",
+   "super-mario-64",
+   "super-mario-odyssey",
+   "super-mario-bros-wonder",
+   "mario-kart-8-deluxe",
+   "mario-kart-world",
+   "super-mario-party-jamboree"
+  ],
+  "donkey-kong": [
+   "donkey-kong-country",
+   "donkey-kong-bananza",
+   "donkey-kong-country-returns"
+  ],
+  "kirby": [
+   "kirby-and-the-forgotten-land",
+   "kirby-air-riders",
+   "kirbys-dream-land"
+  ],
+  "metroid": [
+   "super-metroid",
+   "metroid-dread",
+   "metroid-prime-remastered",
+   "metroid-prime-4-beyond"
+  ],
+  "mega-man": [
+   "mega-man-2",
+   "mega-man-x"
+  ],
+  "castlevania": [
+   "castlevania-symphony-of-the-night",
+   "castlevania-dominus-collection"
+  ]
+ },
+ "sw": {
+  "pokemon-red-and-blue": "rb",
+  "pokemon-gold-and-silver": "none",
+  "pokemon-scarlet-and-violet": "native",
+  "pokemon-legends-z-a": "both",
+  "pokemon-legends-arceus": "native",
+  "pokemon-sword-and-shield": "native",
+  "pokemon-lets-go-pikachu-and-lets-go-eevee": "native",
+  "super-mario-bros": "nso:NES",
+  "super-mario-bros-3": "nso:NES",
+  "super-mario-world": "nso:SNES",
+  "super-mario-64": "via:Super Mario 3D All-Stars (2020), Nintendo Classics (Nintendo 64)",
+  "super-mario-odyssey": "native",
+  "super-mario-bros-wonder": "both",
+  "mario-kart-8-deluxe": "native",
+  "mario-kart-world": "native2",
+  "super-mario-party-jamboree": "both",
+  "donkey-kong-country": "nso:SNES",
+  "donkey-kong-bananza": "native2",
+  "donkey-kong-country-returns": "native",
+  "kirby-and-the-forgotten-land": "both",
+  "kirby-air-riders": "native2",
+  "kirbys-dream-land": "nso:Game Boy",
+  "super-metroid": "nso:SNES",
+  "metroid-dread": "native",
+  "metroid-prime-remastered": "native",
+  "metroid-prime-4-beyond": "both",
+  "mega-man-2": "via:Mega Man Legacy Collection (2018)",
+  "mega-man-x": "via:Mega Man X Legacy Collection (2018)",
+  "castlevania-symphony-of-the-night": "none",
+  "castlevania-dominus-collection": "native"
+ },
+ "qa": {
+  "pokemon": [
+   [
+    "How many Pokémon games are there?",
+    "The RR Plays Pokémon guide covers {n} Pokémon games, from Pokémon Red and Blue (1996) to the newest Nintendo Switch 2 adventures. That count includes the main series, Pokémon Legends, Mystery Dungeon, Ranger, Snap, puzzle games and mobile games, so every kind of Pokémon fan can find a favourite."
+   ],
+   [
+    "What is the best Pokémon game to play on Nintendo Switch 2?",
+    "Pokémon Legends: Z-A is a great first pick, because it has a dedicated Nintendo Switch 2 Edition with real-time battles in the Kalos region. Pokémon Scarlet and Violet, Legends: Arceus and Sword and Shield also play on Switch 2 thanks to backward compatibility, so there is plenty to catch."
+   ],
+   [
+    "In what order should I play the Pokémon games?",
+    "You can start anywhere, because each main Pokémon generation tells its own story in a new region. For a gentle start, try Pokémon: Let's Go, Pikachu! or Let's Go, Eevee!, then Sword and Shield, Scarlet and Violet and the Legends games. History fans can go in release order from Red and Blue."
+   ]
+  ],
+  "mario": [
+   [
+    "What is the best Mario game on Nintendo Switch 2?",
+    "Mario Kart World, the 2025 Nintendo Switch 2 launch game, is the big favourite, with a whole open world to drive across. Super Mario Party Jamboree and Super Mario Bros. Wonder have Nintendo Switch 2 versions, and Switch classics like Super Mario Odyssey play on Switch 2 too, so every Mario fan is covered."
+   ],
+   [
+    "How many Mario games are there?",
+    "The RR Plays Mario guide lists {n} games starring Mario and friends: the 2D and 3D Super Mario adventures, Mario Kart, Mario Party, sports games, RPGs, Yoshi, Wario, Luigi's Mansion and more. It is one of the biggest series in gaming, with something fun for players of every age."
+   ],
+   [
+    "In what order should I play the 3D Mario games?",
+    "Release order works beautifully: Super Mario 64 (1996), Super Mario Sunshine (2002), Super Mario Galaxy (2007), Super Mario Galaxy 2 (2010), Super Mario 3D Land (2011), Super Mario 3D World (2013), Super Mario Odyssey (2017) and Bowser's Fury (2021). Each game stands alone, so jumping straight into Odyssey is perfectly fine too."
+   ]
+  ],
+  "donkey-kong": [
+   [
+    "What is the newest Donkey Kong game?",
+    "Donkey Kong Bananza, released in July 2025 for Nintendo Switch 2, is the latest big 3D Donkey Kong adventure in our guide. It is the first 3D Donkey Kong platformer since Donkey Kong 64, and it lets DK punch, dig and smash through huge underground worlds. It is a joyful pick for the whole family."
+   ],
+   [
+    "In what order should I play the Donkey Kong Country games?",
+    "Play them in release order: Donkey Kong Country (1994), Donkey Kong Country 2: Diddy's Kong Quest (1995) and Donkey Kong Country 3 (1996) on the Super Nintendo, then Donkey Kong Country Returns (2010) and Tropical Freeze (2014). The first three are in Nintendo Classics, and Returns and Tropical Freeze are on Switch."
+   ],
+   [
+    "How many Donkey Kong games are there?",
+    "The RR Plays Donkey Kong guide covers {n} games, from the 1981 arcade original to Donkey Kong Bananza on Nintendo Switch 2. It includes the Country series, Donkey Kong Land, Diddy Kong Racing, the Mario vs. Donkey Kong puzzle games and the musical Donkey Konga games, so there is a DK game for every kind of player."
+   ]
+  ],
+  "kirby": [
+   [
+    "What is the best Kirby game to start with?",
+    "Kirby and the Forgotten Land is a wonderful place to start: a bright 3D adventure from 2022 with simple controls and lots of secrets. On Nintendo Switch 2, its Switch 2 Edition adds the Star-Crossed World story. Fans of racing and friendly competition can also jump into Kirby Air Riders on Switch 2."
+   ],
+   [
+    "How many Kirby games are there?",
+    "The RR Plays Kirby guide lists {n} Kirby games, starting with Kirby's Dream Land on Game Boy in 1992. Alongside the main adventures there are racing, pinball, puzzle and party games, plus remakes like Kirby's Return to Dream Land Deluxe, so there is a cosy Kirby game for every mood."
+   ],
+   [
+    "Is Kirby Air Riders on Nintendo Switch 2?",
+    "Yes. Kirby Air Riders was made for Nintendo Switch 2 and released in 2025. Directed by Masahiro Sakurai, it builds on the GameCube classic Kirby Air Ride, with fast Air Ride races and the lively City Trial mode, where players power up their machines before a final event."
+   ]
+  ],
+  "metroid": [
+   [
+    "In what order should I play the Metroid games?",
+    "By story: Metroid or its remake Zero Mission, then Metroid Prime, Prime Hunters, Prime 2: Echoes and Prime 3: Corruption, then Metroid II or Samus Returns, Super Metroid, Metroid Fusion and Metroid Dread. Metroid Prime 4: Beyond follows Prime 3. Newcomers can also simply start with Metroid Dread."
+   ],
+   [
+    "Is Metroid Prime 4: Beyond on Nintendo Switch 2?",
+    "Yes. Metroid Prime 4: Beyond released in 2025 for Nintendo Switch, with a Nintendo Switch 2 Edition. Developed by Retro Studios, it gives Samus psychic powers to use special devices, reveal hidden platforms and guide her shots, and it is a great follow-up to Metroid Prime Remastered."
+   ],
+   [
+    "How many Metroid games are there?",
+    "The RR Plays Metroid guide covers {n} Metroid games, from the 1986 original to Metroid Prime 4: Beyond. That includes the 2D adventures, the first-person Prime series, remakes like Samus Returns and Prime Remastered, and spin-offs such as Metroid Prime Pinball, so every bounty hunter has a mission waiting."
+   ]
+  ],
+  "mega-man": [
+   [
+    "How can I play classic Mega Man on Nintendo Switch?",
+    "The easiest way is Capcom's collections: Mega Man Legacy Collection 1 and 2 hold the classic series from Mega Man to Mega Man 10, and Mega Man X Legacy Collection 1 and 2 bring all eight X games. Mega Man 11 is on Switch too, and the Zero/ZX and Battle Network Legacy Collections round things out."
+   ],
+   [
+    "In what order should I play the Mega Man games?",
+    "Start with the classic series in release order, beginning with Mega Man (1987) and the fan favourite Mega Man 2 (1988). Then move to Mega Man X, which starts a new story a century later, followed by Mega Man Zero and ZX. Legends, Battle Network and Star Force are separate stories you can enjoy anytime."
+   ],
+   [
+    "How many Mega Man games are there?",
+    "The RR Plays Mega Man guide lists {n} games and collections across the classic, X, Zero, ZX, Legends, Battle Network and Star Force series. Many are available on Nintendo Switch through Capcom's Legacy Collections, which makes this a great time to discover the Blue Bomber and his friends."
+   ]
+  ],
+  "castlevania": [
+   [
+    "How can I play Castlevania on Nintendo Switch?",
+    "Konami's collections make it easy: Castlevania Anniversary Collection (2019) gathers eight classics, Castlevania Advance Collection (2021) holds the Game Boy Advance games plus Dracula X, and Castlevania Dominus Collection (2024) brings the three Nintendo DS adventures. Together they cover much of the series on one console."
+   ],
+   [
+    "In what order should I play the Castlevania games?",
+    "Release order is a lovely way to watch the series grow: begin with Castlevania (1986) and Castlevania III, then Super Castlevania IV, then the exploration-focused games from Circle of the Moon to Order of Ecclesia. On Switch, the Anniversary, Advance and Dominus collections follow that path neatly."
+   ],
+   [
+    "How many Castlevania games are there?",
+    "The RR Plays Castlevania guide covers {n} Castlevania games and collections, from the 1986 original to Castlevania Dominus Collection in 2024. That includes the classic action games, the exploration-focused Game Boy Advance and Nintendo DS adventures, the Lords of Shadow games and the cheerful Kid Dracula spin-offs."
+   ]
+  ]
+ }
+}

@@ -21,6 +21,18 @@ def font(name, size, var=None):
         except Exception: pass
     return f
 
+def big(size, lang="en"):
+    """Display font: Anton for Latin scripts, Inter Black where Anton has no glyphs (Cyrillic)."""
+    if lang == "ru": return font("Inter-VariableFont_opsz,wght.ttf", int(size * 0.86), "Black")
+    return font("Anton-Regular.ttf", size)
+
+def save_small(im, stem, avif=False):
+    """640 px wide WebP (and optionally AVIF) variant for srcset."""
+    if im.width <= 700: return
+    sm = im.convert("RGB").resize((640, round(im.height * 640 / im.width)), Image.LANCZOS)
+    if not os.path.exists(stem + "-640.webp"): sm.save(stem + "-640.webp", "WEBP", quality=72, method=5)
+    if avif and not os.path.exists(stem + "-640.avif"): sm.save(stem + "-640.avif", "AVIF", quality=52, speed=6)
+
 S2 = LIB + "/switch2/"
 POSTERS = LIB + "/nintendo-posters/"
 GENERIC = [S2+"official-expanded/"+x for x in ["gamechat/yt-gamechat-mkw-share.jpg","launch-lineup/yt-launch-trailer-chat.jpg","launch-lineup/yt-launch-trailer-handheld-b.jpg","ncom-features-01.jpg","ncom-features-04.jpg","ncom-features-05.jpg","ncom-features-08.jpg","ncom-features-20.jpg","ncom-features-21.jpg","ncom-features-22.jpg","ncom-features-26.jpg","ncom-features-27.jpg","ncom-features-28.jpg","ncom-features-30.jpg","ncom-features-32.jpg","ncom-home-01.jpg","ncom-home-06.jpg","ncom-home-07.jpg","ncom-news-launchday-01.jpg","ncom-welcome-tour-01.jpg","ncom-welcome-tour-02.jpg","ncom-welcome-tour-15.jpg"]] + [S2+"official/"+x for x in ["ncom-hardware-docked-front.jpg","ncom-lifestyle-tabletop.jpg","ncom-package-front.jpg","ncom-playmode-tabletop.jpg","ncom-playmode-tv.jpg"]]
@@ -57,10 +69,13 @@ def pool_out():
             h = hashlib.md5(open(f,"rb").read()).hexdigest()[:10]
             name = f"{h}.webp"; dst = os.path.join(MEDIA,"pool",name)
             if h not in done:
-                if not os.path.exists(dst):
+                stem = dst[:-5]
+                if not (os.path.exists(dst) and os.path.exists(stem + ".avif") and (os.path.exists(stem + "-640.webp") or Image.open(dst).width <= 700)):
                     im = Image.open(f).convert("RGB")
                     if im.width > 1200: im = im.resize((1200, round(im.height*1200/im.width)), Image.LANCZOS)
-                    im.save(dst, "WEBP", quality=74, method=5)
+                    if not os.path.exists(dst): im.save(dst, "WEBP", quality=74, method=5)
+                    if not os.path.exists(stem + ".avif"): im.save(stem + ".avif", "AVIF", quality=52, speed=6)
+                    save_small(im, stem, avif=True)
                 im = Image.open(dst); done[h] = (im.width, im.height)
             w,h2 = done[h]
             if any(x["f"]==f"media/pool/{name}" for x in lst): continue
@@ -89,11 +104,12 @@ def wrap(draw, text, fnt, maxw, maxlines):
         lines = lines[:maxlines]; lines[-1] = lines[-1].rstrip(".,;") + "…"
     return lines
 
-def footer(d, dark=False):
+def footer(d, dark=False, lang="en"):
     f = font("Inter-VariableFont_opsz,wght.ttf", 26, "Bold")
     col = (40,20,24) if dark else (255,255,255)
-    d.text((64, H-74), "RR Plays · by Ray", font=f, fill=col)
-    label = "Follow @RRendalsvik on X"
+    u = B.ui(lang)
+    d.text((64, H-74), u.get("card_by", "RR Plays · by Ray"), font=f, fill=col)
+    label = f"{u['follow_btn']} {u['follow_on']}"
     tw = d.textlength(label, font=f)
     x1 = W-64; x0 = x1 - tw - 48; y0 = H-86
     d.rounded_rectangle((x0,y0,x1,y0+50), radius=25, fill=(255,255,255), outline=BLUE, width=4)
@@ -102,7 +118,7 @@ def footer(d, dark=False):
 def frame(d, col=(255,255,255,90)):
     d.rounded_rectangle((26,26,W-26,H-26), radius=34, outline=col, width=5)
 
-def title_card(path, kicker, title, meta, accent):
+def title_card(path, kicker, title, meta, accent, lang="en"):
     if os.path.exists(path): return
     im = grad(RED2, RED3).convert("RGBA")
     ov = Image.new("RGBA", (W,H), (0,0,0,0)); od = ImageDraw.Draw(ov)
@@ -115,7 +131,7 @@ def title_card(path, kicker, title, meta, accent):
     d.rounded_rectangle((64,116,184,126), radius=5, fill=BLUE)
     size = 112
     while True:
-        ft = font("Anton-Regular.ttf", size)
+        ft = big(size, lang)
         lines = wrap(d, title, ft, W-150, 3)
         if (len(lines) <= 2 or size <= 70) and all(d.textlength(l, font=ft) <= W-150 for l in lines): break
         size -= 8
@@ -124,14 +140,14 @@ def title_card(path, kicker, title, meta, accent):
         d.text((64,y), l, font=ft, fill=(255,255,255)); y += int(size*1.12)
     fm = font("Inter-VariableFont_opsz,wght.ttf", 32, "Medium")
     if meta: d.text((64, min(y+12, H-150)), meta[:70], font=fm, fill=(255,232,232))
-    footer(d)
-    im.convert("RGB").save(path, "WEBP", quality=78, method=5)
+    footer(d, lang=lang)
+    im = im.convert("RGB"); im.save(path, "WEBP", quality=78, method=5); save_small(im, path[:-5])
 
-def fact_card(path, head, text, sub):
+def fact_card(path, head, text, sub, lang="en"):
     if os.path.exists(path): return
     im = Image.new("RGB", (W,H), (255,246,244)); d = ImageDraw.Draw(im)
     d.rectangle((0,0,W,128), fill=RED); d.rectangle((0,128,W,136), fill=BLUE)
-    fk = font("Anton-Regular.ttf", 64)
+    fk = big(64, lang)
     d.text((64,28), head.upper(), font=fk, fill=(255,255,255))
     fs = font("Inter-VariableFont_opsz,wght.ttf", 26, "Bold")
     tw = d.textlength(sub[:40], font=fs); d.text((W-64-tw, 52), sub[:40], font=fs, fill=(255,232,232))
@@ -146,8 +162,8 @@ def fact_card(path, head, text, sub):
     y = 190
     for l in lines: d.text((120,y), l, font=fb, fill=(40,20,24)); y += int(size*1.35)
     d.rounded_rectangle((26,26,W-26,H-26), radius=34, outline=(224,36,43), width=0)
-    footer(d, dark=True)
-    im.save(path, "WEBP", quality=78, method=5)
+    footer(d, dark=True, lang=lang)
+    im.save(path, "WEBP", quality=78, method=5); save_small(im, path[:-5])
 
 def main():
     pools = pool_out()
@@ -177,6 +193,25 @@ def main():
     title_card(os.path.join(cards, "news", "index.webp"), "RR Plays Network", "RR Plays Newsstand", "Every topic, one friendly front page", "#2a6df4")
     title_card(os.path.join(cards, "newsletter.webp"), "Weekly newsletter", "Switch 2 Sunday", "The happiest Nintendo news, every Sunday", "#2a6df4")
     title_card(os.path.join(cards, "home.webp"), "Nintendo fan network by Ray", "RR Plays Network", "7 Nintendo series · game guides · news", "#2a6df4")
+    for lang in B.LANGS:
+        L = B.I18N[lang]; u = B.ui(lang); lc = os.path.join(cards, lang)
+        for fr, m in B.FR.items():
+            rows = {r["slug"]: r for r in B.load(fr)}; os.makedirs(os.path.join(lc, fr), exist_ok=True)
+            site = B._fmt(L["tpl"]["site"], f=m["name"])
+            for sl in B.TOP.get(fr, []):
+                r = rows.get(sl); G = L["games"].get(sl)
+                if not r or not G: continue
+                y = B.year(r); meta = " · ".join(x for x in [y, B.L_plat(L, r["platforms_original"]), r["developer"]] if x)
+                title_card(os.path.join(lc, fr, f"{sl}-1.webp"), f"{m['name']} · {r['subseries']}", G["t"], meta, m["accent2"], lang)
+                fact_card(os.path.join(lc, fr, f"{sl}-2.webp"), u["card_fact"], G["f"][0], G["t"], lang); n += 2
+            title_card(os.path.join(lc, fr, "index.webp"), "RR Plays Network", site, B._fmt(u["games_n"], n=len(rows)), m["accent2"], lang); n += 1
+        title_card(os.path.join(lc, "home.webp"), "RR Plays Network · Ray", L["home"]["h1"] + " " + L["home"]["h1b"], "Pokémon · Mario · Donkey Kong · Kirby · Metroid", "#2a6df4", lang)
+        title_card(os.path.join(lc, "newsletter.webp"), u["newsletter"], "Switch 2 Sunday", L["newsletter"]["lead"][1][:68], "#2a6df4", lang)
+        title_card(os.path.join(lc, "news.webp"), "RR Plays Network", "RR Plays Newsstand", u["news"], "#2a6df4", lang); n += 3
+    # 640 px variants for every existing card (srcset)
+    for p in glob.glob(os.path.join(cards, "**", "*.webp"), recursive=True):
+        if p.endswith("-640.webp") or os.path.exists(p[:-5] + "-640.webp"): continue
+        save_small(Image.open(p), p[:-5])
     json.dump(dict(pools=pools), open(os.path.join(MEDIA, "media.json"), "w"), indent=1, ensure_ascii=False)
     print("cards", n, {k: len(v) for k, v in pools.items()})
 
