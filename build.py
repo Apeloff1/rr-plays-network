@@ -769,6 +769,107 @@ def news_intro(n, about):
             f"Catch up on {about} with a quick, friendly scroll.",
             f"Your {n} front page: short, sweet and refreshed several times a day."]
 
+
+# ---------------- direct news sources (17 Dec 2026) ----------------
+# The old news desk feeds behind HUB froze on 15 Dec 2026 (every topic URL now redirects to one stale desk feed),
+# so the 6-hourly refresh kept re-publishing 15 Dec headlines. Headlines now also come straight from trusted
+# Nintendo outlets' public RSS feeds, filtered per topic and by the same all-ages / positive rules (ok_item).
+DIRECT_FEEDS = [
+    ("Nintendo Life", "https://www.nintendolife.com/feeds/latest"),
+    ("My Nintendo News", "https://mynintendonews.com/feed/"),
+    ("Nintendo Everything", "https://nintendoeverything.com/feed/"),
+    ("Gematsu", "https://www.gematsu.com/feed"),
+    ("Nintendo World Report", "https://www.nintendoworldreport.com/rss"),
+]
+NINTENDO_REL = re.compile(r"nintendo|\bswitch\b|mario|luigi|zelda|hyrule|pok[eé]mon|pikachu|kirby|metroid|samus|donkey kong|bananza|yoshi|splatoon|animal crossing|fire emblem|xenoblade|smash bros|pikmin|wario|eshop|game boy|gamecube|\bn64\b|\bsnes\b|\bnes\b|mega man|castlevania|famitsu", re.I)
+NOT_ON_SWITCH = re.compile(r"\b(pc|ps4|ps5|playstation|xbox|steam)\b", re.I)
+SWITCH_WORD = re.compile(r"switch|nintendo", re.I)
+NEWS_SKIP = re.compile(r"how to|walkthrough|\bguide\b|\b\d+ (\w+ )?games\b|better than|face-off|\bbest deals\b|possible reasons|\bgoty\b|all confirmed|release dates - all|upcoming switch 2 games|mahjong|bunny garden|dracula|revamp|postpon|post launch discussion|\bremastered on pc\b|^\s*(review|mini review|import review|random|podcast|episode)\b|\breview:|\bepisode \d+|\bpodcast\b|\bclaims?\b|\breport\b|almost (pulled|cancel)|merger|\bmerge\b|lawsuit|layoff|acqui", re.I)
+TOPIC_RX = {
+ "pokemon": r"pok[eé]mon|pikachu|pokopia",
+ "kirby": r"kirby",
+ "metroid": r"metroid|samus",
+ "zelda-series": r"zelda|hyrule|link's awakening|ocarina",
+ "switch-2-hardware": r"switch 2",
+ "nintendo-direct": r"\bdirect\b|nintendo presents|showcase",
+ "release-calendar": r"launch|release date|releases|coming|out now|available|dated|arrives|debut|announced|this week|nintendo download|downloads",
+ "retro-nso": r"classics|nintendo switch online|\bnso\b|retro|snes|super nintendo|\bnes\b|nintendo 64|\bn64\b|gamecube|game boy|arcade archives|game & watch|virtual",
+ "eshop-deals": r"\bsale\b|\bdeal|discount|% off|\boff\b|price drop|lowest price|free update|free demo|giveaway|giving away",
+ "family-gaming": r"family|kids|co-op|multiplayer|party|couch|all ages|mario party|kirby|yoshi|animal crossing",
+ "kid-friendly": r"kids|family|all ages|kirby|yoshi|mario|animal crossing|pok[eé]mon|pikmin|party",
+ "game-music": r"music|soundtrack|\bost\b|concert|composer|orchestr|theme song",
+ "donkey-kong": r"donkey kong|\bdk\b|bananza|diddy|dixie",
+ "mario": r"mario|luigi|bowser|peach|yoshi|toad|wario|waluigi",
+ "mega-man": r"mega ?man",
+ "castlevania": r"castlevania|belmont",
+}
+_DIRECT_CACHE = None
+def direct_items():
+    """All items from the direct outlet feeds, fetched once per build."""
+    global _DIRECT_CACHE
+    if _DIRECT_CACHE is not None: return _DIRECT_CACHE
+    out = []
+    for outlet, url in DIRECT_FEEDS:
+        try:
+            data = fetch(url)
+            root = ET.fromstring(data)
+        except Exception as ex:
+            print("direct feed fail", outlet, ex, file=sys.stderr); continue
+        for it in root.iter("item"):
+            t = fix_title(html.unescape((it.findtext("title") or "").strip()))
+            l = (it.findtext("link") or "").strip()
+            cats = " ".join((c.text or "") for c in it.findall("category"))
+            try: dt = parsedate_to_datetime((it.findtext("pubDate") or "").strip())
+            except Exception: continue
+            if dt.tzinfo is None: dt = dt.replace(tzinfo=timezone.utc)
+            if not t or not l.startswith("http") or NEWS_SKIP.search(t): continue
+            if not (NINTENDO_REL.search(t) or NINTENDO_REL.search(cats)): continue
+            if NOT_ON_SWITCH.search(t) and not SWITCH_WORD.search(t): continue
+            out.append(dict(title=t, link=l, source=l, outlet=outlet, dt=dt))
+    _DIRECT_CACHE = out
+    print("direct news items", len(out), file=sys.stderr)
+    return out
+
+# Google News topic searches (public RSS), the same kind of source the old desk used (774 of the archived headlines).
+import urllib.parse as _up
+GOOGLE_NEWS_Q = {
+ "pokemon": "Pokémon Nintendo when:7d", "kirby": "Kirby Nintendo when:14d", "metroid": "Metroid Nintendo when:14d",
+ "zelda-series": "Zelda Nintendo when:7d", "switch-2-hardware": "\"Nintendo Switch 2\" when:3d", "nintendo-direct": "\"Nintendo Direct\" when:14d",
+ "release-calendar": "Nintendo Switch release date when:3d", "retro-nso": "\"Nintendo Classics\" OR \"Nintendo Switch Online\" when:7d",
+ "eshop-deals": "Nintendo eShop sale OR deal when:3d", "family-gaming": "Nintendo family games when:7d", "kid-friendly": "Nintendo kids games when:7d",
+ "game-music": "Nintendo music OR soundtrack when:14d", "donkey-kong": "\"Donkey Kong\" Nintendo when:14d", "mario": "Mario Nintendo when:3d",
+ "mega-man": "\"Mega Man\" when:14d", "castlevania": "Castlevania when:14d",
+}
+GN_OUTLET_OK = re.compile(r"nintendo|ign|gonintendo|eurogamer|gematsu|ign|gamespot|polygon|the verge|videogameschronicle|vgc|gamesradar|kotaku|siliconera|gameinformer|destructoid|nintend|screenrant|comicbook|comic book|pc gamer|vg247|thegamer|gamesindustry|vice|engadget|techradar|toucharcade|windows central|pure xbox|push square|well-played|rpg site|rpgsite", re.I)
+_GN_CACHE = {}
+def google_news_items(slug):
+    q = GOOGLE_NEWS_Q.get(slug)
+    if not q: return []
+    if slug in _GN_CACHE: return _GN_CACHE[slug]
+    out = []
+    url = "https://news.google.com/rss/search?" + _up.urlencode({"q": q, "hl": "en-US", "gl": "US", "ceid": "US:en"})
+    try: root = ET.fromstring(fetch(url))
+    except Exception as ex:
+        print("google news fail", slug, ex, file=sys.stderr); _GN_CACHE[slug] = out; return out
+    for it in root.iter("item"):
+        t = fix_title(html.unescape((it.findtext("title") or "").strip()))
+        l = (it.findtext("link") or "").strip()
+        src_el = it.find("source")
+        outlet = (src_el.text or "").strip() if src_el is not None else ""
+        if " - " in t:
+            head, tail = t.rsplit(" - ", 1)
+            if not outlet or tail.strip().lower() == outlet.lower() or len(tail) < 40: t = head.strip(); outlet = outlet or tail.strip()
+        try: dt = parsedate_to_datetime((it.findtext("pubDate") or "").strip())
+        except Exception: continue
+        if dt.tzinfo is None: dt = dt.replace(tzinfo=timezone.utc)
+        if not t or not l.startswith("http") or NEWS_SKIP.search(t): continue
+        if outlet and not GN_OUTLET_OK.search(outlet) and outlet.lower() != "nintendo": continue
+        if not NINTENDO_REL.search(t): continue
+        if NOT_ON_SWITCH.search(t) and not SWITCH_WORD.search(t): continue
+        out.append(dict(title=t, link=l, source=l, outlet=outlet or "Google News", dt=dt))
+    _GN_CACHE[slug] = out
+    return out
+
 def build_news(slug, title, feeds, src, accent="#e0242b", accent2="#2a6df4", path=None, archive=None, name=None, pool="switch2", fr=None):
     items = []; seen = set()
     for f in feeds:
@@ -778,6 +879,17 @@ def build_news(slug, title, feeds, src, accent="#e0242b", accent2="#2a6df4", pat
             key = re.sub(r"\W+", "", it["title"].lower())
             if key in seen or not ok_item(it): continue
             seen.add(key); items.append(it)
+    rx = TOPIC_RX.get(slug)
+    if rx:
+        for it in direct_items():
+            key = re.sub(r"\W+", "", it["title"].lower())
+            if key in seen or not ok_item(it) or not re.search(rx, it["title"], re.I): continue
+            seen.add(key); items.append(dict(it))
+        for it in google_news_items(slug):
+            key = re.sub(r"\W+", "", it["title"].lower())
+            if key in seen or not ok_item(it): continue
+            if slug not in ("switch-2-hardware", "release-calendar") and not re.search(rx, it["title"], re.I): continue
+            seen.add(key); items.append(dict(it))
     if archive is not None:
         for it in archive.get(slug, []):
             it = dict(it); it["title"] = fix_title(it["title"])
@@ -1222,7 +1334,18 @@ def main():
     if not only_news:
         for dname in list(FR) + ["news", "newsletter", "fan-wire"] + LANGS:
             p = os.path.join(OUT, dname)
+            if dname == "newsletter" and os.path.isdir(os.path.join(p, "issues")):
+                # keep the newsletter issue previews (newsletter/issues/*.fragment.html) across full rebuilds
+                _keep = os.path.join(HERE, ".newsletter-issues-keep")
+                if os.path.isdir(_keep): shutil.rmtree(_keep)
+                shutil.copytree(os.path.join(p, "issues"), _keep)
             if os.path.isdir(p): shutil.rmtree(p)
+            if dname == "newsletter":
+                _keep = os.path.join(HERE, ".newsletter-issues-keep")
+                if os.path.isdir(_keep):
+                    os.makedirs(p, exist_ok=True)
+                    shutil.copytree(_keep, os.path.join(p, "issues"))
+                    shutil.rmtree(_keep)
     fr_counts = {fr: len(load(fr)) for fr in FR}
     groups_by_fr = {}
     for fr in FR:
@@ -1286,7 +1409,14 @@ def trending_pass():
     if os.path.exists(f):
         import subprocess; subprocess.run([sys.executable, f], check=False)
 
+def title_pass():
+    """Short English page titles (tools/title_pass.py); runs last so it also covers the systems and trending layers."""
+    f = os.path.join(HERE, "tools", "title_pass.py")
+    if os.path.exists(f):
+        import subprocess; subprocess.run([sys.executable, f], check=False)
+
 if __name__ == "__main__":
     main()
     systems_pass()
     trending_pass()
+    title_pass()
