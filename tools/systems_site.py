@@ -2,7 +2,9 @@
 """RR Plays systems layer for the network site (runs after build.py, also in the 6-hourly refresh).
 Adds: JSON data API (/api/), deals page, release calendar, milestone anniversaries, answer pages,
 follow landing page, firehose feeds (RSS + JSON Feed), .ics calendars, systems sitemap, llms.txt and search entries.
-Reads only repo-local data (data/*.csv, data/calendar.csv, data/trending.json, news-archive.json) so it runs in CI."""
+Reads only repo-local data (data/*.csv, data/calendar.csv, data/trending.json, news-archive.json) so it runs in CI.
+House style (17 Dec 2026): positive, heartfelt juxtaposition that is abundantly helpful (style_tag positive-heartfelt-juxtaposition-helpful).
+Page leads use warm contrasts and give players practical help; facts stay as sourced; no visible "auto" wording."""
 import os, sys, json, csv, re, glob, datetime as dt
 HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, HERE)

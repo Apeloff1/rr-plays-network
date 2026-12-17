@@ -2,7 +2,10 @@
 """Build the RR Plays standalone network on GitHub Pages (apeloff1.github.io).
 Static franchise sub-sites from data/*.csv, news pages and the newsletter page.
 News refreshes via .github/workflows/refresh-news.yml (python build.py --news-only).
-Media (cards + official art pools) comes from tools/make_media.py; UI lives in assets/."""
+Media (cards + official art pools) comes from tools/make_media.py; UI lives in assets/.
+House style (17 Dec 2026): positive, heartfelt juxtaposition that is abundantly helpful, style_tag positive-heartfelt-juxtaposition-helpful.
+Warm contrasts (then vs now, small vs big, first try vs mastery, childhood memory vs Switch 2) plus something useful for players (tips, where to play, what news means).
+Keep every fact as sourced; never put down a classic or anything Nintendo made; no visible "auto" wording."""
 import csv, glob, html, json, os, re, shutil, sys, hashlib
 from email.utils import parsedate_to_datetime, format_datetime
 from datetime import datetime, timezone
@@ -93,10 +96,10 @@ def clean_sources(*vals):
     return urls
 
 INTROS = [
- "{t} is a {g} game from {d}, first released in {y} on {p}. It belongs to the {s} part of the {f} series.",
- "Released in {y} for {p}, {t} is a {g} adventure developed by {d}. Fans place it in the {s} branch of {f}.",
- "{t} first arrived in {y} on {p}. Developed by {d} and published by {pub}, it is a {g} entry in the {s} line of {f}.",
- "A {g} game by {d}, {t} debuted in {y} on {p} and sits within {f}'s {s} games.",
+ "{t} first arrived in {y} on {p}, and it still feels special today. This {g} game from {d} belongs to the {s} part of the {f} series, and the facts and where-to-play notes below help you pick it up.",
+ "Back in {y}, {t} brought {g} fun to {p}. Developed by {d}, it sits in the {s} branch of {f}, and this page shows where you can play it now.",
+ "{t} started small in {y} on {p} and grew into a favourite many players still return to. Developed by {d} and published by {pub}, it is a {g} entry in the {s} line of {f}.",
+ "From its {y} debut on {p} to today's Nintendo Switch and Switch 2 line-up, {t} keeps its charm. A {g} game by {d}, it sits within {f}'s {s} games.",
 ]
 FACT_HEADS = ["Did you know?","Fun facts","Little details fans love","Good to know"]
 
@@ -630,8 +633,8 @@ def game_page(fr, meta, r, groups, idx):
     v1 = (f"{t} is a {y + ' ' if y else ''}{g} game for {p}, made by {d}" + (f" and published by {pub}" if pub != d else "") +
           f". Explore {f} facts, release dates and how to play {t} on Nintendo Switch and Switch 2 today.")
     alts = [INTROS[(idx + k) % len(INTROS)].format(t=t, g=g, d=d, pub=pub, y=yy, p=p, s=s, f=f) for k in (1, 2, 3)]
-    alts[1] += " It is a lovely pick for players of every age."
-    alts[2] += f" Ray's notes below cover the fun details."
+    alts[1] += " It is a lovely pick for players of every age, whether it is your first try or a happy return."
+    alts[2] += f" Ray's notes below cover the fun details and where to play {t} today."
     facts = []
     for k in ("fun_fact_1", "fun_fact_2", "fun_fact_3"):
         v = (r[k] or "").strip()
@@ -717,7 +720,7 @@ def build_franchise(fr, manifest):
         first, last = gs[0], gs[-1]
         span = f"{year(first)}–{year(last)}" if year(first) and year(last) and year(first) != year(last) else (year(first) or "")
         v = [f"All {len(gs)} {s} games from the {f} series in release order" + (f" ({span})" if span else "") + f", from {first['title']} to {last['title']}, with facts, release dates and Nintendo Switch tips.",
-             f"Every {s} adventure in one friendly list, ready for your next play session.",
+             f"From the earliest {s} days to the newest release, every {s} adventure sits in one friendly list, ready for your next play session.",
              f"Pick a {s} game below to see when it came out, who made it and how to play it today.",
              f"{s} is one of the best-loved corners of {f}. Here is the whole line-up, oldest first."]
         sc = card(f"media/cards/{fr}/series-{sl}.webp", f"{s}: {len(gs)} {f} games", f"{s} · RR Plays")
@@ -735,7 +738,7 @@ def build_franchise(fr, manifest):
     ic = card(f"media/cards/{fr}/index.webp", f"{meta['site']}: {len(rows)} {f} games", f"{meta['site']} · RR Plays")
     imgs = [i for i in [ic] + pool_pick(FRPOOL[fr], "index" + fr, 3) if i]
     v = [f"The friendly, all-ages {f} games guide: {len(rows)} {f} games across {len(groups)} series lines, with release dates, fun facts and how to play them on Nintendo Switch and Switch 2.",
-         f"Everything {f} in one cheerful place, from the very first game to the newest adventure.",
+         f"From the very first {f} game to the newest adventure on Switch 2, everything {f} lives in one cheerful place, with where-to-play tips for each game.",
          f"Choose a {f} series below and find your next favourite game in seconds.",
          f"Ray's {f} corner of the RR Plays Network: facts, history and play tips for every game."]
     starters = [gs[0] for gs in groups.values()][:8]
@@ -751,7 +754,7 @@ def build_franchise(fr, manifest):
     cp = {"@type": "CollectionPage", "name": meta["site"], "url": base, "about": {"@type": "VideoGameSeries", "name": f}, "hasPart": [{"@type": "CollectionPage", "name": s, "url": f"{base}{slugify(s)}/"} for s in groups]}
     write(os.path.join(root, "index.html"), page(title, clip(v[0]), base, body, crumbs, og_img=ic, graph=[cp, faq_ld(hqa)], section="series", feed=f"{P}/{fr}/feed.xml", feed_title=meta["site"], subnav=subnav, images=imgs))
     reg(meta["site"], base, f"{f} guide · {len(rows)} games", "", 2); addpage(fr, base, imgs)
-    write(os.path.join(root, "feed.xml"), rss(meta["site"], base, f"{f} game guides from {meta['site']} by Ray. Follow @RRendalsvik on X for streams.", items, base + "feed.xml"))
+    write(os.path.join(root, "feed.xml"), rss(meta["site"], base, f"{f} game guides from {meta['site']} by Ray: then-and-now facts, release dates and where to play each game today. Follow @RRendalsvik on X for streams.", items, base + "feed.xml"))
     return groups
 
 # ---------------- news outlets ----------------
@@ -765,7 +768,7 @@ def ok_item(it):
 
 def news_intro(n, about):
     return [f"The latest {n} news for Nintendo fans: {about}. Fresh headlines from trusted outlets, gathered through the day by Ray on the RR Plays News Desk.",
-            f"Happy {n} headlines in one tidy place, each linking straight to its original source.",
+            f"From small announcements to big Direct moments, happy {n} headlines sit in one tidy place, each linking straight to its original source.",
             f"Catch up on {about} with a quick, friendly scroll.",
             f"Your {n} front page: short, sweet and refreshed several times a day."]
 
@@ -929,7 +932,7 @@ def build_news(slug, title, feeds, src, accent="#e0242b", accent2="#2a6df4", pat
     d = os.path.join(OUT, rel)
     write(os.path.join(d, "index.html"), page(f"{n} News Today: Latest Nintendo {n} Headlines | RR Plays", clip(news_intro(n, about)[0]), base, "\n".join(body), crumbs, og_img=nc, graph=[il], section="news", feed=f"{P}/{rel}/feed.xml", feed_title=title, subnav=subnav, images=imgs, lastmod=lm.isoformat()))
     ritems = [dict(title=i["title"], link=i["source"], date=rfc822(i["dt"]), desc=(f"From {i['outlet']}. " if i["outlet"] else "") + f"More Nintendo news and streams: follow @RRendalsvik on X {X}") for i in items[:50]]
-    write(os.path.join(d, "feed.xml"), rss(title, base, f"{n} news: friendly Nintendo headlines gathered by Ray.", ritems, base + "feed.xml"))
+    write(os.path.join(d, "feed.xml"), rss(title, base, f"{n} news: friendly Nintendo headlines gathered by Ray, each linking to its source.", ritems, base + "feed.xml"))
     write(os.path.join(d, "sitemap.xml"), sitemap([(base, lm.strftime("%Y-%m-%d"), imgs)]))
     reg(f"{n} News", base, "News", about, 1)
     return len(items), base, imgs, lm
@@ -964,7 +967,7 @@ def build_newsletter(archive):
     nc = card("media/cards/newsletter.webp", "Switch 2 Sunday, the weekly Nintendo newsletter by Ray", "Switch 2 Sunday · RR Plays")
     imgs = [i for i in [nc] + pool_pick(["family", "switch2"], "newsletter", 2) if i]
     v = ["Switch 2 Sunday is Ray's free weekly Nintendo newsletter: the happiest Nintendo Switch 2 news, new game releases and Nintendo Direct highlights, every Sunday.",
-         "One cheerful email-sized round-up of the Nintendo week, ready with your Sunday breakfast.",
+         "One cheerful round-up of the Nintendo week, from treasured classics to the newest Switch 2 news, ready with your Sunday breakfast, with release dates, deals and tips.",
          "New games, sweet updates and Switch 2 tips, gathered in one place every week.",
          "Short, friendly and all-ages: the best of the Nintendo week in a few minutes."]
     body = ["<h1>Switch 2 <span class='accent'>Sunday</span></h1>", blurb("p", v, cls="lead blurb"), gallery(imgs, "Newsletter pictures")]
@@ -985,7 +988,7 @@ def build_newsletter(archive):
     d = os.path.join(OUT, "newsletter")
     write(os.path.join(d, "index.html"), page("Switch 2 Sunday: Free Weekly Nintendo Newsletter by Ray | RR Plays", clip(v[0]), base, "\n".join(body), crumbs, og_img=nc, graph=[{"@type": "CollectionPage", "name": "Switch 2 Sunday", "url": base, "author": {"@id": f"{BASE}/#ray"}}], section="newsletter", feed=f"{P}/newsletter/feed.xml", feed_title="Switch 2 Sunday", images=imgs))
     ri = [dict(title=i["title"], link=unhub(i["link"]), date=rfc822(i["dt"]), desc="Switch 2 Sunday issue") for i in issues] or [dict(title=i["title"], link=i["source"], date=rfc822(i["dt"]), desc="Top story this week") for i in wk[:10]]
-    write(os.path.join(d, "feed.xml"), rss("Switch 2 Sunday", base, "Ray's weekly Nintendo newsletter.", ri, base + "feed.xml"))
+    write(os.path.join(d, "feed.xml"), rss("Switch 2 Sunday", base, "Ray's weekly Nintendo newsletter: happy Nintendo news, release dates, eShop deals and helpful tips every Sunday.", ri, base + "feed.xml"))
     write(os.path.join(d, "sitemap.xml"), sitemap([(base, TODAY.strftime("%Y-%m-%d"), imgs)]))
     reg("Switch 2 Sunday newsletter", base, "Weekly newsletter", "email subscribe", 2)
 
@@ -996,7 +999,7 @@ def build_root(fr_counts, news_counts, groups_by_fr):
     total = sum(fr_counts.values())
     v = [f"Nintendo game guides, fun facts and happy Nintendo Switch 2 news: {total} games across Pokémon, Mario, Donkey Kong, Kirby, Mega Man, Castlevania and Metroid, made by Ray for players of every age.",
          "Pick a series, find a game, and learn something lovely about it in under a minute.",
-         "Friendly Nintendo pages, sweet news and a Sunday newsletter, all in one cosy place.",
+         "From beloved classics to brand-new Switch 2 adventures, find friendly Nintendo pages, sweet news and a Sunday newsletter, all in one cosy place.",
          "Built for curious players: quick facts, clear release dates and where to play today."]
     chips = "<div class='subnav' role='group' aria-label='Favourite series'><span class='sources' style='align-self:center'>Your favourites first:</span>" + "".join(f"<button class='chip sel' type='button' data-fav='{fr}' aria-pressed='false'>{E(m['name'])}</button>" for fr, m in FR.items()) + "</div>"
     tiles = []
@@ -1024,7 +1027,7 @@ def build_news_index(news_counts):
     nc = card("media/cards/news/index.webp", "RR Plays Newsstand: Nintendo news by topic", "RR Plays Newsstand")
     imgs = [i for i in [nc] + pool_pick(["switch2", "family"], "newsindex", 2) if i]
     v = ["Nintendo news by topic: Switch 2, Pokémon, Zelda, Kirby, Metroid, Nintendo Direct, release dates, eShop deals and more, with every headline linking to its source.",
-         "Pick a topic and catch up on the friendliest Nintendo stories in a minute.",
+         "Yesterday's classics and today's announcements, side by side: pick a topic and catch up on the friendliest Nintendo stories in a minute.",
          "Twelve tidy news topics, each with its own RSS feed.",
          "Your Nintendo front page, refreshed several times a day."]
     body = ["<h1>RR Plays <span class='accent'>Newsstand</span></h1>", blurb("p", v, cls="lead blurb"), gallery(imgs, "Newsstand pictures"), "<section class='reveal'><h2>Topics</h2><div class='grid'>"]
@@ -1054,7 +1057,7 @@ def write_all_news(archive):
         for it in archive.get(s, [])[:15]:
             if ok_item(it): allitems.append(it)
     allitems.sort(key=lambda i: i["dt"], reverse=True)
-    write(os.path.join(OUT, "news", "feed.xml"), rss("RR Plays Newsstand", f"{BASE}/news/", "Friendly Nintendo headlines from every topic, gathered by Ray.", [dict(title=i["title"], link=i["source"], date=rfc822(datetime.fromisoformat(i["dt"])), desc=(f"From {i['outlet']}. " if i["outlet"] else "") + f"Follow @RRendalsvik on X {X}") for i in allitems[:60]], f"{BASE}/news/feed.xml"))
+    write(os.path.join(OUT, "news", "feed.xml"), rss("RR Plays Newsstand", f"{BASE}/news/", "Friendly Nintendo headlines from every topic, classics and new releases alike, gathered by Ray.", [dict(title=i["title"], link=i["source"], date=rfc822(datetime.fromisoformat(i["dt"])), desc=(f"From {i['outlet']}. " if i["outlet"] else "") + f"Follow @RRendalsvik on X {X}") for i in allitems[:60]], f"{BASE}/news/feed.xml"))
 
 
 # ---------------- AI-citation blocks (question-led answers, facts tables) ----------------
