@@ -123,7 +123,7 @@ def parse_feed(data):
         out.append(dict(title=fix_title(t), link=l, source=src or l, outlet=(frm.group(1).strip() if frm else ""), dt=dt))
     return out
 
-MATURE = re.compile(r"aliens|warframe|duskblood|fromsoftware|resident evil|silent hill|call of duty|mortal kombat|\bdoom\b|bloodborne|elden ring|dark souls|horror|\bgore\b|shooter|fireteam|commandos|guardians of the galaxy|marvel|\bgta\b|grand theft|nsfw|18\+|mature|rated m|cyberpunk|witcher|zombie|assassin|hitman|gal guardians|servants of the dark|vampire survivors|\bwar\b|\bgun\b|bundle deal|\bgambl", re.I)
+MATURE = re.compile(r"crushed nuts|aliens|warframe|duskblood|fromsoftware|resident evil|silent hill|call of duty|mortal kombat|\bdoom\b|bloodborne|elden ring|dark souls|horror|\bgore\b|shooter|fireteam|commandos|guardians of the galaxy|marvel|\bgta\b|grand theft|nsfw|18\+|mature|rated m|cyberpunk|witcher|zombie|assassin|hitman|gal guardians|servants of the dark|vampire survivors|\bwar\b|\bgun\b|bundle deal|\bgambl", re.I)
 OPINION = re.compile(r"\breview|impressions|ranked|rumou?r|reportedly|allegedly|all but confirmed|\bvs\.?\b|versus|opinion|should|\bwhy\b|worth it|hands-on|preview|\bport(s)? (teased|confirmed)", re.I)
 
 # ---------------- shared settings ----------------
