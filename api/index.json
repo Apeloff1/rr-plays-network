@@ -1,0 +1,17 @@
+{
+ "name": "RR Plays open Nintendo data",
+ "about": "Free, friendly JSON about Nintendo-era games, releases and news by Ray. Please credit RR Plays and link https://x.com/RRendalsvik.",
+ "endpoints": {
+  "games.json": "https://apeloff1.github.io/rr-plays-network/api/games.json",
+  "franchises.json": "https://apeloff1.github.io/rr-plays-network/api/franchises.json",
+  "releases.json": "https://apeloff1.github.io/rr-plays-network/api/releases.json",
+  "releases.ics": "https://apeloff1.github.io/rr-plays-network/api/releases.ics",
+  "deals.json": "https://apeloff1.github.io/rr-plays-network/api/deals.json",
+  "anniversaries.json": "https://apeloff1.github.io/rr-plays-network/api/anniversaries.json",
+  "news.json": "https://apeloff1.github.io/rr-plays-network/api/news.json",
+  "graph.json": "https://apeloff1.github.io/rr-plays-network/api/graph.json",
+  "trending.json": "https://apeloff1.github.io/rr-plays-network/api/trending.json",
+  "status.json": "https://apeloff1.github.io/rr-plays-network/api/status.json"
+ },
+ "updated": "2026-12-17T12:48:48.259781+00:00"
+}

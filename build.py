@@ -1274,4 +1274,13 @@ def main():
     goatcounter_pass()
     print("built", fr_counts, news_counts, "langs", lang_counts, "pages", sum(len(v) for v in PAGES.values()))
 
-if __name__ == "__main__": main()
+def systems_pass():
+    """Systems layer (tools/systems_site.py): data API, deals, releases, anniversaries, answers, follow page, feeds."""
+    f = os.path.join(HERE, "tools", "systems_site.py")
+    if os.path.exists(f):
+        import subprocess; subprocess.run([sys.executable, f], check=False)
+
+if __name__ == "__main__":
+    main()
+    systems_pass()
+

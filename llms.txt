@@ -91,3 +91,12 @@ Updated 2026-12-17. Each game page lists its sources at the bottom. Guides are a
 ## Optional
 - [Full game list for language models](https://apeloff1.github.io/rr-plays-network/llms-full.txt)
 - [Sitemap](https://apeloff1.github.io/rr-plays-network/sitemap.xml)
+
+## Helpful hubs
+- [Nintendo questions answered](https://apeloff1.github.io/rr-plays-network/answers/)
+- [Nintendo release calendar](https://apeloff1.github.io/rr-plays-network/releases/)
+- [Nintendo eShop deals](https://apeloff1.github.io/rr-plays-network/deals/)
+- [Nintendo anniversaries](https://apeloff1.github.io/rr-plays-network/anniversaries/)
+- [Follow Ray on X](https://apeloff1.github.io/rr-plays-network/follow/)
+- [Open data API (JSON)](https://apeloff1.github.io/rr-plays-network/api/index.json)
+- [Every headline feed](https://apeloff1.github.io/rr-plays-network/feeds/all.xml)

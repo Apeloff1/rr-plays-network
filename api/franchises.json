@@ -1,0 +1,58 @@
+[
+ {
+  "slug": "pokemon",
+  "name": "Pokémon",
+  "site": "Pokémon Pages",
+  "url": "https://apeloff1.github.io/rr-plays-network/pokemon/",
+  "games": 77,
+  "answers": "https://apeloff1.github.io/rr-plays-network/answers/pokemon/"
+ },
+ {
+  "slug": "donkey-kong",
+  "name": "Donkey Kong",
+  "site": "Donkey Kong Pages",
+  "url": "https://apeloff1.github.io/rr-plays-network/donkey-kong/",
+  "games": 30,
+  "answers": "https://apeloff1.github.io/rr-plays-network/answers/donkey-kong/"
+ },
+ {
+  "slug": "mario",
+  "name": "Mario",
+  "site": "Mario Pages",
+  "url": "https://apeloff1.github.io/rr-plays-network/mario/",
+  "games": 160,
+  "answers": "https://apeloff1.github.io/rr-plays-network/answers/mario/"
+ },
+ {
+  "slug": "kirby",
+  "name": "Kirby",
+  "site": "Kirby Pages",
+  "url": "https://apeloff1.github.io/rr-plays-network/kirby/",
+  "games": 39,
+  "answers": "https://apeloff1.github.io/rr-plays-network/answers/kirby/"
+ },
+ {
+  "slug": "mega-man",
+  "name": "Mega Man",
+  "site": "Mega Man Pages",
+  "url": "https://apeloff1.github.io/rr-plays-network/mega-man/",
+  "games": 72,
+  "answers": "https://apeloff1.github.io/rr-plays-network/answers/mega-man/"
+ },
+ {
+  "slug": "castlevania",
+  "name": "Castlevania",
+  "site": "Castlevania Pages",
+  "url": "https://apeloff1.github.io/rr-plays-network/castlevania/",
+  "games": 43,
+  "answers": "https://apeloff1.github.io/rr-plays-network/answers/castlevania/"
+ },
+ {
+  "slug": "metroid",
+  "name": "Metroid",
+  "site": "Metroid Pages",
+  "url": "https://apeloff1.github.io/rr-plays-network/metroid/",
+  "games": 17,
+  "answers": "https://apeloff1.github.io/rr-plays-network/answers/metroid/"
+ }
+]

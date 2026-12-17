@@ -1,0 +1,1035 @@
+{
+ "2026": [
+  {
+   "title": "Donkey Kong (arcade)",
+   "franchise": "donkey-kong",
+   "year": 1981,
+   "age": 45,
+   "url": "https://apeloff1.github.io/rr-plays-network/donkey-kong/donkey-kong-arcade/"
+  },
+  {
+   "title": "Castlevania",
+   "franchise": "castlevania",
+   "year": 1986,
+   "age": 40,
+   "url": "https://apeloff1.github.io/rr-plays-network/castlevania/castlevania/"
+  },
+  {
+   "title": "Metroid",
+   "franchise": "metroid",
+   "year": 1986,
+   "age": 40,
+   "url": "https://apeloff1.github.io/rr-plays-network/metroid/metroid/"
+  },
+  {
+   "title": "Super Mario Bros.: The Lost Levels",
+   "franchise": "mario",
+   "year": 1986,
+   "age": 40,
+   "url": "https://apeloff1.github.io/rr-plays-network/mario/super-mario-bros-the-lost-levels/"
+  },
+  {
+   "title": "Vampire Killer",
+   "franchise": "castlevania",
+   "year": 1986,
+   "age": 40,
+   "url": "https://apeloff1.github.io/rr-plays-network/castlevania/vampire-killer/"
+  },
+  {
+   "title": "Castlevania II: Belmont's Revenge",
+   "franchise": "castlevania",
+   "year": 1991,
+   "age": 35,
+   "url": "https://apeloff1.github.io/rr-plays-network/castlevania/castlevania-ii-belmonts-revenge/"
+  },
+  {
+   "title": "Mega Man 4",
+   "franchise": "mega-man",
+   "year": 1991,
+   "age": 35,
+   "url": "https://apeloff1.github.io/rr-plays-network/mega-man/mega-man-4/"
+  },
+  {
+   "title": "Mega Man II",
+   "franchise": "mega-man",
+   "year": 1991,
+   "age": 35,
+   "url": "https://apeloff1.github.io/rr-plays-network/mega-man/mega-man-ii/"
+  },
+  {
+   "title": "Mega Man: Dr. Wily's Revenge",
+   "franchise": "mega-man",
+   "year": 1991,
+   "age": 35,
+   "url": "https://apeloff1.github.io/rr-plays-network/mega-man/mega-man-dr-wilys-revenge/"
+  },
+  {
+   "title": "NES Open Tournament Golf",
+   "franchise": "mario",
+   "year": 1991,
+   "age": 35,
+   "url": "https://apeloff1.github.io/rr-plays-network/mario/nes-open-tournament-golf/"
+  },
+  {
+   "title": "Super Castlevania IV",
+   "franchise": "castlevania",
+   "year": 1991,
+   "age": 35,
+   "url": "https://apeloff1.github.io/rr-plays-network/castlevania/super-castlevania-iv/"
+  },
+  {
+   "title": "Yoshi",
+   "franchise": "mario",
+   "year": 1991,
+   "age": 35,
+   "url": "https://apeloff1.github.io/rr-plays-network/mario/yoshi/"
+  },
+  {
+   "title": "Donkey Kong Country 3",
+   "franchise": "donkey-kong",
+   "year": 1996,
+   "age": 30,
+   "url": "https://apeloff1.github.io/rr-plays-network/donkey-kong/donkey-kong-country-3/"
+  },
+  {
+   "title": "Donkey Kong Land 2",
+   "franchise": "donkey-kong",
+   "year": 1996,
+   "age": 30,
+   "url": "https://apeloff1.github.io/rr-plays-network/donkey-kong/donkey-kong-land-2/"
+  },
+  {
+   "title": "Kirby Super Star",
+   "franchise": "kirby",
+   "year": 1996,
+   "age": 30,
+   "url": "https://apeloff1.github.io/rr-plays-network/kirby/kirby-super-star/"
+  },
+  {
+   "title": "Mario Kart 64",
+   "franchise": "mario",
+   "year": 1996,
+   "age": 30,
+   "url": "https://apeloff1.github.io/rr-plays-network/mario/mario-kart-64/"
+  },
+  {
+   "title": "Mega Man 8",
+   "franchise": "mega-man",
+   "year": 1996,
+   "age": 30,
+   "url": "https://apeloff1.github.io/rr-plays-network/mega-man/mega-man-8/"
+  },
+  {
+   "title": "Pokémon Red and Blue",
+   "franchise": "pokemon",
+   "year": 1996,
+   "age": 30,
+   "url": "https://apeloff1.github.io/rr-plays-network/pokemon/pokemon-red-and-blue/"
+  },
+  {
+   "title": "Super Mario 64",
+   "franchise": "mario",
+   "year": 1996,
+   "age": 30,
+   "url": "https://apeloff1.github.io/rr-plays-network/mario/super-mario-64/"
+  },
+  {
+   "title": "Super Mario RPG",
+   "franchise": "mario",
+   "year": 1996,
+   "age": 30,
+   "url": "https://apeloff1.github.io/rr-plays-network/mario/super-mario-rpg/"
+  },
+  {
+   "title": "Castlevania: Circle of the Moon",
+   "franchise": "castlevania",
+   "year": 2001,
+   "age": 25,
+   "url": "https://apeloff1.github.io/rr-plays-network/castlevania/castlevania-circle-of-the-moon/"
+  },
+  {
+   "title": "Luigi's Mansion",
+   "franchise": "mario",
+   "year": 2001,
+   "age": 25,
+   "url": "https://apeloff1.github.io/rr-plays-network/mario/luigis-mansion/"
+  },
+  {
+   "title": "Mario Kart: Super Circuit",
+   "franchise": "mario",
+   "year": 2001,
+   "age": 25,
+   "url": "https://apeloff1.github.io/rr-plays-network/mario/mario-kart-super-circuit/"
+  },
+  {
+   "title": "Mega Man Battle Network",
+   "franchise": "mega-man",
+   "year": 2001,
+   "age": 25,
+   "url": "https://apeloff1.github.io/rr-plays-network/mega-man/mega-man-battle-network/"
+  },
+  {
+   "title": "Mega Man Battle Network 2",
+   "franchise": "mega-man",
+   "year": 2001,
+   "age": 25,
+   "url": "https://apeloff1.github.io/rr-plays-network/mega-man/mega-man-battle-network-2/"
+  },
+  {
+   "title": "Mega Man X6",
+   "franchise": "mega-man",
+   "year": 2001,
+   "age": 25,
+   "url": "https://apeloff1.github.io/rr-plays-network/mega-man/mega-man-x6/"
+  },
+  {
+   "title": "Mega Man Xtreme 2",
+   "franchise": "mega-man",
+   "year": 2001,
+   "age": 25,
+   "url": "https://apeloff1.github.io/rr-plays-network/mega-man/mega-man-xtreme-2/"
+  },
+  {
+   "title": "Rockman EXE Operate Shooting Star",
+   "franchise": "mega-man",
+   "year": 2001,
+   "age": 25,
+   "url": "https://apeloff1.github.io/rr-plays-network/mega-man/rockman-exe-operate-shooting-star/"
+  },
+  {
+   "title": "Wario Land 4",
+   "franchise": "mario",
+   "year": 2001,
+   "age": 25,
+   "url": "https://apeloff1.github.io/rr-plays-network/mario/wario-land-4/"
+  },
+  {
+   "title": "Castlevania: Portrait of Ruin",
+   "franchise": "castlevania",
+   "year": 2006,
+   "age": 20,
+   "url": "https://apeloff1.github.io/rr-plays-network/castlevania/castlevania-portrait-of-ruin/"
+  },
+  {
+   "title": "Kirby: Squeak Squad",
+   "franchise": "kirby",
+   "year": 2006,
+   "age": 20,
+   "url": "https://apeloff1.github.io/rr-plays-network/kirby/kirby-squeak-squad/"
+  },
+  {
+   "title": "Mario Hoops 3-on-3",
+   "franchise": "mario",
+   "year": 2006,
+   "age": 20,
+   "url": "https://apeloff1.github.io/rr-plays-network/mario/mario-hoops-3-on-3/"
+  },
+  {
+   "title": "Mega Man Powered Up",
+   "franchise": "mega-man",
+   "year": 2006,
+   "age": 20,
+   "url": "https://apeloff1.github.io/rr-plays-network/mega-man/mega-man-powered-up/"
+  },
+  {
+   "title": "Mega Man Star Force",
+   "franchise": "mega-man",
+   "year": 2006,
+   "age": 20,
+   "url": "https://apeloff1.github.io/rr-plays-network/mega-man/mega-man-star-force/"
+  },
+  {
+   "title": "Mega Man ZX",
+   "franchise": "mega-man",
+   "year": 2006,
+   "age": 20,
+   "url": "https://apeloff1.github.io/rr-plays-network/mega-man/mega-man-zx/"
+  },
+  {
+   "title": "Metroid Prime Hunters",
+   "franchise": "metroid",
+   "year": 2006,
+   "age": 20,
+   "url": "https://apeloff1.github.io/rr-plays-network/metroid/metroid-prime-hunters/"
+  },
+  {
+   "title": "Metroid Prime Pinball",
+   "franchise": "metroid",
+   "year": 2006,
+   "age": 20,
+   "url": "https://apeloff1.github.io/rr-plays-network/metroid/metroid-prime-pinball/"
+  },
+  {
+   "title": "New Super Mario Bros.",
+   "franchise": "mario",
+   "year": 2006,
+   "age": 20,
+   "url": "https://apeloff1.github.io/rr-plays-network/mario/new-super-mario-bros/"
+  },
+  {
+   "title": "Pokémon Battle Revolution",
+   "franchise": "pokemon",
+   "year": 2006,
+   "age": 20,
+   "url": "https://apeloff1.github.io/rr-plays-network/pokemon/pokemon-battle-revolution/"
+  },
+  {
+   "title": "Pokémon Diamond and Pearl",
+   "franchise": "pokemon",
+   "year": 2006,
+   "age": 20,
+   "url": "https://apeloff1.github.io/rr-plays-network/pokemon/pokemon-diamond-and-pearl/"
+  },
+  {
+   "title": "Pokémon Ranger",
+   "franchise": "pokemon",
+   "year": 2006,
+   "age": 20,
+   "url": "https://apeloff1.github.io/rr-plays-network/pokemon/pokemon-ranger/"
+  },
+  {
+   "title": "Super Mario Strikers",
+   "franchise": "mario",
+   "year": 2006,
+   "age": 20,
+   "url": "https://apeloff1.github.io/rr-plays-network/mario/super-mario-strikers/"
+  },
+  {
+   "title": "WarioWare: Smooth Moves",
+   "franchise": "mario",
+   "year": 2006,
+   "age": 20,
+   "url": "https://apeloff1.github.io/rr-plays-network/mario/warioware-smooth-moves/"
+  },
+  {
+   "title": "Kirby Mass Attack",
+   "franchise": "kirby",
+   "year": 2011,
+   "age": 15,
+   "url": "https://apeloff1.github.io/rr-plays-network/kirby/kirby-mass-attack/"
+  },
+  {
+   "title": "Kirby's Return to Dream Land",
+   "franchise": "kirby",
+   "year": 2011,
+   "age": 15,
+   "url": "https://apeloff1.github.io/rr-plays-network/kirby/kirbys-return-to-dream-land/"
+  },
+  {
+   "title": "Learn with Pokémon: Typing Adventure",
+   "franchise": "pokemon",
+   "year": 2011,
+   "age": 15,
+   "url": "https://apeloff1.github.io/rr-plays-network/pokemon/learn-with-pokemon-typing-adventure/"
+  },
+  {
+   "title": "Mario & Sonic at the London 2012 Olympic Games",
+   "franchise": "mario",
+   "year": 2011,
+   "age": 15,
+   "url": "https://apeloff1.github.io/rr-plays-network/mario/mario-and-sonic-at-the-london-2012-olympic-games/"
+  },
+  {
+   "title": "Mario Kart 7",
+   "franchise": "mario",
+   "year": 2011,
+   "age": 15,
+   "url": "https://apeloff1.github.io/rr-plays-network/mario/mario-kart-7/"
+  },
+  {
+   "title": "PokéPark 2: Wonders Beyond",
+   "franchise": "pokemon",
+   "year": 2011,
+   "age": 15,
+   "url": "https://apeloff1.github.io/rr-plays-network/pokemon/pokepark-2-wonders-beyond/"
+  },
+  {
+   "title": "Pokémon Rumble Blast",
+   "franchise": "pokemon",
+   "year": 2011,
+   "age": 15,
+   "url": "https://apeloff1.github.io/rr-plays-network/pokemon/pokemon-rumble-blast/"
+  },
+  {
+   "title": "Super Mario 3D Land",
+   "franchise": "mario",
+   "year": 2011,
+   "age": 15,
+   "url": "https://apeloff1.github.io/rr-plays-network/mario/super-mario-3d-land/"
+  },
+  {
+   "title": "Detective Pikachu",
+   "franchise": "pokemon",
+   "year": 2016,
+   "age": 10,
+   "url": "https://apeloff1.github.io/rr-plays-network/pokemon/detective-pikachu/"
+  },
+  {
+   "title": "Kirby: Planet Robobot",
+   "franchise": "kirby",
+   "year": 2016,
+   "age": 10,
+   "url": "https://apeloff1.github.io/rr-plays-network/kirby/kirby-planet-robobot/"
+  },
+  {
+   "title": "Mario & Sonic at the Rio 2016 Olympic Games",
+   "franchise": "mario",
+   "year": 2016,
+   "age": 10,
+   "url": "https://apeloff1.github.io/rr-plays-network/mario/mario-and-sonic-at-the-rio-2016-olympic-games/"
+  },
+  {
+   "title": "Mario Party: Star Rush",
+   "franchise": "mario",
+   "year": 2016,
+   "age": 10,
+   "url": "https://apeloff1.github.io/rr-plays-network/mario/mario-party-star-rush/"
+  },
+  {
+   "title": "Mario Tennis: Ultra Smash",
+   "franchise": "mario",
+   "year": 2016,
+   "age": 10,
+   "url": "https://apeloff1.github.io/rr-plays-network/mario/mario-tennis-ultra-smash/"
+  },
+  {
+   "title": "Mega Man Legacy Collection",
+   "franchise": "mega-man",
+   "year": 2016,
+   "age": 10,
+   "url": "https://apeloff1.github.io/rr-plays-network/mega-man/mega-man-legacy-collection/"
+  },
+  {
+   "title": "Metroid Prime: Federation Force",
+   "franchise": "metroid",
+   "year": 2016,
+   "age": 10,
+   "url": "https://apeloff1.github.io/rr-plays-network/metroid/metroid-prime-federation-force/"
+  },
+  {
+   "title": "Mini Mario & Friends: Amiibo Challenge",
+   "franchise": "donkey-kong",
+   "year": 2016,
+   "age": 10,
+   "url": "https://apeloff1.github.io/rr-plays-network/donkey-kong/mini-mario-and-friends-amiibo-challenge/"
+  },
+  {
+   "title": "Paper Mario: Color Splash",
+   "franchise": "mario",
+   "year": 2016,
+   "age": 10,
+   "url": "https://apeloff1.github.io/rr-plays-network/mario/paper-mario-color-splash/"
+  },
+  {
+   "title": "Pokémon Go",
+   "franchise": "pokemon",
+   "year": 2016,
+   "age": 10,
+   "url": "https://apeloff1.github.io/rr-plays-network/pokemon/pokemon-go/"
+  },
+  {
+   "title": "Pokémon Sun and Moon",
+   "franchise": "pokemon",
+   "year": 2016,
+   "age": 10,
+   "url": "https://apeloff1.github.io/rr-plays-network/pokemon/pokemon-sun-and-moon/"
+  },
+  {
+   "title": "Super Mario Run",
+   "franchise": "mario",
+   "year": 2016,
+   "age": 10,
+   "url": "https://apeloff1.github.io/rr-plays-network/mario/super-mario-run/"
+  },
+  {
+   "title": "Team Kirby Clash Deluxe",
+   "franchise": "kirby",
+   "year": 2016,
+   "age": 10,
+   "url": "https://apeloff1.github.io/rr-plays-network/kirby/team-kirby-clash-deluxe/"
+  },
+  {
+   "title": "Bowser's Fury",
+   "franchise": "mario",
+   "year": 2021,
+   "age": 5,
+   "url": "https://apeloff1.github.io/rr-plays-network/mario/bowsers-fury/"
+  },
+  {
+   "title": "Castlevania Advance Collection",
+   "franchise": "castlevania",
+   "year": 2021,
+   "age": 5,
+   "url": "https://apeloff1.github.io/rr-plays-network/castlevania/castlevania-advance-collection/"
+  },
+  {
+   "title": "Mario Golf: Super Rush",
+   "franchise": "mario",
+   "year": 2021,
+   "age": 5,
+   "url": "https://apeloff1.github.io/rr-plays-network/mario/mario-golf-super-rush/"
+  },
+  {
+   "title": "Mario Party Superstars",
+   "franchise": "mario",
+   "year": 2021,
+   "age": 5,
+   "url": "https://apeloff1.github.io/rr-plays-network/mario/mario-party-superstars/"
+  },
+  {
+   "title": "Metroid Dread",
+   "franchise": "metroid",
+   "year": 2021,
+   "age": 5,
+   "url": "https://apeloff1.github.io/rr-plays-network/metroid/metroid-dread/"
+  },
+  {
+   "title": "New Pokémon Snap",
+   "franchise": "pokemon",
+   "year": 2021,
+   "age": 5,
+   "url": "https://apeloff1.github.io/rr-plays-network/pokemon/new-pokemon-snap/"
+  },
+  {
+   "title": "Pokémon Brilliant Diamond and Shining Pearl",
+   "franchise": "pokemon",
+   "year": 2021,
+   "age": 5,
+   "url": "https://apeloff1.github.io/rr-plays-network/pokemon/pokemon-brilliant-diamond-and-shining-pearl/"
+  },
+  {
+   "title": "Pokémon Unite",
+   "franchise": "pokemon",
+   "year": 2021,
+   "age": 5,
+   "url": "https://apeloff1.github.io/rr-plays-network/pokemon/pokemon-unite/"
+  },
+  {
+   "title": "WarioWare: Get It Together!",
+   "franchise": "mario",
+   "year": 2021,
+   "age": 5,
+   "url": "https://apeloff1.github.io/rr-plays-network/mario/warioware-get-it-together/"
+  }
+ ],
+ "2027": [
+  {
+   "title": "Donkey Kong Jr.",
+   "franchise": "donkey-kong",
+   "year": 1982,
+   "age": 45,
+   "url": "https://apeloff1.github.io/rr-plays-network/donkey-kong/donkey-kong-jr/"
+  },
+  {
+   "title": "Castlevania II: Simon's Quest",
+   "franchise": "castlevania",
+   "year": 1987,
+   "age": 40,
+   "url": "https://apeloff1.github.io/rr-plays-network/castlevania/castlevania-ii-simons-quest/"
+  },
+  {
+   "title": "Mega Man",
+   "franchise": "mega-man",
+   "year": 1987,
+   "age": 40,
+   "url": "https://apeloff1.github.io/rr-plays-network/mega-man/mega-man/"
+  },
+  {
+   "title": "Kirby's Dream Land",
+   "franchise": "kirby",
+   "year": 1992,
+   "age": 35,
+   "url": "https://apeloff1.github.io/rr-plays-network/kirby/kirbys-dream-land/"
+  },
+  {
+   "title": "Mario Is Missing!",
+   "franchise": "mario",
+   "year": 1992,
+   "age": 35,
+   "url": "https://apeloff1.github.io/rr-plays-network/mario/mario-is-missing/"
+  },
+  {
+   "title": "Mario Paint",
+   "franchise": "mario",
+   "year": 1992,
+   "age": 35,
+   "url": "https://apeloff1.github.io/rr-plays-network/mario/mario-paint/"
+  },
+  {
+   "title": "Mega Man 5",
+   "franchise": "mega-man",
+   "year": 1992,
+   "age": 35,
+   "url": "https://apeloff1.github.io/rr-plays-network/mega-man/mega-man-5/"
+  },
+  {
+   "title": "Mega Man III",
+   "franchise": "mega-man",
+   "year": 1992,
+   "age": 35,
+   "url": "https://apeloff1.github.io/rr-plays-network/mega-man/mega-man-iii/"
+  },
+  {
+   "title": "Metroid II: Return of Samus",
+   "franchise": "metroid",
+   "year": 1992,
+   "age": 35,
+   "url": "https://apeloff1.github.io/rr-plays-network/metroid/metroid-ii-return-of-samus/"
+  },
+  {
+   "title": "Super Mario Kart",
+   "franchise": "mario",
+   "year": 1992,
+   "age": 35,
+   "url": "https://apeloff1.github.io/rr-plays-network/mario/super-mario-kart/"
+  },
+  {
+   "title": "Super Mario Land 2: 6 Golden Coins",
+   "franchise": "mario",
+   "year": 1992,
+   "age": 35,
+   "url": "https://apeloff1.github.io/rr-plays-network/mario/super-mario-land-2-6-golden-coins/"
+  },
+  {
+   "title": "Yoshi's Cookie",
+   "franchise": "mario",
+   "year": 1992,
+   "age": 35,
+   "url": "https://apeloff1.github.io/rr-plays-network/mario/yoshis-cookie/"
+  },
+  {
+   "title": "Castlevania Legends",
+   "franchise": "castlevania",
+   "year": 1997,
+   "age": 30,
+   "url": "https://apeloff1.github.io/rr-plays-network/castlevania/castlevania-legends/"
+  },
+  {
+   "title": "Castlevania: Symphony of the Night",
+   "franchise": "castlevania",
+   "year": 1997,
+   "age": 30,
+   "url": "https://apeloff1.github.io/rr-plays-network/castlevania/castlevania-symphony-of-the-night/"
+  },
+  {
+   "title": "Diddy Kong Racing",
+   "franchise": "donkey-kong",
+   "year": 1997,
+   "age": 30,
+   "url": "https://apeloff1.github.io/rr-plays-network/donkey-kong/diddy-kong-racing/"
+  },
+  {
+   "title": "Kirby's Star Stacker",
+   "franchise": "kirby",
+   "year": 1997,
+   "age": 30,
+   "url": "https://apeloff1.github.io/rr-plays-network/kirby/kirbys-star-stacker/"
+  },
+  {
+   "title": "Mega Man Legends",
+   "franchise": "mega-man",
+   "year": 1997,
+   "age": 30,
+   "url": "https://apeloff1.github.io/rr-plays-network/mega-man/mega-man-legends/"
+  },
+  {
+   "title": "Mega Man X4",
+   "franchise": "mega-man",
+   "year": 1997,
+   "age": 30,
+   "url": "https://apeloff1.github.io/rr-plays-network/mega-man/mega-man-x4/"
+  },
+  {
+   "title": "Mega Man: Battle & Chase",
+   "franchise": "mega-man",
+   "year": 1997,
+   "age": 30,
+   "url": "https://apeloff1.github.io/rr-plays-network/mega-man/mega-man-battle-and-chase/"
+  },
+  {
+   "title": "Yoshi's Story",
+   "franchise": "mario",
+   "year": 1997,
+   "age": 30,
+   "url": "https://apeloff1.github.io/rr-plays-network/mario/yoshis-story/"
+  },
+  {
+   "title": "Castlevania: Double Pack",
+   "franchise": "castlevania",
+   "year": 2002,
+   "age": 25,
+   "url": "https://apeloff1.github.io/rr-plays-network/castlevania/castlevania-double-pack/"
+  },
+  {
+   "title": "Castlevania: Harmony of Dissonance",
+   "franchise": "castlevania",
+   "year": 2002,
+   "age": 25,
+   "url": "https://apeloff1.github.io/rr-plays-network/castlevania/castlevania-harmony-of-dissonance/"
+  },
+  {
+   "title": "Kirby: Nightmare in Dream Land",
+   "franchise": "kirby",
+   "year": 2002,
+   "age": 25,
+   "url": "https://apeloff1.github.io/rr-plays-network/kirby/kirby-nightmare-in-dream-land/"
+  },
+  {
+   "title": "Mario Party 4",
+   "franchise": "mario",
+   "year": 2002,
+   "age": 25,
+   "url": "https://apeloff1.github.io/rr-plays-network/mario/mario-party-4/"
+  },
+  {
+   "title": "Mega Man Battle Network 3",
+   "franchise": "mega-man",
+   "year": 2002,
+   "age": 25,
+   "url": "https://apeloff1.github.io/rr-plays-network/mega-man/mega-man-battle-network-3/"
+  },
+  {
+   "title": "Mega Man Zero",
+   "franchise": "mega-man",
+   "year": 2002,
+   "age": 25,
+   "url": "https://apeloff1.github.io/rr-plays-network/mega-man/mega-man-zero/"
+  },
+  {
+   "title": "Pokémon Box: Ruby and Sapphire",
+   "franchise": "pokemon",
+   "year": 2002,
+   "age": 25,
+   "url": "https://apeloff1.github.io/rr-plays-network/pokemon/pokemon-box-ruby-and-sapphire/"
+  },
+  {
+   "title": "Pokémon Ruby and Sapphire",
+   "franchise": "pokemon",
+   "year": 2002,
+   "age": 25,
+   "url": "https://apeloff1.github.io/rr-plays-network/pokemon/pokemon-ruby-and-sapphire/"
+  },
+  {
+   "title": "Super Mario Sunshine",
+   "franchise": "mario",
+   "year": 2002,
+   "age": 25,
+   "url": "https://apeloff1.github.io/rr-plays-network/mario/super-mario-sunshine/"
+  },
+  {
+   "title": "Castlevania: The Dracula X Chronicles",
+   "franchise": "castlevania",
+   "year": 2007,
+   "age": 20,
+   "url": "https://apeloff1.github.io/rr-plays-network/castlevania/castlevania-the-dracula-x-chronicles/"
+  },
+  {
+   "title": "Diddy Kong Racing DS",
+   "franchise": "donkey-kong",
+   "year": 2007,
+   "age": 20,
+   "url": "https://apeloff1.github.io/rr-plays-network/donkey-kong/diddy-kong-racing-ds/"
+  },
+  {
+   "title": "Donkey Kong Barrel Blast",
+   "franchise": "donkey-kong",
+   "year": 2007,
+   "age": 20,
+   "url": "https://apeloff1.github.io/rr-plays-network/donkey-kong/donkey-kong-barrel-blast/"
+  },
+  {
+   "title": "Donkey Kong: Jungle Climber",
+   "franchise": "donkey-kong",
+   "year": 2007,
+   "age": 20,
+   "url": "https://apeloff1.github.io/rr-plays-network/donkey-kong/donkey-kong-jungle-climber/"
+  },
+  {
+   "title": "Mario & Sonic at the Olympic Games",
+   "franchise": "mario",
+   "year": 2007,
+   "age": 20,
+   "url": "https://apeloff1.github.io/rr-plays-network/mario/mario-and-sonic-at-the-olympic-games/"
+  },
+  {
+   "title": "Mario Party 8",
+   "franchise": "mario",
+   "year": 2007,
+   "age": 20,
+   "url": "https://apeloff1.github.io/rr-plays-network/mario/mario-party-8/"
+  },
+  {
+   "title": "Mario Party DS",
+   "franchise": "mario",
+   "year": 2007,
+   "age": 20,
+   "url": "https://apeloff1.github.io/rr-plays-network/mario/mario-party-ds/"
+  },
+  {
+   "title": "Mario Strikers Charged",
+   "franchise": "mario",
+   "year": 2007,
+   "age": 20,
+   "url": "https://apeloff1.github.io/rr-plays-network/mario/mario-strikers-charged/"
+  },
+  {
+   "title": "Mario vs. Donkey Kong 2: March of the Minis",
+   "franchise": "donkey-kong",
+   "year": 2007,
+   "age": 20,
+   "url": "https://apeloff1.github.io/rr-plays-network/donkey-kong/mario-vs-donkey-kong-2-march-of-the-minis/"
+  },
+  {
+   "title": "Mega Man Star Force 2",
+   "franchise": "mega-man",
+   "year": 2007,
+   "age": 20,
+   "url": "https://apeloff1.github.io/rr-plays-network/mega-man/mega-man-star-force-2/"
+  },
+  {
+   "title": "Mega Man ZX Advent",
+   "franchise": "mega-man",
+   "year": 2007,
+   "age": 20,
+   "url": "https://apeloff1.github.io/rr-plays-network/mega-man/mega-man-zx-advent/"
+  },
+  {
+   "title": "Pokémon Mystery Dungeon: Explorers of Time and Explorers of Darkness",
+   "franchise": "pokemon",
+   "year": 2007,
+   "age": 20,
+   "url": "https://apeloff1.github.io/rr-plays-network/pokemon/pokemon-mystery-dungeon-explorers-of-time-and-explorers-of-darkness/"
+  },
+  {
+   "title": "Super Mario Galaxy",
+   "franchise": "mario",
+   "year": 2007,
+   "age": 20,
+   "url": "https://apeloff1.github.io/rr-plays-network/mario/super-mario-galaxy/"
+  },
+  {
+   "title": "Super Paper Mario",
+   "franchise": "mario",
+   "year": 2007,
+   "age": 20,
+   "url": "https://apeloff1.github.io/rr-plays-network/mario/super-paper-mario/"
+  },
+  {
+   "title": "Wario: Master of Disguise",
+   "franchise": "mario",
+   "year": 2007,
+   "age": 20,
+   "url": "https://apeloff1.github.io/rr-plays-network/mario/wario-master-of-disguise/"
+  },
+  {
+   "title": "Yoshi's Island DS",
+   "franchise": "mario",
+   "year": 2007,
+   "age": 20,
+   "url": "https://apeloff1.github.io/rr-plays-network/mario/yoshis-island-ds/"
+  },
+  {
+   "title": "Castlevania: Harmony of Despair",
+   "franchise": "castlevania",
+   "year": 2012,
+   "age": 15,
+   "url": "https://apeloff1.github.io/rr-plays-network/castlevania/castlevania-harmony-of-despair/"
+  },
+  {
+   "title": "Kirby's Dream Collection",
+   "franchise": "kirby",
+   "year": 2012,
+   "age": 15,
+   "url": "https://apeloff1.github.io/rr-plays-network/kirby/kirbys-dream-collection/"
+  },
+  {
+   "title": "Mario Party 9",
+   "franchise": "mario",
+   "year": 2012,
+   "age": 15,
+   "url": "https://apeloff1.github.io/rr-plays-network/mario/mario-party-9/"
+  },
+  {
+   "title": "Mario Tennis Open",
+   "franchise": "mario",
+   "year": 2012,
+   "age": 15,
+   "url": "https://apeloff1.github.io/rr-plays-network/mario/mario-tennis-open/"
+  },
+  {
+   "title": "New Super Mario Bros. 2",
+   "franchise": "mario",
+   "year": 2012,
+   "age": 15,
+   "url": "https://apeloff1.github.io/rr-plays-network/mario/new-super-mario-bros-2/"
+  },
+  {
+   "title": "New Super Mario Bros. U",
+   "franchise": "mario",
+   "year": 2012,
+   "age": 15,
+   "url": "https://apeloff1.github.io/rr-plays-network/mario/new-super-mario-bros-u/"
+  },
+  {
+   "title": "Paper Mario: Sticker Star",
+   "franchise": "mario",
+   "year": 2012,
+   "age": 15,
+   "url": "https://apeloff1.github.io/rr-plays-network/mario/paper-mario-sticker-star/"
+  },
+  {
+   "title": "Pokémon Black 2 and White 2",
+   "franchise": "pokemon",
+   "year": 2012,
+   "age": 15,
+   "url": "https://apeloff1.github.io/rr-plays-network/pokemon/pokemon-black-2-and-white-2/"
+  },
+  {
+   "title": "Pokémon Conquest",
+   "franchise": "pokemon",
+   "year": 2012,
+   "age": 15,
+   "url": "https://apeloff1.github.io/rr-plays-network/pokemon/pokemon-conquest/"
+  },
+  {
+   "title": "Pokémon Mystery Dungeon: Gates to Infinity",
+   "franchise": "pokemon",
+   "year": 2012,
+   "age": 15,
+   "url": "https://apeloff1.github.io/rr-plays-network/pokemon/pokemon-mystery-dungeon-gates-to-infinity/"
+  },
+  {
+   "title": "Street Fighter X Mega Man",
+   "franchise": "mega-man",
+   "year": 2012,
+   "age": 15,
+   "url": "https://apeloff1.github.io/rr-plays-network/mega-man/street-fighter-x-mega-man/"
+  },
+  {
+   "title": "Kirby Battle Royale",
+   "franchise": "kirby",
+   "year": 2017,
+   "age": 10,
+   "url": "https://apeloff1.github.io/rr-plays-network/kirby/kirby-battle-royale/"
+  },
+  {
+   "title": "Kirby's Blowout Blast",
+   "franchise": "kirby",
+   "year": 2017,
+   "age": 10,
+   "url": "https://apeloff1.github.io/rr-plays-network/kirby/kirbys-blowout-blast/"
+  },
+  {
+   "title": "Mario + Rabbids Kingdom Battle",
+   "franchise": "mario",
+   "year": 2017,
+   "age": 10,
+   "url": "https://apeloff1.github.io/rr-plays-network/mario/mario-rabbids-kingdom-battle/"
+  },
+  {
+   "title": "Mario Kart 8 Deluxe",
+   "franchise": "mario",
+   "year": 2017,
+   "age": 10,
+   "url": "https://apeloff1.github.io/rr-plays-network/mario/mario-kart-8-deluxe/"
+  },
+  {
+   "title": "Mario Party: The Top 100",
+   "franchise": "mario",
+   "year": 2017,
+   "age": 10,
+   "url": "https://apeloff1.github.io/rr-plays-network/mario/mario-party-the-top-100/"
+  },
+  {
+   "title": "Mario Sports Superstars",
+   "franchise": "mario",
+   "year": 2017,
+   "age": 10,
+   "url": "https://apeloff1.github.io/rr-plays-network/mario/mario-sports-superstars/"
+  },
+  {
+   "title": "Mega Man Legacy Collection 2",
+   "franchise": "mega-man",
+   "year": 2017,
+   "age": 10,
+   "url": "https://apeloff1.github.io/rr-plays-network/mega-man/mega-man-legacy-collection-2/"
+  },
+  {
+   "title": "Metroid: Samus Returns",
+   "franchise": "metroid",
+   "year": 2017,
+   "age": 10,
+   "url": "https://apeloff1.github.io/rr-plays-network/metroid/metroid-samus-returns/"
+  },
+  {
+   "title": "Pokkén Tournament DX",
+   "franchise": "pokemon",
+   "year": 2017,
+   "age": 10,
+   "url": "https://apeloff1.github.io/rr-plays-network/pokemon/pokken-tournament-dx/"
+  },
+  {
+   "title": "Pokémon Ultra Sun and Ultra Moon",
+   "franchise": "pokemon",
+   "year": 2017,
+   "age": 10,
+   "url": "https://apeloff1.github.io/rr-plays-network/pokemon/pokemon-ultra-sun-and-ultra-moon/"
+  },
+  {
+   "title": "Pokémon: Magikarp Jump",
+   "franchise": "pokemon",
+   "year": 2017,
+   "age": 10,
+   "url": "https://apeloff1.github.io/rr-plays-network/pokemon/pokemon-magikarp-jump/"
+  },
+  {
+   "title": "Super Mario Odyssey",
+   "franchise": "mario",
+   "year": 2017,
+   "age": 10,
+   "url": "https://apeloff1.github.io/rr-plays-network/mario/super-mario-odyssey/"
+  },
+  {
+   "title": "Kirby and the Forgotten Land",
+   "franchise": "kirby",
+   "year": 2022,
+   "age": 5,
+   "url": "https://apeloff1.github.io/rr-plays-network/kirby/kirby-and-the-forgotten-land/"
+  },
+  {
+   "title": "Kirby's Dream Buffet",
+   "franchise": "kirby",
+   "year": 2022,
+   "age": 5,
+   "url": "https://apeloff1.github.io/rr-plays-network/kirby/kirbys-dream-buffet/"
+  },
+  {
+   "title": "Mario + Rabbids Sparks of Hope",
+   "franchise": "mario",
+   "year": 2022,
+   "age": 5,
+   "url": "https://apeloff1.github.io/rr-plays-network/mario/mario-rabbids-sparks-of-hope/"
+  },
+  {
+   "title": "Mario Strikers: Battle League",
+   "franchise": "mario",
+   "year": 2022,
+   "age": 5,
+   "url": "https://apeloff1.github.io/rr-plays-network/mario/mario-strikers-battle-league/"
+  },
+  {
+   "title": "Pokémon Legends: Arceus",
+   "franchise": "pokemon",
+   "year": 2022,
+   "age": 5,
+   "url": "https://apeloff1.github.io/rr-plays-network/pokemon/pokemon-legends-arceus/"
+  },
+  {
+   "title": "Pokémon Scarlet and Violet",
+   "franchise": "pokemon",
+   "year": 2022,
+   "age": 5,
+   "url": "https://apeloff1.github.io/rr-plays-network/pokemon/pokemon-scarlet-and-violet/"
+  }
+ ]
+}
