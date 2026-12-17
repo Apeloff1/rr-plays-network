@@ -1280,7 +1280,13 @@ def systems_pass():
     if os.path.exists(f):
         import subprocess; subprocess.run([sys.executable, f], check=False)
 
+def trending_pass():
+    """Trending now layer (tools/trending.py): radar-driven trending pages, home/franchise crosslinks, sitemap and RSS."""
+    f = os.path.join(HERE, "tools", "trending.py")
+    if os.path.exists(f):
+        import subprocess; subprocess.run([sys.executable, f], check=False)
+
 if __name__ == "__main__":
     main()
     systems_pass()
-
+    trending_pass()
