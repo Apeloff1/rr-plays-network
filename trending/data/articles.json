@@ -1,5 +1,437 @@
 [
  {
+  "slug": "retro-hidden-online-dec17",
+  "lane": "retro",
+  "topic": "retro",
+  "topic_name": "Nintendo Classics",
+  "etype": "update",
+  "key": "retro|update|hidden-online",
+  "title": "Nintendo Classics update today (17 Dec 2026): what changed and how to grab it",
+  "h1": "Nintendo Classics update: what changed and how to grab it",
+  "desc": "Nintendo Switch Online free game update adds 3 SNES hidden-gems valued over $500: explained kindly, with then and now, practical tips and what it means for players.",
+  "lead": [
+   "Nintendo Classics is the talk of the Nintendo community today: GAMINGbible shares “Nintendo Switch Online free game update adds 3 SNES hidden-gems valued over $500”. Here is the friendly version, with what changed and how to grab it.",
+   "From the first Nintendo Classics days to this morning's headline: “Nintendo Switch Online free game update adds 3 SNES hidden-gems valued over $500”. Ray explains it kindly, with tips you can use tonight.",
+   "One headline, a whole community smiling: “Nintendo Switch Online free game update adds 3 SNES hidden-gems valued over $500”. Here is what it means for players and how to enjoy it.",
+   "Small news, big smiles: “Nintendo Switch Online free game update adds 3 SNES hidden-gems valued over $500”. Then and now, practical tips and where to find it, all in one place."
+  ],
+  "quick": [
+   "What: Nintendo Switch Online free game update adds 3 SNES hidden-gems valued over $500 (GAMINGbible).",
+   "Who is sharing it: 6 outlets.",
+   "First spotted: 15 Dec, 15:00 Oslo time.",
+   "Best next step: what changed and how to grab it, below."
+  ],
+  "headlines": [
+   {
+    "title": "Nintendo Switch Online free game update adds 3 SNES hidden-gems valued over $500",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWDhOSUk0c1JsVVZ2VmRKWWQ5c2F1T2xVdXJ6Y2gwOTJKLUlITFQ0Sm1rVlFDZE11Rk9sMXFXZHd4LUxpaGZFMGxMcE5uQkVGa29Wd2Fnems4MURXNy1JLTNtWkpLM0lhcTlJVmVMOEpfVkF2V1JKZDItd3hLVHNXMDkxSnBMZklnYUlBYnZwa0xlX1A5cFhaX20xSVZMMDBqYWs0eTFxOWQ3UQ?oc=5",
+    "outlet": "GAMINGbible",
+    "dt": "2026-12-15T14:00:00+00:00"
+   },
+   {
+    "title": "Switch Online adds three SNES games, and Mr. Nutz has a planet to save",
+    "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFAzVzZDdnZtb1ZKZVctVjgwd1RRTnZKWmwybk9zV1Q0aTVPVU9INGZGeHFUQTVvRDdRb0lJT2ZUaUg3UFFMY2Qw?oc=5",
+    "outlet": "Digg",
+    "dt": "2026-12-17T02:16:18+00:00"
+   },
+   {
+    "title": "Three More SNES Games Just Landed On Nintendo Switch Online",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSG4wTGpWanhxanAwOHQ0QVVmVVZjN1U5QVFKZVdRTkF3Nlo1N3c1Mk5uOWNYWEVQTV9OUmhjeURrVGQ5TVg4MTdFblVLR0RYZmJfT3dIUEUxenBRVnZJamdkY1hzQlBjRXdvdDhKY2JaQmFnUXZNdHlRaHEzcE9vMUhDZE13M2FBOElxenZJQnRnbmFUZ2Nid1I2eHhwdVRzdUZuQUhFYTFBbjZOcW1ldkh3?oc=5",
+    "outlet": "Press Start Australia",
+    "dt": "2026-12-16T05:38:36+00:00"
+   },
+   {
+    "title": "Nintendo Switch Online Goes Nutz With SNES Update",
+    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5NNlplbG5oMVJOU29jbFdrVWRLSWdKbDBjdl9QaXhyNmYxd3F0Y1U4QTNDSjk0MEhGMWE3NE51TUF2UUozM3BqNGpiY2p2eG4xZ19nS3d2Nk1wa0M3YXIwb1Z2MXEzdTBLV3o2Qnh5aFg4MFF0ZExGZkticw?oc=5",
+    "outlet": "PopGeeks",
+    "dt": "2026-12-15T20:31:46+00:00"
+   },
+   {
+    "title": "Nintendo Switch Online Releases 3 New SNES Games for December 2026",
+    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9SeC0wcmhVNzBVdWlIbjdMQWVSdEg2QWhMcVJ1bEx2TkJIX19lMWFFSDJtSEs0Y1NFemtmN2syWGo3V2ZWUUkzNHREUDJpc1NxTkFwdXJmWFFjNGZLRWZUWS1CN0JTb0F4YVVIS253?oc=5",
+    "outlet": "GameRant",
+    "dt": "2026-12-15T18:54:48+00:00"
+   },
+   {
+    "title": "Nintendo Switch Online Adds 3 New Classics To Game Library",
+    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNejU2WHo1LTY5dTdKbjR6VzJqYTN0azNvbS1qdkR5U1JmME42ekV3SXNJbFNMRlQ1cl85Ni1Nd3JTMnVGM2ZjendLT0dGMUNhbzdJOERMNGtiOXNGb3Z5LU1IQ0J5ZnVWVUU1QzhGUk9MM0RaZDZZUXFOcUw0UHBxWGZBOWQ?oc=5",
+    "outlet": "ScreenRant",
+    "dt": "2026-12-15T15:11:08+00:00"
+   }
+  ],
+  "then_now": [
+   "In 2018 Nintendo Switch Online opened with a shelf of NES favourites; today the Nintendo Classics library reaches all the way to GameCube games on Nintendo Switch 2 with the Expansion Pack.",
+   "Then, news like this travelled by magazine and playground chat. Now 6 outlets are sharing it within hours, and you can catch up in a minute right here."
+  ],
+  "tips": [
+   {
+    "h": "How to update in a few seconds",
+    "p": "On the HOME Menu, highlight the game, press the + or − button, choose Software Update, then Via the Internet. Your save data stays on your system."
+   },
+   {
+    "h": "Read the official notes",
+    "p": "Nintendo's support site lists the notes for its games' updates, so you know exactly what is new before you jump back in."
+   },
+   {
+    "h": "Make room first",
+    "p": "If the download pauses, check System Settings > Data Management to see your free space and archive a game you are not playing right now."
+   },
+   {
+    "h": "Try the new bits first",
+    "p": "Jump straight to whatever the update added. A fresh mode or track is the best excuse to invite a friend back in."
+   }
+  ],
+  "meaning": [
+   "An update means the game you already own just grew a little. Same cartridge or download, more to enjoy.",
+   "For Nintendo Classics fans it is a lovely reason to revisit a favourite, try something new, and share the moment with a friend."
+  ],
+  "play_today": [],
+  "faq": [
+   [
+    "What is trending in Nintendo Classics today?",
+    "GAMINGbible shares “Nintendo Switch Online free game update adds 3 SNES hidden-gems valued over $500”, and 6 outlets are covering it. Every source is linked on this page."
+   ],
+   [
+    "Where can I play Nintendo Classics games today?",
+    "Our series pages list where every game can be played on Nintendo Switch and Switch 2."
+   ],
+   [
+    "How do I follow Nintendo Classics news?",
+    "Subscribe to the Nintendo Classics trending RSS feed on this site, read Ray's weekly Switch 2 Sunday newsletter, and follow X @RRendalsvik for live reactions."
+   ]
+  ],
+  "video": null,
+  "tags": [
+   "Nintendo Classics",
+   "update",
+   "Nintendo",
+   "Switch 2",
+   "trending"
+  ],
+  "created": "2026-12-17T13:00:58.390370+00:00",
+  "updated": "2026-12-17T13:01:34.618766+00:00",
+  "score": 58,
+  "peak_score": 58,
+  "short_url": "https://tinyurl.com/rr-retro-hidden-online-dec17",
+  "style_tag": "positive-heartfelt-juxtaposition-helpful"
+ },
+ {
+  "slug": "mega-man-override-dual-dec17",
+  "lane": "mega-man",
+  "topic": "mega-man",
+  "topic_name": "Mega Man",
+  "etype": "release",
+  "key": "mega-man|release|override-dual",
+  "title": "Mega Man release news today (17 Dec 2026): where to get it and how to prepare",
+  "h1": "Mega Man release news: where to get it and how to prepare",
+  "desc": "Mega Man: Dual Override: explained kindly, with then and now, practical tips and what it means for players.",
+  "lead": [
+   "Mega Man is the talk of the Nintendo community today: Geektown shares “Mega Man: Dual Override”. Here is the friendly version, with where to get it and how to prepare.",
+   "From the first Mega Man days to this morning's headline: “Mega Man: Dual Override”. Ray explains it kindly, with tips you can use tonight.",
+   "One headline, a whole community smiling: “Mega Man: Dual Override”. Here is what it means for players and how to enjoy it.",
+   "Small news, big smiles: “Mega Man: Dual Override”. Then and now, practical tips and where to find it, all in one place."
+  ],
+  "quick": [
+   "What: Mega Man: Dual Override (Geektown).",
+   "Who is sharing it: 62 outlets.",
+   "First spotted: 16 Dec, 01:20 Oslo time.",
+   "Best next step: where to get it and how to prepare, below."
+  ],
+  "headlines": [
+   {
+    "title": "Mega Man: Dual Override",
+    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA5SXNUcnliYm1XTElGR0RWM0g5b3RRRU1jVTZ4YUFYaTBKdC1rZU9QaEV5MzJnemtXSGRWYnF1UFFhdU90Y3BjOFN6VXFjbGFpVzZCQThTU1FJam5qSFZWejN2N3NOcVZHQmpnZnpvRE9BcEZKQnBV?oc=5",
+    "outlet": "Geektown",
+    "dt": "2026-12-16T00:20:20+00:00"
+   },
+   {
+    "title": "Mega Man Dual Override Release Date, Price and More Shown at 39th Anniversary Special",
+    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUUQ5WVRrTnRVZWoxLXViNkRSSExTdDNaZm9fVjhhQ1VWanZSUzRzcTU0VHloSTFWM192cWlhLWMyZ0ROMXpmc1o1dUlRbXpLelFBV2JkaGRreldfcUdDbGQ0b3ExTVlKcDVObU9lMTFVSjFVR0NnUG01dUstd3MwaG9CSV9DLTJwSFF3NWRLUDI2N3Q5NnhtTzRiVmlUM0RmUklaLWQ1VHNTUkhmc2hEVHVIRTVLckU1Qndj?oc=5",
+    "outlet": "Lords of Gaming",
+    "dt": "2026-12-17T13:00:00+00:00"
+   },
+   {
+    "title": "Mega Man: Dual Override Gets an April 2027 Release Date With New Trailer",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQRFJmX01xMUtqY293NC1lek1majVnelB2Qmo4WGl0MkJiT01pdXFXLWtVTThrMWlhajFvS3JmRjlmY2dGZ25IWlR5ZmFlUW9DZU0weElBRWkxYnhvSjR5ak94V1E3RktIczlUWmVQQWY2eEFMZ21rOG1BcUN4ODFiMVBuQ2tpUVNXTWVPT09SMmo3SjlKSGJDNmZOUnRGZw?oc=5",
+    "outlet": "Xbox Achievements",
+    "dt": "2026-12-17T12:43:02+00:00"
+   },
+   {
+    "title": "Capcom Confirms Mega Man: Dual Override Release Date With New Trailer",
+    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQV1VvUnprWHlURTZyOFZJMFFLSWFybXdMd0h5MV9wTmV1TG9WVUVBWjQ4NVl3QjFxSDN2anI5Rm15WjlFdGpwaHFaVDVmN2s2bTNoNnFJUlc3VWM0ajNEU1VacG5obWRaY2lKb2VpU2FpYjhUcG9sNDFlOVJLNUVWTWR0VDZhSUZ6M0FldkY5ZTc0czY4V1FmeGZzTG85c2otS2ZyZQ?oc=5",
+    "outlet": "COGconnected",
+    "dt": "2026-12-17T12:26:15+00:00"
+   },
+   {
+    "title": "Mega Man Dual Override: release date and new bosses",
+    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNN1FSWGpvcTB2UDNrTjdKUWhVMGlyVDE5dnFlb21ObWVrUURteXg0bV9USlppYWxRdUpqZ25JM25RY09PcWd0WnhvTWwyd08wZHFHRFZCMUpzYlc3SHVKamhSRlBISDkzMGdXR0Z5UFhVQTNOS2hfQV9CQXJRT1V6VThoVE00R1g5UVQyRER6WmwzdVl5TE1na2pNZ3RhWWlzVnUzNW9LZmdTcU5HM2pKVF83ZjJ1cGlicWQ1QQ?oc=5",
+    "outlet": "KarloBag.eu",
+    "dt": "2026-12-17T11:31:33+00:00"
+   },
+   {
+    "title": "Capcom reveals release date and final two robot masters for Mega Man: Dual Override",
+    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPSDl5VV9KbzlqaWIyT3E4UjZwaHZvS0NMeXp6b3M3OFY3VkF5NzFyNVM2M01oRzBUbGpYT3NjaVBZRTZxc3BoNFpMUi0ydlNlMWNHVmV0OG9SZ2c5aTdaMHFWdzk4dnUxY3REajJ4NnZkV21CeTJDQ0J2UmJuMERjbDRaTGh5THVTVS1ycjJWRE9xZDQ1X09VV0w2anFPa3ZMZ1ZjaDRrdW84dWFEM1U3QXRWdjlzUkxlV0kzSkZB?oc=5",
+    "outlet": "www.gamingnexus.com",
+    "dt": "2026-12-17T11:17:48+00:00"
+   },
+   {
+    "title": "Mega Man: Dual Override Release Date Set For April 2027, PS5 To Receive Physical Edition",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPNmEzWVF1WlBXVGp3a1UtLU5uZ1drUzFWTWNCeWhfR0lFRGZ6OWNQR285THlRZlNkSjNBaS1uZmkxZXU2dndwVGprYUJLMHBabzJheWdHVzZMaGxVdnJ3NG5vSW1HMzdyT2xVVlVTRWc3N1ZEd3AtYUhKUFRQc0VrcU5yUFVGdjRqdThJVElreExUUDUwWUM2Y0R3UzNUZlVUdFJ0dXFEOVJDX2tYM1NNb2NB?oc=5",
+    "outlet": "PlayStation Universe",
+    "dt": "2026-12-17T11:16:22+00:00"
+   },
+   {
+    "title": "Mega Man: Dual Override Confirms April 23, 2027 Release Date",
+    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNdU5PSmowS1g5NDBEN1J0STRDaTRDS0pMc1NfeEt5cDBZV0VaUnF2aEptZXhJMi0xTWZXN0tSY2Z6U0ZQVWsxaGhsRmJTbmE5SnF4RnV5WUh4bFU0dWJ1LWZ1T2dEclctNlFGcEVmRHRfU1FvRmVJV3BZUFBRTm96Y0tpRW82bXpvZ1YzSWsxd3MxWUQxTnhr?oc=5",
+    "outlet": "www.explosion.com",
+    "dt": "2026-12-17T09:48:40+00:00"
+   }
+  ],
+  "then_now": [
+   "In 1987, Mega Man arrived on Nintendo Entertainment System, PlayStation, Mobile phone (BREW), Android, iOS. Today Mega Man Star Force Legacy Collection (2026) carries the same spark, 72 games later. A small start and a big family, and both are loved.",
+   "Then, we waited for the next magazine. Now the news reaches every player at once, and 62 outlets are already sharing this one.",
+   "Want to feel the then and the now yourself? Mega Man Legacy Collection 2 (2017) is playable today: Native Nintendo Switch release."
+  ],
+  "tips": [
+   {
+    "h": "Check the eShop page",
+    "p": "The game's Nintendo eShop page shows the release date, file size, languages and age rating, which is handy for families."
+   },
+   {
+    "h": "Pre-purchase and pre-load",
+    "p": "Many eShop games can be bought before launch and downloaded early, so they are ready the moment the clock strikes."
+   },
+   {
+    "h": "Free up space",
+    "p": "Look in System Settings > Data Management before launch day so the download never has to wait."
+   },
+   {
+    "h": "Start with the basics",
+    "p": "Play the opening hour slowly. Most Nintendo games teach their best tricks gently at the start."
+   }
+  ],
+  "meaning": [
+   "A release means a new adventure is ready to start. A little preparation (space, a pre-load, a free evening) makes day one feel wonderful.",
+   "For Mega Man fans it is a lovely reason to revisit a favourite, try something new, and share the moment with a friend."
+  ],
+  "play_today": [
+   {
+    "fr": "mega-man",
+    "slug": "mega-man",
+    "title": "Mega Man",
+    "year": 1987,
+    "why": "Mega Man is a platformer from Capcom, first released in 1987 on Nintendo Entertainment System. It is a bright,…"
+   },
+   {
+    "fr": "mega-man",
+    "slug": "mega-man-zero-zx-legacy-collection",
+    "title": "Mega Man Zero/ZX Legacy Collection",
+    "year": 2020,
+    "why": "Step into Mega Man Zero/ZX Legacy Collection, a collection from Capcom first released in 2020 on Nintendo Switch,…"
+   },
+   {
+    "fr": "mega-man",
+    "slug": "mega-man-battle-network-legacy-collection",
+    "title": "Mega Man Battle Network Legacy Collection",
+    "year": 2023,
+    "why": "Mega Man Battle Network Legacy Collection is a collection developed by Capcom and first released in 2023 on Nintendo…"
+   },
+   {
+    "fr": "mega-man",
+    "slug": "mega-man-star-force-legacy-collection",
+    "title": "Mega Man Star Force Legacy Collection",
+    "year": 2026,
+    "why": "From its 2026 debut on Nintendo Switch, Mega Man Star Force Legacy Collection has been a collection that fans of…"
+   }
+  ],
+  "faq": [
+   [
+    "What is trending in Mega Man today?",
+    "Geektown shares “Mega Man: Dual Override”, and 62 outlets are covering it. Every source is linked on this page."
+   ],
+   [
+    "Where can I play Mega Man games today?",
+    "Mega Man Star Force Legacy Collection is a lovely pick: Native Nintendo Switch release. Our series pages list where every game can be played on Nintendo Switch and Switch 2."
+   ],
+   [
+    "How do I follow Mega Man news?",
+    "Subscribe to the Mega Man trending RSS feed on this site, read Ray's weekly Switch 2 Sunday newsletter, and follow X @RRendalsvik for live reactions."
+   ]
+  ],
+  "video": null,
+  "tags": [
+   "Mega Man",
+   "release news",
+   "Nintendo",
+   "Switch 2",
+   "trending"
+  ],
+  "created": "2026-12-17T12:58:05.407423+00:00",
+  "updated": "2026-12-17T13:01:34.618766+00:00",
+  "score": 70,
+  "peak_score": 70,
+  "short_url": "https://tinyurl.com/rr-mega-man-override-dual",
+  "style_tag": "positive-heartfelt-juxtaposition-helpful"
+ },
+ {
+  "slug": "metroid-ravenous-direct-dec17",
+  "lane": "metroid",
+  "topic": "metroid",
+  "topic_name": "Metroid",
+  "etype": "direct",
+  "key": "metroid|direct|ravenous-direct",
+  "title": "Metroid Direct moment today (17 Dec 2026): how to watch and what to do next",
+  "h1": "Metroid Direct moment: how to watch and what to do next",
+  "desc": "Tune in to the Metroid Ravenous Direct on Jan. 7 at 6 a.m. PST: explained kindly, with then and now, practical tips and what it means for players.",
+  "lead": [
+   "Metroid is the talk of the Nintendo community today: Nintendo shares “Tune in to the Metroid Ravenous Direct on Jan. 7 at 6 a.m. PST”. Here is the friendly version, with how to watch and what to do next.",
+   "From the first Metroid days to this morning's headline: “Tune in to the Metroid Ravenous Direct on Jan. 7 at 6 a.m. PST”. Ray explains it kindly, with tips you can use tonight.",
+   "One headline, a whole community smiling: “Tune in to the Metroid Ravenous Direct on Jan. 7 at 6 a.m. PST”. Here is what it means for players and how to enjoy it.",
+   "Small news, big smiles: “Tune in to the Metroid Ravenous Direct on Jan. 7 at 6 a.m. PST”. Then and now, practical tips and where to find it, all in one place."
+  ],
+  "quick": [
+   "What: Tune in to the Metroid Ravenous Direct on Jan. 7 at 6 a.m. PST (Nintendo).",
+   "Who is sharing it: 37 outlets, including an official Nintendo source.",
+   "First spotted: 15 Dec, 15:02 Oslo time.",
+   "Best next step: how to watch and what to do next, below."
+  ],
+  "headlines": [
+   {
+    "title": "Tune in to the Metroid Ravenous Direct on Jan. 7 at 6 a.m. PST",
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPX1N2RVBXZHJnM0F3a2MyNzdxdXlOX1hFNlB2WklZLVBSRHJmOTNBWnMwbVVFSDRiZUZ6M2ZXTWRTVG55ejZzaGdYRU5BYWNzWjhnalJ1VlZhT0xpUnRlTE13ODl6Tm1fejJuck4tWW94RUVoZTBTbTZ2MmxPaTRsQm93V3BZZWxtTlpBRkR5MzRYZk9fTDdHMHJWTQ?oc=5",
+    "outlet": "Nintendo",
+    "dt": "2026-12-15T14:02:31+00:00"
+   },
+   {
+    "title": "Metroid Ravenous Direct: broadcast time and links to watch it",
+    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOX1FMWGxOZlhoTUtLRzgtVnJwWDhZeW1LUDZveXhHd3JFUE5va0NjYW1pNGV6S1B5a3U0REtjdE1SdDlGeEJ0VDJJTTYxU0dwTzJsQXo4WllrdU8yRDNIZ2Q4RXZXaUlSMWVHWU9kV2gycUdld3N5dVNuaFA3Wm9pZXFvd1pGUVZUc2xGWkdONlRDZUEzRlpWZGtBVHp5SktoeDN6d2ROeElNWjhIMUhIYlJUUHF2bGZFQ0RNUENVS0lKME5VRWZTRDZvaw?oc=5",
+    "outlet": "Sortir à Paris",
+    "dt": "2026-12-17T11:52:51+00:00"
+   },
+   {
+    "title": "Nintendo Direct: Metroid Ravenous presentation on January 7th",
+    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNTlkzcGVRbFZpVFlFcjhwZmdaMmZwWmtjYUMtMjFwSHJPb3pUeXFDcjRyMXNKVFRDckMyVVlZTjMwcjBwWm5BNnU1TzFzRzdHYTE0YzhzQ2ZjZ2VCTWZBWm0ydERHd0d2SUVRTllRZWpIYTNaam5qRTlCRGZmZ1FFWQ?oc=5",
+    "outlet": "SecNews.gr",
+    "dt": "2026-12-16T12:38:08+00:00"
+   },
+   {
+    "title": "Metroid Ravenous gets a 15-minute Nintendo Direct on January 7th",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPUWpxNkppZkF4SEpaMm9UVHp0TE5vdV8wbjFET2ZNeXltR0wxOG9mU1VqVkJTekVvSTBzTW5sbGk2UFllUGxmaDZPS19EUXU5YXY4bmJYVW5iczVwQmwwM0E2eE1zanNTUVVpN2RzRTRocUVnREVsRFotTzZRNElrLXFtcnZ3d3BuZERsN2hHb2FhNkJXRE1VNnJGV1NPdw?oc=5",
+    "outlet": "GBAtemp",
+    "dt": "2026-12-16T10:47:59+00:00"
+   },
+   {
+    "title": "Metroid Ravenous Is Getting Its Own Nintendo Direct On January 7, 2027",
+    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNdElkNVIwQVJGUklxNjE2YkhVWXIwd3ZFR09OWXctQnYxRlZzWWVmcTRRQkpRaHUwOEFnU0tTakJHN0dQRmJaMmctOTEzNkVxSHIxc1hpVHZETHVQM3pqUmVyajRzWG9BandBblhobXpleExhcE1kdHktaWFGcmVkUTcwdElQODJWM2RUbzd3bWJvOHBxR0s4ay1LME9PMktPd1M2UFZVU2dwT0hMbm1ScTR6SGlGMU1P?oc=5",
+    "outlet": "Gameranx",
+    "dt": "2026-12-16T10:34:33+00:00"
+   },
+   {
+    "title": "Nintendo announces dedicated Metroid Ravenous Direct for January 7, 2027",
+    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZDhfZ1o5SWR4NTUxMFZvMEVMdVo3d3FMNU1DWGhibWtFOTktUUlhUllVS1RVM0t2cUVDQ2o1RGlrNkM3cmVCN0NIZlh3cUZsLVRCM2JRZVB3eDA1akZwTDdxV21yTGZqcWdNUk1JLW5QVjFFRkhTRGpoY2dYY2RaeGp3UGxyaG50NW4taENB?oc=5",
+    "outlet": "GamesHub",
+    "dt": "2026-12-16T09:21:50+00:00"
+   },
+   {
+    "title": "Nintendo’s First Direct of 2027 Is All Metroid Ravenous, Airing January 7",
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQbGdMdFhsNVBBWGVvSHRBOUMzSUgzR0dQWWNWc21sMDlPRFhyZ25vUXYxdEVHbkxQQnlTR0ljSm5iZDBaV1FqY2RTanI1TUNkZHYzUUJmOFE5RVBsSHFPX1FEU0NiSXB2cXlva05ha1ZkWEtmT2l3ejZ2T0x6Sk5adU1HcXpVMUF2SWNfdDBOSlNESUtuRUJZaGRmYw?oc=5",
+    "outlet": "GameLuster",
+    "dt": "2026-12-16T03:10:18+00:00"
+   },
+   {
+    "title": "Switch 2 Exclusive Metroid Ravenous Gets Nintendo Direct in January 2027",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPcEZpTHVKb3JEQlFjS0M3aHN6RUtrQlZyVHQ1SlZ5ZVEzSHhGanF2S3pCbVFqam9sTktPdmt6bUJEYVUtLTI2QVIycWJ3R2VUUV9XekprOW45QzlTelRpdXlKcjFjaExZSEhDcC1EQkFyeHFtYVcwOUdVcGduY09ScFhYRmNHcWxDRWhycXlwTXktdzZ5cTVNTlpoNXJwYVVyajFfN0NINA?oc=5",
+    "outlet": "PlayDayOne",
+    "dt": "2026-12-15T17:04:25+00:00"
+   }
+  ],
+  "then_now": [
+   "In 1986, Metroid arrived on Famicom Disk System. Today Metroid Prime 4: Beyond (2025) carries the same spark, 17 games later. A small start and a big family, and both are loved.",
+   "Then, news like this travelled by magazine and playground chat. Now 37 outlets are sharing it within hours, and you can catch up in a minute right here.",
+   "Want to feel the then and the now yourself? Metroid: Zero Mission (2004) is playable today: Nintendo Classics (Game Boy Advance library) on Nintendo Switch / Switch 2 via Nintendo Switch Online + Expansion Pack."
+  ],
+  "tips": [
+   {
+    "h": "Watch it live, or catch the replay",
+    "p": "Nintendo streams every Direct on its official YouTube channel and on nintendo.com, and the video stays up afterwards, so you can rewatch any announcement at your own pace."
+   },
+   {
+    "h": "Check the time in your zone",
+    "p": "Nintendo announces the start time ahead of each Direct. Convert it to your own time zone (here in Norway that is CET) and set a reminder so you are on the couch for the first second."
+   },
+   {
+    "h": "Peek at the eShop right after",
+    "p": "Demos, updates and surprise releases often appear in the Nintendo eShop as soon as a Direct ends, so it is worth a look once the credits roll."
+   },
+   {
+    "h": "Build a wishlist",
+    "p": "Add the games you liked to your Nintendo eShop wishlist. It keeps your favourites in one place for when they launch or go on sale."
+   }
+  ],
+  "meaning": [
+   "A Direct is the moment the year ahead takes shape. For players it means fresh dates to mark, games to wishlist and, often, something to download tonight.",
+   "For Metroid fans it is a lovely reason to revisit a favourite, try something new, and share the moment with a friend."
+  ],
+  "play_today": [
+   {
+    "fr": "metroid",
+    "slug": "metroid",
+    "title": "Metroid",
+    "year": 1986,
+    "why": "First released in 1986 on Famicom Disk System, Metroid brings an adventure game full of Metroid charm. Developed by…"
+   },
+   {
+    "fr": "metroid",
+    "slug": "metroid-dread",
+    "title": "Metroid Dread",
+    "year": 2021,
+    "why": "Metroid Dread is an adventure game from MercurySteam, first released in 2021 on Nintendo Switch. It is a bright,…"
+   },
+   {
+    "fr": "metroid",
+    "slug": "metroid-prime-remastered",
+    "title": "Metroid Prime Remastered",
+    "year": 2023,
+    "why": "From its 2023 debut on Nintendo Switch, Metroid Prime Remastered has been an adventure game that fans of Metroid…"
+   },
+   {
+    "fr": "metroid",
+    "slug": "metroid-prime-4-beyond",
+    "title": "Metroid Prime 4: Beyond",
+    "year": 2025,
+    "why": "Metroid Prime 4: Beyond is an adventure game from Retro Studios, first released in 2025 on Nintendo Switch and…"
+   }
+  ],
+  "faq": [
+   [
+    "What is trending in Metroid today?",
+    "Nintendo shares “Tune in to the Metroid Ravenous Direct on Jan. 7 at 6 a.m. PST”, and 37 outlets are covering it. Every source is linked on this page."
+   ],
+   [
+    "Where can I play Metroid games today?",
+    "Metroid Prime 4: Beyond is a lovely pick: Nintendo Switch and Nintendo Switch 2. Our series pages list where every game can be played on Nintendo Switch and Switch 2."
+   ],
+   [
+    "How do I follow Metroid news?",
+    "Subscribe to the Metroid trending RSS feed on this site, read Ray's weekly Switch 2 Sunday newsletter, and follow X @RRendalsvik for live reactions."
+   ]
+  ],
+  "video": null,
+  "tags": [
+   "Metroid",
+   "Direct moment",
+   "Nintendo",
+   "Switch 2",
+   "trending"
+  ],
+  "created": "2026-12-17T12:58:05.407423+00:00",
+  "updated": "2026-12-17T13:01:34.618766+00:00",
+  "score": 77,
+  "peak_score": 77,
+  "short_url": "https://tinyurl.com/rr-metroid-ravenous-direct",
+  "style_tag": "positive-heartfelt-juxtaposition-helpful"
+ },
+ {
   "slug": "pikmin-hello-train-dec17",
   "lane": "more-nintendo",
   "topic": "pikmin",
@@ -93,116 +525,6 @@
   "score": 57,
   "peak_score": 57,
   "short_url": "https://tinyurl.com/rr-pikmin-hello-train-dec17",
-  "style_tag": "positive-heartfelt-juxtaposition-helpful"
- },
- {
-  "slug": "retro-hidden-online-dec17",
-  "lane": "retro",
-  "topic": "retro",
-  "topic_name": "Nintendo Classics",
-  "etype": "update",
-  "key": "retro|update|hidden-online",
-  "title": "Nintendo Classics update today (17 Dec 2026): what changed and how to grab it",
-  "h1": "Nintendo Classics update: what changed and how to grab it",
-  "desc": "Nintendo Switch Online free game update adds 3 SNES hidden-gems valued over $500: explained kindly, with then and now, practical tips and what it means for players.",
-  "lead": [
-   "Nintendo Classics is the talk of the Nintendo community today: GAMINGbible shares “Nintendo Switch Online free game update adds 3 SNES hidden-gems valued over $500”. Here is the friendly version, with what changed and how to grab it.",
-   "From the first Nintendo Classics days to this morning's headline: “Nintendo Switch Online free game update adds 3 SNES hidden-gems valued over $500”. Ray explains it kindly, with tips you can use tonight.",
-   "One headline, a whole community smiling: “Nintendo Switch Online free game update adds 3 SNES hidden-gems valued over $500”. Here is what it means for players and how to enjoy it.",
-   "Small news, big smiles: “Nintendo Switch Online free game update adds 3 SNES hidden-gems valued over $500”. Then and now, practical tips and where to find it, all in one place."
-  ],
-  "quick": [
-   "What: Nintendo Switch Online free game update adds 3 SNES hidden-gems valued over $500 (GAMINGbible).",
-   "Who is sharing it: 5 outlets.",
-   "First spotted: 15 Dec, 15:00 Oslo time.",
-   "Best next step: what changed and how to grab it, below."
-  ],
-  "headlines": [
-   {
-    "title": "Nintendo Switch Online free game update adds 3 SNES hidden-gems valued over $500",
-    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWDhOSUk0c1JsVVZ2VmRKWWQ5c2F1T2xVdXJ6Y2gwOTJKLUlITFQ0Sm1rVlFDZE11Rk9sMXFXZHd4LUxpaGZFMGxMcE5uQkVGa29Wd2Fnems4MURXNy1JLTNtWkpLM0lhcTlJVmVMOEpfVkF2V1JKZDItd3hLVHNXMDkxSnBMZklnYUlBYnZwa0xlX1A5cFhaX20xSVZMMDBqYWs0eTFxOWQ3UQ?oc=5",
-    "outlet": "GAMINGbible",
-    "dt": "2026-12-15T14:00:00+00:00"
-   },
-   {
-    "title": "Switch Online adds three SNES games, and Mr. Nutz has a planet to save",
-    "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFAzVzZDdnZtb1ZKZVctVjgwd1RRTnZKWmwybk9zV1Q0aTVPVU9INGZGeHFUQTVvRDdRb0lJT2ZUaUg3UFFMY2Qw?oc=5",
-    "outlet": "Digg",
-    "dt": "2026-12-17T02:16:18+00:00"
-   },
-   {
-    "title": "Three More SNES Games Just Landed On Nintendo Switch Online",
-    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSG4wTGpWanhxanAwOHQ0QVVmVVZjN1U5QVFKZVdRTkF3Nlo1N3c1Mk5uOWNYWEVQTV9OUmhjeURrVGQ5TVg4MTdFblVLR0RYZmJfT3dIUEUxenBRVnZJamdkY1hzQlBjRXdvdDhKY2JaQmFnUXZNdHlRaHEzcE9vMUhDZE13M2FBOElxenZJQnRnbmFUZ2Nid1I2eHhwdVRzdUZuQUhFYTFBbjZOcW1ldkh3?oc=5",
-    "outlet": "Press Start Australia",
-    "dt": "2026-12-16T05:38:36+00:00"
-   },
-   {
-    "title": "Nintendo Switch Online Releases 3 New SNES Games for December 2026",
-    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9SeC0wcmhVNzBVdWlIbjdMQWVSdEg2QWhMcVJ1bEx2TkJIX19lMWFFSDJtSEs0Y1NFemtmN2syWGo3V2ZWUUkzNHREUDJpc1NxTkFwdXJmWFFjNGZLRWZUWS1CN0JTb0F4YVVIS253?oc=5",
-    "outlet": "GameRant",
-    "dt": "2026-12-15T18:54:48+00:00"
-   },
-   {
-    "title": "Nintendo Switch Online Adds 3 New Classics To Game Library",
-    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNejU2WHo1LTY5dTdKbjR6VzJqYTN0azNvbS1qdkR5U1JmME42ekV3SXNJbFNMRlQ1cl85Ni1Nd3JTMnVGM2ZjendLT0dGMUNhbzdJOERMNGtiOXNGb3Z5LU1IQ0J5ZnVWVUU1QzhGUk9MM0RaZDZZUXFOcUw0UHBxWGZBOWQ?oc=5",
-    "outlet": "ScreenRant",
-    "dt": "2026-12-15T15:11:08+00:00"
-   }
-  ],
-  "then_now": [
-   "In 2018 Nintendo Switch Online opened with a shelf of NES favourites; today the Nintendo Classics library reaches all the way to GameCube games on Nintendo Switch 2 with the Expansion Pack.",
-   "Then, news like this travelled by magazine and playground chat. Now 5 outlets are sharing it within hours, and you can catch up in a minute right here."
-  ],
-  "tips": [
-   {
-    "h": "How to update in a few seconds",
-    "p": "On the HOME Menu, highlight the game, press the + or − button, choose Software Update, then Via the Internet. Your save data stays on your system."
-   },
-   {
-    "h": "Read the official notes",
-    "p": "Nintendo's support site lists the notes for its games' updates, so you know exactly what is new before you jump back in."
-   },
-   {
-    "h": "Make room first",
-    "p": "If the download pauses, check System Settings > Data Management to see your free space and archive a game you are not playing right now."
-   },
-   {
-    "h": "Try the new bits first",
-    "p": "Jump straight to whatever the update added. A fresh mode or track is the best excuse to invite a friend back in."
-   }
-  ],
-  "meaning": [
-   "An update means the game you already own just grew a little. Same cartridge or download, more to enjoy.",
-   "For Nintendo Classics fans it is a lovely reason to revisit a favourite, try something new, and share the moment with a friend."
-  ],
-  "play_today": [],
-  "faq": [
-   [
-    "What is trending in Nintendo Classics today?",
-    "GAMINGbible shares “Nintendo Switch Online free game update adds 3 SNES hidden-gems valued over $500”, and 5 outlets are covering it. Every source is linked on this page."
-   ],
-   [
-    "Where can I play Nintendo Classics games today?",
-    "Our series pages list where every game can be played on Nintendo Switch and Switch 2."
-   ],
-   [
-    "How do I follow Nintendo Classics news?",
-    "Subscribe to the Nintendo Classics trending RSS feed on this site, read Ray's weekly Switch 2 Sunday newsletter, and follow X @RRendalsvik for live reactions."
-   ]
-  ],
-  "video": null,
-  "tags": [
-   "Nintendo Classics",
-   "update",
-   "Nintendo",
-   "Switch 2",
-   "trending"
-  ],
-  "created": "2026-12-17T13:00:58.390370+00:00",
-  "updated": "2026-12-17T13:00:58.390370+00:00",
-  "score": 58,
-  "peak_score": 58,
-  "short_url": "https://tinyurl.com/rr-retro-hidden-online-dec17",
   "style_tag": "positive-heartfelt-juxtaposition-helpful"
  },
  {
@@ -1060,164 +1382,6 @@
   "style_tag": "positive-heartfelt-juxtaposition-helpful"
  },
  {
-  "slug": "mega-man-override-dual-dec17",
-  "lane": "mega-man",
-  "topic": "mega-man",
-  "topic_name": "Mega Man",
-  "etype": "release",
-  "key": "mega-man|release|override-dual",
-  "title": "Mega Man release news today (17 Dec 2026): where to get it and how to prepare",
-  "h1": "Mega Man release news: where to get it and how to prepare",
-  "desc": "Mega Man: Dual Override: explained kindly, with then and now, practical tips and what it means for players.",
-  "lead": [
-   "Mega Man is the talk of the Nintendo community today: Geektown shares “Mega Man: Dual Override”. Here is the friendly version, with where to get it and how to prepare.",
-   "From the first Mega Man days to this morning's headline: “Mega Man: Dual Override”. Ray explains it kindly, with tips you can use tonight.",
-   "One headline, a whole community smiling: “Mega Man: Dual Override”. Here is what it means for players and how to enjoy it.",
-   "Small news, big smiles: “Mega Man: Dual Override”. Then and now, practical tips and where to find it, all in one place."
-  ],
-  "quick": [
-   "What: Mega Man: Dual Override (Geektown).",
-   "Who is sharing it: 61 outlets.",
-   "First spotted: 16 Dec, 01:20 Oslo time.",
-   "Best next step: where to get it and how to prepare, below."
-  ],
-  "headlines": [
-   {
-    "title": "Mega Man: Dual Override",
-    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA5SXNUcnliYm1XTElGR0RWM0g5b3RRRU1jVTZ4YUFYaTBKdC1rZU9QaEV5MzJnemtXSGRWYnF1UFFhdU90Y3BjOFN6VXFjbGFpVzZCQThTU1FJam5qSFZWejN2N3NOcVZHQmpnZnpvRE9BcEZKQnBV?oc=5",
-    "outlet": "Geektown",
-    "dt": "2026-12-16T00:20:20+00:00"
-   },
-   {
-    "title": "Mega Man: Dual Override Gets an April 2027 Release Date With New Trailer",
-    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQRFJmX01xMUtqY293NC1lek1majVnelB2Qmo4WGl0MkJiT01pdXFXLWtVTThrMWlhajFvS3JmRjlmY2dGZ25IWlR5ZmFlUW9DZU0weElBRWkxYnhvSjR5ak94V1E3RktIczlUWmVQQWY2eEFMZ21rOG1BcUN4ODFiMVBuQ2tpUVNXTWVPT09SMmo3SjlKSGJDNmZOUnRGZw?oc=5",
-    "outlet": "Xbox Achievements",
-    "dt": "2026-12-17T12:43:02+00:00"
-   },
-   {
-    "title": "Capcom Confirms Mega Man: Dual Override Release Date With New Trailer",
-    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQV1VvUnprWHlURTZyOFZJMFFLSWFybXdMd0h5MV9wTmV1TG9WVUVBWjQ4NVl3QjFxSDN2anI5Rm15WjlFdGpwaHFaVDVmN2s2bTNoNnFJUlc3VWM0ajNEU1VacG5obWRaY2lKb2VpU2FpYjhUcG9sNDFlOVJLNUVWTWR0VDZhSUZ6M0FldkY5ZTc0czY4V1FmeGZzTG85c2otS2ZyZQ?oc=5",
-    "outlet": "COGconnected",
-    "dt": "2026-12-17T12:26:15+00:00"
-   },
-   {
-    "title": "Mega Man Dual Override: release date and new bosses",
-    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNN1FSWGpvcTB2UDNrTjdKUWhVMGlyVDE5dnFlb21ObWVrUURteXg0bV9USlppYWxRdUpqZ25JM25RY09PcWd0WnhvTWwyd08wZHFHRFZCMUpzYlc3SHVKamhSRlBISDkzMGdXR0Z5UFhVQTNOS2hfQV9CQXJRT1V6VThoVE00R1g5UVQyRER6WmwzdVl5TE1na2pNZ3RhWWlzVnUzNW9LZmdTcU5HM2pKVF83ZjJ1cGlicWQ1QQ?oc=5",
-    "outlet": "KarloBag.eu",
-    "dt": "2026-12-17T11:31:33+00:00"
-   },
-   {
-    "title": "Capcom reveals release date and final two robot masters for Mega Man: Dual Override",
-    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPSDl5VV9KbzlqaWIyT3E4UjZwaHZvS0NMeXp6b3M3OFY3VkF5NzFyNVM2M01oRzBUbGpYT3NjaVBZRTZxc3BoNFpMUi0ydlNlMWNHVmV0OG9SZ2c5aTdaMHFWdzk4dnUxY3REajJ4NnZkV21CeTJDQ0J2UmJuMERjbDRaTGh5THVTVS1ycjJWRE9xZDQ1X09VV0w2anFPa3ZMZ1ZjaDRrdW84dWFEM1U3QXRWdjlzUkxlV0kzSkZB?oc=5",
-    "outlet": "www.gamingnexus.com",
-    "dt": "2026-12-17T11:17:48+00:00"
-   },
-   {
-    "title": "Mega Man: Dual Override Release Date Set For April 2027, PS5 To Receive Physical Edition",
-    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPNmEzWVF1WlBXVGp3a1UtLU5uZ1drUzFWTWNCeWhfR0lFRGZ6OWNQR285THlRZlNkSjNBaS1uZmkxZXU2dndwVGprYUJLMHBabzJheWdHVzZMaGxVdnJ3NG5vSW1HMzdyT2xVVlVTRWc3N1ZEd3AtYUhKUFRQc0VrcU5yUFVGdjRqdThJVElreExUUDUwWUM2Y0R3UzNUZlVUdFJ0dXFEOVJDX2tYM1NNb2NB?oc=5",
-    "outlet": "PlayStation Universe",
-    "dt": "2026-12-17T11:16:22+00:00"
-   },
-   {
-    "title": "Mega Man: Dual Override Confirms April 23, 2027 Release Date",
-    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNdU5PSmowS1g5NDBEN1J0STRDaTRDS0pMc1NfeEt5cDBZV0VaUnF2aEptZXhJMi0xTWZXN0tSY2Z6U0ZQVWsxaGhsRmJTbmE5SnF4RnV5WUh4bFU0dWJ1LWZ1T2dEclctNlFGcEVmRHRfU1FvRmVJV3BZUFBRTm96Y0tpRW82bXpvZ1YzSWsxd3MxWUQxTnhr?oc=5",
-    "outlet": "www.explosion.com",
-    "dt": "2026-12-17T09:48:40+00:00"
-   },
-   {
-    "title": "Mega Man: Dual Override Costs $40, Deluxe Edition Includes Dr Light and Dr Wily Skins",
-    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZEJhM3J3Y25HLTJjUXpMSDFocWNVU2NNaV9BeC11Y0RfR1lNZkZPUzZRcWtTUVBVWlB5clNubGw0TDRfWlV4ellHaXEwLVRGQlkyWFpkSEJiM1lYLWRKckFtaXlXRHRyYXNweFRCdXREdm96dEVkZXpVNzFNcUdobFA2eTNVSUNxU3I4Yks1elFwYjQySE0tLVBMU1hSMUcySU1XMHpYM2g?oc=5",
-    "outlet": "GamingBolt",
-    "dt": "2026-12-17T09:48:33+00:00"
-   }
-  ],
-  "then_now": [
-   "In 1987, Mega Man arrived on Nintendo Entertainment System, PlayStation, Mobile phone (BREW), Android, iOS. Today Mega Man Star Force Legacy Collection (2026) carries the same spark, 72 games later. A small start and a big family, and both are loved.",
-   "Then, we waited for the next magazine. Now the news reaches every player at once, and 61 outlets are already sharing this one.",
-   "Want to feel the then and the now yourself? Mega Man Legacy Collection 2 (2017) is playable today: Native Nintendo Switch release."
-  ],
-  "tips": [
-   {
-    "h": "Check the eShop page",
-    "p": "The game's Nintendo eShop page shows the release date, file size, languages and age rating, which is handy for families."
-   },
-   {
-    "h": "Pre-purchase and pre-load",
-    "p": "Many eShop games can be bought before launch and downloaded early, so they are ready the moment the clock strikes."
-   },
-   {
-    "h": "Free up space",
-    "p": "Look in System Settings > Data Management before launch day so the download never has to wait."
-   },
-   {
-    "h": "Start with the basics",
-    "p": "Play the opening hour slowly. Most Nintendo games teach their best tricks gently at the start."
-   }
-  ],
-  "meaning": [
-   "A release means a new adventure is ready to start. A little preparation (space, a pre-load, a free evening) makes day one feel wonderful.",
-   "For Mega Man fans it is a lovely reason to revisit a favourite, try something new, and share the moment with a friend."
-  ],
-  "play_today": [
-   {
-    "fr": "mega-man",
-    "slug": "mega-man",
-    "title": "Mega Man",
-    "year": 1987,
-    "why": "Mega Man is a platformer from Capcom, first released in 1987 on Nintendo Entertainment System. It is a bright,…"
-   },
-   {
-    "fr": "mega-man",
-    "slug": "mega-man-zero-zx-legacy-collection",
-    "title": "Mega Man Zero/ZX Legacy Collection",
-    "year": 2020,
-    "why": "Step into Mega Man Zero/ZX Legacy Collection, a collection from Capcom first released in 2020 on Nintendo Switch,…"
-   },
-   {
-    "fr": "mega-man",
-    "slug": "mega-man-battle-network-legacy-collection",
-    "title": "Mega Man Battle Network Legacy Collection",
-    "year": 2023,
-    "why": "Mega Man Battle Network Legacy Collection is a collection developed by Capcom and first released in 2023 on Nintendo…"
-   },
-   {
-    "fr": "mega-man",
-    "slug": "mega-man-star-force-legacy-collection",
-    "title": "Mega Man Star Force Legacy Collection",
-    "year": 2026,
-    "why": "From its 2026 debut on Nintendo Switch, Mega Man Star Force Legacy Collection has been a collection that fans of…"
-   }
-  ],
-  "faq": [
-   [
-    "What is trending in Mega Man today?",
-    "Geektown shares “Mega Man: Dual Override”, and 61 outlets are covering it. Every source is linked on this page."
-   ],
-   [
-    "Where can I play Mega Man games today?",
-    "Mega Man Star Force Legacy Collection is a lovely pick: Native Nintendo Switch release. Our series pages list where every game can be played on Nintendo Switch and Switch 2."
-   ],
-   [
-    "How do I follow Mega Man news?",
-    "Subscribe to the Mega Man trending RSS feed on this site, read Ray's weekly Switch 2 Sunday newsletter, and follow X @RRendalsvik for live reactions."
-   ]
-  ],
-  "video": null,
-  "tags": [
-   "Mega Man",
-   "release news",
-   "Nintendo",
-   "Switch 2",
-   "trending"
-  ],
-  "created": "2026-12-17T12:58:05.407423+00:00",
-  "updated": "2026-12-17T13:00:58.390370+00:00",
-  "score": 70,
-  "peak_score": 70,
-  "short_url": "https://tinyurl.com/rr-mega-man-override-dual",
-  "style_tag": "positive-heartfelt-juxtaposition-helpful"
- },
- {
   "slug": "switch-2-announced-launches-dec17",
   "lane": "switch-2",
   "topic": "switch-2",
@@ -1325,164 +1489,6 @@
   "score": 74,
   "peak_score": 74,
   "short_url": "https://tinyurl.com/rr-switch-2-announced",
-  "style_tag": "positive-heartfelt-juxtaposition-helpful"
- },
- {
-  "slug": "metroid-ravenous-direct-dec17",
-  "lane": "metroid",
-  "topic": "metroid",
-  "topic_name": "Metroid",
-  "etype": "direct",
-  "key": "metroid|direct|ravenous-direct",
-  "title": "Metroid Direct moment today (17 Dec 2026): how to watch and what to do next",
-  "h1": "Metroid Direct moment: how to watch and what to do next",
-  "desc": "Tune in to the Metroid Ravenous Direct on Jan. 7 at 6 a.m. PST: explained kindly, with then and now, practical tips and what it means for players.",
-  "lead": [
-   "Metroid is the talk of the Nintendo community today: Nintendo shares “Tune in to the Metroid Ravenous Direct on Jan. 7 at 6 a.m. PST”. Here is the friendly version, with how to watch and what to do next.",
-   "From the first Metroid days to this morning's headline: “Tune in to the Metroid Ravenous Direct on Jan. 7 at 6 a.m. PST”. Ray explains it kindly, with tips you can use tonight.",
-   "One headline, a whole community smiling: “Tune in to the Metroid Ravenous Direct on Jan. 7 at 6 a.m. PST”. Here is what it means for players and how to enjoy it.",
-   "Small news, big smiles: “Tune in to the Metroid Ravenous Direct on Jan. 7 at 6 a.m. PST”. Then and now, practical tips and where to find it, all in one place."
-  ],
-  "quick": [
-   "What: Tune in to the Metroid Ravenous Direct on Jan. 7 at 6 a.m. PST (Nintendo).",
-   "Who is sharing it: 44 outlets, including an official Nintendo source.",
-   "First spotted: 15 Dec, 15:02 Oslo time.",
-   "Best next step: how to watch and what to do next, below."
-  ],
-  "headlines": [
-   {
-    "title": "Tune in to the Metroid Ravenous Direct on Jan. 7 at 6 a.m. PST",
-    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPX1N2RVBXZHJnM0F3a2MyNzdxdXlOX1hFNlB2WklZLVBSRHJmOTNBWnMwbVVFSDRiZUZ6M2ZXTWRTVG55ejZzaGdYRU5BYWNzWjhnalJ1VlZhT0xpUnRlTE13ODl6Tm1fejJuck4tWW94RUVoZTBTbTZ2MmxPaTRsQm93V3BZZWxtTlpBRkR5MzRYZk9fTDdHMHJWTQ?oc=5",
-    "outlet": "Nintendo",
-    "dt": "2026-12-15T14:02:31+00:00"
-   },
-   {
-    "title": "Metroid Ravenous Direct: broadcast time and links to watch it",
-    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOX1FMWGxOZlhoTUtLRzgtVnJwWDhZeW1LUDZveXhHd3JFUE5va0NjYW1pNGV6S1B5a3U0REtjdE1SdDlGeEJ0VDJJTTYxU0dwTzJsQXo4WllrdU8yRDNIZ2Q4RXZXaUlSMWVHWU9kV2gycUdld3N5dVNuaFA3Wm9pZXFvd1pGUVZUc2xGWkdONlRDZUEzRlpWZGtBVHp5SktoeDN6d2ROeElNWjhIMUhIYlJUUHF2bGZFQ0RNUENVS0lKME5VRWZTRDZvaw?oc=5",
-    "outlet": "Sortir à Paris",
-    "dt": "2026-12-17T11:52:51+00:00"
-   },
-   {
-    "title": "Nintendo Direct: Metroid Ravenous presentation on January 7th",
-    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNTlkzcGVRbFZpVFlFcjhwZmdaMmZwWmtjYUMtMjFwSHJPb3pUeXFDcjRyMXNKVFRDckMyVVlZTjMwcjBwWm5BNnU1TzFzRzdHYTE0YzhzQ2ZjZ2VCTWZBWm0ydERHd0d2SUVRTllRZWpIYTNaam5qRTlCRGZmZ1FFWQ?oc=5",
-    "outlet": "SecNews.gr",
-    "dt": "2026-12-16T12:38:08+00:00"
-   },
-   {
-    "title": "Metroid Ravenous gets a 15-minute Nintendo Direct on January 7th",
-    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPUWpxNkppZkF4SEpaMm9UVHp0TE5vdV8wbjFET2ZNeXltR0wxOG9mU1VqVkJTekVvSTBzTW5sbGk2UFllUGxmaDZPS19EUXU5YXY4bmJYVW5iczVwQmwwM0E2eE1zanNTUVVpN2RzRTRocUVnREVsRFotTzZRNElrLXFtcnZ3d3BuZERsN2hHb2FhNkJXRE1VNnJGV1NPdw?oc=5",
-    "outlet": "GBAtemp",
-    "dt": "2026-12-16T10:47:59+00:00"
-   },
-   {
-    "title": "Metroid Ravenous Is Getting Its Own Nintendo Direct On January 7, 2027",
-    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNdElkNVIwQVJGUklxNjE2YkhVWXIwd3ZFR09OWXctQnYxRlZzWWVmcTRRQkpRaHUwOEFnU0tTakJHN0dQRmJaMmctOTEzNkVxSHIxc1hpVHZETHVQM3pqUmVyajRzWG9BandBblhobXpleExhcE1kdHktaWFGcmVkUTcwdElQODJWM2RUbzd3bWJvOHBxR0s4ay1LME9PMktPd1M2UFZVU2dwT0hMbm1ScTR6SGlGMU1P?oc=5",
-    "outlet": "Gameranx",
-    "dt": "2026-12-16T10:34:33+00:00"
-   },
-   {
-    "title": "Nintendo announces dedicated Metroid Ravenous Direct for January 7, 2027",
-    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZDhfZ1o5SWR4NTUxMFZvMEVMdVo3d3FMNU1DWGhibWtFOTktUUlhUllVS1RVM0t2cUVDQ2o1RGlrNkM3cmVCN0NIZlh3cUZsLVRCM2JRZVB3eDA1akZwTDdxV21yTGZqcWdNUk1JLW5QVjFFRkhTRGpoY2dYY2RaeGp3UGxyaG50NW4taENB?oc=5",
-    "outlet": "GamesHub",
-    "dt": "2026-12-16T09:21:50+00:00"
-   },
-   {
-    "title": "Metroid Ravenous Direct Scheduled on January 7, 2027",
-    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOSmd5YzNsRkFTaXpYRDV5VUZ2QkJYU3JtR2tGdU9GVDl2MjBfQnlENTF3em16VEx2WE5JZEVUbC1Bclc2Q3Z6Z0k3NWs4T0J0TmZkc2E4RmMwZkI1NFE5UkVfOEx5X0JmanpPcTQzLVljRVdNVGlRTzJiRUIyYk1rMGt2TnY0Y3VaMVVMX3JyWQ?oc=5",
-    "outlet": "Playasia Blog",
-    "dt": "2026-12-16T04:27:57+00:00"
-   },
-   {
-    "title": "Nintendo’s First Direct of 2027 Is All Metroid Ravenous, Airing January 7",
-    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQbGdMdFhsNVBBWGVvSHRBOUMzSUgzR0dQWWNWc21sMDlPRFhyZ25vUXYxdEVHbkxQQnlTR0ljSm5iZDBaV1FqY2RTanI1TUNkZHYzUUJmOFE5RVBsSHFPX1FEU0NiSXB2cXlva05ha1ZkWEtmT2l3ejZ2T0x6Sk5adU1HcXpVMUF2SWNfdDBOSlNESUtuRUJZaGRmYw?oc=5",
-    "outlet": "GameLuster",
-    "dt": "2026-12-16T03:10:18+00:00"
-   }
-  ],
-  "then_now": [
-   "In 1986, Metroid arrived on Famicom Disk System. Today Metroid Prime 4: Beyond (2025) carries the same spark, 17 games later. A small start and a big family, and both are loved.",
-   "Then, news like this travelled by magazine and playground chat. Now 44 outlets are sharing it within hours, and you can catch up in a minute right here.",
-   "Want to feel the then and the now yourself? Metroid: Zero Mission (2004) is playable today: Nintendo Classics (Game Boy Advance library) on Nintendo Switch / Switch 2 via Nintendo Switch Online + Expansion Pack."
-  ],
-  "tips": [
-   {
-    "h": "Watch it live, or catch the replay",
-    "p": "Nintendo streams every Direct on its official YouTube channel and on nintendo.com, and the video stays up afterwards, so you can rewatch any announcement at your own pace."
-   },
-   {
-    "h": "Check the time in your zone",
-    "p": "Nintendo announces the start time ahead of each Direct. Convert it to your own time zone (here in Norway that is CET) and set a reminder so you are on the couch for the first second."
-   },
-   {
-    "h": "Peek at the eShop right after",
-    "p": "Demos, updates and surprise releases often appear in the Nintendo eShop as soon as a Direct ends, so it is worth a look once the credits roll."
-   },
-   {
-    "h": "Build a wishlist",
-    "p": "Add the games you liked to your Nintendo eShop wishlist. It keeps your favourites in one place for when they launch or go on sale."
-   }
-  ],
-  "meaning": [
-   "A Direct is the moment the year ahead takes shape. For players it means fresh dates to mark, games to wishlist and, often, something to download tonight.",
-   "For Metroid fans it is a lovely reason to revisit a favourite, try something new, and share the moment with a friend."
-  ],
-  "play_today": [
-   {
-    "fr": "metroid",
-    "slug": "metroid",
-    "title": "Metroid",
-    "year": 1986,
-    "why": "First released in 1986 on Famicom Disk System, Metroid brings an adventure game full of Metroid charm. Developed by…"
-   },
-   {
-    "fr": "metroid",
-    "slug": "metroid-dread",
-    "title": "Metroid Dread",
-    "year": 2021,
-    "why": "Metroid Dread is an adventure game from MercurySteam, first released in 2021 on Nintendo Switch. It is a bright,…"
-   },
-   {
-    "fr": "metroid",
-    "slug": "metroid-prime-remastered",
-    "title": "Metroid Prime Remastered",
-    "year": 2023,
-    "why": "From its 2023 debut on Nintendo Switch, Metroid Prime Remastered has been an adventure game that fans of Metroid…"
-   },
-   {
-    "fr": "metroid",
-    "slug": "metroid-prime-4-beyond",
-    "title": "Metroid Prime 4: Beyond",
-    "year": 2025,
-    "why": "Metroid Prime 4: Beyond is an adventure game from Retro Studios, first released in 2025 on Nintendo Switch and…"
-   }
-  ],
-  "faq": [
-   [
-    "What is trending in Metroid today?",
-    "Nintendo shares “Tune in to the Metroid Ravenous Direct on Jan. 7 at 6 a.m. PST”, and 44 outlets are covering it. Every source is linked on this page."
-   ],
-   [
-    "Where can I play Metroid games today?",
-    "Metroid Prime 4: Beyond is a lovely pick: Nintendo Switch and Nintendo Switch 2. Our series pages list where every game can be played on Nintendo Switch and Switch 2."
-   ],
-   [
-    "How do I follow Metroid news?",
-    "Subscribe to the Metroid trending RSS feed on this site, read Ray's weekly Switch 2 Sunday newsletter, and follow X @RRendalsvik for live reactions."
-   ]
-  ],
-  "video": null,
-  "tags": [
-   "Metroid",
-   "Direct moment",
-   "Nintendo",
-   "Switch 2",
-   "trending"
-  ],
-  "created": "2026-12-17T12:58:05.407423+00:00",
-  "updated": "2026-12-17T13:00:58.390370+00:00",
-  "score": 77,
-  "peak_score": 77,
-  "short_url": "https://tinyurl.com/rr-metroid-ravenous-direct",
   "style_tag": "positive-heartfelt-juxtaposition-helpful"
  }
 ]

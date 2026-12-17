@@ -1,21 +1,21 @@
 [
  {
-  "title": "Pikmin news today (17 Dec 2026): what it means and how to jump in",
-  "url": "https://apeloff1.github.io/rr-plays-network/trending/more-nintendo/pikmin-hello-train-dec17/",
-  "lane": "more-nintendo",
-  "topic": "Pikmin",
-  "score": 57,
-  "short_url": "https://tinyurl.com/rr-pikmin-hello-train-dec17",
-  "published": "2026-12-17T13:00:58.390370+00:00",
-  "updated": "2026-12-17T13:00:58.390370+00:00"
- },
- {
   "title": "Nintendo Classics update today (17 Dec 2026): what changed and how to grab it",
   "url": "https://apeloff1.github.io/rr-plays-network/trending/retro/retro-hidden-online-dec17/",
   "lane": "retro",
   "topic": "Nintendo Classics",
   "score": 58,
   "short_url": "https://tinyurl.com/rr-retro-hidden-online-dec17",
+  "published": "2026-12-17T13:00:58.390370+00:00",
+  "updated": "2026-12-17T13:01:34.618766+00:00"
+ },
+ {
+  "title": "Pikmin news today (17 Dec 2026): what it means and how to jump in",
+  "url": "https://apeloff1.github.io/rr-plays-network/trending/more-nintendo/pikmin-hello-train-dec17/",
+  "lane": "more-nintendo",
+  "topic": "Pikmin",
+  "score": 57,
+  "short_url": "https://tinyurl.com/rr-pikmin-hello-train-dec17",
   "published": "2026-12-17T13:00:58.390370+00:00",
   "updated": "2026-12-17T13:00:58.390370+00:00"
  },
@@ -38,6 +38,26 @@
   "short_url": "https://tinyurl.com/rr-pokemon-available-expansion",
   "published": "2026-12-17T13:00:58.390370+00:00",
   "updated": "2026-12-17T13:00:58.390370+00:00"
+ },
+ {
+  "title": "Mega Man release news today (17 Dec 2026): where to get it and how to prepare",
+  "url": "https://apeloff1.github.io/rr-plays-network/trending/mega-man/mega-man-override-dual-dec17/",
+  "lane": "mega-man",
+  "topic": "Mega Man",
+  "score": 70,
+  "short_url": "https://tinyurl.com/rr-mega-man-override-dual",
+  "published": "2026-12-17T12:58:05.407423+00:00",
+  "updated": "2026-12-17T13:01:34.618766+00:00"
+ },
+ {
+  "title": "Metroid Direct moment today (17 Dec 2026): how to watch and what to do next",
+  "url": "https://apeloff1.github.io/rr-plays-network/trending/metroid/metroid-ravenous-direct-dec17/",
+  "lane": "metroid",
+  "topic": "Metroid",
+  "score": 77,
+  "short_url": "https://tinyurl.com/rr-metroid-ravenous-direct",
+  "published": "2026-12-17T12:58:05.407423+00:00",
+  "updated": "2026-12-17T13:01:34.618766+00:00"
  },
  {
   "title": "Fire Emblem new content today (17 Dec 2026): how to get it and where to start",
@@ -90,32 +110,12 @@
   "updated": "2026-12-17T13:00:58.390370+00:00"
  },
  {
-  "title": "Mega Man release news today (17 Dec 2026): where to get it and how to prepare",
-  "url": "https://apeloff1.github.io/rr-plays-network/trending/mega-man/mega-man-override-dual-dec17/",
-  "lane": "mega-man",
-  "topic": "Mega Man",
-  "score": 70,
-  "short_url": "https://tinyurl.com/rr-mega-man-override-dual",
-  "published": "2026-12-17T12:58:05.407423+00:00",
-  "updated": "2026-12-17T13:00:58.390370+00:00"
- },
- {
   "title": "Switch 2 release news today (17 Dec 2026): where to get it and how to prepare",
   "url": "https://apeloff1.github.io/rr-plays-network/trending/switch-2/switch-2-announced-launches-dec17/",
   "lane": "switch-2",
   "topic": "Switch 2",
   "score": 74,
   "short_url": "https://tinyurl.com/rr-switch-2-announced",
-  "published": "2026-12-17T12:58:05.407423+00:00",
-  "updated": "2026-12-17T13:00:58.390370+00:00"
- },
- {
-  "title": "Metroid Direct moment today (17 Dec 2026): how to watch and what to do next",
-  "url": "https://apeloff1.github.io/rr-plays-network/trending/metroid/metroid-ravenous-direct-dec17/",
-  "lane": "metroid",
-  "topic": "Metroid",
-  "score": 77,
-  "short_url": "https://tinyurl.com/rr-metroid-ravenous-direct",
   "published": "2026-12-17T12:58:05.407423+00:00",
   "updated": "2026-12-17T13:00:58.390370+00:00"
  }
