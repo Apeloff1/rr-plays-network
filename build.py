@@ -13,7 +13,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 SRC = os.path.join(HERE, "data") if os.path.isdir(os.path.join(HERE, "data")) else os.path.join(HERE, "..", "franchises")
 OUT = HERE if os.path.isdir(os.path.join(HERE, ".github")) else os.path.join(HERE, "site")
 BASE = "https://apeloff1.github.io/rr-plays-network"
-HUB = "https://rr-plays.apps.grok.bot"
+HUB = "https://rr-plays.apps.grok.bot"   # data source only (news/newsletter feeds are fetched from it); never linked: that host sends x-robots-tag noindex
 X = "https://x.com/RRendalsvik"
 E = html.escape
 
@@ -40,7 +40,20 @@ def slugify(s):
     s = re.sub(r"[^a-z0-9]+","-",s).strip("-")
     return s or "x"
 
-def gox(src): return f"{HUB}/go/x?src={src}"
+def gox(src): return FOLLOW_PROFILE  # direct X profile link (the old /go/x redirect lived on the noindex host)
+FOLLOW_PROFILE = "https://x.com/RRendalsvik"
+FIT = "https://api.follow.it/subscription-form/T3d1ZW5GQkh6WEUzLzlkRGNPTnFDY0xEdGhwOTRFa09NZFl4dytFYk42bm1VOEZNeTh6VWxRSVFPVWRpZjc4a0RQOU1BaVRCL2RrSzg2NjQ0Y0E1dnZ2NzIyQitTQXMzeVd3VWk4NEZ4dXhDdjZvY0VKTmpSMjRyWlYxejRnT3p8SDludW4rR0U4Sm11T1B0bTcweExzOXVOb0Jqdm5iZ1czZXJGNU5YOTNRaz0=/8"
+def nl_form(btn):
+    return (f"<form class='row nl-form' action='{FIT}' method='post' target='_blank'><input type='email' name='email' required autocomplete='email' class='s-in' placeholder='you@example.com' aria-label='Email'>"
+            f"<button class='btn' type='submit'>{E(btn)}</button></form>")
+def unhub(u):
+    """Map any old hub link to the matching RR Plays Network page."""
+    if not u or not u.startswith(HUB): return u
+    m = re.search(r"/news/([a-z0-9-]+)", u)
+    if "newsletter" in u: return BASE + "/newsletter/"
+    if m and m.group(1) in NEWS: return f"{BASE}/news/{m.group(1)}/"
+    if m and m.group(1) in FR: return f"{BASE}/{m.group(1)}/news/"
+    return BASE + "/news/"
 
 def write(path, text):
     os.makedirs(os.path.dirname(path), exist_ok=True)
@@ -235,8 +248,8 @@ NL_UI = {
   "close": "ニュースレターのお知らせを閉じる"
  }
 }
-NEWSLETTER_ENDPOINT = "https://rr-plays.apps.grok.bot/api/newsletter"   # JSON POST {email, consent, source, company}
-NEWSLETTER_PAGE = HUB + "/newsletter?utm_source=ghpages-popup#subscribe"
+NEWSLETTER_ENDPOINT = FIT   # the popup form posts to follow.it (see assets/site.js)
+NEWSLETTER_PAGE = BASE + "/newsletter/#subscribe"
 TODAY = datetime.now(timezone.utc)
 ASSET_V = TODAY.strftime("%Y%m%d%H")
 ACCOUNTS = [
@@ -248,7 +261,7 @@ ACCOUNTS = [
  ("Bluesky", "https://bsky.app/profile/rrendalsvik.bsky.social"), ("Mastodon", "https://mastodon.social/@rrendalsvik"),
  ("Discord", "https://discord.gg/n2mPDVCrST"),
 ]
-BLOGS = [("RR Plays hub", HUB), ("Blogger", "https://battlebrothersstreams.blogspot.com/"), ("WordPress", "https://rrplaysguides.wordpress.com"),
+BLOGS = [("Blogger", "https://battlebrothersstreams.blogspot.com/"), ("WordPress", "https://rrplaysguides.wordpress.com"),
  ("Tumblr", "https://www.tumblr.com/rrendalsvik"), ("Hashnode", "https://rrplays.hashnode.dev")]
 SAMEAS = [u for _, u in ACCOUNTS] + [u for _, u in BLOGS]
 FRPOOL = {"pokemon": ["pokemon", "switch2"], "mario": ["mario", "switch2"], "donkey-kong": ["donkey-kong", "switch2"], "kirby": ["kirby", "switch2"],
@@ -328,7 +341,7 @@ UIEN = dict(home="Home", series="Series", news="News", newsletter="Newsletter", 
     share="Share", copy="Copy link", more="More…", lang_label="Language", sources="Sources", quick="Quick answers", key_games="Key {f} games at a glance",
     col_game="Game", col_year="Year", col_platform="Platform", col_genre="Genre",
     footer_about="Friendly, all-ages Nintendo guides, game facts and happy news, made by Ray. Unofficial fan site, not affiliated with Nintendo or its partners. Game names and artwork belong to their owners.",
-    footer_series="Series sites", footer_find="Find Ray everywhere", footer_blogs="Blogs and hub", ray_on_x="Ray on X", all_feeds="All feeds (OPML)", sitemap="Sitemap")
+    footer_series="Series sites", footer_find="Find Ray everywhere", footer_blogs="Blogs", ray_on_x="Ray on X", all_feeds="All feeds (OPML)", sitemap="Sitemap")
 
 def ui(lang):
     d = dict(UIEN)
@@ -468,7 +481,7 @@ def crumbs_html(crumbs):
 def ld_base(crumbs):
     person = {"@type": "Person", "@id": f"{BASE}/#ray", "name": "Ray", "alternateName": "RRendalsvik", "url": "https://x.com/RRendalsvik",
               "description": "Nintendo streamer and creator of the RR Plays fan network.", "sameAs": SAMEAS}
-    org = {"@type": "Organization", "@id": f"{BASE}/#org", "name": "RR Plays", "url": HUB, "logo": f"{BASE}/media/cards/home.webp", "founder": {"@id": f"{BASE}/#ray"}, "sameAs": SAMEAS}
+    org = {"@type": "Organization", "@id": f"{BASE}/#org", "name": "RR Plays", "url": BASE + "/", "logo": f"{BASE}/media/cards/home.webp", "founder": {"@id": f"{BASE}/#ray"}, "sameAs": SAMEAS}
     site = {"@type": "WebSite", "@id": f"{BASE}/#website", "url": f"{BASE}/", "name": "RR Plays Network", "inLanguage": ["en"] + LANGS,
             "description": "All-ages Nintendo fan guides, game facts and friendly news by Ray.", "publisher": {"@id": f"{BASE}/#org"},
             "potentialAction": {"@type": "SearchAction", "target": {"@type": "EntryPoint", "urlTemplate": f"{BASE}/?q={{search_term_string}}"}, "query-input": "required name=search_term_string"}}
@@ -664,8 +677,7 @@ def game_page(fr, meta, r, groups, idx):
     else: pn += "<span></span>"
     if nxt: pn += f"<a class='sel next' href='{P}/{fr}/{nxt['slug']}/'><small>Next in {E(s)} →</small>{E(nxt['title'])}</a>"
     parts.append(f"<nav class='pn' aria-label='Series navigation'>{pn}</nav>")
-    hub_url = HUB + r["site_path"]
-    parts.append(f"<section class='reveal'><h2>Keep exploring</h2><p>Read the full guide on the hub: <a href='{hub_url}?utm_source=ghpages-{fr}'>{E(t)} on RR Plays</a>. See every game in <a href='{P}/{fr}/{slugify(s)}/'>{E(s)}</a> or the whole <a href='{P}/{fr}/'>{E(meta['site'])}</a> guide" + (f", and catch the latest <a href='{news_url(fr)}'>{E(f)} news</a>." if meta["feeds"] else ".") + "</p></section>")
+    parts.append(f"<section class='reveal'><h2>Keep exploring</h2><p>Playing {E(t)} live? Follow Ray on <a href='{FOLLOW_PROFILE}' rel='noopener'>X @RRendalsvik</a> for streams, polls and clips. See every game in <a href='{P}/{fr}/{slugify(s)}/'>{E(s)}</a> or the whole <a href='{P}/{fr}/'>{E(meta['site'])}</a> guide" + (f", and catch the latest <a href='{news_url(fr)}'>{E(f)} news</a>." if meta["feeds"] else ".") + "</p></section>")
     if srcs:
         parts.append("<section class='sources'><h2>Sources</h2><ul>" + "".join(f"<li><a href='{E(u)}' rel='nofollow noopener'>{E(re.sub(r'^https?://(www\\.)?','',u).split('/')[0])}</a></li>" for u in srcs[:6]) + "</ul></section>")
     body = "\n".join(parts)
@@ -733,7 +745,7 @@ def build_franchise(fr, manifest):
             f"<section class='reveal'><h2>Where it all began</h2><div class='grid'>" + "".join(game_tile(x, fr) for x in starters) + "</div></section>")
     if meta["feeds"]:
         body += f"<section class='reveal'><h2>{E(f)} news</h2><div class='grid'>" + tile(f"{news_url(fr)}", f"{f} News", "Updated daily", [f"Fresh, friendly {f} headlines from trusted outlets, gathered by Ray", f"Today's happiest {f} stories", f"Catch up on {f} in a minute", f"{f} news with an RSS feed"], fr=fr, big=True) + "</div></section>"
-    body += follow_box(follow_lines(f)) + f"<p>More guides, news and tools live on the hub: <a href='{HUB}/en/franchises/{fr}?utm_source=ghpages-{fr}'>{E(f)} on RR Plays</a>.</p>"
+    body += follow_box(follow_lines(f)) + f"<p>Streams, polls and {E(f)} clips happen on X: <a href='{FOLLOW_PROFILE}' rel='noopener'>follow Ray @RRendalsvik</a>.</p>"
     title = f"{f} Games Guide: Every {f} Game, Series & Nintendo Switch Tips | RR Plays"
     crumbs = [("Home", f"{P}/"), (meta["site"], f"{P}/{fr}/")]
     cp = {"@type": "CollectionPage", "name": meta["site"], "url": base, "about": {"@type": "VideoGameSeries", "name": f}, "hasPart": [{"@type": "CollectionPage", "name": s, "url": f"{base}{slugify(s)}/"} for s in groups]}
@@ -772,7 +784,7 @@ def build_news(slug, title, feeds, src, accent="#e0242b", accent2="#2a6df4", pat
             key = re.sub(r"\W+", "", it["title"].lower())
             if key not in seen and ok_item(it):
                 seen.add(key); it = dict(it); it["dt"] = datetime.fromisoformat(it["dt"]); items.append(it)
-        archive[slug] = [dict(title=i["title"], link=i["link"], source=i["source"], outlet=i["outlet"], dt=i["dt"].isoformat()) for i in items][:300]
+        archive[slug] = [dict(title=i["title"], link=unhub(i["link"]), source=i["source"], outlet=i["outlet"], dt=i["dt"].isoformat()) for i in items][:300]
     items.sort(key=lambda i: i["dt"], reverse=True)
     items = items[:120]
     rel = path or f"news/{slug}"
@@ -785,7 +797,7 @@ def build_news(slug, title, feeds, src, accent="#e0242b", accent2="#2a6df4", pat
     byday = {}
     for it in items: byday.setdefault(it["dt"].strftime("%A, %d %B %Y"), []).append(it)
     body = [f"<h1>{E(n)} <span class='accent'>News</span></h1>", blurb("p", news_intro(n, about), cls="lead blurb"), gallery(imgs, f"{n} news pictures")]
-    if not items: body.append(f"<p>Fresh headlines are on their way. Meanwhile, the latest stories are on the <a href='{HUB}/en/news'>RR Plays News Desk</a>.</p>")
+    if not items: body.append(f"<p>Fresh headlines are on their way. Meanwhile, browse <a href='{P}/news/'>all news topics</a> or follow <a href='{FOLLOW_PROFILE}' rel='noopener'>Ray on X</a> for live updates.</p>")
     for day, lst in byday.items():
         body.append(f"<section class='news-day reveal'><h2>{E(day)}</h2><ul class='news-list'>")
         for it in lst:
@@ -793,7 +805,7 @@ def build_news(slug, title, feeds, src, accent="#e0242b", accent2="#2a6df4", pat
             body.append(f"<li><a class='news-item sel' href='{E(it['source'])}' rel='noopener nofollow' target='_blank'><b>{E(it['title'])}</b>{o}</a></li>")
         body.append("</ul></section>")
     body.append(follow_box(follow_lines(n)))
-    body.append(f"<p>Read full stories and guides on <a href='{HUB}/en/news?utm_source=ghpages-news'>RR Plays</a>. Subscribe with any reader: <a href='{P}/{rel}/feed.xml'>{E(n)} RSS</a>. Browse <a href='{P}/news/'>all news topics</a> or get the weekly <a href='{P}/newsletter/'>Switch 2 Sunday newsletter</a>.</p>")
+    body.append(f"<p>Get live reactions on <a href='{FOLLOW_PROFILE}' rel='noopener'>X @RRendalsvik</a>. Subscribe with any reader: <a href='{P}/{rel}/feed.xml'>{E(n)} RSS</a>. Browse <a href='{P}/news/'>all news topics</a> or get the weekly <a href='{P}/newsletter/'>Switch 2 Sunday newsletter</a>.</p>")
     if fr:
         crumbs = [("Home", f"{P}/"), (FR[fr]["site"], f"{P}/{fr}/"), (f"{n} News", f"{P}/{rel}/")]
     else:
@@ -846,7 +858,7 @@ def build_newsletter(archive):
     body = ["<h1>Switch 2 <span class='accent'>Sunday</span></h1>", blurb("p", v, cls="lead blurb"), gallery(imgs, "Newsletter pictures")]
     issues = [i for i in got if ok_item(i)]
     if issues:
-        body.append("<section class='reveal'><h2>Issues</h2><ul class='news-list'>" + "".join(f"<li><a class='news-item sel' href='{E(i['link'])}'><b>{E(i['title'])}</b><span class='o'>{E(i['dt'].strftime('%d %b %Y'))}</span></a></li>" for i in issues) + "</ul></section>")
+        body.append("<section class='reveal'><h2>Issues</h2><ul class='news-list'>" + "".join(f"<li><a class='news-item sel' href='{E(unhub(i['link']))}'><b>{E(i['title'])}</b><span class='o'>{E(i['dt'].strftime('%d %b %Y'))}</span></a></li>" for i in issues) + "</ul></section>")
     # Switch 2 Sunday pro-template issue preview (page only; never added to newsletter/feed.xml before the Sunday 04:30 publish)
     _prev = os.path.join(HERE, "newsletter", "issues", "2026-12-20.fragment.html")
     if os.path.exists(_prev):
@@ -854,13 +866,13 @@ def build_newsletter(archive):
     wk = [i for i in top if ok_item(i)]
     if wk:
         body.append("<section class='reveal'><h2>This week's top stories</h2><ul class='news-list'>" + "".join(f"<li><a class='news-item sel' href='{E(i['source'])}' rel='noopener nofollow' target='_blank'><b>{E(i['title'])}</b><span class='o'>Opens the original story</span></a></li>" for i in wk[:10]) + "</ul></section>")
-    body.append(f"<section class='reveal' id='subscribe'><h2>Get it every Sunday</h2><div class='panel'><p>Read each issue on the hub or follow it with any feed reader. It is free, and you can stop anytime.</p><p><a class='btn sel' href='{NEWSLETTER_PAGE}'>Get Switch 2 Sunday</a> <a class='btn ghost sel' href='{P}/newsletter/feed.xml'>Newsletter RSS</a></p><p class='sources'>We only send the weekly Nintendo newsletter, and you can unsubscribe anytime.</p></div></section>")
+    body.append(f"<section class='reveal' id='subscribe'><h2>Get it every Sunday</h2><div class='panel'><p>Get each issue by email or follow it with any feed reader. It is free, and you can stop anytime.</p>" + nl_form("Get Switch 2 Sunday") + f"<p><a class='btn ghost sel' href='{P}/newsletter/feed.xml'>Newsletter RSS</a></p><p class='sources'>We only send the weekly Nintendo newsletter, and you can unsubscribe anytime.</p></div></section>")
     body.append("<section class='reveal'><h2>Newsletters by topic</h2><div class='grid'>" + "".join(tile(f"{P}/news/{s}/", f"{n} news", "Topic feed", [f"{NEWS_ABOUT[s][0].upper() + NEWS_ABOUT[s][1:]}", f"Follow {n} news by RSS", f"{n} headlines, updated daily", f"The friendliest {n} stories"]) for s, n in NEWS.items()) + "</div></section>")
     body.append(follow_box(follow_lines("Switch 2")))
     crumbs = [("Home", f"{P}/"), ("Newsletter", f"{P}/newsletter/")]
     d = os.path.join(OUT, "newsletter")
     write(os.path.join(d, "index.html"), page("Switch 2 Sunday: Free Weekly Nintendo Newsletter by Ray | RR Plays", clip(v[0]), base, "\n".join(body), crumbs, og_img=nc, graph=[{"@type": "CollectionPage", "name": "Switch 2 Sunday", "url": base, "author": {"@id": f"{BASE}/#ray"}}], section="newsletter", feed=f"{P}/newsletter/feed.xml", feed_title="Switch 2 Sunday", images=imgs))
-    ri = [dict(title=i["title"], link=i["link"], date=rfc822(i["dt"]), desc="Switch 2 Sunday issue") for i in issues] or [dict(title=i["title"], link=i["source"], date=rfc822(i["dt"]), desc="Top story this week") for i in wk[:10]]
+    ri = [dict(title=i["title"], link=unhub(i["link"]), date=rfc822(i["dt"]), desc="Switch 2 Sunday issue") for i in issues] or [dict(title=i["title"], link=i["source"], date=rfc822(i["dt"]), desc="Top story this week") for i in wk[:10]]
     write(os.path.join(d, "feed.xml"), rss("Switch 2 Sunday", base, "Ray's weekly Nintendo newsletter.", ri, base + "feed.xml"))
     write(os.path.join(d, "sitemap.xml"), sitemap([(base, TODAY.strftime("%Y-%m-%d"), imgs)]))
     reg("Switch 2 Sunday newsletter", base, "Weekly newsletter", "email subscribe", 2)
@@ -886,7 +898,7 @@ def build_root(fr_counts, news_counts, groups_by_fr):
             follow_box(follow_lines("Nintendo")),
             "<section class='reveal'><h2>News by topic</h2><div class='grid'>" + tile(f"{P}/news/", "RR Plays Newsstand", "All topics", ["Every Nintendo news topic on one friendly front page", "All the happy headlines, sorted by topic", "Start your Nintendo news day here", "Switch 2, Zelda, Pokémon and more"], big=True) + news_tiles + "</div></section>",
             f"<section class='reveal'><h2>Switch 2 Sunday</h2><div class='panel'>" + blurb("p", ["Ray's free weekly Nintendo newsletter with the happiest Switch 2 news of the week.", "One cheerful round-up of the Nintendo week, every Sunday.", "New games, sweet updates and tips, gathered for you weekly.", "The best of the Nintendo week in a few friendly minutes."]) + f"<p><a class='btn sel' href='{P}/newsletter/'>Read Switch 2 Sunday</a></p></div></section>",
-            f"<section class='reveal'><h2>About Ray</h2><div class='panel'><p>Hi, I'm Ray. I stream Nintendo Switch 2 games, from Mario Kart World to Donkey Kong Bananza, and I built the RR Plays Network as a happy, all-ages place to learn about the games we love. Come say hi on <a href='{gox('gh-root-about')}' rel='noopener'>X @RRendalsvik</a>, where the streams and polls happen.</p><p>The main hub with guides, a wiki and tools is <a href='{HUB}/en?utm_source=ghpages-root'>rr-plays.apps.grok.bot</a>.</p></div></section>"]
+            f"<section class='reveal'><h2>About Ray</h2><div class='panel'><p>Hi, I'm Ray. I stream Nintendo Switch 2 games, from Mario Kart World to Donkey Kong Bananza, and I built the RR Plays Network as a happy, all-ages place to learn about the games we love. Come say hi on <a href='{gox('gh-root-about')}' rel='noopener'>X @RRendalsvik</a>, where the streams and polls happen.</p><p>Every guide, wiki page and news desk lives on the <a href='{BASE}/'>RR Plays Network</a>.</p></div></section>"]
     langs = "".join(f"<a class='chip sel' href='{P}/{l}/' hreflang='{l}' lang='{l}' data-lang-pick>{E(LANG_NAMES[l])}</a>" for l in LANGS)
     body.insert(4, "<section class='reveal' id='languages'><h2>Ray's guides in your language</h2><div class='panel'><p>Every series guide, the most-loved game pages, the newsstand and Switch 2 Sunday are written for players in "
                 + str(len(LANGS)) + " more languages. Visitors are taken straight to their own language, and you can switch anytime with the language button at the top of every page.</p>"
@@ -1094,7 +1106,7 @@ def L_newsletter(lang, L):
     nc = card(f"media/cards/{lang}/newsletter.webp", f"Switch 2 Sunday · {N['lead'][1]}", "Switch 2 Sunday")
     imgs = [i for i in [nc] + L_pool(lang, ["family", "switch2"], "newsletter" + lang, 2) if i]
     body = ["<h1>Switch 2 <span class='accent'>Sunday</span></h1>", blurb("p", N["lead"], cls="lead blurb"), gallery(imgs, "Switch 2 Sunday"),
-            f"<section class='reveal' id='subscribe'><h2>{E(N['sub_h'])}</h2><div class='panel'><p>{E(N['sub'])}</p><p><a class='btn sel' href='{NEWSLETTER_PAGE}'>{E(N['btn'])}</a> <a class='btn ghost sel' href='{P}/newsletter/feed.xml'>{E(N['rss'])}</a></p><p class='sources'>{E(N['consent'])}</p></div></section>",
+            f"<section class='reveal' id='subscribe'><h2>{E(N['sub_h'])}</h2><div class='panel'><p>{E(N['sub'])}</p>" + nl_form(N['btn']) + f"<p><a class='btn ghost sel' href='{P}/newsletter/feed.xml'>{E(N['rss'])}</a></p><p class='sources'>{E(N['consent'])}</p></div></section>",
             follow_box([_fmt(x, x="Switch 2") for x in L["follow"]], lang)]
     write(os.path.join(OUT, lang, "newsletter", "index.html"), page(N["title"], clip(N["lead"][0]), canon, "\n".join(body), [(u["home"], f"{P}/{lang}/"), (u["newsletter"], f"{P}/{lang}/newsletter/")],
           og_img=nc, graph=[{"@type": "CollectionPage", "name": "Switch 2 Sunday", "url": canon, "inLanguage": lang, "author": {"@id": f"{BASE}/#ray"}}], section="newsletter", feed=f"{P}/newsletter/feed.xml", feed_title="Switch 2 Sunday", images=imgs, lang=lang))

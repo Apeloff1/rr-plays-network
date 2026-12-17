@@ -2,7 +2,7 @@
 
 > All-ages Nintendo fan guides by Ray (@RRendalsvik on X): 438 games across Pokémon, Mario, Donkey Kong, Kirby, Metroid, Mega Man and Castlevania, with release years, original platforms, genres, developers, fun facts and Nintendo Switch / Switch 2 play tips. Unofficial fan site, not affiliated with Nintendo.
 
-Updated 2026-12-16. Each game page lists its sources at the bottom. Guides are also available in Deutsch, Polski, Русский, Español, Español (México), Français, Italiano, Português (Brasil), Nederlands, Norsk (bokmål), Afrikaans, 日本語, 简体中文.
+Updated 2026-12-17. Each game page lists its sources at the bottom. Guides are also available in Deutsch, Polski, Русский, Español, Español (México), Français, Italiano, Português (Brasil), Nederlands, Norsk (bokmål), Afrikaans, 日本語, 简体中文.
 
 ## Series guides
 - [Pokémon Pages](https://apeloff1.github.io/rr-plays-network/pokemon/): every Pokémon game (77), with release dates, facts and Switch tips
