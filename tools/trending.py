@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# House style (17 Dec 2026): trending page and feed text follows /workspace/social/style/STYLE.md, style_tag positive-heartfelt-juxtaposition-helpful (positive, heartfelt juxtaposition, abundantly helpful).
 # rr-trending-owner: radar-desk (master copy: /workspace/social/radar-pipeline/trending_site.py)
 """Trending now layer for the RR Plays Network (runs after build.py and tools/systems_site.py, also in the 6-hourly refresh).
 Reads repo-local data only: trending/data/articles.json (written by the radar desk on the build box).
