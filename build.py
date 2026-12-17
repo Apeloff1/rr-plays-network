@@ -1303,6 +1303,27 @@ def _gc_section(tag, before):
     if 'rel="me noopener"' in tag or tail.endswith("<li>"): return "footer-accounts"
     if re.search(r"</p>\s*<p>$", tail): return "footer-note"
     return "content"
+# ---------------- journeys (conversion, activation, retention) ----------------
+# assets/journey.js is loaded by assets/site.js after the page settles. This pass only keeps the static
+# hooks it upgrades in place (so nothing jumps) and the small redirects that keep every crosslink alive.
+STARTER_HOOK = ("<section class='reveal' id='starter' data-starter><div class='panel'><h2>Your Nintendo Starter Pack</h2>"
+                "<p>Three quick taps, a whole network that feels made for you: pick where you play, the series that makes you smile and what would make your day, "
+                "and get the right guides, release dates and deals in one friendly path.</p>"
+                f"<p><a class='btn sel' href='{P}/start/'>Build my Starter Pack</a></p></div></section>")
+JOURNEY_REDIRECTS = {"mario": ("/mario/news/", "Mario News"), "donkey-kong": ("/donkey-kong/news/", "Donkey Kong News"),
+                     "mega-man": ("/trending/mega-man/", "Mega Man trending now"), "castlevania": ("/trending/castlevania/", "Castlevania trending now")}
+def journey_pass():
+    """Idempotent; runs at the end of goatcounter_pass(), so every build path (full, --news-only, systems, trending) keeps it."""
+    home = os.path.join(OUT, "index.html")
+    if os.path.exists(home):
+        s = open(home, encoding="utf-8").read()
+        if "data-starter" not in s and "<section class='reveal' id='series'>" in s:
+            s = s.replace("<section class='reveal' id='series'>", STARTER_HOOK + "\n<section class='reveal' id='series'>", 1)
+            open(home, "w", encoding="utf-8").write(s)
+    for fr, (target, label) in JOURNEY_REDIRECTS.items():
+        if not os.path.exists(os.path.join(OUT, "news", fr, "index.html")) and os.path.exists(os.path.join(OUT, target.strip("/"), "index.html")):
+            redirect_page(f"news/{fr}", target, label)
+
 def goatcounter_pass():
     """Add the GoatCounter script to every page and mark every X follow link as a click event.
     Idempotent, and runs after every build (including the 6-hourly news refresh)."""
@@ -1327,6 +1348,7 @@ def goatcounter_pass():
         if s != orig:
             open(f, "w", encoding="utf-8").write(s); pages += 1
     print("goatcounter: pages updated", pages, "x follow links tagged", tagged)
+    journey_pass()
 
 def main():
     only_news = "--news-only" in sys.argv

@@ -185,6 +185,57 @@ def build_answers(gs):
     emit("answers/", "Nintendo Questions Answered: Mario, Pokémon, Kirby and More | RR Plays", "Clear, sourced answers about Mario, Pokémon, Donkey Kong, Kirby, Metroid, Mega Man and Castlevania games, including Switch 2 availability.", body, [("Home", f"{P}/"), ("Answers", f"{P}/answers/")], [], imgs)
     return sum(x[2] for x in idx)
 
+
+# ---------- Starter Pack (activation): /start/ page + /api/starter.json picks ----------
+STARTER_INTRO = {
+    "pokemon": "A pocket monster journey that began on a tiny Game Boy screen and now fills a whole Switch 2 world.",
+    "mario": "From one red cap on an 8-bit screen to a festival of karts, parties and open worlds, Mario still says yes to joy.",
+    "donkey-kong": "The barrel-throwing rival of 1981 became one of Nintendo's warmest heroes, and his jungle keeps growing.",
+    "kirby": "A little pink puff with a huge appetite for kindness, as cozy on a Game Boy as on Switch 2.",
+    "metroid": "Lonely corridors, brave discoveries: Samus turns quiet exploration into pure wonder, then and now.",
+    "mega-man": "Blue Bomber, big heart: tight 8-bit platforming that still feels brand new in today's collections.",
+    "castlevania": "Gothic halls and gentle-hearted heroes: a classic castle that welcomes every new adventurer.",
+}
+
+def starter_picks(gs):
+    out = {}
+    for fr in B.FR:
+        mine = [g for g in gs if g["franchise"] == fr]
+        def how(g): return (g.get("switch") or "").split(".")[0][:90]
+        native = sorted([g for g in mine if (g.get("switch") or "").startswith("Native")], key=lambda g: -(yr(g) or 0))
+        classic = sorted([g for g in mine if g.get("switch") and not g["switch"].startswith(("Native", "No Switch"))], key=lambda g: (yr(g) or 9999))
+        anyg = sorted(mine, key=lambda g: -(yr(g) or 0))
+        rel = lambda g: g["url"].replace(BASE, P)
+        pack = lambda lst: [dict(t=g["title"], u=rel(g), y=yr(g), how=how(g)) for g in lst[:4]]
+        out[fr] = dict(name=B.FR[fr]["name"], hub=f"{P}/{fr}/", switch=pack(native or anyg), classic=pack(classic or anyg))
+    return out
+
+def build_start(gs):
+    picks = starter_picks(gs)
+    wj("api/starter.json", dict(updated=NOW.isoformat(), about="Starter Pack picks by series: games you can play on Nintendo Switch / Switch 2 today, newest first, plus classics in Nintendo Classics or collections.", follow="https://x.com/RRendalsvik", series=picks))
+    imgs = img("start")
+    cards = []
+    for fr, p in picks.items():
+        li = "".join(f"<li><a href='{E(g['u'])}'>{E(g['t'])}</a>" + (f" <span class='k'>{g['y']}</span>" if g.get("y") else "") + (f"<br><small>{E(g['how'])}</small>" if g.get("how") else "") + "</li>" for g in (p["switch"][:2] + [x for x in p["classic"][:2] if x not in p["switch"][:2]]))
+        cards.append(f"<div class='panel'><h3><a href='{P}/{fr}/'>{E(p['name'])}</a></h3><p>{E(STARTER_INTRO.get(fr, ''))}</p><ul>{li}</ul></div>")
+    hook = (f"<section class='reveal' id='starter' data-starter><div class='panel'><h2>Build your Starter Pack in three taps</h2>"
+            f"<p>Tell the page where you play, which series makes you smile and what would make your day. You get a tailored path through Ray's guides, release dates and deals, saved right here in your browser for next time.</p>"
+            f"<p><a class='btn sel' href='#series-picks'>Browse the picks by series</a></p></div></section>")
+    body = (f"<section class='hero reveal'><h1>Your Nintendo <span class='accent'>Starter Pack</span></h1><p class='lead'>Forty years of Nintendo can feel like a mountain, but the first step is a tiny, happy one. Pick a console, a favourite series and a mood, and Ray's network turns into your own little Nintendo corner: the right guide, the next release date and today's best deal, ready when you are.</p></section>"
+            + B.gallery(imgs, "Nintendo Starter Pack") + hook
+            + f"<section class='reveal' id='series-picks'><h2>Where to start, series by series</h2><p>Each list mixes a game you can play on Nintendo Switch or Switch 2 today with a classic that lives on in Nintendo Classics or a collection, so yesterday's legends and today's adventures sit side by side.</p><div class='grid'>{''.join(cards)}</div></section>"
+            + f"<section class='reveal'><h2>What your Starter Pack remembers</h2><div class='grid'>"
+            + "".join(f"<div class='panel'><h3>{E(a)}</h3><p>{E(b)}</p></div>" for a, b in [
+                ("Your saved games and dates", "Tap Save on any game or Remind me on any release. Your list waits for you, and the dates export straight to your calendar."),
+                ("What is new since your last visit", "Come back any time and see the fresh trending pages, the releases coming up and your saved dates that are close."),
+                ("Your reading trail", "Pick up exactly where you left off, whether you were on the RR Plays Network or Ray's home page."),
+                ("Nothing leaves your browser", "Everything is kept on your own device. No account, no sign-up, and you can start over with one tap.")])
+            + "</div></section>"
+            + follow("Ray shares the news, deals and cozy streams that match your Starter Pack every day on X @RRendalsvik.")
+            + f"<section class='reveal'><h2>Keep exploring</h2><p>See the <a href='{P}/releases/'>release calendar</a>, today's <a href='{P}/deals/'>eShop deals</a>, <a href='{P}/answers/'>quick answers</a> and the <a href='{P}/trending/'>trending now</a> desk, or get <a href='{P}/newsletter/'>Switch 2 Sunday</a> by email.</p></section>")
+    emit("start/", "Nintendo Starter Pack: Where to Begin with Mario, Pokémon, Kirby and More | RR Plays", "Where to start with Pokémon, Mario, Donkey Kong, Kirby, Metroid, Mega Man and Castlevania: games to play on Switch and Switch 2 today, classics, release dates and deals, tailored in three taps.", body, [("Home", f"{P}/"), ("Starter Pack", f"{P}/start/")], [], imgs)
+    return picks
+
 # ---------- follow landing ----------
 def build_follow(up, deals):
     imgs = img("follow")
@@ -195,8 +246,10 @@ def build_follow(up, deals):
              ("Trivia, tips and memories", "Little facts that make big favourites feel brand new again.")]
     pk = "".join(f"<div class='panel'><h3>{E(a)}</h3><p>{E(b)}</p></div>" for a, b in perks)
     body = (f"<section class='hero reveal'><h1>Follow Ray on X</h1><p class='lead'>One follow, a whole world of Nintendo joy. @RRendalsvik is where Ray shares news, deals, streams and friendly fan chat every single day.</p>"
-            f"<p><a class='btn sel' href='{B.FOLLOW}' rel='noopener' target='_blank'>𝕏 Follow @RRendalsvik</a></p></section>"
+            f"<p><a class='btn sel' href='{B.FOLLOW}' rel='noopener' target='_blank' data-j-surface='follow-hero'>𝕏 Follow @RRendalsvik</a></p>"
+            f"<p class='k'>Free, all-ages and all Nintendo. A few friendly posts a day, never anything unkind, and you can unfollow anytime.</p></section>"
             + B.gallery(imgs, "Follow Ray") + f"<section class='reveal'><h2>What you get</h2><div class='grid'>{pk}</div></section>"
+            + f"<section class='reveal'><h2>How it fits together</h2><ol><li><b>Follow on X:</b> the news, deals and stream alerts arrive in your feed the moment they land.</li><li><b>Join the <a href='https://discord.gg/n2mPDVCrST' rel='noopener' data-j-surface='follow-steps'>Discord hub</a>:</b> chat about the games with a cozy, welcoming crowd.</li><li><b>Read <a href='{P}/newsletter/' data-j-surface='follow-steps'>Switch 2 Sunday</a>:</b> the whole Nintendo week in a few happy minutes.</li><li><b>Build your <a href='{P}/start/' data-j-surface='follow-steps'>Starter Pack</a>:</b> guides, dates and deals tailored to you.</li></ol><p><a class='btn sel' href='{B.FOLLOW}' rel='noopener' target='_blank' data-j-surface='follow-steps'>𝕏 Follow @RRendalsvik</a></p></section>"
             + (f"<section class='reveal'><h2>Coming up soon</h2><ul>{nxt}</ul><p><a href='{P}/releases/'>Full release calendar</a></p></section>" if nxt else "")
             + f"<section class='reveal'><h2>Prefer email?</h2><p>Get the free Switch 2 Sunday newsletter every week.</p>{B.nl_form('Get Switch 2 Sunday')}</section>")
     emit("follow/", "Follow Ray on X: Daily Nintendo News, Deals and Streams | RR Plays", "Follow @RRendalsvik on X for friendly Nintendo news, eShop deals, release dates, trivia and cozy live streams by Ray.", body, [("Home", f"{P}/"), ("Follow Ray", f"{P}/follow/")], [], imgs)
@@ -275,7 +328,7 @@ def inject_hubs():
 
 def main():
     gs = games(); cal = calendar(); items = news_items(None, 200)
-    deals = build_deals(); up = build_releases(cal); anniv = build_anniv(gs); nqa = build_answers(gs); build_follow(up, deals)
+    deals = build_deals(); up = build_releases(cal); anniv = build_anniv(gs); nqa = build_answers(gs); build_follow(up, deals); build_start(gs)
     feeds(items); st = api(gs, up, deals, anniv, items, nqa); sitemap_and_meta(); inject_hubs()
     B.goatcounter_pass()
     print("systems_site", json.dumps(st), "pages", len(PAGES))

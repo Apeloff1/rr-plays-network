@@ -1,0 +1,381 @@
+{
+ "updated": "2026-12-17T16:58:51.423224+00:00",
+ "about": "Starter Pack picks by series: games you can play on Nintendo Switch / Switch 2 today, newest first, plus classics in Nintendo Classics or collections.",
+ "follow": "https://x.com/RRendalsvik",
+ "series": {
+  "pokemon": {
+   "name": "Pokémon",
+   "hub": "/rr-plays-network/pokemon/",
+   "switch": [
+    {
+     "t": "Pokémon Winds and Waves",
+     "u": "/rr-plays-network/pokemon/pokemon-winds-and-waves/",
+     "y": 2027,
+     "how": "Native Nintendo Switch 2 release (upcoming)"
+    },
+    {
+     "t": "Pokémon Champions",
+     "u": "/rr-plays-network/pokemon/pokemon-champions/",
+     "y": 2026,
+     "how": "Native Nintendo Switch release"
+    },
+    {
+     "t": "Pokémon Pokopia",
+     "u": "/rr-plays-network/pokemon/pokemon-pokopia/",
+     "y": 2026,
+     "how": "Native Nintendo Switch 2 release"
+    },
+    {
+     "t": "Detective Pikachu Returns",
+     "u": "/rr-plays-network/pokemon/detective-pikachu-returns/",
+     "y": 2023,
+     "how": "Native Nintendo Switch release"
+    }
+   ],
+   "classic": [
+    {
+     "t": "Pokémon Yellow",
+     "u": "/rr-plays-network/pokemon/pokemon-yellow/",
+     "y": 1998,
+     "how": "Switch remake: Pokémon: Let's Go, Pikachu! and Let's Go, Eevee! (Nintendo Switch, 2018)"
+    },
+    {
+     "t": "Pokémon Trading Card Game",
+     "u": "/rr-plays-network/pokemon/pokemon-trading-card-game/",
+     "y": 1998,
+     "how": "Nintendo Classics (Game Boy library) on Nintendo Switch / Switch 2 via Nintendo Switch Onl"
+    },
+    {
+     "t": "Pokémon Stadium",
+     "u": "/rr-plays-network/pokemon/pokemon-stadium/",
+     "y": 1999,
+     "how": "Nintendo Classics (Nintendo 64 library) on Nintendo Switch / Switch 2 via Nintendo Switch "
+    },
+    {
+     "t": "Pokémon Snap",
+     "u": "/rr-plays-network/pokemon/pokemon-snap/",
+     "y": 1999,
+     "how": "Nintendo Switch via Nintendo Classics (Nintendo 64 library, 2022); sequel New Pokémon Snap"
+    }
+   ]
+  },
+  "donkey-kong": {
+   "name": "Donkey Kong",
+   "hub": "/rr-plays-network/donkey-kong/",
+   "switch": [
+    {
+     "t": "Donkey Kong Bananza",
+     "u": "/rr-plays-network/donkey-kong/donkey-kong-bananza/",
+     "y": 2025,
+     "how": "Native Nintendo Switch 2 release"
+    },
+    {
+     "t": "Donkey Kong Country: Tropical Freeze",
+     "u": "/rr-plays-network/donkey-kong/donkey-kong-country-tropical-freeze/",
+     "y": 2014,
+     "how": "Native Nintendo Switch release"
+    },
+    {
+     "t": "Donkey Kong Country Returns",
+     "u": "/rr-plays-network/donkey-kong/donkey-kong-country-returns/",
+     "y": 2010,
+     "how": "Native Nintendo Switch release"
+    }
+   ],
+   "classic": [
+    {
+     "t": "Donkey Kong (arcade)",
+     "u": "/rr-plays-network/donkey-kong/donkey-kong-arcade/",
+     "y": 1981,
+     "how": "Nintendo Classics (NES library) on Nintendo Switch / Switch 2 via Nintendo Switch Online"
+    },
+    {
+     "t": "Donkey Kong Jr.",
+     "u": "/rr-plays-network/donkey-kong/donkey-kong-jr/",
+     "y": 1982,
+     "how": "Nintendo Classics (NES library) on Nintendo Switch / Switch 2 via Nintendo Switch Online"
+    },
+    {
+     "t": "Donkey Kong 3",
+     "u": "/rr-plays-network/donkey-kong/donkey-kong-3/",
+     "y": 1983,
+     "how": "Nintendo Classics (NES library) on Nintendo Switch / Switch 2 via Nintendo Switch Online"
+    },
+    {
+     "t": "Donkey Kong Jr. Math",
+     "u": "/rr-plays-network/donkey-kong/donkey-kong-jr-math/",
+     "y": 1983,
+     "how": "Nintendo Classics (NES library) on Nintendo Switch / Switch 2 via Nintendo Switch Online"
+    }
+   ]
+  },
+  "mario": {
+   "name": "Mario",
+   "hub": "/rr-plays-network/mario/",
+   "switch": [
+    {
+     "t": "Mario Tennis Fever",
+     "u": "/rr-plays-network/mario/mario-tennis-fever/",
+     "y": 2026,
+     "how": "Native Nintendo Switch 2 release"
+    },
+    {
+     "t": "Yoshi and the Mysterious Book",
+     "u": "/rr-plays-network/mario/yoshi-and-the-mysterious-book/",
+     "y": 2026,
+     "how": "Native Nintendo Switch 2 release"
+    },
+    {
+     "t": "Mario Kart World",
+     "u": "/rr-plays-network/mario/mario-kart-world/",
+     "y": 2025,
+     "how": "Native Nintendo Switch 2 release"
+    },
+    {
+     "t": "Mario & Luigi: Brothership",
+     "u": "/rr-plays-network/mario/mario-and-luigi-brothership/",
+     "y": 2024,
+     "how": "Native Nintendo Switch release"
+    }
+   ],
+   "classic": [
+    {
+     "t": "Mario Bros.",
+     "u": "/rr-plays-network/mario/mario-bros/",
+     "y": 1983,
+     "how": "Nintendo Classics (NES library) on Nintendo Switch / Switch 2 via Nintendo Switch Online"
+    },
+    {
+     "t": "Wrecking Crew",
+     "u": "/rr-plays-network/mario/wrecking-crew/",
+     "y": 1984,
+     "how": "Nintendo Classics (NES library) on Nintendo Switch / Switch 2 via Nintendo Switch Online"
+    },
+    {
+     "t": "Super Mario Bros.",
+     "u": "/rr-plays-network/mario/super-mario-bros/",
+     "y": 1985,
+     "how": "Nintendo Classics (NES library) on Nintendo Switch / Switch 2 via Nintendo Switch Online"
+    },
+    {
+     "t": "Super Mario Bros.: The Lost Levels",
+     "u": "/rr-plays-network/mario/super-mario-bros-the-lost-levels/",
+     "y": 1986,
+     "how": "Nintendo Classics (NES library) on Nintendo Switch / Switch 2 via Nintendo Switch Online"
+    }
+   ]
+  },
+  "kirby": {
+   "name": "Kirby",
+   "hub": "/rr-plays-network/kirby/",
+   "switch": [
+    {
+     "t": "Kirby and the World Beyond",
+     "u": "/rr-plays-network/kirby/kirby-and-the-world-beyond/",
+     "y": 2027,
+     "how": "Native Nintendo Switch 2 release (upcoming)"
+    },
+    {
+     "t": "Kirby Air Riders",
+     "u": "/rr-plays-network/kirby/kirby-air-riders/",
+     "y": 2025,
+     "how": "Native Nintendo Switch 2 release"
+    },
+    {
+     "t": "Kirby's Return to Dream Land Deluxe",
+     "u": "/rr-plays-network/kirby/kirbys-return-to-dream-land-deluxe/",
+     "y": 2023,
+     "how": "Native Nintendo Switch release (February 24, 2023)"
+    },
+    {
+     "t": "Kirby's Dream Buffet",
+     "u": "/rr-plays-network/kirby/kirbys-dream-buffet/",
+     "y": 2022,
+     "how": "Native Nintendo Switch release"
+    }
+   ],
+   "classic": [
+    {
+     "t": "Kirby's Dream Land",
+     "u": "/rr-plays-network/kirby/kirbys-dream-land/",
+     "y": 1992,
+     "how": "Nintendo Classics (Game Boy library) on Nintendo Switch / Switch 2 via Nintendo Switch Onl"
+    },
+    {
+     "t": "Kirby's Adventure",
+     "u": "/rr-plays-network/kirby/kirbys-adventure/",
+     "y": 1993,
+     "how": "Nintendo Classics (NES library) on Nintendo Switch / Switch 2 via Nintendo Switch Online"
+    },
+    {
+     "t": "Kirby's Dream Course",
+     "u": "/rr-plays-network/kirby/kirbys-dream-course/",
+     "y": 1994,
+     "how": "Nintendo Classics (SNES library) on Nintendo Switch / Switch 2 via Nintendo Switch Online"
+    },
+    {
+     "t": "Kirby's Dream Land 2",
+     "u": "/rr-plays-network/kirby/kirbys-dream-land-2/",
+     "y": 1995,
+     "how": "Nintendo Classics (Game Boy library) on Nintendo Switch / Switch 2 via Nintendo Switch Onl"
+    }
+   ]
+  },
+  "mega-man": {
+   "name": "Mega Man",
+   "hub": "/rr-plays-network/mega-man/",
+   "switch": [
+    {
+     "t": "Mega Man Star Force Legacy Collection",
+     "u": "/rr-plays-network/mega-man/mega-man-star-force-legacy-collection/",
+     "y": 2026,
+     "how": "Native Nintendo Switch release"
+    },
+    {
+     "t": "Mega Man Battle Network Legacy Collection",
+     "u": "/rr-plays-network/mega-man/mega-man-battle-network-legacy-collection/",
+     "y": 2023,
+     "how": "Native Nintendo Switch release"
+    },
+    {
+     "t": "Mega Man Zero/ZX Legacy Collection",
+     "u": "/rr-plays-network/mega-man/mega-man-zero-zx-legacy-collection/",
+     "y": 2020,
+     "how": "Native Nintendo Switch release"
+    },
+    {
+     "t": "Mega Man 11",
+     "u": "/rr-plays-network/mega-man/mega-man-11/",
+     "y": 2018,
+     "how": "Native Nintendo Switch release"
+    }
+   ],
+   "classic": [
+    {
+     "t": "Mega Man",
+     "u": "/rr-plays-network/mega-man/mega-man/",
+     "y": 1987,
+     "how": "Nintendo Switch via Mega Man Legacy Collection (2018)"
+    },
+    {
+     "t": "Mega Man 2",
+     "u": "/rr-plays-network/mega-man/mega-man-2/",
+     "y": 1988,
+     "how": "Nintendo Switch via Mega Man Legacy Collection (2018)"
+    },
+    {
+     "t": "Mega Man 3",
+     "u": "/rr-plays-network/mega-man/mega-man-3/",
+     "y": 1990,
+     "how": "Nintendo Switch via Mega Man Legacy Collection (2018)"
+    },
+    {
+     "t": "Mega Man 4",
+     "u": "/rr-plays-network/mega-man/mega-man-4/",
+     "y": 1991,
+     "how": "Nintendo Switch via Mega Man Legacy Collection (2018)"
+    }
+   ]
+  },
+  "castlevania": {
+   "name": "Castlevania",
+   "hub": "/rr-plays-network/castlevania/",
+   "switch": [
+    {
+     "t": "Castlevania: Belmont's Curse",
+     "u": "/rr-plays-network/castlevania/castlevania-belmonts-curse/",
+     "y": 2026,
+     "how": "Native Nintendo Switch release"
+    },
+    {
+     "t": "Castlevania Advance Collection",
+     "u": "/rr-plays-network/castlevania/castlevania-advance-collection/",
+     "y": 2021,
+     "how": "Native Nintendo Switch release"
+    },
+    {
+     "t": "Castlevania Anniversary Collection",
+     "u": "/rr-plays-network/castlevania/castlevania-anniversary-collection/",
+     "y": 2019,
+     "how": "Native Nintendo Switch release"
+    }
+   ],
+   "classic": [
+    {
+     "t": "Castlevania",
+     "u": "/rr-plays-network/castlevania/castlevania/",
+     "y": 1986,
+     "how": "Nintendo Switch via Castlevania Anniversary Collection (2019); arcade version via Arcade A"
+    },
+    {
+     "t": "Castlevania II: Simon's Quest",
+     "u": "/rr-plays-network/castlevania/castlevania-ii-simons-quest/",
+     "y": 1987,
+     "how": "Nintendo Switch via Castlevania Anniversary Collection (2019)"
+    },
+    {
+     "t": "Haunted Castle",
+     "u": "/rr-plays-network/castlevania/haunted-castle/",
+     "y": 1988,
+     "how": "Nintendo Switch via Arcade Archives (2021) and Castlevania Dominus Collection (2024)"
+    },
+    {
+     "t": "Castlevania: The Adventure",
+     "u": "/rr-plays-network/castlevania/castlevania-the-adventure/",
+     "y": 1989,
+     "how": "Nintendo Switch via Castlevania Anniversary Collection (2019)"
+    }
+   ]
+  },
+  "metroid": {
+   "name": "Metroid",
+   "hub": "/rr-plays-network/metroid/",
+   "switch": [
+    {
+     "t": "Metroid Ravenous",
+     "u": "/rr-plays-network/metroid/metroid-ravenous/",
+     "y": 2027,
+     "how": "Native Nintendo Switch 2 release (upcoming)"
+    },
+    {
+     "t": "Metroid Prime Remastered",
+     "u": "/rr-plays-network/metroid/metroid-prime-remastered/",
+     "y": 2023,
+     "how": "Native Nintendo Switch release"
+    },
+    {
+     "t": "Metroid Dread",
+     "u": "/rr-plays-network/metroid/metroid-dread/",
+     "y": 2021,
+     "how": "Native Nintendo Switch release"
+    }
+   ],
+   "classic": [
+    {
+     "t": "Metroid",
+     "u": "/rr-plays-network/metroid/metroid/",
+     "y": 1986,
+     "how": "Nintendo Classics (NES library) on Nintendo Switch / Switch 2 via Nintendo Switch Online"
+    },
+    {
+     "t": "Metroid II: Return of Samus",
+     "u": "/rr-plays-network/metroid/metroid-ii-return-of-samus/",
+     "y": 1992,
+     "how": "Nintendo Classics (Game Boy library) on Nintendo Switch / Switch 2 via Nintendo Switch Onl"
+    },
+    {
+     "t": "Super Metroid",
+     "u": "/rr-plays-network/metroid/super-metroid/",
+     "y": 1994,
+     "how": "Nintendo Classics (SNES library) on Nintendo Switch / Switch 2 via Nintendo Switch Online"
+    },
+    {
+     "t": "Metroid Prime",
+     "u": "/rr-plays-network/metroid/metroid-prime/",
+     "y": 2003,
+     "how": "Nintendo Switch as Metroid Prime Remastered (2023)"
+    }
+   ]
+  }
+ }
+}

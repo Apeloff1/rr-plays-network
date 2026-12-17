@@ -124,14 +124,18 @@ const showNL=()=>{if(ls.g(NL)||d.querySelector("dialog[open]"))return;
  d.body.appendChild(dl);trap(dl);
  const close=()=>{done("dismissed");dl.close()};
  dl.querySelector(".x").addEventListener("click",close);dl.addEventListener("cancel",()=>done("dismissed"));dl.addEventListener("click",e=>{if(e.target===dl)close()});
- $$("[data-nl-go]",dl).forEach(a=>a.addEventListener("click",()=>done("signup")));
+ $("[data-nl-go]",dl).forEach(a=>a.addEventListener("click",()=>{done("signup");d.dispatchEvent(new CustomEvent("rr:nl",{detail:"signup"}))}));
   const fit="https://api.follow.it/subscription-form/T3d1ZW5GQkh6WEUzLzlkRGNPTnFDY0xEdGhwOTRFa09NZFl4dytFYk42bm1VOEZNeTh6VWxRSVFPVWRpZjc4a0RQOU1BaVRCL2RrSzg2NjQ0Y0E1dnZ2NzIyQitTQXMzeVd3VWk4NEZ4dXhDdjZvY0VKTmpSMjRyWlYxejRnT3p8SDludW4rR0U4Sm11T1B0bTcweExzOXVOb0Jqdm5iZ1czZXJGNU5YOTNRaz0=/8";
   const f=dl.querySelector("form");if(f){f.action=fit;f.method="post";f.addEventListener("submit",e=>{
   const inp=f.querySelector("input[type=email]");if(!inp.checkValidity()||!inp.value.trim()){e.preventDefault();inp.reportValidity();return}
   const hp=f.querySelector(".nl-hp");if(hp&&hp.value){e.preventDefault();return}
   if(hp)hp.disabled=true;
-  done("signup");
+  done("signup");d.dispatchEvent(new CustomEvent("rr:nl",{detail:"signup"}));
  });}
- dl.showModal();(dl.querySelector("input,a.btn")||dl.querySelector(".x")).focus()};
+ dl.showModal();(dl.querySelector("input,a.btn")||dl.querySelector(".x")).focus();d.dispatchEvent(new CustomEvent("rr:nl",{detail:"shown"}))};
 if(depth>=3&&!ls.g(NL)&&!location.pathname.includes("/newsletter/"))setTimeout(showNL,1400);
+
+/* journeys layer (Starter Pack, follow paths, welcome back, saved games): loaded after the page settles so it never slows the first paint */
+const jl=()=>{if(window.__rrj||d.getElementById("rrj-js"))return;const me=d.querySelector("script[src*='/assets/site.js']"),v=me?(me.src.split("?v=")[1]||""):"";const s=d.createElement("script");s.id="rrj-js";s.src=R+"/assets/journey.js"+(v?"?v="+v:"");s.defer=true;d.body.appendChild(s)};
+if(d.readyState==="complete")setTimeout(jl,200);else addEventListener("load",()=>setTimeout(jl,200),{once:true});
 })();
