@@ -248,7 +248,7 @@ def api(gs, up, deals, anniv, items, nqa):
     wj("api/graph.json", dict(nodes=nodes, edges=[dict(s=a, t=b, r=c) for a, b, c in edges]))
     tp = os.path.join(HERE, "data", "trending.json")
     trending = json.load(open(tp)) if os.path.exists(tp) else []
-    wj("api/trending.json", trending)
+    if not os.path.exists(os.path.join(OUT, "api", "trending.json")): wj("api/trending.json", trending)  # owned by the trend-radar pipeline
     st = dict(updated=NOW.isoformat(), games=len(gs), franchises=len(frs), upcoming=len(up), deals=len(deals), answers=nqa, headlines=len(items), trending=len(trending), follow="https://x.com/RRendalsvik")
     wj("api/status.json", st)
     wj("api/index.json", dict(name="RR Plays open Nintendo data", about="Free, friendly JSON about Nintendo-era games, releases and news by Ray. Please credit RR Plays and link https://x.com/RRendalsvik.",

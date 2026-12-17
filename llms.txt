@@ -100,4 +100,3 @@ Updated 2026-12-17. Each game page lists its sources at the bottom. Guides are a
 - [Follow Ray on X](https://apeloff1.github.io/rr-plays-network/follow/)
 - [Open data API (JSON)](https://apeloff1.github.io/rr-plays-network/api/index.json)
 - [Every headline feed](https://apeloff1.github.io/rr-plays-network/feeds/all.xml)
-- [Trending now](https://apeloff1.github.io/rr-plays-network/trending/): today's biggest Nintendo stories, explained with tips, then-and-now context and where to find them.
