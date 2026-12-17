@@ -85,6 +85,10 @@ def article_page(a, arts):
         body.append("<section class='reveal'><h2>What everyone is sharing</h2><ul class='news-list'>" + "".join(
             f"<li><a class='news-item sel' href='{E(h['link'])}' rel='noopener nofollow' target='_blank'><b>{E(h['title'])}</b><span class='o'>{E(h.get('outlet') or 'Source')} · opens the original story</span></a></li>" for h in a["headlines"][:8]) + "</ul></section>")
     body.append(yt_block(a))
+    if a.get("facts"):   # verified facts added by hand (kept by radar.py across refreshes)
+        body.append("<section class='reveal'><h2>What we know so far</h2><div class='panel'><ul>" + "".join(f"<li>{E(x)}</li>" for x in a["facts"]) + "</ul>"
+                    + ("<p class='sources'>Sources: " + " · ".join(f"<a href='{E(u)}' rel='noopener' target='_blank'>{E(n)}</a>" for n, u in a.get("facts_sources", [])) + "</p>" if a.get("facts_sources") else "")
+                    + "</div></section>")
     if a.get("then_now"):
         body.append("<section class='reveal'><h2>Then and now</h2><div class='panel'>" + paras(a["then_now"]) + "</div></section>")
     if a.get("tips"):
