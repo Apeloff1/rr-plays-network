@@ -1,5 +1,529 @@
 [
  {
+  "slug": "retro-hidden-online-dec17",
+  "lane": "retro",
+  "topic": "retro",
+  "topic_name": "Nintendo Classics",
+  "etype": "update",
+  "key": "retro|update|hidden-online",
+  "title": "Nintendo Classics update today (17 Dec 2026): what changed and how to grab it",
+  "h1": "Nintendo Classics update: what changed and how to grab it",
+  "desc": "Nintendo Switch Online Releases 3 New SNES Games for December 2026: explained kindly, with then and now, practical tips and what it means for players.",
+  "lead": [
+   "Nintendo Classics is the talk of the Nintendo community today: GameRant shares “Nintendo Switch Online Releases 3 New SNES Games for December 2026”. Here is the friendly version, with what changed and how to grab it.",
+   "From the first Nintendo Classics days to this morning's headline: “Nintendo Switch Online Releases 3 New SNES Games for December 2026”. Ray explains it kindly, with tips you can use tonight.",
+   "One headline, a whole community smiling: “Nintendo Switch Online Releases 3 New SNES Games for December 2026”. Here is what it means for players and how to enjoy it.",
+   "Small news, big smiles: “Nintendo Switch Online Releases 3 New SNES Games for December 2026”. Then and now, practical tips and where to find it, all in one place."
+  ],
+  "quick": [
+   "What: Nintendo Switch Online Releases 3 New SNES Games for December 2026 (GameRant).",
+   "Who is sharing it: 6 outlets.",
+   "First spotted: 15 Dec, 19:54 Oslo time.",
+   "Best next step: what changed and how to grab it, below."
+  ],
+  "headlines": [
+   {
+    "title": "Nintendo Switch Online Releases 3 New SNES Games for December 2026",
+    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9SeC0wcmhVNzBVdWlIbjdMQWVSdEg2QWhMcVJ1bEx2TkJIX19lMWFFSDJtSEs0Y1NFemtmN2syWGo3V2ZWUUkzNHREUDJpc1NxTkFwdXJmWFFjNGZLRWZUWS1CN0JTb0F4YVVIS253?oc=5",
+    "outlet": "GameRant",
+    "dt": "2026-12-15T18:54:48+00:00"
+   },
+   {
+    "title": "Nintendo Classics SNES games now share requested GameCube feature in Switch Online",
+    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQM09ydGkyc2FKMjFvd0VwTmhlU1dQZXJoZDJVaWxuWG1nWVRwdkc3d1BJcVNFWVZLRFVhZGFsUUtmMWtLQ0M0VGV3VWRaMVpVaUtJbzlqSXVzbDk5Q3BWZENhWHpuRFpBVkJOSXA5QkZvMWluczg0RXR1OS01M3VTSmY3SHB4Z0JpRzRxS21DTFRxaW9fSldDbWZWT21waUFqSy1MZ2RnZ2J1WEoxMUN2Tm1zV1FPSUZXZkVhb0h3R3NxcGJDT3c?oc=5",
+    "outlet": "Notebookcheck",
+    "dt": "2026-12-16T23:51:00+00:00"
+   },
+   {
+    "title": "Nintendo Switch Online Closes Out 2026 With Three SNES Titles",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQWVFuVnZZTWpPRm9ZN00wRWVlZEtqNGJ1dVFGSENGajJDX3VHRGFzbGVaN0FYVktDckJGYTliVjhXaGVRdUpTVFk1eGlwLWJZTEJnYjUtZlREOXdpZkFRSUxBUkVzNUhLSHgxLVhkanBnemNYU25GcjNhclJlaXFNNFZIamc3R21nTU0wTUYxM196S3BmRzMtbA?oc=5",
+    "outlet": "Bleeding Cool News",
+    "dt": "2026-12-16T05:42:11+00:00"
+   },
+   {
+    "title": "Three More SNES Games Just Landed On Nintendo Switch Online",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSG4wTGpWanhxanAwOHQ0QVVmVVZjN1U5QVFKZVdRTkF3Nlo1N3c1Mk5uOWNYWEVQTV9OUmhjeURrVGQ5TVg4MTdFblVLR0RYZmJfT3dIUEUxenBRVnZJamdkY1hzQlBjRXdvdDhKY2JaQmFnUXZNdHlRaHEzcE9vMUhDZE13M2FBOElxenZJQnRnbmFUZ2Nid1I2eHhwdVRzdUZuQUhFYTFBbjZOcW1ldkh3?oc=5",
+    "outlet": "Press Start Australia",
+    "dt": "2026-12-16T05:38:36+00:00"
+   },
+   {
+    "title": "Nintendo Switch Online Goes Nutz With SNES Update",
+    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5NNlplbG5oMVJOU29jbFdrVWRLSWdKbDBjdl9QaXhyNmYxd3F0Y1U4QTNDSjk0MEhGMWE3NE51TUF2UUozM3BqNGpiY2p2eG4xZ19nS3d2Nk1wa0M3YXIwb1Z2MXEzdTBLV3o2Qnh5aFg4MFF0ZExGZkticw?oc=5",
+    "outlet": "PopGeeks",
+    "dt": "2026-12-15T20:31:46+00:00"
+   },
+   {
+    "title": "December 2026 Nintendo Classics Include Umihara Kawase",
+    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQenBtSWJxeE1XRmVRdDQ1XzEzQWE0OG41dWswcFUzVzZzX0U1QTlCZUVpQnZLQjJlZ1dnNXFRRS1fUm5OdjVyUjk1LVBDNUY4d2pvbVN1MlhBSE5MYlBQSzBEY3E4bGpsMXJhdnhySkFQZGZVUGJOVl92SmVrcWQwVDd4WXB1eVRpa2c?oc=5",
+    "outlet": "Siliconera",
+    "dt": "2026-12-15T20:00:00+00:00"
+   }
+  ],
+  "then_now": [
+   "In 2018 Nintendo Switch Online opened with a shelf of NES favourites; today the Nintendo Classics library reaches all the way to GameCube games on Nintendo Switch 2 with the Expansion Pack.",
+   "Then, news like this travelled by magazine and playground chat. Now 6 outlets are sharing it within hours, and you can catch up in a minute right here."
+  ],
+  "tips": [
+   {
+    "h": "How to update in a few seconds",
+    "p": "On the HOME Menu, highlight the game, press the + or − button, choose Software Update, then Via the Internet. Your save data stays on your system."
+   },
+   {
+    "h": "Read the official notes",
+    "p": "Nintendo's support site lists the notes for its games' updates, so you know exactly what is new before you jump back in."
+   },
+   {
+    "h": "Make room first",
+    "p": "If the download pauses, check System Settings > Data Management to see your free space and archive a game you are not playing right now."
+   },
+   {
+    "h": "Try the new bits first",
+    "p": "Jump straight to whatever the update added. A fresh mode or track is the best excuse to invite a friend back in."
+   }
+  ],
+  "meaning": [
+   "An update means the game you already own just grew a little. Same cartridge or download, more to enjoy.",
+   "For Nintendo Classics fans it is a lovely reason to revisit a favourite, try something new, and share the moment with a friend."
+  ],
+  "play_today": [],
+  "faq": [
+   [
+    "What is trending in Nintendo Classics today?",
+    "GameRant shares “Nintendo Switch Online Releases 3 New SNES Games for December 2026”, and 6 outlets are covering it. Every source is linked on this page."
+   ],
+   [
+    "Where can I play Nintendo Classics games today?",
+    "Our series pages list where every game can be played on Nintendo Switch and Switch 2."
+   ],
+   [
+    "How do I follow Nintendo Classics news?",
+    "Subscribe to the Nintendo Classics trending RSS feed on this site, read Ray's weekly Switch 2 Sunday newsletter, and follow X @RRendalsvik for live reactions."
+   ]
+  ],
+  "video": null,
+  "tags": [
+   "Nintendo Classics",
+   "update",
+   "Nintendo",
+   "Switch 2",
+   "trending"
+  ],
+  "created": "2026-12-17T13:00:58.390370+00:00",
+  "updated": "2026-12-17T17:04:54.350995+00:00",
+  "score": 56,
+  "peak_score": 58,
+  "short_url": "https://tinyurl.com/rr-retro-hidden-online-dec17",
+  "style_tag": "positive-heartfelt-juxtaposition-helpful"
+ },
+ {
+  "slug": "pokemon-receive-series-dec17",
+  "lane": "pokemon",
+  "topic": "pokemon",
+  "topic_name": "Pokémon",
+  "etype": "news",
+  "key": "pokemon|news|receive-series",
+  "title": "Pokémon news today (17 Dec 2026): what it means and how to jump in",
+  "h1": "Pokémon news: what it means and how to jump in",
+  "desc": "Receive Play! Pokémon Prize Pack Series Ten at Your Local Play! Pokémon Store: explained kindly, with then and now, practical tips and what it means for players.",
+  "lead": [
+   "Pokémon is the talk of the Nintendo community today: Pokemon.com shares “Receive Play! Pokémon Prize Pack Series Ten at Your Local Play! Pokémon Store”. Here is the friendly version, with what it means and how to jump in.",
+   "From the first Pokémon days to this morning's headline: “Receive Play! Pokémon Prize Pack Series Ten at Your Local Play! Pokémon Store”. Ray explains it kindly, with tips you can use tonight.",
+   "One headline, a whole community smiling: “Receive Play! Pokémon Prize Pack Series Ten at Your Local Play! Pokémon Store”. Here is what it means for players and how to enjoy it.",
+   "Small news, big smiles: “Receive Play! Pokémon Prize Pack Series Ten at Your Local Play! Pokémon Store”. Then and now, practical tips and where to find it, all in one place."
+  ],
+  "quick": [
+   "What: Receive Play! Pokémon Prize Pack Series Ten at Your Local Play! Pokémon Store (Pokemon.com).",
+   "Who is sharing it: 2 outlets, including an official Nintendo source.",
+   "First spotted: 17 Dec, 17:06 Oslo time.",
+   "Best next step: what it means and how to jump in, below."
+  ],
+  "headlines": [
+   {
+    "title": "Receive Play! Pokémon Prize Pack Series Ten at Your Local Play! Pokémon Store",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPeXVqaVYtYVBjdVZkdV9OU2N5TU9Zcl9BNS1yQmg3VG43WjBfZzFlQlBlcE1TQUtBOTY4YW56UDBzSDZqdGl3OFpJNXI5R0NTVFR3SXd4V2gwelJPMktxOUNTT0RCZmtZMHUzQXhYUk5zQThJN0R0R3Y1SGdlZWVYSmxPemV2WHhZS1RuejlFR0lqeUVPQVNrWFlZa0xSYXpfU2hZdEVIZG4xTjQ?oc=5",
+    "outlet": "Pokemon.com",
+    "dt": "2026-12-17T16:06:21+00:00"
+   },
+   {
+    "title": "Play! Pokémon Prize Pack Series Ten Revealed",
+    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPd3BmZTR3YktETFNYQ1k4OUNkVWhFeUZuSFJtS0ZjVWRKRktCeUJOcUdHdjJ3TjVlMFhfa0FOWndCYk4zVl9udnhtVGhSM3hyd3FkMUFtQWowaWRiQ0ZrT1RTUXVKcHloRlczemJkSzRocTZpNnRkU1Q3ZkRQcTRickNXaEJWejg?oc=5",
+    "outlet": "PokeGuardian",
+    "dt": "2026-12-17T16:39:55+00:00"
+   }
+  ],
+  "then_now": [
+   "In 1996, Pokémon Red and Blue arrived on Game Boy. Today, Receive Play! Pokémon Prize Pack Series Ten at Your Local Play! Pokémon Store carries the same spark. A small start and a big family, and both are loved.",
+   "Then, we waited for the next magazine. Now the news reaches every player at once, and 2 outlets are already sharing this one.",
+   "Want to feel the then and the now yourself? Pokémon Stadium (1999) is playable today: Nintendo Classics (Nintendo 64 library) on Nintendo Switch / Switch 2 via Nintendo Switch Online + Expansion Pack."
+  ],
+  "tips": [
+   {
+    "h": "Read the original story",
+    "p": "Each headline on this page links straight to its source, so you get the details first-hand."
+   },
+   {
+    "h": "Follow the topic",
+    "p": "Subscribe to this lane's RSS feed and new stories land in your reader the moment they are explained here."
+   },
+   {
+    "h": "See where to play",
+    "p": "Our series pages show where each game can be played today on Nintendo Switch and Switch 2."
+   },
+   {
+    "h": "Talk about it live",
+    "p": "Ray reacts to Nintendo news live on X @RRendalsvik, and friendly questions are always welcome."
+   }
+  ],
+  "meaning": [
+   "Fresh news means more to look forward to. The headlines below link to every original source.",
+   "For Pokémon fans it is a lovely reason to revisit a favourite, try something new, and share the moment with a friend."
+  ],
+  "play_today": [
+   {
+    "fr": "pokemon",
+    "slug": "pokemon-yellow",
+    "title": "Pokémon Yellow",
+    "year": 1998,
+    "why": "First released in 1998 on Game Boy, Pokémon Yellow brings a role-playing adventure full of Pokémon charm. Developed…"
+   },
+   {
+    "fr": "pokemon",
+    "slug": "pokemon-legends-z-a",
+    "title": "Pokémon Legends: Z-A",
+    "year": 2025,
+    "why": "Step into Pokémon Legends: Z-A, a role-playing adventure from Game Freak first released in 2025 on Nintendo Switch…"
+   },
+   {
+    "fr": "pokemon",
+    "slug": "pokemon-champions",
+    "title": "Pokémon Champions",
+    "year": 2026,
+    "why": "Pokémon Champions is a strategy game from The Pokémon Works, first released in 2026 on Nintendo Switch. It is a…"
+   },
+   {
+    "fr": "pokemon",
+    "slug": "pokemon-pokopia",
+    "title": "Pokémon Pokopia",
+    "year": 2026,
+    "why": "Pokémon Pokopia is a simulation game developed by Game Freak and first released in 2026 on Nintendo Switch 2. It…"
+   }
+  ],
+  "faq": [
+   [
+    "What is trending in Pokémon today?",
+    "Pokemon.com shares “Receive Play! Pokémon Prize Pack Series Ten at Your Local Play! Pokémon Store”, and 2 outlets are covering it. Every source is linked on this page."
+   ],
+   [
+    "Where can I play Pokémon games today?",
+    "Pokémon Pokopia is a lovely pick: Native Nintendo Switch 2 release. Our series pages list where every game can be played on Nintendo Switch and Switch 2."
+   ],
+   [
+    "How do I follow Pokémon news?",
+    "Subscribe to the Pokémon trending RSS feed on this site, read Ray's weekly Switch 2 Sunday newsletter, and follow X @RRendalsvik for live reactions."
+   ]
+  ],
+  "video": null,
+  "tags": [
+   "Pokémon",
+   "news",
+   "Nintendo",
+   "Switch 2",
+   "trending"
+  ],
+  "created": "2026-12-17T17:04:54.350995+00:00",
+  "updated": "2026-12-17T17:04:54.350995+00:00",
+  "score": 59,
+  "peak_score": 59,
+  "short_url": "https://tinyurl.com/rr-pokemon-receive-series",
+  "style_tag": "positive-heartfelt-juxtaposition-helpful"
+ },
+ {
+  "slug": "metroid-scheduled-ravenous-dec17",
+  "lane": "metroid",
+  "topic": "metroid",
+  "topic_name": "Metroid",
+  "etype": "direct",
+  "key": "metroid|direct|scheduled-ravenous",
+  "title": "Metroid Direct moment today (17 Dec 2026): how to watch and what to do next",
+  "h1": "Metroid Direct moment: how to watch and what to do next",
+  "desc": "Metroid Ravenous Dirzect Scheduled for January 7, 2027: explained kindly, with then and now, practical tips and what it means for players.",
+  "lead": [
+   "Metroid is the talk of the Nintendo community today: FullCleared shares “Metroid Ravenous Dirzect Scheduled for January 7, 2027”. Here is the friendly version, with how to watch and what to do next.",
+   "From the first Metroid days to this morning's headline: “Metroid Ravenous Dirzect Scheduled for January 7, 2027”. Ray explains it kindly, with tips you can use tonight.",
+   "One headline, a whole community smiling: “Metroid Ravenous Dirzect Scheduled for January 7, 2027”. Here is what it means for players and how to enjoy it.",
+   "Small news, big smiles: “Metroid Ravenous Dirzect Scheduled for January 7, 2027”. Then and now, practical tips and where to find it, all in one place."
+  ],
+  "quick": [
+   "What: Metroid Ravenous Dirzect Scheduled for January 7, 2027 (FullCleared).",
+   "Who is sharing it: 12 outlets.",
+   "First spotted: 15 Dec, 18:34 Oslo time.",
+   "Best next step: how to watch and what to do next, below."
+  ],
+  "headlines": [
+   {
+    "title": "Metroid Ravenous Dirzect Scheduled for January 7, 2027",
+    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPc0NRVEJLcHYwUzRmaTgzSnlqMHl3d0wyaUNUbVJUdWRDWUZNdldOV0JhNm1aNDJsRmpzd1lTREhRcEx6ZjgzancwZFNCamFlV1NlVHNoX2FVbjZxd2hFRmI0VlpkZVl6OFFSeUNpYi1uU1V3SU00ZVNPdnItdGItRVM4aTNKTjVSNUcw?oc=5",
+    "outlet": "FullCleared",
+    "dt": "2026-12-15T17:34:30+00:00"
+   },
+   {
+    "title": "Metroid Ravenous gets a January 7 Direct at a rude hour for the West Coast",
+    "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1xcFFUTlVVTzAtNjJZU2lReTl1VDVNWGE5MndwZlpNV2o0RW1qQnBuR1R5UDNyU2p6aVprTk9NUmphR2t4Qmdj?oc=5",
+    "outlet": "Digg",
+    "dt": "2026-12-17T16:31:50+00:00"
+   },
+   {
+    "title": "Nintendo Direct: Metroid Ravenous presentation on January 7th",
+    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNTlkzcGVRbFZpVFlFcjhwZmdaMmZwWmtjYUMtMjFwSHJPb3pUeXFDcjRyMXNKVFRDckMyVVlZTjMwcjBwWm5BNnU1TzFzRzdHYTE0YzhzQ2ZjZ2VCTWZBWm0ydERHd0d2SUVRTllRZWpIYTNaam5qRTlCRGZmZ1FFWQ?oc=5",
+    "outlet": "SecNews.gr",
+    "dt": "2026-12-16T12:38:08+00:00"
+   },
+   {
+    "title": "Metroid Ravenous gets a 15-minute Nintendo Direct on January 7th",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPUWpxNkppZkF4SEpaMm9UVHp0TE5vdV8wbjFET2ZNeXltR0wxOG9mU1VqVkJTekVvSTBzTW5sbGk2UFllUGxmaDZPS19EUXU5YXY4bmJYVW5iczVwQmwwM0E2eE1zanNTUVVpN2RzRTRocUVnREVsRFotTzZRNElrLXFtcnZ3d3BuZERsN2hHb2FhNkJXRE1VNnJGV1NPdw?oc=5",
+    "outlet": "GBAtemp",
+    "dt": "2026-12-16T10:47:59+00:00"
+   },
+   {
+    "title": "Metroid Ravenous Is Getting Its Own Nintendo Direct On January 7, 2027",
+    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNdElkNVIwQVJGUklxNjE2YkhVWXIwd3ZFR09OWXctQnYxRlZzWWVmcTRRQkpRaHUwOEFnU0tTakJHN0dQRmJaMmctOTEzNkVxSHIxc1hpVHZETHVQM3pqUmVyajRzWG9BandBblhobXpleExhcE1kdHktaWFGcmVkUTcwdElQODJWM2RUbzd3bWJvOHBxR0s4ay1LME9PMktPd1M2UFZVU2dwT0hMbm1ScTR6SGlGMU1P?oc=5",
+    "outlet": "Gameranx",
+    "dt": "2026-12-16T10:34:33+00:00"
+   },
+   {
+    "title": "Nintendo announces dedicated Metroid Ravenous Direct for January 7, 2027",
+    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZDhfZ1o5SWR4NTUxMFZvMEVMdVo3d3FMNU1DWGhibWtFOTktUUlhUllVS1RVM0t2cUVDQ2o1RGlrNkM3cmVCN0NIZlh3cUZsLVRCM2JRZVB3eDA1akZwTDdxV21yTGZqcWdNUk1JLW5QVjFFRkhTRGpoY2dYY2RaeGp3UGxyaG50NW4taENB?oc=5",
+    "outlet": "GamesHub",
+    "dt": "2026-12-16T09:21:50+00:00"
+   },
+   {
+    "title": "Metroid Ravenous Direct Scheduled on January 7, 2027",
+    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOSmd5YzNsRkFTaXpYRDV5VUZ2QkJYU3JtR2tGdU9GVDl2MjBfQnlENTF3em16VEx2WE5JZEVUbC1Bclc2Q3Z6Z0k3NWs4T0J0TmZkc2E4RmMwZkI1NFE5UkVfOEx5X0JmanpPcTQzLVljRVdNVGlRTzJiRUIyYk1rMGt2TnY0Y3VaMVVMX3JyWQ?oc=5",
+    "outlet": "Playasia Blog",
+    "dt": "2026-12-16T04:27:57+00:00"
+   },
+   {
+    "title": "Nintendo Announces Metroid Ravenous Direct for January 7, 2027",
+    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOeE9ubVIxSlUwR0FEdDQtNjJLOEJ2WGxGdnRqVE5fWEMyT2kzZjJDTlJmWnFBdXBKRDZ2RXNXWXFJM3ZtNF8tVFBWNnhScmZFZ2Frc1pvYWhWUnJhRzB2YjZjTGZwLXZza2pWUXFZVmpCMFJ1a1NrYi1wd1ZUVnFGUmJURUVNUzlxTDdwbjNrQXcyeENTQlA5QXBXZENwQkR2YWpyZA?oc=5",
+    "outlet": "KeenGamer",
+    "dt": "2026-12-16T03:26:10+00:00"
+   }
+  ],
+  "then_now": [
+   "In 1986, Metroid arrived on Famicom Disk System. Today, Metroid Ravenous Dirzect Scheduled for January 7, 2027 carries the same spark. A small start and a big family, and both are loved.",
+   "Then, we waited for the next magazine. Now the news reaches every player at once, and 12 outlets are already sharing this one.",
+   "Want to feel the then and the now yourself? Metroid Prime Remastered (2023) is playable today: Native Nintendo Switch release."
+  ],
+  "tips": [
+   {
+    "h": "Watch it live, or catch the replay",
+    "p": "Nintendo streams every Direct on its official YouTube channel and on nintendo.com, and the video stays up afterwards, so you can rewatch any announcement at your own pace."
+   },
+   {
+    "h": "Check the time in your zone",
+    "p": "Nintendo announces the start time ahead of each Direct. Convert it to your own time zone (here in Norway that is CET) and set a reminder so you are on the couch for the first second."
+   },
+   {
+    "h": "Peek at the eShop right after",
+    "p": "Demos, updates and surprise releases often appear in the Nintendo eShop as soon as a Direct ends, so it is worth a look once the credits roll."
+   },
+   {
+    "h": "Build a wishlist",
+    "p": "Add the games you liked to your Nintendo eShop wishlist. It keeps your favourites in one place for when they launch or go on sale."
+   }
+  ],
+  "meaning": [
+   "A Direct is the moment the year ahead takes shape. For players it means fresh dates to mark, games to wishlist and, often, something to download tonight.",
+   "For Metroid fans it is a lovely reason to revisit a favourite, try something new, and share the moment with a friend."
+  ],
+  "play_today": [
+   {
+    "fr": "metroid",
+    "slug": "metroid",
+    "title": "Metroid",
+    "year": 1986,
+    "why": "First released in 1986 on Famicom Disk System, Metroid brings an adventure game full of Metroid charm. Developed by…"
+   },
+   {
+    "fr": "metroid",
+    "slug": "metroid-dread",
+    "title": "Metroid Dread",
+    "year": 2021,
+    "why": "Metroid Dread is an adventure game from MercurySteam, first released in 2021 on Nintendo Switch. It is a bright,…"
+   },
+   {
+    "fr": "metroid",
+    "slug": "metroid-prime-remastered",
+    "title": "Metroid Prime Remastered",
+    "year": 2023,
+    "why": "From its 2023 debut on Nintendo Switch, Metroid Prime Remastered has been an adventure game that fans of Metroid…"
+   },
+   {
+    "fr": "metroid",
+    "slug": "metroid-prime-4-beyond",
+    "title": "Metroid Prime 4: Beyond",
+    "year": 2025,
+    "why": "Metroid Prime 4: Beyond is an adventure game from Retro Studios, first released in 2025 on Nintendo Switch and…"
+   }
+  ],
+  "faq": [
+   [
+    "What is trending in Metroid today?",
+    "FullCleared shares “Metroid Ravenous Dirzect Scheduled for January 7, 2027”, and 12 outlets are covering it. Every source is linked on this page."
+   ],
+   [
+    "Where can I play Metroid games today?",
+    "Metroid Prime 4: Beyond is a lovely pick: Nintendo Switch and Nintendo Switch 2. Our series pages list where every game can be played on Nintendo Switch and Switch 2."
+   ],
+   [
+    "How do I follow Metroid news?",
+    "Subscribe to the Metroid trending RSS feed on this site, read Ray's weekly Switch 2 Sunday newsletter, and follow X @RRendalsvik for live reactions."
+   ]
+  ],
+  "video": null,
+  "tags": [
+   "Metroid",
+   "Direct moment",
+   "Nintendo",
+   "Switch 2",
+   "trending"
+  ],
+  "created": "2026-12-17T17:04:54.350995+00:00",
+  "updated": "2026-12-17T17:04:54.350995+00:00",
+  "score": 64,
+  "peak_score": 64,
+  "short_url": "https://tinyurl.com/rr-metroid-scheduled-ravenous",
+  "style_tag": "positive-heartfelt-juxtaposition-helpful"
+ },
+ {
+  "slug": "zelda-ocarina-legend-dec17",
+  "lane": "zelda",
+  "topic": "zelda",
+  "topic_name": "Zelda",
+  "etype": "sale",
+  "key": "zelda|sale|ocarina-legend",
+  "title": "Zelda eShop sale today (17 Dec 2026): how to make the most of it",
+  "h1": "Zelda eShop sale: how to make the most of it",
+  "desc": "The Legend Of Zelda: Ocarina Of Time Remake — One Month Later: explained kindly, with then and now, practical tips and what it means for players.",
+  "lead": [
+   "Zelda is the talk of the Nintendo community today: Kotaku shares “The Legend Of Zelda: Ocarina Of Time Remake — One Month Later”. Here is the friendly version, with how to make the most of it.",
+   "From the first Zelda days to this morning's headline: “The Legend Of Zelda: Ocarina Of Time Remake — One Month Later”. Ray explains it kindly, with tips you can use tonight.",
+   "One headline, a whole community smiling: “The Legend Of Zelda: Ocarina Of Time Remake — One Month Later”. Here is what it means for players and how to enjoy it.",
+   "Small news, big smiles: “The Legend Of Zelda: Ocarina Of Time Remake — One Month Later”. Then and now, practical tips and where to find it, all in one place."
+  ],
+  "quick": [
+   "What: The Legend Of Zelda: Ocarina Of Time Remake — One Month Later (Kotaku).",
+   "Who is sharing it: 9 outlets.",
+   "First spotted: 15 Dec, 22:30 Oslo time.",
+   "Best next step: how to make the most of it, below."
+  ],
+  "headlines": [
+   {
+    "title": "The Legend Of Zelda: Ocarina Of Time Remake — One Month Later",
+    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZU5OY0xabzdXUlV4OUlYS0d6TE83c2trV2RXbDhEd3lPVWlDVnoyc3NPMEdpRU1FYjNtVW9jR0M4bnE2dzJpd29yZTVDMmNiUnNPVnFFeTZBUFJHaG1GUUR4MklVM0FQYkhvTVF0LVVPZV8tQ2wzTmh2emNNcnY1enA1RE4wYVA2RGY5aFBNTlo5UQ?oc=5",
+    "outlet": "Kotaku",
+    "dt": "2026-12-15T21:30:45+00:00"
+   },
+   {
+    "title": "Zelda: Ocarina of Time on Switch 2 Costs $62.99 on Cartridge, $54.99 Digital",
+    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNaUt3elpWSGxSUVhUYWNDanQ3Q001RXpLMl9pbGZ5MUxZbnlaa0pZdzdlRGJWYUp3MXpsWGo4NmU4ZkF4dXh4Z0prdUNZc3lUa1JnT1ZQaGFkODFRcXNxam9BWlpGUzFNTGFKRUQ0WXZlMDg4U0N6aWRaV3kwM3Fyd0tPTGtWdml2WXBOeUJNTmVMWjh6UXc?oc=5",
+    "outlet": "Happy Gamer",
+    "dt": "2026-12-17T16:52:41+00:00"
+   },
+   {
+    "title": "The Legend of Zelda: Ocarina of Time for Switch 2 Is Down to an All-Time Low Price",
+    "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPRG93NVZBc3ZTRGt6T2dRdWkwYk1OWVY5amd2Y1AxSlZZQ19iQzduX0ltM2dYMEdVQ3A1MV9PWTItSWV2M21lX0QxT2NJbXpKN216dnc3MkV3QXFpLVA4X3RhakhMa1dfalBBS2NUbURTcGlSU3ZWNVpRWUQyWmd0MjB5ZkxTcHptdl9JdzVzbzJ3bDRsMlUzendycUNmWEhLQVoxRUNlaDJUbDBWckxJSzBaOU91Z2Z0SkhKREllQW9UZ05hdWowcFpqUmw5bXljNlhkZ1lKU0JoU0JwSTVoQnRMZw?oc=5",
+    "outlet": "IGN Southeast Asia",
+    "dt": "2026-12-17T15:02:59+00:00"
+   },
+   {
+    "title": "The Legend of Zelda: Ocarina of Time Free Download Released for Nintendo Switch Online",
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVmlBX25sNWdaUEQxQWtXTjFHZGpSazNEeV9abEJhc2h5bG1xZGRsaXlhS3RLOWpGTXVZWmdFRHpIMlFsRUQ0RDdqejRPbWxoY1ZBRndTRnZkZm55djZkNzNsQ0xVaV9EdDNEOFlFOWFmOHRkWW5mN0drSF9jbTlSMFlzX09CRWZkZVZNRWljeGxBUU1VS0hKdW0xM3RFWVRJczVZaUR6YnNmUk0zUUNtUUh3Sm1EZlE?oc=5",
+    "outlet": "ComicBook.com",
+    "dt": "2026-12-17T13:57:39+00:00"
+   },
+   {
+    "title": "Zelda Ocarina of Time Nintendo Switch Online icons now available",
+    "link": "https://mynintendonews.com/2026/12/17/zelda-ocarina-of-time-nintendo-switch-online-icons-now-available/",
+    "outlet": "My Nintendo News",
+    "dt": "2026-12-17T11:09:40+00:00"
+   },
+   {
+    "title": "Zelda: Ocarina of Time amiibo unlocks (Switch 2 remake)",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxObFk2VTY5anoyV2ZDVEtrMWVHMkV1bmRNQ3JqVF9MOHkza3lINXRPZmQ2OEdQWUZ5YW1qM1pMLTk5MGp2NnlTUXE5cVpRbGdocldZVFdYOEJyblZxZlZCWGVGRF9xUUNvS2xZYnFDOElOeDZia2VUWkk2QzBXYTNwR3FlQTRnR1NCd1QwelpnM21vSEk?oc=5",
+    "outlet": "Nintendo Life",
+    "dt": "2026-12-17T10:14:11+00:00"
+   },
+   {
+    "title": "“The Legend of Zelda: Ocarina of Time”: A Reimagining of One of the Most Beloved Games in the Medium.",
+    "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPSEVFMUZ3Zzh3LWgybzlZWjNveEo2MldPRkp2QXYzQnRMaTZZSmR5eVlydjV3TG5hc0xSZVZNMzJCU0xhZmsyVk1aV3NqTEZKYkFQU3dRQ1QxRHU5QWprVGtaR2lfMWswdTNKWWdOeW1DVWVXcnRsUWhfaEFHNXlXQ0VjR3JEekxDd3NGdV9xWlR5S2NRMXBnSnp5VTN4bVhCM01FRll5dnhIWVE3SUUyMS1JUnVzYTMza0lJYlF5TUViNkZHc25ST1pMYTR1b2lwV2haUXNQaFJkS1NhdmxhUnljOG5UeHd2Z0pF?oc=5",
+    "outlet": "MARIST CIRCLE",
+    "dt": "2026-12-16T18:42:58+00:00"
+   },
+   {
+    "title": "The Legend of Zelda: Ocarina of Time remake is 10 percent off",
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOandVTXpUNUxWUVVHR05RNWVXM0xiNWxTX0M0ZUxYT1duU28yaFdZaUxLdU9LTlFNdEtFNEpzTDgyMHNMWDcyOE1tcF9IMWRSSEp5cTJfRHdvcVpxXzcyTl9BaTJNYVZOZDdOQm4wdk5vTmRreU5OelNxWl8wU3JZSUNYQV9va2RKM3h2ZHI0bzhNUlMtSW5HVGhzcw?oc=5",
+    "outlet": "The Verge",
+    "dt": "2026-12-16T15:09:30+00:00"
+   }
+  ],
+  "then_now": [
+   "In 1986 The Legend of Zelda opened a hand-drawn map of Hyrule on the Famicom Disk System, and the NES release came in that famous gold cartridge; today Breath of the Wild and Tears of the Kingdom have Nintendo Switch 2 Editions, so the same sense of wonder runs on the newest hardware.",
+   "Then, we waited for the next magazine. Now the news reaches every player at once, and 9 outlets are already sharing this one."
+  ],
+  "tips": [
+   {
+    "h": "Check the end date",
+    "p": "Every Nintendo eShop sale page shows when the price ends, so you can plan without rushing."
+   },
+   {
+    "h": "Use your wishlist",
+    "p": "Games on your eShop wishlist are the easiest to spot when they drop in price."
+   },
+   {
+    "h": "Try before you buy",
+    "p": "Many games have free demos in the eShop, which is a lovely way to be sure."
+   },
+   {
+    "h": "Prices differ by region",
+    "p": "Sale prices and dates can be different in each country's eShop, so check the store for your own region."
+   }
+  ],
+  "meaning": [
+   "A sale means a smaller price for a big adventure, a gentle way to try something new.",
+   "For Zelda fans it is a lovely reason to revisit a favourite, try something new, and share the moment with a friend."
+  ],
+  "play_today": [],
+  "faq": [
+   [
+    "What is trending in Zelda today?",
+    "Kotaku shares “The Legend Of Zelda: Ocarina Of Time Remake — One Month Later”, and 9 outlets are covering it. Every source is linked on this page."
+   ],
+   [
+    "Where can I play Zelda games today?",
+    "Our series pages list where every game can be played on Nintendo Switch and Switch 2."
+   ],
+   [
+    "How do I follow Zelda news?",
+    "Subscribe to the Zelda trending RSS feed on this site, read Ray's weekly Switch 2 Sunday newsletter, and follow X @RRendalsvik for live reactions."
+   ]
+  ],
+  "video": null,
+  "tags": [
+   "Zelda",
+   "eShop sale",
+   "Nintendo",
+   "Switch 2",
+   "trending"
+  ],
+  "created": "2026-12-17T12:58:05.407423+00:00",
+  "updated": "2026-12-17T17:04:54.350995+00:00",
+  "score": 65,
+  "peak_score": 65,
+  "short_url": "https://tinyurl.com/rr-zelda-ocarina-legend-dec17",
+  "style_tag": "positive-heartfelt-juxtaposition-helpful"
+ },
+ {
   "slug": "metroid-ravenous-direct-dec17",
   "lane": "metroid",
   "topic": "metroid",
@@ -352,128 +876,6 @@
   ]
  },
  {
-  "slug": "retro-hidden-online-dec17",
-  "lane": "retro",
-  "topic": "retro",
-  "topic_name": "Nintendo Classics",
-  "etype": "news",
-  "key": "retro|update|hidden-online",
-  "title": "Nintendo Classics news today (17 Dec 2026): what it means and how to jump in",
-  "h1": "Nintendo Classics news: what it means and how to jump in",
-  "desc": "Nintendo Switch Online adds Dragon View, Mr. Nutz, and Umihara Kawase: explained kindly, with then and now, practical tips and what it means for players.",
-  "lead": [
-   "Nintendo Classics is the talk of the Nintendo community today: games.gg shares “Nintendo Switch Online adds Dragon View, Mr. Nutz, and Umihara Kawase”. Here is the friendly version, with what it means and how to jump in.",
-   "From the first Nintendo Classics days to this morning's headline: “Nintendo Switch Online adds Dragon View, Mr. Nutz, and Umihara Kawase”. Ray explains it kindly, with tips you can use tonight.",
-   "One headline, a whole community smiling: “Nintendo Switch Online adds Dragon View, Mr. Nutz, and Umihara Kawase”. Here is what it means for players and how to enjoy it.",
-   "Small news, big smiles: “Nintendo Switch Online adds Dragon View, Mr. Nutz, and Umihara Kawase”. Then and now, practical tips and where to find it, all in one place."
-  ],
-  "quick": [
-   "What: Nintendo Switch Online adds Dragon View, Mr. Nutz, and Umihara Kawase (games.gg).",
-   "Who is sharing it: 7 outlets.",
-   "First spotted: 15 Dec, 18:02 Oslo time.",
-   "Best next step: what it means and how to jump in, below."
-  ],
-  "headlines": [
-   {
-    "title": "Nintendo Switch Online adds Dragon View, Mr. Nutz, and Umihara Kawase",
-    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZWRJakxHUWprZ2lHMmhvOEFpLTZqc0JBZFpLZXpuLTZYTlBTUzVBemZTUDdUVGhfQ2xkeURvRWxya0RhdjVaQzBpU05lQldJdzFQVHlkVUlsNEdPem5VN0ZXUnhzdEdlU3F6Tjh5aDlwcEVhSmVDaXpaQkJjU0w1WHZ3bw?oc=5",
-    "outlet": "games.gg",
-    "dt": "2026-12-15T17:02:16+00:00"
-   },
-   {
-    "title": "Nintendo Switch Online Adds Three New SNES Games in December, Including 'Umihara Kawase'",
-    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNSHlxNHRHTlZQR0RQTTcwVzVlX09PVnkwZFA3X1FzbW5HellwOTVvRFdvQzZMWVhMNFI5c0VtUVFYenREeDdQMzJKZ2hIY0U3LVQzeGxndnd3d0gwTXVfMl9hS09qM0k2WlJjOThsTHIxRjB2NjBieGdmajhIMTVwVnYwRUhsT1p5UVczOWc5WGhhcF8xRUx2Zk1ibzhSbDU1T0pvRWZKdkRSRDBfcTNlSw?oc=5",
-    "outlet": "inkl",
-    "dt": "2026-12-17T10:05:28+00:00"
-   },
-   {
-    "title": "Switch Online adds three SNES games, and Mr. Nutz has a planet to save",
-    "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFAzVzZDdnZtb1ZKZVctVjgwd1RRTnZKWmwybk9zV1Q0aTVPVU9INGZGeHFUQTVvRDdRb0lJT2ZUaUg3UFFMY2Qw?oc=5",
-    "outlet": "Digg",
-    "dt": "2026-12-17T02:16:18+00:00"
-   },
-   {
-    "title": "Nintendo Switch Online Goes Nutz With SNES Update",
-    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5NNlplbG5oMVJOU29jbFdrVWRLSWdKbDBjdl9QaXhyNmYxd3F0Y1U4QTNDSjk0MEhGMWE3NE51TUF2UUozM3BqNGpiY2p2eG4xZ19nS3d2Nk1wa0M3YXIwb1Z2MXEzdTBLV3o2Qnh5aFg4MFF0ZExGZkticw?oc=5",
-    "outlet": "PopGeeks",
-    "dt": "2026-12-15T20:31:46+00:00"
-   },
-   {
-    "title": "December 2026 Nintendo Classics Include Umihara Kawase",
-    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQenBtSWJxeE1XRmVRdDQ1XzEzQWE0OG41dWswcFUzVzZzX0U1QTlCZUVpQnZLQjJlZ1dnNXFRRS1fUm5OdjVyUjk1LVBDNUY4d2pvbVN1MlhBSE5MYlBQSzBEY3E4bGpsMXJhdnhySkFQZGZVUGJOVl92SmVrcWQwVDd4WXB1eVRpa2c?oc=5",
-    "outlet": "Siliconera",
-    "dt": "2026-12-15T20:00:00+00:00"
-   },
-   {
-    "title": "Umihara Kawase Headlines Three New Games Added to Switch Online SNES Library",
-    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPMDFRaWRSVGw3eWdGU0RuaXJRTUUtamRJampEVEdDYlk5V3BDRE9iejZnVVAzQjNLQWZLQkZvYWVNTzlkamx0SVFfODlONVFkemJyRmZEbnZpNU1KTmRSU0NNTUx4bGl4QWZ1YjVyQUhFNjR6ZllRYXYyQ3d4eG1xMTNOemh1ejQzeE9kaTBQdHFoM1Rxc21LMTdVR3l3cmRRalVuTXhiVVpDQlAzOVd1azctS0w3ZTIzZmhRSnlVMWU?oc=5",
-    "outlet": "Nintendojo",
-    "dt": "2026-12-15T19:05:43+00:00"
-   },
-   {
-    "title": "Nintendo Switch Online Adds 3 New Classics To Game Library",
-    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9aaV9Cb3FYaHV1X2pkZmlwUHNkeGJybTloajgxdDdhWFlkYk9relE1aTVjcnRkRXZpY0dTT1BSY0JnV05vTHNjWDNVRkhqU283eG9GQmpUN0tXdnhITUl4a2F1TUt0LUk?oc=5",
-    "outlet": "IMDb",
-    "dt": "2026-12-15T18:21:42+00:00"
-   }
-  ],
-  "then_now": [
-   "In 2018 Nintendo Switch Online opened with a shelf of NES favourites; today the Nintendo Classics library reaches all the way to GameCube games on Nintendo Switch 2 with the Expansion Pack.",
-   "Then, news like this travelled by magazine and playground chat. Now 7 outlets are sharing it within hours, and you can catch up in a minute right here."
-  ],
-  "tips": [
-   {
-    "h": "Read the original story",
-    "p": "Each headline on this page links straight to its source, so you get the details first-hand."
-   },
-   {
-    "h": "Follow the topic",
-    "p": "Subscribe to this lane's RSS feed and new stories land in your reader the moment they are explained here."
-   },
-   {
-    "h": "See where to play",
-    "p": "Our series pages show where each game can be played today on Nintendo Switch and Switch 2."
-   },
-   {
-    "h": "Talk about it live",
-    "p": "Ray reacts to Nintendo news live on X @RRendalsvik, and friendly questions are always welcome."
-   }
-  ],
-  "meaning": [
-   "Fresh news means more to look forward to. The headlines below link to every original source.",
-   "For Nintendo Classics fans it is a lovely reason to revisit a favourite, try something new, and share the moment with a friend."
-  ],
-  "play_today": [],
-  "faq": [
-   [
-    "What is trending in Nintendo Classics today?",
-    "games.gg shares “Nintendo Switch Online adds Dragon View, Mr. Nutz, and Umihara Kawase”, and 7 outlets are covering it. Every source is linked on this page."
-   ],
-   [
-    "Where can I play Nintendo Classics games today?",
-    "Our series pages list where every game can be played on Nintendo Switch and Switch 2."
-   ],
-   [
-    "How do I follow Nintendo Classics news?",
-    "Subscribe to the Nintendo Classics trending RSS feed on this site, read Ray's weekly Switch 2 Sunday newsletter, and follow X @RRendalsvik for live reactions."
-   ]
-  ],
-  "video": null,
-  "tags": [
-   "Nintendo Classics",
-   "news",
-   "Nintendo",
-   "Switch 2",
-   "trending"
-  ],
-  "created": "2026-12-17T13:00:58.390370+00:00",
-  "updated": "2026-12-17T16:10:10.728104+00:00",
-  "score": 55,
-  "peak_score": 58,
-  "short_url": "https://tinyurl.com/rr-retro-hidden-online-dec17",
-  "style_tag": "positive-heartfelt-juxtaposition-helpful"
- },
- {
   "slug": "mario-demoman-femme-dec17",
   "lane": "mario",
   "topic": "mario",
@@ -697,134 +1099,6 @@
   "score": 67,
   "peak_score": 67,
   "short_url": "https://tinyurl.com/rr-disgaea-virtueless-dec17",
-  "style_tag": "positive-heartfelt-juxtaposition-helpful"
- },
- {
-  "slug": "zelda-ocarina-legend-dec17",
-  "lane": "zelda",
-  "topic": "zelda",
-  "topic_name": "Zelda",
-  "etype": "sale",
-  "key": "zelda|sale|ocarina-legend",
-  "title": "Zelda eShop sale today (17 Dec 2026): how to make the most of it",
-  "h1": "Zelda eShop sale: how to make the most of it",
-  "desc": "The Legend Of Zelda: Ocarina Of Time Remake — One Month Later: explained kindly, with then and now, practical tips and what it means for players.",
-  "lead": [
-   "Zelda is the talk of the Nintendo community today: Kotaku shares “The Legend Of Zelda: Ocarina Of Time Remake — One Month Later”. Here is the friendly version, with how to make the most of it.",
-   "From the first Zelda days to this morning's headline: “The Legend Of Zelda: Ocarina Of Time Remake — One Month Later”. Ray explains it kindly, with tips you can use tonight.",
-   "One headline, a whole community smiling: “The Legend Of Zelda: Ocarina Of Time Remake — One Month Later”. Here is what it means for players and how to enjoy it.",
-   "Small news, big smiles: “The Legend Of Zelda: Ocarina Of Time Remake — One Month Later”. Then and now, practical tips and where to find it, all in one place."
-  ],
-  "quick": [
-   "What: The Legend Of Zelda: Ocarina Of Time Remake — One Month Later (Kotaku).",
-   "Who is sharing it: 8 outlets.",
-   "First spotted: 15 Dec, 22:30 Oslo time.",
-   "Best next step: how to make the most of it, below."
-  ],
-  "headlines": [
-   {
-    "title": "The Legend Of Zelda: Ocarina Of Time Remake — One Month Later",
-    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZU5OY0xabzdXUlV4OUlYS0d6TE83c2trV2RXbDhEd3lPVWlDVnoyc3NPMEdpRU1FYjNtVW9jR0M4bnE2dzJpd29yZTVDMmNiUnNPVnFFeTZBUFJHaG1GUUR4MklVM0FQYkhvTVF0LVVPZV8tQ2wzTmh2emNNcnY1enA1RE4wYVA2RGY5aFBNTlo5UQ?oc=5",
-    "outlet": "Kotaku",
-    "dt": "2026-12-15T21:30:45+00:00"
-   },
-   {
-    "title": "The Legend of Zelda: Ocarina of Time for Switch 2 Is Down to an All-Time Low Price",
-    "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNd3hCNXFsbTlXOF9qXzFmQmpMSTV3cW8zWFlPam9WRC1MbkYybEozZTg2ejNWUTlWLXZtMGZxR3ppdjFDQ25FQTdxVnZ6c0xIQlREWWZKYU42WjNLN0FZX3plb2ptNWhKWHNrNGpGeWNiVi1VMGZkVExsTE16ek5mYi1iZEQzdXVoRkZoTDFpUnhfQl9HQ3dWd0ZEeDZPZVdjT3NzVDVJdGliSkhXeUM2UUJ4VGQwYzFzWW9BektCZEhoZEowOHNwRTJFNU9sdDhnNy05Y3Awcm9DeXU1cUF0R0RR?oc=5",
-    "outlet": "IGN Pakistan",
-    "dt": "2026-12-17T14:18:07+00:00"
-   },
-   {
-    "title": "The Legend of Zelda: Ocarina of Time Free Download Released for Nintendo Switch Online",
-    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVmlBX25sNWdaUEQxQWtXTjFHZGpSazNEeV9abEJhc2h5bG1xZGRsaXlhS3RLOWpGTXVZWmdFRHpIMlFsRUQ0RDdqejRPbWxoY1ZBRndTRnZkZm55djZkNzNsQ0xVaV9EdDNEOFlFOWFmOHRkWW5mN0drSF9jbTlSMFlzX09CRWZkZVZNRWljeGxBUU1VS0hKdW0xM3RFWVRJczVZaUR6YnNmUk0zUUNtUUh3Sm1EZlE?oc=5",
-    "outlet": "ComicBook.com",
-    "dt": "2026-12-17T13:57:39+00:00"
-   },
-   {
-    "title": "Zelda Ocarina of Time Nintendo Switch Online icons now available",
-    "link": "https://mynintendonews.com/2026/12/17/zelda-ocarina-of-time-nintendo-switch-online-icons-now-available/",
-    "outlet": "My Nintendo News",
-    "dt": "2026-12-17T11:09:40+00:00"
-   },
-   {
-    "title": "Zelda: Ocarina of Time amiibo unlocks (Switch 2 remake)",
-    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxObFk2VTY5anoyV2ZDVEtrMWVHMkV1bmRNQ3JqVF9MOHkza3lINXRPZmQ2OEdQWUZ5YW1qM1pMLTk5MGp2NnlTUXE5cVpRbGdocldZVFdYOEJyblZxZlZCWGVGRF9xUUNvS2xZYnFDOElOeDZia2VUWkk2QzBXYTNwR3FlQTRnR1NCd1QwelpnM21vSEk?oc=5",
-    "outlet": "Nintendo Life",
-    "dt": "2026-12-17T10:14:11+00:00"
-   },
-   {
-    "title": "“The Legend of Zelda: Ocarina of Time”: A Reimagining of One of the Most Beloved Games in the Medium.",
-    "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPSEVFMUZ3Zzh3LWgybzlZWjNveEo2MldPRkp2QXYzQnRMaTZZSmR5eVlydjV3TG5hc0xSZVZNMzJCU0xhZmsyVk1aV3NqTEZKYkFQU3dRQ1QxRHU5QWprVGtaR2lfMWswdTNKWWdOeW1DVWVXcnRsUWhfaEFHNXlXQ0VjR3JEekxDd3NGdV9xWlR5S2NRMXBnSnp5VTN4bVhCM01FRll5dnhIWVE3SUUyMS1JUnVzYTMza0lJYlF5TUViNkZHc25ST1pMYTR1b2lwV2haUXNQaFJkS1NhdmxhUnljOG5UeHd2Z0pF?oc=5",
-    "outlet": "MARIST CIRCLE",
-    "dt": "2026-12-16T18:42:58+00:00"
-   },
-   {
-    "title": "The Legend of Zelda: Ocarina of Time remake is 10 percent off",
-    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOandVTXpUNUxWUVVHR05RNWVXM0xiNWxTX0M0ZUxYT1duU28yaFdZaUxLdU9LTlFNdEtFNEpzTDgyMHNMWDcyOE1tcF9IMWRSSEp5cTJfRHdvcVpxXzcyTl9BaTJNYVZOZDdOQm4wdk5vTmRreU5OelNxWl8wU3JZSUNYQV9va2RKM3h2ZHI0bzhNUlMtSW5HVGhzcw?oc=5",
-    "outlet": "The Verge",
-    "dt": "2026-12-16T15:09:30+00:00"
-   },
-   {
-    "title": "Legend of Zelda: Ocarina of Time holiday discount now live from $55 for Prime members",
-    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNektVclpHTnhDZGNwVVlydUVlVzFYX2F2WUNNUlUzSEp3TmUtZUNuWHJuQVV0UEZ1dFdNU3NxdmJ6SlYtLUxNcnRDbEZ1VHpBZGZ6OXJMb3lIN2wzWXJ0VmVVYmw5QngydTlQLUxyZF96MG5Ob0VtZDRwQkM0VGp3N0J0djdJUQ?oc=5",
-    "outlet": "9to5Toys",
-    "dt": "2026-12-16T14:45:00+00:00"
-   }
-  ],
-  "then_now": [
-   "In 1986 The Legend of Zelda opened a hand-drawn map of Hyrule on the Famicom Disk System, and the NES release came in that famous gold cartridge; today Breath of the Wild and Tears of the Kingdom have Nintendo Switch 2 Editions, so the same sense of wonder runs on the newest hardware.",
-   "Then, we waited for the next magazine. Now the news reaches every player at once, and 8 outlets are already sharing this one."
-  ],
-  "tips": [
-   {
-    "h": "Check the end date",
-    "p": "Every Nintendo eShop sale page shows when the price ends, so you can plan without rushing."
-   },
-   {
-    "h": "Use your wishlist",
-    "p": "Games on your eShop wishlist are the easiest to spot when they drop in price."
-   },
-   {
-    "h": "Try before you buy",
-    "p": "Many games have free demos in the eShop, which is a lovely way to be sure."
-   },
-   {
-    "h": "Prices differ by region",
-    "p": "Sale prices and dates can be different in each country's eShop, so check the store for your own region."
-   }
-  ],
-  "meaning": [
-   "A sale means a smaller price for a big adventure, a gentle way to try something new.",
-   "For Zelda fans it is a lovely reason to revisit a favourite, try something new, and share the moment with a friend."
-  ],
-  "play_today": [],
-  "faq": [
-   [
-    "What is trending in Zelda today?",
-    "Kotaku shares “The Legend Of Zelda: Ocarina Of Time Remake — One Month Later”, and 8 outlets are covering it. Every source is linked on this page."
-   ],
-   [
-    "Where can I play Zelda games today?",
-    "Our series pages list where every game can be played on Nintendo Switch and Switch 2."
-   ],
-   [
-    "How do I follow Zelda news?",
-    "Subscribe to the Zelda trending RSS feed on this site, read Ray's weekly Switch 2 Sunday newsletter, and follow X @RRendalsvik for live reactions."
-   ]
-  ],
-  "video": null,
-  "tags": [
-   "Zelda",
-   "eShop sale",
-   "Nintendo",
-   "Switch 2",
-   "trending"
-  ],
-  "created": "2026-12-17T12:58:05.407423+00:00",
-  "updated": "2026-12-17T14:32:20.010732+00:00",
-  "score": 65,
-  "peak_score": 65,
-  "short_url": "https://tinyurl.com/rr-zelda-ocarina-legend-dec17",
   "style_tag": "positive-heartfelt-juxtaposition-helpful"
  },
  {
