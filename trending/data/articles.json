@@ -1,5 +1,562 @@
 [
  {
+  "slug": "pokemon-coinbase-launches-dec17",
+  "lane": "pokemon",
+  "topic": "pokemon",
+  "topic_name": "Pokémon",
+  "etype": "release",
+  "key": "pokemon|release|coinbase-launches",
+  "title": "Pokémon release news today (17 Dec 2026): where to get it and how to prepare",
+  "h1": "Pokémon release news: where to get it and how to prepare",
+  "desc": "Coinbase Launches Pokémon Card Packs on Base: explained kindly, with then and now, practical tips and what it means for players.",
+  "lead": [
+   "Pokémon is the talk of the Nintendo community today: The Defiant shares “Coinbase Launches Pokémon Card Packs on Base”. Here is the friendly version, with where to get it and how to prepare.",
+   "From the first Pokémon days to this morning's headline: “Coinbase Launches Pokémon Card Packs on Base”. Ray explains it kindly, with tips you can use tonight.",
+   "One headline, a whole community smiling: “Coinbase Launches Pokémon Card Packs on Base”. Here is what it means for players and how to enjoy it.",
+   "Small news, big smiles: “Coinbase Launches Pokémon Card Packs on Base”. Then and now, practical tips and where to find it, all in one place."
+  ],
+  "quick": [
+   "What: Coinbase Launches Pokémon Card Packs on Base (The Defiant).",
+   "Who is sharing it: 3 outlets.",
+   "First spotted: 16 Dec, 21:14 Oslo time.",
+   "Best next step: where to get it and how to prepare, below."
+  ],
+  "headlines": [
+   {
+    "title": "Coinbase Launches Pokémon Card Packs on Base",
+    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQbTUxQm1RNzJPQWdjWnFGMnhnZUgxMnhFaXcxYzVZZFdjX1lSMGVWUXIzT1hwc2dMSlYzVV9HZ2t6MEtzcW5QZ192X1p2MkpSUnI2VXdBcnNvNHpzVWk2OTVtYUw0ck03eXViZkl3WUloUHlMcnZrcUxfcWdRUm93U0FLTGo3SmgtM0hNdUxn?oc=5",
+    "outlet": "The Defiant",
+    "dt": "2026-12-16T20:14:29+00:00"
+   },
+   {
+    "title": "Coinbase Begins Rolling Out Pokémon Card Ripping",
+    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNNUtkZl9Ed3ZKeEZBMTJIZlpNM3dMLWNpZG9Pa0ZpbElzVHN2ZkdxQXZzZjVUR09DakJwbFYwZ24yanFpcnF5MjRWVVNnVFcxU3REMzItUmluWFh1dnFzWk00aVUtMzR4bFJ1b1RqWXZtcm4wYXpqS2JQTlhBeXZGLVluOW4wWGFHUTFjTUZIc0FSWW1EZmg4?oc=5",
+    "outlet": "Covers.com",
+    "dt": "2026-12-17T16:59:00+00:00"
+   },
+   {
+    "title": "Coinbase Lets Users Open Pokémon Card Packs in App, With USDC Payments and Physical Delivery",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE43V2tqXzltX2VwdEplVk51R0Y0MVU0RnhTcjRuUXdwNXY4VzdibzZSWkpyeDdhUDlvSDFSNW9GZ3VPcFpMVzVmOXc3ZlY3LXQtaGVmLUhjMWJDTkl0N0lMYWZzS1BfbGVQSG8yVl8zRjY2MHh2emc?oc=5",
+    "outlet": "BigGo Finance",
+    "dt": "2026-12-17T04:25:00+00:00"
+   }
+  ],
+  "then_now": [
+   "In 1996, Pokémon Red and Blue arrived on Game Boy. Today, Coinbase Launches Pokémon Card Packs on Base carries the same spark. A small start and a big family, and both are loved.",
+   "Then, news like this travelled by magazine and playground chat. Now 3 outlets are sharing it within hours, and you can catch up in a minute right here.",
+   "Want to feel the then and the now yourself? Pokémon Yellow (1998) is playable today: Switch remake: Pokémon: Let's Go, Pikachu! and Let's Go, Eevee! (Nintendo Switch, 2018).."
+  ],
+  "tips": [
+   {
+    "h": "Check the eShop page",
+    "p": "The game's Nintendo eShop page shows the release date, file size, languages and age rating, which is handy for families."
+   },
+   {
+    "h": "Pre-purchase and pre-load",
+    "p": "Many eShop games can be bought before launch and downloaded early, so they are ready the moment the clock strikes."
+   },
+   {
+    "h": "Free up space",
+    "p": "Look in System Settings > Data Management before launch day so the download never has to wait."
+   },
+   {
+    "h": "Start with the basics",
+    "p": "Play the opening hour slowly. Most Nintendo games teach their best tricks gently at the start."
+   }
+  ],
+  "meaning": [
+   "A release means a new adventure is ready to start. A little preparation (space, a pre-load, a free evening) makes day one feel wonderful.",
+   "For Pokémon fans it is a lovely reason to revisit a favourite, try something new, and share the moment with a friend."
+  ],
+  "play_today": [
+   {
+    "fr": "pokemon",
+    "slug": "pokemon-yellow",
+    "title": "Pokémon Yellow",
+    "year": 1998,
+    "why": "First released in 1998 on Game Boy, Pokémon Yellow brings a role-playing adventure full of Pokémon charm. Developed…"
+   },
+   {
+    "fr": "pokemon",
+    "slug": "pokemon-legends-z-a",
+    "title": "Pokémon Legends: Z-A",
+    "year": 2025,
+    "why": "Step into Pokémon Legends: Z-A, a role-playing adventure from Game Freak first released in 2025 on Nintendo Switch…"
+   },
+   {
+    "fr": "pokemon",
+    "slug": "pokemon-champions",
+    "title": "Pokémon Champions",
+    "year": 2026,
+    "why": "Pokémon Champions is a strategy game from The Pokémon Works, first released in 2026 on Nintendo Switch. It is a…"
+   },
+   {
+    "fr": "pokemon",
+    "slug": "pokemon-pokopia",
+    "title": "Pokémon Pokopia",
+    "year": 2026,
+    "why": "Pokémon Pokopia is a simulation game developed by Game Freak and first released in 2026 on Nintendo Switch 2. It…"
+   }
+  ],
+  "faq": [
+   [
+    "What is trending in Pokémon today?",
+    "The Defiant shares “Coinbase Launches Pokémon Card Packs on Base”, and 3 outlets are covering it. Every source is linked on this page."
+   ],
+   [
+    "Where can I play Pokémon games today?",
+    "Pokémon Pokopia is a lovely pick: Native Nintendo Switch 2 release. Our series pages list where every game can be played on Nintendo Switch and Switch 2."
+   ],
+   [
+    "How do I follow Pokémon news?",
+    "Subscribe to the Pokémon trending RSS feed on this site, read Ray's weekly Switch 2 Sunday newsletter, and follow X @RRendalsvik for live reactions."
+   ]
+  ],
+  "video": null,
+  "tags": [
+   "Pokémon",
+   "release news",
+   "Nintendo",
+   "Switch 2",
+   "trending"
+  ],
+  "created": "2026-12-17T17:31:13.422542+00:00",
+  "updated": "2026-12-17T17:31:13.422542+00:00",
+  "score": 58,
+  "peak_score": 58,
+  "short_url": "https://tinyurl.com/rr-pokemon-coinbase-launches",
+  "style_tag": "positive-heartfelt-juxtaposition-helpful"
+ },
+ {
+  "slug": "disgaea-virtueless-announced-dec17",
+  "lane": "more-nintendo",
+  "topic": "disgaea",
+  "topic_name": "Disgaea",
+  "etype": "dlc",
+  "key": "disgaea|dlc|virtueless-announced",
+  "title": "Disgaea new content today (17 Dec 2026): how to get it and where to start",
+  "h1": "Disgaea new content: how to get it and where to start",
+  "desc": "Disgaea 7: Vows of the Virtueless DLC ‘Even More Bonus Stories’ and Ultimate Edition announced: explained kindly, with then and now, practical tips and what it means for players.",
+  "lead": [
+   "Disgaea is the talk of the Nintendo community today: Gematsu shares “Disgaea 7: Vows of the Virtueless DLC ‘Even More Bonus Stories’ and Ultimate Edition announced”. Here is the friendly version, with how to get it and where to start.",
+   "From the first Disgaea days to this morning's headline: “Disgaea 7: Vows of the Virtueless DLC ‘Even More Bonus Stories’ and Ultimate Edition announced”. Ray explains it kindly, with tips you can use tonight.",
+   "One headline, a whole community smiling: “Disgaea 7: Vows of the Virtueless DLC ‘Even More Bonus Stories’ and Ultimate Edition announced”. Here is what it means for players and how to enjoy it.",
+   "Small news, big smiles: “Disgaea 7: Vows of the Virtueless DLC ‘Even More Bonus Stories’ and Ultimate Edition announced”. Then and now, practical tips and where to find it, all in one place."
+  ],
+  "quick": [
+   "What: Disgaea 7: Vows of the Virtueless DLC ‘Even More Bonus Stories’ and Ultimate Edition announced (Gematsu).",
+   "Who is sharing it: 6 outlets.",
+   "First spotted: 17 Dec, 15:01 Oslo time.",
+   "Best next step: how to get it and where to start, below."
+  ],
+  "headlines": [
+   {
+    "title": "Disgaea 7: Vows of the Virtueless DLC ‘Even More Bonus Stories’ and Ultimate Edition announced",
+    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPVjJwRUt6SDYwNERSUjFuY2V3TUFCREZCLThNSmF0S1kzOEh1Y0lfdG10WDBKVTh6OHoyeVBFR1RwbUJmbXdjOE9kUzYtbGVOZU5JMUk0RkxhVmlTMmU2cXhSdTE1bnFUYVptQ2ZnQ2NFYllpQm5GbWFZdm82bU50NC02MGxMYXhsaFFDQmdpaTYyRVdDR2h3M1FIQUYzSFVTLWktcDgxWE5GU1JfbWJTejBoQUUtbloxb3F0aGNmeTI?oc=5",
+    "outlet": "Gematsu",
+    "dt": "2026-12-17T14:01:19+00:00"
+   },
+   {
+    "title": "Disgaea 7 Even More Bonus Stories DLC is Now Available on All Platforms",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOaHZPbFZMUHlXUy1rWTU5aXJXVnZLWWI5X04xMTUtVUtyLTZsNE9IUExPclg3RjFvcFU1ektPZUhkdVlZaHI1NVVpSlBKMnE3M3h0VjBlS0lFZUZRTU5Ybk1YbG1OdmhGTFE5SFFtWGw0SjZWS3pSUDhQODhuUHI1ajBhUWd2aUcwTngxMHFrdUdvMXAydU1vZTdGX2lpci1YYjJFZk5YWFhaQTg?oc=5",
+    "outlet": "Final Weapon",
+    "dt": "2026-12-17T17:12:25+00:00"
+   },
+   {
+    "title": "Disgaea 7: Vows of the Virtueless Adds Four Bonus Stories and Ultimate Edition Comes to Switch, PS4, PS5 and PC",
+    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOZkthakdRQ1hoTDdTT2dXQy1IRXdrM0hlbW16MTM0ZmVZYU4tSENLTDN0SE5JZXVtdE5zdVlseG0wbnJtWm9qV04yRWlpWDMwZnB0VEVQRUxHZGNUdnBWUkNhdGJBOTFIbW4xYVdnWXRTek93WWpKTTU5UmlKZ0xWUWJVUUV4dkJBZmc?oc=5",
+    "outlet": "Netto's Game Room",
+    "dt": "2026-12-17T15:37:00+00:00"
+   },
+   {
+    "title": "Disgaea 7 Gets Even More Bonus Stories DLC",
+    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5yMldLM0k1a0NXR0o1Qjk0d1BfTTl2cWdMb0FrRW9IMEoxQXd5NWJHQmtDcUhNRXJCMjcxcDNNU01QM2FTSjBvRjAwR2FkS3hoa3B3UzVnV3VZQndrSUlzU2lSRzFLaE9ONXRMd2I2bXd0YWEwVlJYemtrUQ?oc=5",
+    "outlet": "RPGamer",
+    "dt": "2026-12-17T15:20:10+00:00"
+   },
+   {
+    "title": "Disgaea 7 announces bonus story DLC, out today on Nintendo Switch 2 and Switch",
+    "link": "https://nintendoeverything.com/disgaea-7-announces-bonus-story-dlc-out-today-on-nintendo-switch-2-and-switch/",
+    "outlet": "Nintendo Everything",
+    "dt": "2026-12-17T14:35:02+00:00"
+   },
+   {
+    "title": "Disgaea 7 Adds Even More Bonus Stories DLC With 12 Recruitable Characters; Western Ultimate Edition Content Expanded",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNeEsyR3ZVNUNpR3kxbGhEOUZ5VTQ3MXRuMnZ1czZJbHpzLWFWekNNX19CN0owLWhTSGl0bTJPS1M2bzRYM2hjYnhJclFJdWpUSUR1QzNidUtzV3BmdmpURFF3RG9XdzByRkM0MnAybV9ZeVpfQjJ4TzBhaWNCWC0xLWctdEVVM1o0WEhpY1ZLTjVVZWIxOXI4ODdn?oc=5",
+    "outlet": "Noisy Pixel",
+    "dt": "2026-12-17T14:07:34+00:00"
+   }
+  ],
+  "then_now": [
+   "In 2003 Disgaea: Hour of Darkness brought Laharl and his Prinnies to life; today Disgaea keeps its big-number fun going on Nintendo Switch and Switch 2.",
+   "Then, we waited for the next magazine. Now the news reaches every player at once, and 6 outlets are already sharing this one."
+  ],
+  "tips": [
+   {
+    "h": "Where to find it",
+    "p": "Open the game's Nintendo eShop page and look for its add-on content section."
+   },
+   {
+    "h": "Update the base game first",
+    "p": "New content usually needs the latest version of the game, so update before you start."
+   },
+   {
+    "h": "Ease back in",
+    "p": "If it has been a while, replay a familiar level first to warm up your hands."
+   },
+   {
+    "h": "Bring a friend",
+    "p": "New content is a perfect reason for a co-op evening."
+   }
+  ],
+  "meaning": [
+   "New content means more of a world you already love, and a reason to bring friends back together.",
+   "For Disgaea fans it is a lovely reason to revisit a favourite, try something new, and share the moment with a friend."
+  ],
+  "play_today": [],
+  "faq": [
+   [
+    "What is trending in Disgaea today?",
+    "Gematsu shares “Disgaea 7: Vows of the Virtueless DLC ‘Even More Bonus Stories’ and Ultimate Edition announced”, and 6 outlets are covering it. Every source is linked on this page."
+   ],
+   [
+    "Where can I play Disgaea games today?",
+    "Our series pages list where every game can be played on Nintendo Switch and Switch 2."
+   ],
+   [
+    "How do I follow Disgaea news?",
+    "Subscribe to the Disgaea trending RSS feed on this site, read Ray's weekly Switch 2 Sunday newsletter, and follow X @RRendalsvik for live reactions."
+   ]
+  ],
+  "video": null,
+  "tags": [
+   "Disgaea",
+   "new content",
+   "Nintendo",
+   "Switch 2",
+   "trending"
+  ],
+  "created": "2026-12-17T15:05:17.397413+00:00",
+  "updated": "2026-12-17T17:31:13.422542+00:00",
+  "score": 70,
+  "peak_score": 70,
+  "short_url": "https://tinyurl.com/rr-disgaea-virtueless-dec17",
+  "style_tag": "positive-heartfelt-juxtaposition-helpful"
+ },
+ {
+  "slug": "mega-man-override-dual-dec17",
+  "lane": "mega-man",
+  "topic": "mega-man",
+  "topic_name": "Mega Man",
+  "etype": "release",
+  "key": "mega-man|release|override-dual",
+  "title": "Mega Man release news today (17 Dec 2026): where to get it and how to prepare",
+  "h1": "Mega Man release news: where to get it and how to prepare",
+  "desc": "Mega Man: Dual Override: explained kindly, with then and now, practical tips and what it means for players.",
+  "lead": [
+   "Mega Man is the talk of the Nintendo community today: Geektown shares “Mega Man: Dual Override”. Here is the friendly version, with where to get it and how to prepare.",
+   "From the first Mega Man days to this morning's headline: “Mega Man: Dual Override”. Ray explains it kindly, with tips you can use tonight.",
+   "One headline, a whole community smiling: “Mega Man: Dual Override”. Here is what it means for players and how to enjoy it.",
+   "Small news, big smiles: “Mega Man: Dual Override”. Then and now, practical tips and where to find it, all in one place."
+  ],
+  "quick": [
+   "What: Mega Man: Dual Override (Geektown).",
+   "Who is sharing it: 64 outlets.",
+   "First spotted: 16 Dec, 01:20 Oslo time.",
+   "Best next step: where to get it and how to prepare, below."
+  ],
+  "headlines": [
+   {
+    "title": "Mega Man: Dual Override",
+    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA5SXNUcnliYm1XTElGR0RWM0g5b3RRRU1jVTZ4YUFYaTBKdC1rZU9QaEV5MzJnemtXSGRWYnF1UFFhdU90Y3BjOFN6VXFjbGFpVzZCQThTU1FJam5qSFZWejN2N3NOcVZHQmpnZnpvRE9BcEZKQnBV?oc=5",
+    "outlet": "Geektown",
+    "dt": "2026-12-16T00:20:20+00:00"
+   },
+   {
+    "title": "Mega Man: Dual Override Release Date Announced",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQUzgzU21zc2dzb1ljbGx3QklmbjVEQW9yTUZpajU2eVM0WEJydWMwY1p4aGtkRm9McE5IWXJ0RExlQ2NxNXF0VDE2WUFXa3dxNzVOcEVjR2tLVzJzWE9iZHRabkpKeWxaM3NZU2lRbllERkpmbUJmUWFIYTdaWENLRzA2enNFYk1yQ2N3MHlVdmZlUGhDY0VjM253?oc=5",
+    "outlet": "Crunchyroll",
+    "dt": "2026-12-17T17:24:00+00:00"
+   },
+   {
+    "title": "Mega Man Dual Override Sets April 23 2027 Release",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE15ajdFbG9oR2dPREwwZWxTaW1RaVlKUDZ4YW9oVVhqSVFGa2E0X3owbVVuRlA2Nm1kQktUT3B5dnlxemJPWXB5WXd5MXRqY1gzV1JhYTJwYjRSWmxyV2tLamdGcEVlYk0?oc=5",
+    "outlet": "cwibc.co.id",
+    "dt": "2026-12-17T16:15:52+00:00"
+   },
+   {
+    "title": "Mega Man Dual Override Sets April 23 2027 Launch",
+    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBwdzhPSm5QOFB6emVCVmRMU1pUMDdscDFiamRIRWhzLXBTVzdNaTJPMXN5a1dreFF1Z25VQUtHZnd2TUNnbW5CRUk3UF9ZaEREdk9zSEZUZDVXM1RUYnNVYVFSYw?oc=5",
+    "outlet": "Peradaban.id",
+    "dt": "2026-12-17T16:11:37+00:00"
+   },
+   {
+    "title": "Mega Man Anniversary Special preps for the 40th anniversary, reveals new details for Mega Man: Dual Override and more!",
+    "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOb2xwUFlmWTZVa093MmpGbTdqNEhPdVE5Q2oxYThmZ1Q4UFNkNEphdkxrT2duRTduX2F1S19DMVlpQm5BRi1LampEOEtLLTRWNzhNNHY3TlpGQ2FPVlRQc3c0Z0NOWHAtOWxweHVFTWR2Z0owbWJ3QlZMdTJ1Qk12NzBfaWduMUpSMzlsZ1BFdURuS19vVnlWcGNwMEdMR3ZfU1FqRVFLVVpiSHlBeFJ6bHBmUFAybXBDUy1vaC1qMzZZdTRTbFFmejY4OER4ZDZhYkxKM0gySjdKR05ubFlPakFuNGpWZ9IB5gFBVV95cUxOb2xwUFlmWTZVa093MmpGbTdqNEhPdVE5Q2oxYThmZ1Q4UFNkNEphdkxrT2duRTduX2F1S19DMVlpQm5BRi1LampEOEtLLTRWNzhNNHY3TlpGQ2FPVlRQc3c0Z0NOWHAtOWxweHVFTWR2Z0owbWJ3QlZMdTJ1Qk12NzBfaWduMUpSMzlsZ1BFdURuS19vVnlWcGNwMEdMR3ZfU1FqRVFLVVpiSHlBeFJ6bHBmUFAybXBDUy1vaC1qMzZZdTRTbFFmejY4OER4ZDZhYkxKM0gySjdKR05ubFlPakFuNGpWZw?oc=5",
+    "outlet": "Gaming Age",
+    "dt": "2026-12-17T15:30:41+00:00"
+   },
+   {
+    "title": "Mega Man: Dual Override Has A Surprisingly Loaded $50 Deluxe Edition",
+    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOTzlJbmlaeDJTMlhrdEJfcnJMaDNvZDZ2Z19kUVdaSy1kTy0tNUVTa3BQcThMeWlhUVNkcWI0dGFWLW9IUjVrZmREU2pBZVFZUUh1TGxBOWpfTXNOZVJEMUhTYjJta1l2dHlSV04wbnlrM19YUWQ5Y0ZKTWYtd0ExVXltWF9jYTQzTlJpRG90WkpPYmtmbWF1TVlIMWtRRlFFMGc?oc=5",
+    "outlet": "OpenCritic",
+    "dt": "2026-12-17T13:49:04+00:00"
+   },
+   {
+    "title": "Mega Man: Dual Override Pre-Orders: Everything You Need To Know",
+    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQalZxblhfYWFFYUNBeGFxMThJV0NlV2pVa3dXN0xDZ2xHS3FVb2dtY2dWNGNPQ0x5UDZtZkJZZmFQWGJEektpV3R1TUV1eTdoOUFsRUxsbTFuMDZyMVA2MGdYeGpyTi1nWmV2MjJ6SDZkUWtxN2Y0c2hCcHhLc3NvNWRSMGRJdw?oc=5",
+    "outlet": "TheGamer",
+    "dt": "2026-12-17T13:46:12+00:00"
+   },
+   {
+    "title": "Mega Man: Dual Override Launching April 23",
+    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQakVnTmtxY0VYZzFvV3I4d2QtaVRQS1FlU1pDVG00X3M1ODJMRmJjVFlUVkxqY2xTZ29RV1FPQ3lza2lKOE9kLWV2OHJ6Y2JCOHpIR3BkQ21GdXEwakR3dlZjOG1maVYyMjZhMXVZR0l3c2dsOFJJcFlhM3VyaFc4UDVPakc0WmgtNVow?oc=5",
+    "outlet": "Gamers Heroes",
+    "dt": "2026-12-17T13:37:56+00:00"
+   }
+  ],
+  "then_now": [
+   "In 1987, Mega Man arrived on Nintendo Entertainment System. Today, Mega Man: Dual Override carries the same spark. A small start and a big family, and both are loved.",
+   "Then, we waited for the next magazine. Now the news reaches every player at once, and 64 outlets are already sharing this one.",
+   "Want to feel the then and the now yourself? Mega Man Legacy Collection 2 (2017) is playable today: Native Nintendo Switch release."
+  ],
+  "tips": [
+   {
+    "h": "Check the eShop page",
+    "p": "The game's Nintendo eShop page shows the release date, file size, languages and age rating, which is handy for families."
+   },
+   {
+    "h": "Pre-purchase and pre-load",
+    "p": "Many eShop games can be bought before launch and downloaded early, so they are ready the moment the clock strikes."
+   },
+   {
+    "h": "Free up space",
+    "p": "Look in System Settings > Data Management before launch day so the download never has to wait."
+   },
+   {
+    "h": "Start with the basics",
+    "p": "Play the opening hour slowly. Most Nintendo games teach their best tricks gently at the start."
+   }
+  ],
+  "meaning": [
+   "A release means a new adventure is ready to start. A little preparation (space, a pre-load, a free evening) makes day one feel wonderful.",
+   "For Mega Man fans it is a lovely reason to revisit a favourite, try something new, and share the moment with a friend."
+  ],
+  "play_today": [
+   {
+    "fr": "mega-man",
+    "slug": "mega-man",
+    "title": "Mega Man",
+    "year": 1987,
+    "why": "Mega Man is a platformer from Capcom, first released in 1987 on Nintendo Entertainment System. It is a bright,…"
+   },
+   {
+    "fr": "mega-man",
+    "slug": "mega-man-zero-zx-legacy-collection",
+    "title": "Mega Man Zero/ZX Legacy Collection",
+    "year": 2020,
+    "why": "Step into Mega Man Zero/ZX Legacy Collection, a collection from Capcom first released in 2020 on Nintendo Switch,…"
+   },
+   {
+    "fr": "mega-man",
+    "slug": "mega-man-battle-network-legacy-collection",
+    "title": "Mega Man Battle Network Legacy Collection",
+    "year": 2023,
+    "why": "Mega Man Battle Network Legacy Collection is a collection developed by Capcom and first released in 2023 on Nintendo…"
+   },
+   {
+    "fr": "mega-man",
+    "slug": "mega-man-star-force-legacy-collection",
+    "title": "Mega Man Star Force Legacy Collection",
+    "year": 2026,
+    "why": "From its 2026 debut on Nintendo Switch, Mega Man Star Force Legacy Collection has been a collection that fans of…"
+   }
+  ],
+  "faq": [
+   [
+    "What is trending in Mega Man today?",
+    "Geektown shares “Mega Man: Dual Override”, and 64 outlets are covering it. Every source is linked on this page."
+   ],
+   [
+    "Where can I play Mega Man games today?",
+    "Mega Man Star Force Legacy Collection is a lovely pick: Native Nintendo Switch release. Our series pages list where every game can be played on Nintendo Switch and Switch 2."
+   ],
+   [
+    "How do I follow Mega Man news?",
+    "Subscribe to the Mega Man trending RSS feed on this site, read Ray's weekly Switch 2 Sunday newsletter, and follow X @RRendalsvik for live reactions."
+   ]
+  ],
+  "video": null,
+  "tags": [
+   "Mega Man",
+   "release news",
+   "Nintendo",
+   "Switch 2",
+   "trending"
+  ],
+  "created": "2026-12-17T12:58:05.407423+00:00",
+  "updated": "2026-12-17T17:31:13.422542+00:00",
+  "score": 70,
+  "peak_score": 80,
+  "short_url": "https://tinyurl.com/rr-mega-man-override-dual",
+  "style_tag": "positive-heartfelt-juxtaposition-helpful",
+  "facts": [
+   "Capcom announced Mega Man: Dual Override at the Mega Man 39th anniversary special.",
+   "Release date: 23 April 2027, on Nintendo Switch 2 and Nintendo Switch, and also on PlayStation 5, PlayStation 4, Xbox Series X|S, Xbox One and PC.",
+   "On Nintendo: look for it on Nintendo Switch 2 and Nintendo Switch. The Switch 2 physical edition is a game-key card, so the box holds a download key rather than the full game data.",
+   "Two heroes: you can play as Mega Man or Proto Man, each with his own fighting style.",
+   "New Override system: your robot can push past its limiters for a short burst of strength, so timing it well is part of the fun.",
+   "Custom Chips: a new system that lets you change and improve your robot's abilities, so you can build a setup that suits how you play.",
+   "Standard Edition: $39.99 / €39.99. Deluxe Edition: $49.99 / €49.99. Pre-orders are open now."
+  ],
+  "facts_sources": [
+   [
+    "Capcom store news, 17 Dec",
+    "https://us-store.captown.capcom.com/blogs/news/0000043"
+   ],
+   [
+    "PlayStation Blog, 16 Dec",
+    "https://blog.playstation.com/2026/12/16/mega-man-dual-override-launches-april-23-on-ps5-ps4/"
+   ],
+   [
+    "Xbox Wire, 16 Dec",
+    "https://news.xbox.com/en-us/2026/12/16/mega-man-dual-override-launches-april-23-2027-for-xbox/"
+   ],
+   [
+    "Gematsu, 16 Dec",
+    "https://www.gematsu.com/2026/12/mega-man-dual-override-launches-april-23-2027"
+   ]
+  ]
+ },
+ {
+  "slug": "pokemon-wonderful-waters-dec17",
+  "lane": "pokemon",
+  "topic": "pokemon",
+  "topic_name": "Pokémon",
+  "etype": "release",
+  "key": "pokemon|release|wonderful-waters",
+  "title": "Pokémon release news today (17 Dec 2026): where to get it and how to prepare",
+  "h1": "Pokémon release news: where to get it and how to prepare",
+  "desc": "Pokémon TCG: Wonderful Waters Mini Tin: explained kindly, with then and now, practical tips and what it means for players.",
+  "lead": [
+   "Pokémon is the talk of the Nintendo community today: Pokemon.com shares “Pokémon TCG: Wonderful Waters Mini Tin”. Here is the friendly version, with where to get it and how to prepare.",
+   "From the first Pokémon days to this morning's headline: “Pokémon TCG: Wonderful Waters Mini Tin”. Ray explains it kindly, with tips you can use tonight.",
+   "One headline, a whole community smiling: “Pokémon TCG: Wonderful Waters Mini Tin”. Here is what it means for players and how to enjoy it.",
+   "Small news, big smiles: “Pokémon TCG: Wonderful Waters Mini Tin”. Then and now, practical tips and where to find it, all in one place."
+  ],
+  "quick": [
+   "What: Pokémon TCG: Wonderful Waters Mini Tin (Pokemon.com).",
+   "Who is sharing it: 3 outlets, including an official Nintendo source.",
+   "First spotted: 17 Dec, 14:16 Oslo time.",
+   "Best next step: where to get it and how to prepare, below."
+  ],
+  "headlines": [
+   {
+    "title": "Pokémon TCG: Wonderful Waters Mini Tin",
+    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQYm1RZVFrenJTUHVGcjNJMVRDd3RGY05EYXVWNV9hQ2MwejhVZ2hDWHFNalNQcXRnSXp3Q25sVTRyUFBpSmhzLVg2aWdOY1ZkV0lxUVl2eTVuWUwzTUtJajM4d0tQQVZtVlhSUG5rU3VtRUlMdTd1cGM2SDRBclgwdTB5aGlPd28?oc=5",
+    "outlet": "Pokemon.com",
+    "dt": "2026-12-17T17:21:50+00:00"
+   },
+   {
+    "title": "Pokemon TCG: Stacking Tin (Q1 2027) Revealed",
+    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZ2pWTjltbEs5OWRwYTRHRllEZGZOUlZ6b3VXeHhNYXJ6dkVPeTRnMm9Id09SVE5ERFdLa3dzRFNOWjYzb2FVS05qS0NTY3ViNVlOMUh4VGIzb1JBZV9WZGFQekVrVl9HZ2pBVkR6cWJ3SDNzWnRUT21yVUd3Ml91T2hYTU8?oc=5",
+    "outlet": "PokeGuardian",
+    "dt": "2026-12-17T16:24:55+00:00"
+   },
+   {
+    "title": "This Pokémon TCG: Mega Forces Tin is 27% off at Amazon and arrives before Christmas",
+    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1DdFdTN1BLZVFNS3hkNU9wSFRJZllGNE9na0lkemkzVEd6dk1hYjYxdlVTZjhrVDlKOExwc045c0JITnpjTEdvTmMwVDZBamc2LURNLWwyMnpoSkxWbzJZVHRWblcybW9LYlppTUZDZnFIeXlmMmpmaVZR?oc=5",
+    "outlet": "Mashable",
+    "dt": "2026-12-17T13:16:29+00:00"
+   }
+  ],
+  "then_now": [
+   "In 1996, Pokémon Red and Blue arrived on Game Boy. Today, Pokémon TCG: Wonderful Waters Mini Tin carries the same spark. A small start and a big family, and both are loved.",
+   "Then, we waited for the next magazine. Now the news reaches every player at once, and 3 outlets are already sharing this one.",
+   "Want to feel the then and the now yourself? Pokémon Yellow (1998) is playable today: Switch remake: Pokémon: Let's Go, Pikachu! and Let's Go, Eevee! (Nintendo Switch, 2018).."
+  ],
+  "tips": [
+   {
+    "h": "Check the eShop page",
+    "p": "The game's Nintendo eShop page shows the release date, file size, languages and age rating, which is handy for families."
+   },
+   {
+    "h": "Pre-purchase and pre-load",
+    "p": "Many eShop games can be bought before launch and downloaded early, so they are ready the moment the clock strikes."
+   },
+   {
+    "h": "Free up space",
+    "p": "Look in System Settings > Data Management before launch day so the download never has to wait."
+   },
+   {
+    "h": "Start with the basics",
+    "p": "Play the opening hour slowly. Most Nintendo games teach their best tricks gently at the start."
+   }
+  ],
+  "meaning": [
+   "A release means a new adventure is ready to start. A little preparation (space, a pre-load, a free evening) makes day one feel wonderful.",
+   "For Pokémon fans it is a lovely reason to revisit a favourite, try something new, and share the moment with a friend."
+  ],
+  "play_today": [
+   {
+    "fr": "pokemon",
+    "slug": "pokemon-yellow",
+    "title": "Pokémon Yellow",
+    "year": 1998,
+    "why": "First released in 1998 on Game Boy, Pokémon Yellow brings a role-playing adventure full of Pokémon charm. Developed…"
+   },
+   {
+    "fr": "pokemon",
+    "slug": "pokemon-legends-z-a",
+    "title": "Pokémon Legends: Z-A",
+    "year": 2025,
+    "why": "Step into Pokémon Legends: Z-A, a role-playing adventure from Game Freak first released in 2025 on Nintendo Switch…"
+   },
+   {
+    "fr": "pokemon",
+    "slug": "pokemon-champions",
+    "title": "Pokémon Champions",
+    "year": 2026,
+    "why": "Pokémon Champions is a strategy game from The Pokémon Works, first released in 2026 on Nintendo Switch. It is a…"
+   },
+   {
+    "fr": "pokemon",
+    "slug": "pokemon-pokopia",
+    "title": "Pokémon Pokopia",
+    "year": 2026,
+    "why": "Pokémon Pokopia is a simulation game developed by Game Freak and first released in 2026 on Nintendo Switch 2. It…"
+   }
+  ],
+  "faq": [
+   [
+    "What is trending in Pokémon today?",
+    "Pokemon.com shares “Pokémon TCG: Wonderful Waters Mini Tin”, and 3 outlets are covering it. Every source is linked on this page."
+   ],
+   [
+    "Where can I play Pokémon games today?",
+    "Pokémon Pokopia is a lovely pick: Native Nintendo Switch 2 release. Our series pages list where every game can be played on Nintendo Switch and Switch 2."
+   ],
+   [
+    "How do I follow Pokémon news?",
+    "Subscribe to the Pokémon trending RSS feed on this site, read Ray's weekly Switch 2 Sunday newsletter, and follow X @RRendalsvik for live reactions."
+   ]
+  ],
+  "video": null,
+  "tags": [
+   "Pokémon",
+   "release news",
+   "Nintendo",
+   "Switch 2",
+   "trending"
+  ],
+  "created": "2026-12-17T17:31:13.422542+00:00",
+  "updated": "2026-12-17T17:31:13.422542+00:00",
+  "score": 73,
+  "peak_score": 73,
+  "short_url": "https://tinyurl.com/rr-pokemon-wonderful-waters",
+  "style_tag": "positive-heartfelt-juxtaposition-helpful"
+ },
+ {
   "slug": "retro-hidden-online-dec17",
   "lane": "retro",
   "topic": "retro",
@@ -682,200 +1239,6 @@
   "style_tag": "positive-heartfelt-juxtaposition-helpful"
  },
  {
-  "slug": "mega-man-override-dual-dec17",
-  "lane": "mega-man",
-  "topic": "mega-man",
-  "topic_name": "Mega Man",
-  "etype": "release",
-  "key": "mega-man|release|override-dual",
-  "title": "Mega Man release news today (17 Dec 2026): where to get it and how to prepare",
-  "h1": "Mega Man release news: where to get it and how to prepare",
-  "desc": "Mega Man: Dual Override: explained kindly, with then and now, practical tips and what it means for players.",
-  "lead": [
-   "Mega Man is the talk of the Nintendo community today: Geektown shares “Mega Man: Dual Override”. Here is the friendly version, with where to get it and how to prepare.",
-   "From the first Mega Man days to this morning's headline: “Mega Man: Dual Override”. Ray explains it kindly, with tips you can use tonight.",
-   "One headline, a whole community smiling: “Mega Man: Dual Override”. Here is what it means for players and how to enjoy it.",
-   "Small news, big smiles: “Mega Man: Dual Override”. Then and now, practical tips and where to find it, all in one place."
-  ],
-  "quick": [
-   "What: Mega Man: Dual Override (Geektown).",
-   "Release date: 23 April 2027 on Nintendo Switch 2 and Nintendo Switch (and other platforms).",
-   "Who is sharing it: 64 outlets.",
-   "First spotted: 16 Dec, 01:20 Oslo time.",
-   "Best next step: where to get it and how to prepare, below."
-  ],
-  "headlines": [
-   {
-    "title": "Mega Man: Dual Override",
-    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA5SXNUcnliYm1XTElGR0RWM0g5b3RRRU1jVTZ4YUFYaTBKdC1rZU9QaEV5MzJnemtXSGRWYnF1UFFhdU90Y3BjOFN6VXFjbGFpVzZCQThTU1FJam5qSFZWejN2N3NOcVZHQmpnZnpvRE9BcEZKQnBV?oc=5",
-    "outlet": "Geektown",
-    "dt": "2026-12-16T00:20:20+00:00"
-   },
-   {
-    "title": "Mega Man Dual Override Sets April 23 2027 Release",
-    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE15ajdFbG9oR2dPREwwZWxTaW1RaVlKUDZ4YW9oVVhqSVFGa2E0X3owbVVuRlA2Nm1kQktUT3B5dnlxemJPWXB5WXd5MXRqY1gzV1JhYTJwYjRSWmxyV2tLamdGcEVlYk0?oc=5",
-    "outlet": "cwibc.co.id",
-    "dt": "2026-12-17T16:15:52+00:00"
-   },
-   {
-    "title": "Mega Man Dual Override Sets April 23 2027 Release Date",
-    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5mREpKNTIwRUxzSUVzR2J2anl6NWNXeTN0RXZIMEpYZkk4R190cXIyUDRYNXFUVkthZVZBazhFeF9sQzdPdzBjVDZOMDAtdXZTbnE3cEVhRzN0Mmk3QmhiRXVUZHBvSG9kS2VZb0w3LU5EejQ?oc=5",
-    "outlet": "BeritaJejaring.co.id",
-    "dt": "2026-12-17T16:08:04+00:00"
-   },
-   {
-    "title": "Mega Man: Dual Override Has A Surprisingly Loaded $50 Deluxe Edition",
-    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOTzlJbmlaeDJTMlhrdEJfcnJMaDNvZDZ2Z19kUVdaSy1kTy0tNUVTa3BQcThMeWlhUVNkcWI0dGFWLW9IUjVrZmREU2pBZVFZUUh1TGxBOWpfTXNOZVJEMUhTYjJta1l2dHlSV04wbnlrM19YUWQ5Y0ZKTWYtd0ExVXltWF9jYTQzTlJpRG90WkpPYmtmbWF1TVlIMWtRRlFFMGc?oc=5",
-    "outlet": "OpenCritic",
-    "dt": "2026-12-17T13:49:04+00:00"
-   },
-   {
-    "title": "Mega Man: Dual Override Pre-Orders: Everything You Need To Know",
-    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQalZxblhfYWFFYUNBeGFxMThJV0NlV2pVa3dXN0xDZ2xHS3FVb2dtY2dWNGNPQ0x5UDZtZkJZZmFQWGJEektpV3R1TUV1eTdoOUFsRUxsbTFuMDZyMVA2MGdYeGpyTi1nWmV2MjJ6SDZkUWtxN2Y0c2hCcHhLc3NvNWRSMGRJdw?oc=5",
-    "outlet": "TheGamer",
-    "dt": "2026-12-17T13:46:12+00:00"
-   },
-   {
-    "title": "Mega Man: Dual Override Launching April 23",
-    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQakVnTmtxY0VYZzFvV3I4d2QtaVRQS1FlU1pDVG00X3M1ODJMRmJjVFlUVkxqY2xTZ29RV1FPQ3lza2lKOE9kLWV2OHJ6Y2JCOHpIR3BkQ21GdXEwakR3dlZjOG1maVYyMjZhMXVZR0l3c2dsOFJJcFlhM3VyaFc4UDVPakc0WmgtNVow?oc=5",
-    "outlet": "Gamers Heroes",
-    "dt": "2026-12-17T13:37:56+00:00"
-   },
-   {
-    "title": "Mega Man has a new voice actor as Capcom confirms Dual Override cast",
-    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQOEtXVmstTVJMbzJ4TlNkaElJVlNDMThLWWQ3djhmOFlsQzNXRDQxNzFzRFEzR1owWkFSeU9IS1JSVElsMmFJRmVRSFZ3Smd2UExZQjU3d3Z2ZGZVbk45bG4yUnZFMTVxdzJJM3hCMzhJMzZ5RWNYYi1QV3VQV1FhR0ZwY1RaWmZvTGJxYjRicC1tSzkySkNWZURRZU55SmlZcVhCeS1JLTczTjF3RE9V?oc=5",
-    "outlet": "Video Games Chronicle",
-    "dt": "2026-12-17T13:36:50+00:00"
-   },
-   {
-    "title": "Capcom Confirms Mega Man: Dual Override Release Date With New Trailer",
-    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQV1VvUnprWHlURTZyOFZJMFFLSWFybXdMd0h5MV9wTmV1TG9WVUVBWjQ4NVl3QjFxSDN2anI5Rm15WjlFdGpwaHFaVDVmN2s2bTNoNnFJUlc3VWM0ajNEU1VacG5obWRaY2lKb2VpU2FpYjhUcG9sNDFlOVJLNUVWTWR0VDZhSUZ6M0FldkY5ZTc0czY4V1FmeGZzTG85c2otS2ZyZQ?oc=5",
-    "outlet": "COGconnected",
-    "dt": "2026-12-17T13:24:19+00:00"
-   }
-  ],
-  "then_now": [
-   "In 1987, Mega Man arrived on the Nintendo Entertainment System (Famicom in Japan). Today, Mega Man: Dual Override carries the same spark. A small start and a big family, and both are loved.",
-   "Then, we waited for the next magazine. Now the news reaches every player at once, and 64 outlets are already sharing this one.",
-   "Want to feel the then and the now yourself? Mega Man Legacy Collection 2 (2017) is playable today: Native Nintendo Switch release."
-  ],
-  "tips": [
-   {
-    "h": "Check the eShop page",
-    "p": "The game's Nintendo eShop page shows the release date, file size, languages and age rating, which is handy for families."
-   },
-   {
-    "h": "Pre-purchase and pre-load",
-    "p": "Many eShop games can be bought before launch and downloaded early, so they are ready the moment the clock strikes."
-   },
-   {
-    "h": "Free up space",
-    "p": "Look in System Settings > Data Management before launch day so the download never has to wait."
-   },
-   {
-    "h": "Start with the basics",
-    "p": "Play the opening hour slowly. Most Nintendo games teach their best tricks gently at the start."
-   }
-  ],
-  "meaning": [
-   "A release means a new adventure is ready to start. A little preparation (space, a pre-load, a free evening) makes day one feel wonderful.",
-   "For Mega Man fans it is a lovely reason to revisit a favourite, try something new, and share the moment with a friend."
-  ],
-  "play_today": [
-   {
-    "fr": "mega-man",
-    "slug": "mega-man",
-    "title": "Mega Man",
-    "year": 1987,
-    "why": "Mega Man is a platformer from Capcom, first released in 1987 on Nintendo Entertainment System. It is a bright,…"
-   },
-   {
-    "fr": "mega-man",
-    "slug": "mega-man-zero-zx-legacy-collection",
-    "title": "Mega Man Zero/ZX Legacy Collection",
-    "year": 2020,
-    "why": "Step into Mega Man Zero/ZX Legacy Collection, a collection from Capcom first released in 2020 on Nintendo Switch,…"
-   },
-   {
-    "fr": "mega-man",
-    "slug": "mega-man-battle-network-legacy-collection",
-    "title": "Mega Man Battle Network Legacy Collection",
-    "year": 2023,
-    "why": "Mega Man Battle Network Legacy Collection is a collection developed by Capcom and first released in 2023 on Nintendo…"
-   },
-   {
-    "fr": "mega-man",
-    "slug": "mega-man-star-force-legacy-collection",
-    "title": "Mega Man Star Force Legacy Collection",
-    "year": 2026,
-    "why": "From its 2026 debut on Nintendo Switch, Mega Man Star Force Legacy Collection has been a collection that fans of…"
-   }
-  ],
-  "faq": [
-   [
-    "What is trending in Mega Man today?",
-    "Geektown shares “Mega Man: Dual Override”, and 64 outlets are covering it. Every source is linked on this page."
-   ],
-   [
-    "When does Mega Man: Dual Override come out, and on which Nintendo systems?",
-    "It launches on 23 April 2027 on Nintendo Switch 2 and Nintendo Switch. The Switch 2 physical edition is a game-key card. Pre-orders are open: the Standard Edition is $39.99 / €39.99 and the Deluxe Edition is $49.99 / €49.99."
-   ],
-   [
-    "Who can I play as in Mega Man: Dual Override?",
-    "You can play as Mega Man or Proto Man. Both can use the new Override system and Custom Chips to shape how they fight."
-   ],
-   [
-    "Where can I play Mega Man games today?",
-    "Mega Man Star Force Legacy Collection is a lovely pick: Native Nintendo Switch release. Our series pages list where every game can be played on Nintendo Switch and Switch 2."
-   ],
-   [
-    "How do I follow Mega Man news?",
-    "Subscribe to the Mega Man trending RSS feed on this site, read Ray's weekly Switch 2 Sunday newsletter, and follow X @RRendalsvik for live reactions."
-   ]
-  ],
-  "video": null,
-  "tags": [
-   "Mega Man",
-   "release news",
-   "Nintendo",
-   "Switch 2",
-   "trending"
-  ],
-  "created": "2026-12-17T12:58:05.407423+00:00",
-  "updated": "2026-12-17T16:31:41.169233+00:00",
-  "score": 80,
-  "peak_score": 80,
-  "short_url": "https://tinyurl.com/rr-mega-man-override-dual",
-  "style_tag": "positive-heartfelt-juxtaposition-helpful",
-  "facts": [
-   "Capcom announced Mega Man: Dual Override at the Mega Man 39th anniversary special.",
-   "Release date: 23 April 2027, on Nintendo Switch 2 and Nintendo Switch, and also on PlayStation 5, PlayStation 4, Xbox Series X|S, Xbox One and PC.",
-   "On Nintendo: look for it on Nintendo Switch 2 and Nintendo Switch. The Switch 2 physical edition is a game-key card, so the box holds a download key rather than the full game data.",
-   "Two heroes: you can play as Mega Man or Proto Man, each with his own fighting style.",
-   "New Override system: your robot can push past its limiters for a short burst of strength, so timing it well is part of the fun.",
-   "Custom Chips: a new system that lets you change and improve your robot's abilities, so you can build a setup that suits how you play.",
-   "Standard Edition: $39.99 / €39.99. Deluxe Edition: $49.99 / €49.99. Pre-orders are open now."
-  ],
-  "facts_sources": [
-   [
-    "Capcom store news, 17 Dec",
-    "https://us-store.captown.capcom.com/blogs/news/0000043"
-   ],
-   [
-    "PlayStation Blog, 16 Dec",
-    "https://blog.playstation.com/2026/12/16/mega-man-dual-override-launches-april-23-on-ps5-ps4/"
-   ],
-   [
-    "Xbox Wire, 16 Dec",
-    "https://news.xbox.com/en-us/2026/12/16/mega-man-dual-override-launches-april-23-2027-for-xbox/"
-   ],
-   [
-    "Gematsu, 16 Dec",
-    "https://www.gematsu.com/2026/12/mega-man-dual-override-launches-april-23-2027"
-   ]
-  ]
- },
- {
   "slug": "mario-demoman-femme-dec17",
   "lane": "mario",
   "topic": "mario",
@@ -995,110 +1358,6 @@
   "score": 64,
   "peak_score": 64,
   "short_url": "https://tinyurl.com/rr-mario-demoman-femme-dec17",
-  "style_tag": "positive-heartfelt-juxtaposition-helpful"
- },
- {
-  "slug": "disgaea-virtueless-announced-dec17",
-  "lane": "more-nintendo",
-  "topic": "disgaea",
-  "topic_name": "Disgaea",
-  "etype": "dlc",
-  "key": "disgaea|dlc|virtueless-announced",
-  "title": "Disgaea new content today (17 Dec 2026): how to get it and where to start",
-  "h1": "Disgaea new content: how to get it and where to start",
-  "desc": "Disgaea 7: Vows of the Virtueless DLC ‘Even More Bonus Stories’ and Ultimate Edition announced: explained kindly, with then and now, practical tips and what it means for players.",
-  "lead": [
-   "Disgaea is the talk of the Nintendo community today: Gematsu shares “Disgaea 7: Vows of the Virtueless DLC ‘Even More Bonus Stories’ and Ultimate Edition announced”. Here is the friendly version, with how to get it and where to start.",
-   "From the first Disgaea days to this morning's headline: “Disgaea 7: Vows of the Virtueless DLC ‘Even More Bonus Stories’ and Ultimate Edition announced”. Ray explains it kindly, with tips you can use tonight.",
-   "One headline, a whole community smiling: “Disgaea 7: Vows of the Virtueless DLC ‘Even More Bonus Stories’ and Ultimate Edition announced”. Here is what it means for players and how to enjoy it.",
-   "Small news, big smiles: “Disgaea 7: Vows of the Virtueless DLC ‘Even More Bonus Stories’ and Ultimate Edition announced”. Then and now, practical tips and where to find it, all in one place."
-  ],
-  "quick": [
-   "What: Disgaea 7: Vows of the Virtueless DLC ‘Even More Bonus Stories’ and Ultimate Edition announced (Gematsu).",
-   "Who is sharing it: 4 outlets.",
-   "First spotted: 17 Dec, 15:01 Oslo time.",
-   "Best next step: how to get it and where to start, below."
-  ],
-  "headlines": [
-   {
-    "title": "Disgaea 7: Vows of the Virtueless DLC ‘Even More Bonus Stories’ and Ultimate Edition announced",
-    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPVjJwRUt6SDYwNERSUjFuY2V3TUFCREZCLThNSmF0S1kzOEh1Y0lfdG10WDBKVTh6OHoyeVBFR1RwbUJmbXdjOE9kUzYtbGVOZU5JMUk0RkxhVmlTMmU2cXhSdTE1bnFUYVptQ2ZnQ2NFYllpQm5GbWFZdm82bU50NC02MGxMYXhsaFFDQmdpaTYyRVdDR2h3M1FIQUYzSFVTLWktcDgxWE5GU1JfbWJTejBoQUUtbloxb3F0aGNmeTI?oc=5",
-    "outlet": "Gematsu",
-    "dt": "2026-12-17T14:01:19+00:00"
-   },
-   {
-    "title": "Disgaea 7 Gets Even More Bonus Stories DLC",
-    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5yMldLM0k1a0NXR0o1Qjk0d1BfTTl2cWdMb0FrRW9IMEoxQXd5NWJHQmtDcUhNRXJCMjcxcDNNU01QM2FTSjBvRjAwR2FkS3hoa3B3UzVnV3VZQndrSUlzU2lSRzFLaE9ONXRMd2I2bXd0YWEwVlJYemtrUQ?oc=5",
-    "outlet": "RPGamer",
-    "dt": "2026-12-17T15:20:10+00:00"
-   },
-   {
-    "title": "Disgaea 7 announces bonus story DLC, out today on Nintendo Switch 2 and Switch",
-    "link": "https://nintendoeverything.com/disgaea-7-announces-bonus-story-dlc-out-today-on-nintendo-switch-2-and-switch/",
-    "outlet": "Nintendo Everything",
-    "dt": "2026-12-17T14:35:02+00:00"
-   },
-   {
-    "title": "Disgaea 7 Adds Even More Bonus Stories DLC With 12 Recruitable Characters; Western Ultimate Edition Content Expanded",
-    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNeEsyR3ZVNUNpR3kxbGhEOUZ5VTQ3MXRuMnZ1czZJbHpzLWFWekNNX19CN0owLWhTSGl0bTJPS1M2bzRYM2hjYnhJclFJdWpUSUR1QzNidUtzV3BmdmpURFF3RG9XdzByRkM0MnAybV9ZeVpfQjJ4TzBhaWNCWC0xLWctdEVVM1o0WEhpY1ZLTjVVZWIxOXI4ODdn?oc=5",
-    "outlet": "Noisy Pixel",
-    "dt": "2026-12-17T14:07:34+00:00"
-   }
-  ],
-  "then_now": [
-   "In 2003 Disgaea: Hour of Darkness brought Laharl and his Prinnies to life; today Disgaea keeps its big-number fun going on Nintendo Switch and Switch 2.",
-   "Then, we waited for the next magazine. Now the news reaches every player at once, and 4 outlets are already sharing this one."
-  ],
-  "tips": [
-   {
-    "h": "Where to find it",
-    "p": "Open the game's Nintendo eShop page and look for its add-on content section."
-   },
-   {
-    "h": "Update the base game first",
-    "p": "New content usually needs the latest version of the game, so update before you start."
-   },
-   {
-    "h": "Ease back in",
-    "p": "If it has been a while, replay a familiar level first to warm up your hands."
-   },
-   {
-    "h": "Bring a friend",
-    "p": "New content is a perfect reason for a co-op evening."
-   }
-  ],
-  "meaning": [
-   "New content means more of a world you already love, and a reason to bring friends back together.",
-   "For Disgaea fans it is a lovely reason to revisit a favourite, try something new, and share the moment with a friend."
-  ],
-  "play_today": [],
-  "faq": [
-   [
-    "What is trending in Disgaea today?",
-    "Gematsu shares “Disgaea 7: Vows of the Virtueless DLC ‘Even More Bonus Stories’ and Ultimate Edition announced”, and 4 outlets are covering it. Every source is linked on this page."
-   ],
-   [
-    "Where can I play Disgaea games today?",
-    "Our series pages list where every game can be played on Nintendo Switch and Switch 2."
-   ],
-   [
-    "How do I follow Disgaea news?",
-    "Subscribe to the Disgaea trending RSS feed on this site, read Ray's weekly Switch 2 Sunday newsletter, and follow X @RRendalsvik for live reactions."
-   ]
-  ],
-  "video": null,
-  "tags": [
-   "Disgaea",
-   "new content",
-   "Nintendo",
-   "Switch 2",
-   "trending"
-  ],
-  "created": "2026-12-17T15:05:17.397413+00:00",
-  "updated": "2026-12-17T15:35:16.211199+00:00",
-  "score": 67,
-  "peak_score": 67,
-  "short_url": "https://tinyurl.com/rr-disgaea-virtueless-dec17",
   "style_tag": "positive-heartfelt-juxtaposition-helpful"
  },
  {
