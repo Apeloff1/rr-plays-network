@@ -66,7 +66,8 @@ def follow(line):
 
 def emit(rel, title, desc, body, crumbs, graph=None, imgs=None, kind="website"):
     canon = f"{BASE}/{rel}"
-    og = imgs[0] if imgs else None
+    key = rel.split("/")[0]
+    og = B.card(f"media/cards/hubs/{key}.webp", title.split(" | ")[0]) or (imgs[0] if imgs else None)
     w(rel + "index.html", B.page(title, B.clip(desc), canon, body, crumbs, og_img=og, graph=graph or [], section="news", images=imgs, lastmod=NOW.isoformat()))
     PAGES.append((canon, TODAY.isoformat())); SRCH.append(dict(t=title.split(" | ")[0], u=f"{P}/{rel}", s=B.clip(desc, 70), k="", p=2))
 
@@ -101,7 +102,7 @@ def build_releases(cal):
         when = "today" if days == 0 else (f"in {days} days" if days > 0 else d.strftime("%d %b %Y"))
         link = r.get("site_link") or ""
         more = f" <a href='{E(B.unhub(link) if hasattr(B,'unhub') else link)}'>Read more</a>" if link and "grok.bot" not in link else ""
-        return f"<li><b>{E(d.strftime('%a %d %b %Y'))}</b> <span class='k'>{E(when)}</span> · <strong>{E(r['name'])}</strong>: {E(r.get('verified_fact',''))} <a class='sources' href='{E(r.get('source',''))}' rel='noopener' target='_blank'>source</a>{more}</li>"
+        return f"<li><b>{E(d.strftime('%a %d %b %Y'))}</b> <span class='k'>{E(r.get('kind',''))} · {E(when)}</span> · <strong>{E(r['name'])}</strong>: {E(r.get('verified_fact',''))} <a class='sources' href='{E(r.get('source',''))}' rel='noopener' target='_blank'>source</a>{more}</li>"
     body = (f"<section class='hero reveal'><h1>Nintendo Release Calendar {TODAY.year}–{TODAY.year+1}</h1><p class='lead'>Every great adventure starts with a date on the calendar. Here are the upcoming Nintendo releases, Directs and Nintendo Classics drops, each one checked against an official or trusted source.</p></section>"
             + B.gallery(imgs, "Release calendar") +
             f"<section class='reveal'><h2>Coming up ({len(up)})</h2><ul class='newslist'>{''.join(row(r) for r in up) or '<li>New dates arrive here as soon as Nintendo shares them.</li>'}</ul>"
@@ -254,10 +255,26 @@ def api(gs, up, deals, anniv, items, nqa):
         endpoints={k: f"{BASE}/api/{k}" for k in ["games.json", "franchises.json", "releases.json", "releases.ics", "deals.json", "anniversaries.json", "news.json", "graph.json", "trending.json", "status.json"]}, updated=NOW.isoformat()))
     return st
 
+HUBS = [("answers/", "Nintendo questions, answered", "Quick, sourced answers for 400+ games"), ("releases/", "Release calendar", "Every upcoming Nintendo date, checked"),
+        ("deals/", "eShop deals today", "Small prices, big adventures"), ("anniversaries/", "Nintendo birthdays", "Milestone anniversaries this year and next"),
+        ("follow/", "Follow Ray on X", "Daily news, deals and cozy streams")]
+def inject_hubs():
+    """Internal links: a 'Helpful hubs' row on the home page and the newsstand, replaced in place on every run."""
+    sec = "<!--hubs--><section class='reveal' aria-label='Helpful hubs'><h2>Helpful hubs</h2><div class='grid'>" + "".join(B.tile(f"{P}/{u}", t, "Hub", [d]) for u, t, d in HUBS) + "</div></section><!--/hubs-->"
+    n = 0
+    for rel in ("index.html", "news/index.html", "newsletter/index.html"):
+        f = os.path.join(OUT, rel)
+        if not os.path.exists(f): continue
+        s = open(f, encoding="utf-8").read()
+        s = re.sub(r"<!--hubs-->.*?<!--/hubs-->", "", s, flags=re.S)
+        if "</main>" in s: s = s.replace("</main>", sec + "\n</main>", 1); n += 1
+        open(f, "w", encoding="utf-8").write(s)
+    return n
+
 def main():
     gs = games(); cal = calendar(); items = news_items(None, 200)
     deals = build_deals(); up = build_releases(cal); anniv = build_anniv(gs); nqa = build_answers(gs); build_follow(up, deals)
-    feeds(items); st = api(gs, up, deals, anniv, items, nqa); sitemap_and_meta()
+    feeds(items); st = api(gs, up, deals, anniv, items, nqa); sitemap_and_meta(); inject_hubs()
     B.goatcounter_pass()
     print("systems_site", json.dumps(st), "pages", len(PAGES))
 
