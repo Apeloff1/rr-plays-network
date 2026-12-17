@@ -1175,6 +1175,44 @@ def build_llms(rows_by_fr, fr_counts):
     write(os.path.join(OUT, "llms-full.txt"), "\n".join(b) + "\n")
 
 
+# ---------------- GoatCounter visitor stats (free, no cookies) ----------------
+GC_SCRIPT = '<script data-goatcounter="https://rrplays.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>'
+X_LINK_RE = re.compile(r"""<a\b[^>]*?href=(["'])https://(?:x|twitter)\.com/(?:RRendalsvik/?|intent/follow\?[^"']*)\1[^>]*>""", re.I)
+def _gc_section(tag, before):
+    if 'class="pill"' in tag: return "header"
+    if 'class="cta"' in tag: return "follow-box"
+    if 'class="btn' in tag: return "button"
+    if "s2s-" in tag: return "newsletter"
+    if "byline" in before[-160:]: return "byline"
+    tail = before.rstrip()
+    if 'rel="me noopener"' in tag or tail.endswith("<li>"): return "footer-accounts"
+    if re.search(r"</p>\s*<p>$", tail): return "footer-note"
+    return "content"
+def goatcounter_pass():
+    """Add the GoatCounter script to every page and mark every X follow link as a click event.
+    Idempotent, and runs after every build (including the 6-hourly news refresh)."""
+    pages = tagged = 0
+    for f in glob.glob(os.path.join(OUT, "**", "*.html"), recursive=True):
+        s = open(f, encoding="utf-8").read()
+        if "</body>" not in s: continue
+        orig = s
+        rel = os.path.relpath(f, OUT).replace(os.sep, "/")
+        page_path = "/rr-plays-network/" + (rel[:-len("index.html")] if rel.endswith("index.html") else rel)
+        spans = []
+        for m in X_LINK_RE.finditer(s):
+            tag = m.group(0)
+            if "data-goatcounter-click" in tag: continue
+            sec = _gc_section(tag, s[:m.start()])
+            spans.append((m.start(), m.end(), tag[:-1].rstrip() + f' data-goatcounter-click="x-follow-{sec}" data-goatcounter-referrer="{html.escape(page_path)}">'))
+            tagged += 1
+        for a, b, new in reversed(spans): s = s[:a] + new + s[b:]
+        if "gc.zgo.at/count.js" not in s:
+            i = s.rfind("</body>")
+            s = s[:i] + GC_SCRIPT + "\n" + s[i:]
+        if s != orig:
+            open(f, "w", encoding="utf-8").write(s); pages += 1
+    print("goatcounter: pages updated", pages, "x follow links tagged", tagged)
+
 def main():
     only_news = "--news-only" in sys.argv
     arch_path = os.path.join(HERE, "news-archive.json")
@@ -1211,6 +1249,7 @@ def main():
     home_imgs = build_root(fr_counts, news_counts, groups_by_fr)
     json.dump(archive, open(arch_path, "w"), indent=0)
     if only_news:
+        goatcounter_pass()
         print("news refreshed", news_counts); return
     lang_counts = {l: build_lang(l, fr_counts, groups_by_fr, news_counts) for l in LANGS}
     build_llms({fr: load(fr) for fr in FR}, fr_counts)
@@ -1232,6 +1271,7 @@ def main():
     REGISTRY.sort(key=lambda x: -x["p"])
     write(os.path.join(OUT, "search.json"), json.dumps(REGISTRY, ensure_ascii=False, separators=(",", ":")))
     if manifest: json.dump(manifest, open(os.path.join(HERE, "tools", "manifest.json"), "w"), indent=0)
+    goatcounter_pass()
     print("built", fr_counts, news_counts, "langs", lang_counts, "pages", sum(len(v) for v in PAGES.values()))
 
 if __name__ == "__main__": main()
