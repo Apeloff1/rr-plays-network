@@ -1,5 +1,133 @@
 [
  {
+  "slug": "zelda-ocarina-legend-dec17",
+  "lane": "zelda",
+  "topic": "zelda",
+  "topic_name": "Zelda",
+  "etype": "sale",
+  "key": "zelda|sale|ocarina-legend",
+  "title": "Zelda eShop sale today (17 Dec 2026): how to make the most of it",
+  "h1": "Zelda eShop sale: how to make the most of it",
+  "desc": "The Legend Of Zelda: Ocarina Of Time Remake — One Month Later: explained kindly, with then and now, practical tips and what it means for players.",
+  "lead": [
+   "Zelda is the talk of the Nintendo community today: Kotaku shares “The Legend Of Zelda: Ocarina Of Time Remake — One Month Later”. Here is the friendly version, with how to make the most of it.",
+   "From the first Zelda days to this morning's headline: “The Legend Of Zelda: Ocarina Of Time Remake — One Month Later”. Ray explains it kindly, with tips you can use tonight.",
+   "One headline, a whole community smiling: “The Legend Of Zelda: Ocarina Of Time Remake — One Month Later”. Here is what it means for players and how to enjoy it.",
+   "Small news, big smiles: “The Legend Of Zelda: Ocarina Of Time Remake — One Month Later”. Then and now, practical tips and where to find it, all in one place."
+  ],
+  "quick": [
+   "What: The Legend Of Zelda: Ocarina Of Time Remake — One Month Later (Kotaku).",
+   "Who is sharing it: 8 outlets.",
+   "First spotted: 15 Dec, 22:30 Oslo time.",
+   "Best next step: how to make the most of it, below."
+  ],
+  "headlines": [
+   {
+    "title": "The Legend Of Zelda: Ocarina Of Time Remake — One Month Later",
+    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZU5OY0xabzdXUlV4OUlYS0d6TE83c2trV2RXbDhEd3lPVWlDVnoyc3NPMEdpRU1FYjNtVW9jR0M4bnE2dzJpd29yZTVDMmNiUnNPVnFFeTZBUFJHaG1GUUR4MklVM0FQYkhvTVF0LVVPZV8tQ2wzTmh2emNNcnY1enA1RE4wYVA2RGY5aFBNTlo5UQ?oc=5",
+    "outlet": "Kotaku",
+    "dt": "2026-12-15T21:30:45+00:00"
+   },
+   {
+    "title": "The Legend of Zelda: Ocarina of Time for Switch 2 Is Down to an All-Time Low Price",
+    "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNd3hCNXFsbTlXOF9qXzFmQmpMSTV3cW8zWFlPam9WRC1MbkYybEozZTg2ejNWUTlWLXZtMGZxR3ppdjFDQ25FQTdxVnZ6c0xIQlREWWZKYU42WjNLN0FZX3plb2ptNWhKWHNrNGpGeWNiVi1VMGZkVExsTE16ek5mYi1iZEQzdXVoRkZoTDFpUnhfQl9HQ3dWd0ZEeDZPZVdjT3NzVDVJdGliSkhXeUM2UUJ4VGQwYzFzWW9BektCZEhoZEowOHNwRTJFNU9sdDhnNy05Y3Awcm9DeXU1cUF0R0RR?oc=5",
+    "outlet": "IGN Pakistan",
+    "dt": "2026-12-17T14:18:07+00:00"
+   },
+   {
+    "title": "The Legend of Zelda: Ocarina of Time Free Download Released for Nintendo Switch Online",
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVmlBX25sNWdaUEQxQWtXTjFHZGpSazNEeV9abEJhc2h5bG1xZGRsaXlhS3RLOWpGTXVZWmdFRHpIMlFsRUQ0RDdqejRPbWxoY1ZBRndTRnZkZm55djZkNzNsQ0xVaV9EdDNEOFlFOWFmOHRkWW5mN0drSF9jbTlSMFlzX09CRWZkZVZNRWljeGxBUU1VS0hKdW0xM3RFWVRJczVZaUR6YnNmUk0zUUNtUUh3Sm1EZlE?oc=5",
+    "outlet": "ComicBook.com",
+    "dt": "2026-12-17T13:57:39+00:00"
+   },
+   {
+    "title": "Zelda Ocarina of Time Nintendo Switch Online icons now available",
+    "link": "https://mynintendonews.com/2026/12/17/zelda-ocarina-of-time-nintendo-switch-online-icons-now-available/",
+    "outlet": "My Nintendo News",
+    "dt": "2026-12-17T11:09:40+00:00"
+   },
+   {
+    "title": "Zelda: Ocarina of Time amiibo unlocks (Switch 2 remake)",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxObFk2VTY5anoyV2ZDVEtrMWVHMkV1bmRNQ3JqVF9MOHkza3lINXRPZmQ2OEdQWUZ5YW1qM1pMLTk5MGp2NnlTUXE5cVpRbGdocldZVFdYOEJyblZxZlZCWGVGRF9xUUNvS2xZYnFDOElOeDZia2VUWkk2QzBXYTNwR3FlQTRnR1NCd1QwelpnM21vSEk?oc=5",
+    "outlet": "Nintendo Life",
+    "dt": "2026-12-17T10:14:11+00:00"
+   },
+   {
+    "title": "“The Legend of Zelda: Ocarina of Time”: A Reimagining of One of the Most Beloved Games in the Medium.",
+    "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPSEVFMUZ3Zzh3LWgybzlZWjNveEo2MldPRkp2QXYzQnRMaTZZSmR5eVlydjV3TG5hc0xSZVZNMzJCU0xhZmsyVk1aV3NqTEZKYkFQU3dRQ1QxRHU5QWprVGtaR2lfMWswdTNKWWdOeW1DVWVXcnRsUWhfaEFHNXlXQ0VjR3JEekxDd3NGdV9xWlR5S2NRMXBnSnp5VTN4bVhCM01FRll5dnhIWVE3SUUyMS1JUnVzYTMza0lJYlF5TUViNkZHc25ST1pMYTR1b2lwV2haUXNQaFJkS1NhdmxhUnljOG5UeHd2Z0pF?oc=5",
+    "outlet": "MARIST CIRCLE",
+    "dt": "2026-12-16T18:42:58+00:00"
+   },
+   {
+    "title": "The Legend of Zelda: Ocarina of Time remake is 10 percent off",
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOandVTXpUNUxWUVVHR05RNWVXM0xiNWxTX0M0ZUxYT1duU28yaFdZaUxLdU9LTlFNdEtFNEpzTDgyMHNMWDcyOE1tcF9IMWRSSEp5cTJfRHdvcVpxXzcyTl9BaTJNYVZOZDdOQm4wdk5vTmRreU5OelNxWl8wU3JZSUNYQV9va2RKM3h2ZHI0bzhNUlMtSW5HVGhzcw?oc=5",
+    "outlet": "The Verge",
+    "dt": "2026-12-16T15:09:30+00:00"
+   },
+   {
+    "title": "Legend of Zelda: Ocarina of Time holiday discount now live from $55 for Prime members",
+    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNektVclpHTnhDZGNwVVlydUVlVzFYX2F2WUNNUlUzSEp3TmUtZUNuWHJuQVV0UEZ1dFdNU3NxdmJ6SlYtLUxNcnRDbEZ1VHpBZGZ6OXJMb3lIN2wzWXJ0VmVVYmw5QngydTlQLUxyZF96MG5Ob0VtZDRwQkM0VGp3N0J0djdJUQ?oc=5",
+    "outlet": "9to5Toys",
+    "dt": "2026-12-16T14:45:00+00:00"
+   }
+  ],
+  "then_now": [
+   "In 1986 The Legend of Zelda opened a hand-drawn map of Hyrule on the Famicom Disk System, and the NES release came in that famous gold cartridge; today Breath of the Wild and Tears of the Kingdom have Nintendo Switch 2 Editions, so the same sense of wonder runs on the newest hardware.",
+   "Then, we waited for the next magazine. Now the news reaches every player at once, and 8 outlets are already sharing this one."
+  ],
+  "tips": [
+   {
+    "h": "Check the end date",
+    "p": "Every Nintendo eShop sale page shows when the price ends, so you can plan without rushing."
+   },
+   {
+    "h": "Use your wishlist",
+    "p": "Games on your eShop wishlist are the easiest to spot when they drop in price."
+   },
+   {
+    "h": "Try before you buy",
+    "p": "Many games have free demos in the eShop, which is a lovely way to be sure."
+   },
+   {
+    "h": "Prices differ by region",
+    "p": "Sale prices and dates can be different in each country's eShop, so check the store for your own region."
+   }
+  ],
+  "meaning": [
+   "A sale means a smaller price for a big adventure, a gentle way to try something new.",
+   "For Zelda fans it is a lovely reason to revisit a favourite, try something new, and share the moment with a friend."
+  ],
+  "play_today": [],
+  "faq": [
+   [
+    "What is trending in Zelda today?",
+    "Kotaku shares “The Legend Of Zelda: Ocarina Of Time Remake — One Month Later”, and 8 outlets are covering it. Every source is linked on this page."
+   ],
+   [
+    "Where can I play Zelda games today?",
+    "Our series pages list where every game can be played on Nintendo Switch and Switch 2."
+   ],
+   [
+    "How do I follow Zelda news?",
+    "Subscribe to the Zelda trending RSS feed on this site, read Ray's weekly Switch 2 Sunday newsletter, and follow X @RRendalsvik for live reactions."
+   ]
+  ],
+  "video": null,
+  "tags": [
+   "Zelda",
+   "eShop sale",
+   "Nintendo",
+   "Switch 2",
+   "trending"
+  ],
+  "created": "2026-12-17T12:58:05.407423+00:00",
+  "updated": "2026-12-17T14:32:20.010732+00:00",
+  "score": 65,
+  "peak_score": 65,
+  "short_url": "https://tinyurl.com/rr-zelda-ocarina-legend-dec17",
+  "style_tag": "positive-heartfelt-juxtaposition-helpful"
+ },
+ {
   "slug": "mega-man-override-dual-dec17",
   "lane": "mega-man",
   "topic": "mega-man",
@@ -1257,122 +1385,6 @@
   "score": 62,
   "peak_score": 62,
   "short_url": "https://tinyurl.com/rr-switch-2-physical-getting",
-  "style_tag": "positive-heartfelt-juxtaposition-helpful"
- },
- {
-  "slug": "zelda-ocarina-legend-dec17",
-  "lane": "zelda",
-  "topic": "zelda",
-  "topic_name": "Zelda",
-  "etype": "sale",
-  "key": "zelda|sale|ocarina-legend",
-  "title": "Zelda eShop sale today (17 Dec 2026): how to make the most of it",
-  "h1": "Zelda eShop sale: how to make the most of it",
-  "desc": "The Legend Of Zelda: Ocarina Of Time Remake — One Month Later: explained kindly, with then and now, practical tips and what it means for players.",
-  "lead": [
-   "Zelda is the talk of the Nintendo community today: Kotaku shares “The Legend Of Zelda: Ocarina Of Time Remake — One Month Later”. Here is the friendly version, with how to make the most of it.",
-   "From the first Zelda days to this morning's headline: “The Legend Of Zelda: Ocarina Of Time Remake — One Month Later”. Ray explains it kindly, with tips you can use tonight.",
-   "One headline, a whole community smiling: “The Legend Of Zelda: Ocarina Of Time Remake — One Month Later”. Here is what it means for players and how to enjoy it.",
-   "Small news, big smiles: “The Legend Of Zelda: Ocarina Of Time Remake — One Month Later”. Then and now, practical tips and where to find it, all in one place."
-  ],
-  "quick": [
-   "What: The Legend Of Zelda: Ocarina Of Time Remake — One Month Later (Kotaku).",
-   "Who is sharing it: 6 outlets.",
-   "First spotted: 15 Dec, 22:30 Oslo time.",
-   "Best next step: how to make the most of it, below."
-  ],
-  "headlines": [
-   {
-    "title": "The Legend Of Zelda: Ocarina Of Time Remake — One Month Later",
-    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZU5OY0xabzdXUlV4OUlYS0d6TE83c2trV2RXbDhEd3lPVWlDVnoyc3NPMEdpRU1FYjNtVW9jR0M4bnE2dzJpd29yZTVDMmNiUnNPVnFFeTZBUFJHaG1GUUR4MklVM0FQYkhvTVF0LVVPZV8tQ2wzTmh2emNNcnY1enA1RE4wYVA2RGY5aFBNTlo5UQ?oc=5",
-    "outlet": "Kotaku",
-    "dt": "2026-12-15T21:30:45+00:00"
-   },
-   {
-    "title": "Zelda Ocarina of Time Nintendo Switch Online icons now available",
-    "link": "https://mynintendonews.com/2026/12/17/zelda-ocarina-of-time-nintendo-switch-online-icons-now-available/",
-    "outlet": "My Nintendo News",
-    "dt": "2026-12-17T11:09:40+00:00"
-   },
-   {
-    "title": "Zelda: Ocarina of Time amiibo unlocks (Switch 2 remake)",
-    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxObFk2VTY5anoyV2ZDVEtrMWVHMkV1bmRNQ3JqVF9MOHkza3lINXRPZmQ2OEdQWUZ5YW1qM1pMLTk5MGp2NnlTUXE5cVpRbGdocldZVFdYOEJyblZxZlZCWGVGRF9xUUNvS2xZYnFDOElOeDZia2VUWkk2QzBXYTNwR3FlQTRnR1NCd1QwelpnM21vSEk?oc=5",
-    "outlet": "Nintendo Life",
-    "dt": "2026-12-17T10:14:11+00:00"
-   },
-   {
-    "title": "“The Legend of Zelda: Ocarina of Time”: A Reimagining of One of the Most Beloved Games in the Medium.",
-    "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPSEVFMUZ3Zzh3LWgybzlZWjNveEo2MldPRkp2QXYzQnRMaTZZSmR5eVlydjV3TG5hc0xSZVZNMzJCU0xhZmsyVk1aV3NqTEZKYkFQU3dRQ1QxRHU5QWprVGtaR2lfMWswdTNKWWdOeW1DVWVXcnRsUWhfaEFHNXlXQ0VjR3JEekxDd3NGdV9xWlR5S2NRMXBnSnp5VTN4bVhCM01FRll5dnhIWVE3SUUyMS1JUnVzYTMza0lJYlF5TUViNkZHc25ST1pMYTR1b2lwV2haUXNQaFJkS1NhdmxhUnljOG5UeHd2Z0pF?oc=5",
-    "outlet": "MARIST CIRCLE",
-    "dt": "2026-12-16T18:42:58+00:00"
-   },
-   {
-    "title": "The Legend of Zelda: Ocarina of Time remake is 10 percent off",
-    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOandVTXpUNUxWUVVHR05RNWVXM0xiNWxTX0M0ZUxYT1duU28yaFdZaUxLdU9LTlFNdEtFNEpzTDgyMHNMWDcyOE1tcF9IMWRSSEp5cTJfRHdvcVpxXzcyTl9BaTJNYVZOZDdOQm4wdk5vTmRreU5OelNxWl8wU3JZSUNYQV9va2RKM3h2ZHI0bzhNUlMtSW5HVGhzcw?oc=5",
-    "outlet": "The Verge",
-    "dt": "2026-12-16T15:09:30+00:00"
-   },
-   {
-    "title": "Legend of Zelda: Ocarina of Time holiday discount now live from $55 for Prime members",
-    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNektVclpHTnhDZGNwVVlydUVlVzFYX2F2WUNNUlUzSEp3TmUtZUNuWHJuQVV0UEZ1dFdNU3NxdmJ6SlYtLUxNcnRDbEZ1VHpBZGZ6OXJMb3lIN2wzWXJ0VmVVYmw5QngydTlQLUxyZF96MG5Ob0VtZDRwQkM0VGp3N0J0djdJUQ?oc=5",
-    "outlet": "9to5Toys",
-    "dt": "2026-12-16T14:45:00+00:00"
-   }
-  ],
-  "then_now": [
-   "In 1986 The Legend of Zelda opened a hand-drawn map of Hyrule on the Famicom Disk System, and the NES release came in that famous gold cartridge; today Breath of the Wild and Tears of the Kingdom have Nintendo Switch 2 Editions, so the same sense of wonder runs on the newest hardware.",
-   "Then, we waited for the next magazine. Now the news reaches every player at once, and 6 outlets are already sharing this one."
-  ],
-  "tips": [
-   {
-    "h": "Check the end date",
-    "p": "Every Nintendo eShop sale page shows when the price ends, so you can plan without rushing."
-   },
-   {
-    "h": "Use your wishlist",
-    "p": "Games on your eShop wishlist are the easiest to spot when they drop in price."
-   },
-   {
-    "h": "Try before you buy",
-    "p": "Many games have free demos in the eShop, which is a lovely way to be sure."
-   },
-   {
-    "h": "Prices differ by region",
-    "p": "Sale prices and dates can be different in each country's eShop, so check the store for your own region."
-   }
-  ],
-  "meaning": [
-   "A sale means a smaller price for a big adventure, a gentle way to try something new.",
-   "For Zelda fans it is a lovely reason to revisit a favourite, try something new, and share the moment with a friend."
-  ],
-  "play_today": [],
-  "faq": [
-   [
-    "What is trending in Zelda today?",
-    "Kotaku shares “The Legend Of Zelda: Ocarina Of Time Remake — One Month Later”, and 6 outlets are covering it. Every source is linked on this page."
-   ],
-   [
-    "Where can I play Zelda games today?",
-    "Our series pages list where every game can be played on Nintendo Switch and Switch 2."
-   ],
-   [
-    "How do I follow Zelda news?",
-    "Subscribe to the Zelda trending RSS feed on this site, read Ray's weekly Switch 2 Sunday newsletter, and follow X @RRendalsvik for live reactions."
-   ]
-  ],
-  "video": null,
-  "tags": [
-   "Zelda",
-   "eShop sale",
-   "Nintendo",
-   "Switch 2",
-   "trending"
-  ],
-  "created": "2026-12-17T12:58:05.407423+00:00",
-  "updated": "2026-12-17T13:00:58.390370+00:00",
-  "score": 65,
-  "peak_score": 65,
-  "short_url": "https://tinyurl.com/rr-zelda-ocarina-legend-dec17",
   "style_tag": "positive-heartfelt-juxtaposition-helpful"
  },
  {
