@@ -1,0 +1,4626 @@
+{
+ "meta": {
+  "platform": "x",
+  "account": "@RRendalsvik",
+  "timezone": "Europe/Oslo",
+  "built": "2026-12-17T13:50+01:00",
+  "audience": "internal bot use (scheduling, radar trend pipeline, autobloggers)",
+  "history": {
+   "window": "2026-11-27 to 2026-12-13",
+   "posts_used": 118,
+   "campaign_originals": 140,
+   "baseline_median_impr": 36.0,
+   "metric": "impressions (public_metrics); engagements too sparse to rank (total 18)",
+   "sources": [
+    "x_audit/posts.jsonl",
+    "x-scrub/raw-posts.jsonl",
+    "pillars/x-posts-raw2.json",
+    "pillars/x-posts-raw.json",
+    "backups-hooks/x-articles-formula-pre/_facts/x_posts_1128_1206.json",
+    "hooks-work/bench_disgaea.json",
+    "logs/audit-work/x-posts-p1.json",
+    "blog-drafts/x-articles-100/_e_sources/ai_posts.json",
+    "x_audit/live_20261213.jsonl",
+    "x_audit/live_20261213_includes_tweets.jsonl",
+    "x_audit/live_20261213_1907.json",
+    "x_audit/live_20261213_evening.json"
+   ],
+   "excluded": "replies, reposts, pre-campaign posts (Apr-Nov 2026 AI/personal era, different audience), off-niche personal/AI posts"
+  },
+  "method": "index = 100 * shrunk median impressions / baseline; shrinkage k=3.0 toward baseline; heat 1-5 by quintile. Event days add a fixed priority boost (launch +15, Direct reaction +12, film +8, anniversary +6, countdown +4, other +3); boosts are planning weights, not measured lifts.",
+  "dayparts": {
+   "night": "00:00-06:00",
+   "morning": "06:00-11:00",
+   "midday": "11:00-14:00",
+   "afternoon": "14:00-18:00",
+   "evening": "18:00-21:00",
+   "late": "21:00-24:00"
+  },
+  "style_guide": {
+   "path": "/workspace/social/style/STYLE.md",
+   "found": false,
+   "style_tag": null
+  },
+  "note": "Website backend copy for autobloggers and the radar trend pipeline. Topic hints tell writers what to cover on each date."
+ },
+ "weekday": {
+  "Mon": {
+   "n": 19,
+   "median_impr": 41,
+   "shrunk_impr": 40.3,
+   "index": 112,
+   "heat": 4,
+   "confidence": "good"
+  },
+  "Tue": {
+   "n": 17,
+   "median_impr": 35,
+   "shrunk_impr": 35.1,
+   "index": 98,
+   "heat": 2,
+   "confidence": "good"
+  },
+  "Wed": {
+   "n": 7,
+   "median_impr": 28,
+   "shrunk_impr": 30.4,
+   "index": 84,
+   "heat": 1,
+   "confidence": "fair"
+  },
+  "Thu": {
+   "n": 1,
+   "median_impr": 22,
+   "shrunk_impr": 32.5,
+   "index": 90,
+   "heat": 2,
+   "confidence": "low"
+  },
+  "Fri": {
+   "n": 14,
+   "median_impr": 40.0,
+   "shrunk_impr": 39.3,
+   "index": 109,
+   "heat": 4,
+   "confidence": "good"
+  },
+  "Sat": {
+   "n": 22,
+   "median_impr": 37.0,
+   "shrunk_impr": 36.9,
+   "index": 102,
+   "heat": 3,
+   "confidence": "good"
+  },
+  "Sun": {
+   "n": 38,
+   "median_impr": 33.0,
+   "shrunk_impr": 33.2,
+   "index": 92,
+   "heat": 2,
+   "confidence": "good"
+  }
+ },
+ "daypart": {
+  "night": {
+   "n": 13,
+   "median_impr": 62,
+   "shrunk_impr": 57.1,
+   "index": 159,
+   "heat": 5,
+   "confidence": "good"
+  },
+  "morning": {
+   "n": 18,
+   "median_impr": 33.0,
+   "shrunk_impr": 33.4,
+   "index": 93,
+   "heat": 2,
+   "confidence": "good"
+  },
+  "midday": {
+   "n": 25,
+   "median_impr": 26,
+   "shrunk_impr": 27.1,
+   "index": 75,
+   "heat": 1,
+   "confidence": "good"
+  },
+  "afternoon": {
+   "n": 17,
+   "median_impr": 37,
+   "shrunk_impr": 36.9,
+   "index": 102,
+   "heat": 3,
+   "confidence": "good"
+  },
+  "evening": {
+   "n": 31,
+   "median_impr": 33,
+   "shrunk_impr": 33.3,
+   "index": 92,
+   "heat": 2,
+   "confidence": "good"
+  },
+  "late": {
+   "n": 14,
+   "median_impr": 43.5,
+   "shrunk_impr": 42.2,
+   "index": 117,
+   "heat": 5,
+   "confidence": "good"
+  }
+ },
+ "weekday_daypart": {
+  "Mon|night": {
+   "n": 3,
+   "median_impr": 152,
+   "shrunk_impr": 94.0,
+   "index": 261,
+   "heat": 5,
+   "confidence": "low"
+  },
+  "Mon|morning": {
+   "n": 0,
+   "median_impr": null,
+   "shrunk_impr": 36.0,
+   "index": 100,
+   "heat": 0,
+   "confidence": "low"
+  },
+  "Mon|midday": {
+   "n": 5,
+   "median_impr": 41,
+   "shrunk_impr": 39.1,
+   "index": 109,
+   "heat": 4,
+   "confidence": "fair"
+  },
+  "Mon|afternoon": {
+   "n": 5,
+   "median_impr": 37,
+   "shrunk_impr": 36.6,
+   "index": 102,
+   "heat": 3,
+   "confidence": "fair"
+  },
+  "Mon|evening": {
+   "n": 3,
+   "median_impr": 38,
+   "shrunk_impr": 37.0,
+   "index": 103,
+   "heat": 3,
+   "confidence": "low"
+  },
+  "Mon|late": {
+   "n": 3,
+   "median_impr": 42,
+   "shrunk_impr": 39.0,
+   "index": 108,
+   "heat": 4,
+   "confidence": "low"
+  },
+  "Tue|night": {
+   "n": 0,
+   "median_impr": null,
+   "shrunk_impr": 36.0,
+   "index": 100,
+   "heat": 0,
+   "confidence": "low"
+  },
+  "Tue|morning": {
+   "n": 7,
+   "median_impr": 27,
+   "shrunk_impr": 29.7,
+   "index": 82,
+   "heat": 1,
+   "confidence": "fair"
+  },
+  "Tue|midday": {
+   "n": 2,
+   "median_impr": 38.0,
+   "shrunk_impr": 36.8,
+   "index": 102,
+   "heat": 3,
+   "confidence": "low"
+  },
+  "Tue|afternoon": {
+   "n": 1,
+   "median_impr": 42,
+   "shrunk_impr": 37.5,
+   "index": 104,
+   "heat": 3,
+   "confidence": "low"
+  },
+  "Tue|evening": {
+   "n": 6,
+   "median_impr": 36.5,
+   "shrunk_impr": 36.3,
+   "index": 101,
+   "heat": 2,
+   "confidence": "fair"
+  },
+  "Tue|late": {
+   "n": 1,
+   "median_impr": 40,
+   "shrunk_impr": 37.0,
+   "index": 103,
+   "heat": 3,
+   "confidence": "low"
+  },
+  "Wed|night": {
+   "n": 2,
+   "median_impr": 42.5,
+   "shrunk_impr": 38.6,
+   "index": 107,
+   "heat": 4,
+   "confidence": "low"
+  },
+  "Wed|morning": {
+   "n": 3,
+   "median_impr": 24,
+   "shrunk_impr": 30.0,
+   "index": 83,
+   "heat": 1,
+   "confidence": "low"
+  },
+  "Wed|midday": {
+   "n": 1,
+   "median_impr": 15,
+   "shrunk_impr": 30.8,
+   "index": 85,
+   "heat": 1,
+   "confidence": "low"
+  },
+  "Wed|afternoon": {
+   "n": 1,
+   "median_impr": 46,
+   "shrunk_impr": 38.5,
+   "index": 107,
+   "heat": 4,
+   "confidence": "low"
+  },
+  "Wed|evening": {
+   "n": 0,
+   "median_impr": null,
+   "shrunk_impr": 36.0,
+   "index": 100,
+   "heat": 0,
+   "confidence": "low"
+  },
+  "Wed|late": {
+   "n": 0,
+   "median_impr": null,
+   "shrunk_impr": 36.0,
+   "index": 100,
+   "heat": 0,
+   "confidence": "low"
+  },
+  "Thu|night": {
+   "n": 0,
+   "median_impr": null,
+   "shrunk_impr": 36.0,
+   "index": 100,
+   "heat": 0,
+   "confidence": "low"
+  },
+  "Thu|morning": {
+   "n": 0,
+   "median_impr": null,
+   "shrunk_impr": 36.0,
+   "index": 100,
+   "heat": 0,
+   "confidence": "low"
+  },
+  "Thu|midday": {
+   "n": 1,
+   "median_impr": 22,
+   "shrunk_impr": 32.5,
+   "index": 90,
+   "heat": 2,
+   "confidence": "low"
+  },
+  "Thu|afternoon": {
+   "n": 0,
+   "median_impr": null,
+   "shrunk_impr": 36.0,
+   "index": 100,
+   "heat": 0,
+   "confidence": "low"
+  },
+  "Thu|evening": {
+   "n": 0,
+   "median_impr": null,
+   "shrunk_impr": 36.0,
+   "index": 100,
+   "heat": 0,
+   "confidence": "low"
+  },
+  "Thu|late": {
+   "n": 0,
+   "median_impr": null,
+   "shrunk_impr": 36.0,
+   "index": 100,
+   "heat": 0,
+   "confidence": "low"
+  },
+  "Fri|night": {
+   "n": 2,
+   "median_impr": 38.5,
+   "shrunk_impr": 37.0,
+   "index": 103,
+   "heat": 3,
+   "confidence": "low"
+  },
+  "Fri|morning": {
+   "n": 2,
+   "median_impr": 69.5,
+   "shrunk_impr": 49.4,
+   "index": 137,
+   "heat": 5,
+   "confidence": "low"
+  },
+  "Fri|midday": {
+   "n": 0,
+   "median_impr": null,
+   "shrunk_impr": 36.0,
+   "index": 100,
+   "heat": 0,
+   "confidence": "low"
+  },
+  "Fri|afternoon": {
+   "n": 0,
+   "median_impr": null,
+   "shrunk_impr": 36.0,
+   "index": 100,
+   "heat": 0,
+   "confidence": "low"
+  },
+  "Fri|evening": {
+   "n": 5,
+   "median_impr": 17,
+   "shrunk_impr": 24.1,
+   "index": 67,
+   "heat": 1,
+   "confidence": "fair"
+  },
+  "Fri|late": {
+   "n": 5,
+   "median_impr": 77,
+   "shrunk_impr": 61.6,
+   "index": 171,
+   "heat": 5,
+   "confidence": "fair"
+  },
+  "Sat|night": {
+   "n": 3,
+   "median_impr": 89,
+   "shrunk_impr": 62.5,
+   "index": 174,
+   "heat": 5,
+   "confidence": "low"
+  },
+  "Sat|morning": {
+   "n": 2,
+   "median_impr": 77.5,
+   "shrunk_impr": 52.6,
+   "index": 146,
+   "heat": 5,
+   "confidence": "low"
+  },
+  "Sat|midday": {
+   "n": 7,
+   "median_impr": 19,
+   "shrunk_impr": 24.1,
+   "index": 67,
+   "heat": 1,
+   "confidence": "fair"
+  },
+  "Sat|afternoon": {
+   "n": 6,
+   "median_impr": 41.5,
+   "shrunk_impr": 39.7,
+   "index": 110,
+   "heat": 4,
+   "confidence": "fair"
+  },
+  "Sat|evening": {
+   "n": 3,
+   "median_impr": 22,
+   "shrunk_impr": 29.0,
+   "index": 81,
+   "heat": 1,
+   "confidence": "low"
+  },
+  "Sat|late": {
+   "n": 1,
+   "median_impr": 72,
+   "shrunk_impr": 45.0,
+   "index": 125,
+   "heat": 5,
+   "confidence": "low"
+  },
+  "Sun|night": {
+   "n": 3,
+   "median_impr": 27,
+   "shrunk_impr": 31.5,
+   "index": 88,
+   "heat": 2,
+   "confidence": "low"
+  },
+  "Sun|morning": {
+   "n": 4,
+   "median_impr": 33.0,
+   "shrunk_impr": 34.3,
+   "index": 95,
+   "heat": 2,
+   "confidence": "low"
+  },
+  "Sun|midday": {
+   "n": 9,
+   "median_impr": 24,
+   "shrunk_impr": 27.0,
+   "index": 75,
+   "heat": 1,
+   "confidence": "fair"
+  },
+  "Sun|afternoon": {
+   "n": 4,
+   "median_impr": 36.5,
+   "shrunk_impr": 36.3,
+   "index": 101,
+   "heat": 2,
+   "confidence": "low"
+  },
+  "Sun|evening": {
+   "n": 14,
+   "median_impr": 30.0,
+   "shrunk_impr": 31.1,
+   "index": 86,
+   "heat": 2,
+   "confidence": "good"
+  },
+  "Sun|late": {
+   "n": 4,
+   "median_impr": 43.5,
+   "shrunk_impr": 40.3,
+   "index": 112,
+   "heat": 4,
+   "confidence": "low"
+  }
+ },
+ "topics": {
+  "disgaea": {
+   "n": 45,
+   "median_impr": 33,
+   "shrunk_impr": 33.2,
+   "index": 92,
+   "heat": 0,
+   "confidence": "good"
+  },
+  "mario": {
+   "n": 14,
+   "median_impr": 45.5,
+   "shrunk_impr": 43.8,
+   "index": 122,
+   "heat": 0,
+   "confidence": "good"
+  },
+  "zelda": {
+   "n": 11,
+   "median_impr": 35,
+   "shrunk_impr": 35.2,
+   "index": 98,
+   "heat": 0,
+   "confidence": "fair"
+  },
+  "kirby": {
+   "n": 1,
+   "median_impr": 52,
+   "shrunk_impr": 40.0,
+   "index": 111,
+   "heat": 0,
+   "confidence": "low"
+  },
+  "switch-2": {
+   "n": 35,
+   "median_impr": 33,
+   "shrunk_impr": 33.2,
+   "index": 92,
+   "heat": 0,
+   "confidence": "good"
+  },
+  "live-stream": {
+   "n": 51,
+   "median_impr": 33,
+   "shrunk_impr": 33.2,
+   "index": 92,
+   "heat": 0,
+   "confidence": "good"
+  }
+ },
+ "formats": {
+  "bare-link-card": {
+   "n": 14,
+   "median_impr": 37.5,
+   "shrunk_impr": 37.2,
+   "index": 103,
+   "heat": 0,
+   "confidence": "good"
+  },
+  "media": {
+   "n": 13,
+   "median_impr": 52,
+   "shrunk_impr": 49.0,
+   "index": 136,
+   "heat": 0,
+   "confidence": "good"
+  },
+  "question": {
+   "n": 38,
+   "median_impr": 27.0,
+   "shrunk_impr": 27.7,
+   "index": 77,
+   "heat": 0,
+   "confidence": "good"
+  },
+  "text": {
+   "n": 16,
+   "median_impr": 32.0,
+   "shrunk_impr": 32.6,
+   "index": 91,
+   "heat": 0,
+   "confidence": "good"
+  },
+  "text-link": {
+   "n": 23,
+   "median_impr": 36,
+   "shrunk_impr": 36.0,
+   "index": 100,
+   "heat": 0,
+   "confidence": "good"
+  },
+  "x-article": {
+   "n": 14,
+   "median_impr": 44.0,
+   "shrunk_impr": 42.6,
+   "index": 118,
+   "heat": 0,
+   "confidence": "good"
+  }
+ },
+ "autoblogger_hints": [
+  {
+   "date": "2026-12-18",
+   "weekday": "Fri",
+   "predicted_index": 112,
+   "heat": 4,
+   "topics": [
+    "kirby",
+    "mario",
+    "zelda"
+   ],
+   "angle": "Kirby and the World Beyond: Nintendo lists it for 4 March 2027 on Switch 2: Kirby teams up with Thelecia to explore beyond a giant wall around Dream Land",
+   "site_page": "https://apeloff1.github.io/rr-plays-network/news/kirby/",
+   "suggested_format": [
+    "media",
+    "x-article"
+   ],
+   "best_dayparts": [
+    "late",
+    "morning"
+   ]
+  },
+  {
+   "date": "2026-12-19",
+   "weekday": "Sat",
+   "predicted_index": 102,
+   "heat": 3,
+   "topics": [
+    "zelda",
+    "mario",
+    "kirby"
+   ],
+   "angle": "Zelda tips and highlights that help players enjoy the game more",
+   "site_page": "",
+   "suggested_format": [
+    "media",
+    "x-article"
+   ],
+   "best_dayparts": [
+    "night",
+    "morning"
+   ]
+  },
+  {
+   "date": "2026-12-20",
+   "weekday": "Sun",
+   "predicted_index": 92,
+   "heat": 2,
+   "topics": [
+    "mario",
+    "kirby",
+    "zelda"
+   ],
+   "angle": "Mario tips and highlights that help players enjoy the game more",
+   "site_page": "",
+   "suggested_format": [
+    "media",
+    "x-article"
+   ],
+   "best_dayparts": [
+    "late",
+    "afternoon"
+   ]
+  },
+  {
+   "date": "2026-12-21",
+   "weekday": "Mon",
+   "predicted_index": 112,
+   "heat": 4,
+   "topics": [
+    "disgaea",
+    "mario",
+    "kirby"
+   ],
+   "angle": "Disgaea tips and highlights that help players enjoy the game more",
+   "site_page": "",
+   "suggested_format": [
+    "media",
+    "x-article"
+   ],
+   "best_dayparts": [
+    "night",
+    "midday"
+   ]
+  },
+  {
+   "date": "2026-12-22",
+   "weekday": "Tue",
+   "predicted_index": 101,
+   "heat": 3,
+   "topics": [
+    "retro",
+    "mario",
+    "kirby"
+   ],
+   "angle": "Nintendo Classics: SNES additions: Mr. Nutz, Dragon View and Umihara Kawase joined the Super Nintendo Entertainment System – Nintendo Classics line-up for Switch Online members",
+   "site_page": "https://apeloff1.github.io/rr-plays-network/news/retro-nso/",
+   "suggested_format": [
+    "media",
+    "x-article"
+   ],
+   "best_dayparts": [
+    "afternoon",
+    "late"
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "weekday": "Wed",
+   "predicted_index": 84,
+   "heat": 1,
+   "topics": [
+    "zelda",
+    "mario",
+    "kirby"
+   ],
+   "angle": "Zelda tips and highlights that help players enjoy the game more",
+   "site_page": "",
+   "suggested_format": [
+    "media",
+    "x-article"
+   ],
+   "best_dayparts": [
+    "night",
+    "afternoon"
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "weekday": "Thu",
+   "predicted_index": 93,
+   "heat": 2,
+   "topics": [
+    "disgaea",
+    "mario",
+    "kirby"
+   ],
+   "angle": "Christmas Eve: a cosy couch co-op evening is the best kind of holiday tradition",
+   "site_page": "https://apeloff1.github.io/rr-plays-network/news/family-gaming/",
+   "suggested_format": [
+    "media",
+    "x-article"
+   ],
+   "best_dayparts": [
+    "night",
+    "morning"
+   ]
+  },
+  {
+   "date": "2026-12-25",
+   "weekday": "Fri",
+   "predicted_index": 109,
+   "heat": 4,
+   "topics": [
+    "mario",
+    "kirby",
+    "zelda"
+   ],
+   "angle": "Mario tips and highlights that help players enjoy the game more",
+   "site_page": "",
+   "suggested_format": [
+    "media",
+    "x-article"
+   ],
+   "best_dayparts": [
+    "late",
+    "morning"
+   ]
+  },
+  {
+   "date": "2026-12-26",
+   "weekday": "Sat",
+   "predicted_index": 102,
+   "heat": 3,
+   "topics": [
+    "zelda",
+    "mario",
+    "kirby"
+   ],
+   "angle": "Zelda tips and highlights that help players enjoy the game more",
+   "site_page": "",
+   "suggested_format": [
+    "media",
+    "x-article"
+   ],
+   "best_dayparts": [
+    "night",
+    "morning"
+   ]
+  },
+  {
+   "date": "2026-12-27",
+   "weekday": "Sun",
+   "predicted_index": 92,
+   "heat": 2,
+   "topics": [
+    "mario",
+    "kirby",
+    "zelda"
+   ],
+   "angle": "Mario tips and highlights that help players enjoy the game more",
+   "site_page": "",
+   "suggested_format": [
+    "media",
+    "x-article"
+   ],
+   "best_dayparts": [
+    "late",
+    "afternoon"
+   ]
+  },
+  {
+   "date": "2026-12-28",
+   "weekday": "Mon",
+   "predicted_index": 112,
+   "heat": 4,
+   "topics": [
+    "disgaea",
+    "mario",
+    "kirby"
+   ],
+   "angle": "Disgaea tips and highlights that help players enjoy the game more",
+   "site_page": "",
+   "suggested_format": [
+    "media",
+    "x-article"
+   ],
+   "best_dayparts": [
+    "night",
+    "midday"
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "weekday": "Tue",
+   "predicted_index": 98,
+   "heat": 3,
+   "topics": [
+    "mario",
+    "kirby",
+    "zelda"
+   ],
+   "angle": "Mario tips and highlights that help players enjoy the game more",
+   "site_page": "",
+   "suggested_format": [
+    "media",
+    "x-article"
+   ],
+   "best_dayparts": [
+    "afternoon",
+    "late"
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "weekday": "Wed",
+   "predicted_index": 92,
+   "heat": 2,
+   "topics": [
+    "zelda",
+    "mario",
+    "kirby"
+   ],
+   "angle": "The Legend of Zelda film: the live-action film is set for theatres worldwide on 30 April 2027, directed by Wes Ball, with Bo Bragason as Zelda and Benjamin Evan Ainsworth as Link",
+   "site_page": "https://apeloff1.github.io/rr-plays-network/news/zelda-series/",
+   "suggested_format": [
+    "media",
+    "x-article"
+   ],
+   "best_dayparts": [
+    "night",
+    "afternoon"
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "weekday": "Thu",
+   "predicted_index": 93,
+   "heat": 2,
+   "topics": [
+    "switch-2",
+    "disgaea",
+    "mario"
+   ],
+   "angle": "2027 on Switch 2: already dated: Metroid Ravenous (28 Jan), Hyrule Warriors: Age of Calamity – Definitive Edition (25 Feb), Kirby and the World Beyond (4 Mar) and The Legend of Zelda film (30 Apr)",
+   "site_page": "https://apeloff1.github.io/rr-plays-network/news/release-calendar/",
+   "suggested_format": [
+    "media",
+    "x-article"
+   ],
+   "best_dayparts": [
+    "night",
+    "morning"
+   ]
+  },
+  {
+   "date": "2027-01-01",
+   "weekday": "Fri",
+   "predicted_index": 109,
+   "heat": 4,
+   "topics": [
+    "mario",
+    "kirby",
+    "zelda"
+   ],
+   "angle": "Mario tips and highlights that help players enjoy the game more",
+   "site_page": "",
+   "suggested_format": [
+    "media",
+    "x-article"
+   ],
+   "best_dayparts": [
+    "late",
+    "morning"
+   ]
+  },
+  {
+   "date": "2027-01-02",
+   "weekday": "Sat",
+   "predicted_index": 102,
+   "heat": 3,
+   "topics": [
+    "zelda",
+    "mario",
+    "kirby"
+   ],
+   "angle": "Zelda tips and highlights that help players enjoy the game more",
+   "site_page": "",
+   "suggested_format": [
+    "media",
+    "x-article"
+   ],
+   "best_dayparts": [
+    "night",
+    "morning"
+   ]
+  },
+  {
+   "date": "2027-01-03",
+   "weekday": "Sun",
+   "predicted_index": 92,
+   "heat": 2,
+   "topics": [
+    "mario",
+    "kirby",
+    "zelda"
+   ],
+   "angle": "Mario tips and highlights that help players enjoy the game more",
+   "site_page": "",
+   "suggested_format": [
+    "media",
+    "x-article"
+   ],
+   "best_dayparts": [
+    "late",
+    "afternoon"
+   ]
+  },
+  {
+   "date": "2027-01-04",
+   "weekday": "Mon",
+   "predicted_index": 112,
+   "heat": 4,
+   "topics": [
+    "disgaea",
+    "mario",
+    "kirby"
+   ],
+   "angle": "Disgaea tips and highlights that help players enjoy the game more",
+   "site_page": "",
+   "suggested_format": [
+    "media",
+    "x-article"
+   ],
+   "best_dayparts": [
+    "night",
+    "midday"
+   ]
+  },
+  {
+   "date": "2027-01-05",
+   "weekday": "Tue",
+   "predicted_index": 98,
+   "heat": 3,
+   "topics": [
+    "mario",
+    "kirby",
+    "zelda"
+   ],
+   "angle": "Mario tips and highlights that help players enjoy the game more",
+   "site_page": "",
+   "suggested_format": [
+    "media",
+    "x-article"
+   ],
+   "best_dayparts": [
+    "afternoon",
+    "late"
+   ]
+  },
+  {
+   "date": "2027-01-06",
+   "weekday": "Wed",
+   "predicted_index": 88,
+   "heat": 2,
+   "topics": [
+    "metroid",
+    "zelda",
+    "mario"
+   ],
+   "angle": "the Metroid Ravenous Direct: Nintendo says it airs 7 January at 6 a.m. PST (15:00 Oslo) with roughly 15 minutes of new information",
+   "site_page": "https://apeloff1.github.io/rr-plays-network/news/nintendo-direct/",
+   "suggested_format": [
+    "media",
+    "x-article"
+   ],
+   "best_dayparts": [
+    "night",
+    "afternoon"
+   ]
+  },
+  {
+   "date": "2027-01-07",
+   "weekday": "Thu",
+   "predicted_index": 102,
+   "heat": 3,
+   "topics": [
+    "metroid",
+    "disgaea",
+    "mario"
+   ],
+   "angle": "Metroid Ravenous Direct: WRITE FRESH after the 15:00 Oslo broadcast: 2-3 happy highlights, each from Nintendo's own Direct page",
+   "site_page": "https://apeloff1.github.io/rr-plays-network/news/metroid/",
+   "suggested_format": [
+    "media",
+    "x-article"
+   ],
+   "best_dayparts": [
+    "night",
+    "morning"
+   ]
+  },
+  {
+   "date": "2027-01-08",
+   "weekday": "Fri",
+   "predicted_index": 109,
+   "heat": 4,
+   "topics": [
+    "mario",
+    "kirby",
+    "zelda"
+   ],
+   "angle": "Mario tips and highlights that help players enjoy the game more",
+   "site_page": "",
+   "suggested_format": [
+    "media",
+    "x-article"
+   ],
+   "best_dayparts": [
+    "late",
+    "morning"
+   ]
+  },
+  {
+   "date": "2027-01-09",
+   "weekday": "Sat",
+   "predicted_index": 102,
+   "heat": 3,
+   "topics": [
+    "zelda",
+    "mario",
+    "kirby"
+   ],
+   "angle": "Zelda tips and highlights that help players enjoy the game more",
+   "site_page": "",
+   "suggested_format": [
+    "media",
+    "x-article"
+   ],
+   "best_dayparts": [
+    "night",
+    "morning"
+   ]
+  },
+  {
+   "date": "2027-01-10",
+   "weekday": "Sun",
+   "predicted_index": 92,
+   "heat": 2,
+   "topics": [
+    "mario",
+    "kirby",
+    "zelda"
+   ],
+   "angle": "Mario tips and highlights that help players enjoy the game more",
+   "site_page": "",
+   "suggested_format": [
+    "media",
+    "x-article"
+   ],
+   "best_dayparts": [
+    "late",
+    "afternoon"
+   ]
+  },
+  {
+   "date": "2027-01-11",
+   "weekday": "Mon",
+   "predicted_index": 112,
+   "heat": 4,
+   "topics": [
+    "disgaea",
+    "mario",
+    "kirby"
+   ],
+   "angle": "Disgaea tips and highlights that help players enjoy the game more",
+   "site_page": "",
+   "suggested_format": [
+    "media",
+    "x-article"
+   ],
+   "best_dayparts": [
+    "night",
+    "midday"
+   ]
+  },
+  {
+   "date": "2027-01-12",
+   "weekday": "Tue",
+   "predicted_index": 98,
+   "heat": 3,
+   "topics": [
+    "mario",
+    "kirby",
+    "zelda"
+   ],
+   "angle": "Mario tips and highlights that help players enjoy the game more",
+   "site_page": "",
+   "suggested_format": [
+    "media",
+    "x-article"
+   ],
+   "best_dayparts": [
+    "afternoon",
+    "late"
+   ]
+  },
+  {
+   "date": "2027-01-13",
+   "weekday": "Wed",
+   "predicted_index": 84,
+   "heat": 1,
+   "topics": [
+    "zelda",
+    "mario",
+    "kirby"
+   ],
+   "angle": "Zelda tips and highlights that help players enjoy the game more",
+   "site_page": "",
+   "suggested_format": [
+    "media",
+    "x-article"
+   ],
+   "best_dayparts": [
+    "night",
+    "afternoon"
+   ]
+  },
+  {
+   "date": "2027-01-14",
+   "weekday": "Thu",
+   "predicted_index": 94,
+   "heat": 2,
+   "topics": [
+    "metroid",
+    "disgaea",
+    "mario"
+   ],
+   "angle": "Metroid Ravenous: Nintendo's store page lists it for 28 January 2027 on Switch 2, with Samus stranded on an unfamiliar moon",
+   "site_page": "https://apeloff1.github.io/rr-plays-network/metroid/",
+   "suggested_format": [
+    "media",
+    "x-article"
+   ],
+   "best_dayparts": [
+    "night",
+    "morning"
+   ]
+  },
+  {
+   "date": "2027-01-15",
+   "weekday": "Fri",
+   "predicted_index": 109,
+   "heat": 4,
+   "topics": [
+    "mario",
+    "kirby",
+    "zelda"
+   ],
+   "angle": "Mario tips and highlights that help players enjoy the game more",
+   "site_page": "",
+   "suggested_format": [
+    "media",
+    "x-article"
+   ],
+   "best_dayparts": [
+    "late",
+    "morning"
+   ]
+  },
+  {
+   "date": "2027-01-16",
+   "weekday": "Sat",
+   "predicted_index": 102,
+   "heat": 3,
+   "topics": [
+    "zelda",
+    "mario",
+    "kirby"
+   ],
+   "angle": "Zelda tips and highlights that help players enjoy the game more",
+   "site_page": "",
+   "suggested_format": [
+    "media",
+    "x-article"
+   ],
+   "best_dayparts": [
+    "night",
+    "morning"
+   ]
+  },
+  {
+   "date": "2027-01-17",
+   "weekday": "Sun",
+   "predicted_index": 92,
+   "heat": 2,
+   "topics": [
+    "mario",
+    "kirby",
+    "zelda"
+   ],
+   "angle": "Mario tips and highlights that help players enjoy the game more",
+   "site_page": "",
+   "suggested_format": [
+    "media",
+    "x-article"
+   ],
+   "best_dayparts": [
+    "late",
+    "afternoon"
+   ]
+  },
+  {
+   "date": "2027-01-18",
+   "weekday": "Mon",
+   "predicted_index": 112,
+   "heat": 4,
+   "topics": [
+    "disgaea",
+    "mario",
+    "kirby"
+   ],
+   "angle": "Disgaea tips and highlights that help players enjoy the game more",
+   "site_page": "",
+   "suggested_format": [
+    "media",
+    "x-article"
+   ],
+   "best_dayparts": [
+    "night",
+    "midday"
+   ]
+  },
+  {
+   "date": "2027-01-19",
+   "weekday": "Tue",
+   "predicted_index": 98,
+   "heat": 3,
+   "topics": [
+    "mario",
+    "kirby",
+    "zelda"
+   ],
+   "angle": "Mario tips and highlights that help players enjoy the game more",
+   "site_page": "",
+   "suggested_format": [
+    "media",
+    "x-article"
+   ],
+   "best_dayparts": [
+    "afternoon",
+    "late"
+   ]
+  },
+  {
+   "date": "2027-01-20",
+   "weekday": "Wed",
+   "predicted_index": 84,
+   "heat": 1,
+   "topics": [
+    "zelda",
+    "mario",
+    "kirby"
+   ],
+   "angle": "Zelda tips and highlights that help players enjoy the game more",
+   "site_page": "",
+   "suggested_format": [
+    "media",
+    "x-article"
+   ],
+   "best_dayparts": [
+    "night",
+    "afternoon"
+   ]
+  },
+  {
+   "date": "2027-01-21",
+   "weekday": "Thu",
+   "predicted_index": 94,
+   "heat": 2,
+   "topics": [
+    "metroid",
+    "disgaea",
+    "mario"
+   ],
+   "angle": "Metroid Ravenous: Samus uses newly awakened Metroid instincts to devour her foes, per Nintendo's official description",
+   "site_page": "https://apeloff1.github.io/rr-plays-network/news/metroid/",
+   "suggested_format": [
+    "media",
+    "x-article"
+   ],
+   "best_dayparts": [
+    "night",
+    "morning"
+   ]
+  },
+  {
+   "date": "2027-01-22",
+   "weekday": "Fri",
+   "predicted_index": 109,
+   "heat": 4,
+   "topics": [
+    "mario",
+    "kirby",
+    "zelda"
+   ],
+   "angle": "Mario tips and highlights that help players enjoy the game more",
+   "site_page": "",
+   "suggested_format": [
+    "media",
+    "x-article"
+   ],
+   "best_dayparts": [
+    "late",
+    "morning"
+   ]
+  },
+  {
+   "date": "2027-01-23",
+   "weekday": "Sat",
+   "predicted_index": 102,
+   "heat": 3,
+   "topics": [
+    "zelda",
+    "mario",
+    "kirby"
+   ],
+   "angle": "Zelda tips and highlights that help players enjoy the game more",
+   "site_page": "",
+   "suggested_format": [
+    "media",
+    "x-article"
+   ],
+   "best_dayparts": [
+    "night",
+    "morning"
+   ]
+  },
+  {
+   "date": "2027-01-24",
+   "weekday": "Sun",
+   "predicted_index": 92,
+   "heat": 2,
+   "topics": [
+    "mario",
+    "kirby",
+    "zelda"
+   ],
+   "angle": "Mario tips and highlights that help players enjoy the game more",
+   "site_page": "",
+   "suggested_format": [
+    "media",
+    "x-article"
+   ],
+   "best_dayparts": [
+    "late",
+    "afternoon"
+   ]
+  },
+  {
+   "date": "2027-01-25",
+   "weekday": "Mon",
+   "predicted_index": 112,
+   "heat": 4,
+   "topics": [
+    "disgaea",
+    "mario",
+    "kirby"
+   ],
+   "angle": "Disgaea tips and highlights that help players enjoy the game more",
+   "site_page": "",
+   "suggested_format": [
+    "media",
+    "x-article"
+   ],
+   "best_dayparts": [
+    "night",
+    "midday"
+   ]
+  },
+  {
+   "date": "2027-01-26",
+   "weekday": "Tue",
+   "predicted_index": 98,
+   "heat": 3,
+   "topics": [
+    "mario",
+    "kirby",
+    "zelda"
+   ],
+   "angle": "Mario tips and highlights that help players enjoy the game more",
+   "site_page": "",
+   "suggested_format": [
+    "media",
+    "x-article"
+   ],
+   "best_dayparts": [
+    "afternoon",
+    "late"
+   ]
+  },
+  {
+   "date": "2027-01-27",
+   "weekday": "Wed",
+   "predicted_index": 88,
+   "heat": 2,
+   "topics": [
+    "metroid",
+    "zelda",
+    "mario"
+   ],
+   "angle": "Metroid Ravenous and Witchbrook: both are listed for Thursday 28 January on Switch 2: one for bounty hunters, one for cosy witch-school fans",
+   "site_page": "https://apeloff1.github.io/rr-plays-network/news/release-calendar/",
+   "suggested_format": [
+    "media",
+    "x-article"
+   ],
+   "best_dayparts": [
+    "night",
+    "afternoon"
+   ]
+  },
+  {
+   "date": "2027-01-28",
+   "weekday": "Thu",
+   "predicted_index": 105,
+   "heat": 3,
+   "topics": [
+    "metroid",
+    "disgaea",
+    "mario"
+   ],
+   "angle": "Metroid Ravenous: Samus Aran's new Switch 2 mission is listed for today on Nintendo's store",
+   "site_page": "https://apeloff1.github.io/rr-plays-network/metroid/",
+   "suggested_format": [
+    "media",
+    "x-article"
+   ],
+   "best_dayparts": [
+    "night",
+    "morning"
+   ]
+  },
+  {
+   "date": "2027-01-29",
+   "weekday": "Fri",
+   "predicted_index": 109,
+   "heat": 4,
+   "topics": [
+    "mario",
+    "kirby",
+    "zelda"
+   ],
+   "angle": "Mario tips and highlights that help players enjoy the game more",
+   "site_page": "",
+   "suggested_format": [
+    "media",
+    "x-article"
+   ],
+   "best_dayparts": [
+    "late",
+    "morning"
+   ]
+  },
+  {
+   "date": "2027-01-30",
+   "weekday": "Sat",
+   "predicted_index": 102,
+   "heat": 3,
+   "topics": [
+    "zelda",
+    "mario",
+    "kirby"
+   ],
+   "angle": "Zelda tips and highlights that help players enjoy the game more",
+   "site_page": "",
+   "suggested_format": [
+    "media",
+    "x-article"
+   ],
+   "best_dayparts": [
+    "night",
+    "morning"
+   ]
+  },
+  {
+   "date": "2027-01-31",
+   "weekday": "Sun",
+   "predicted_index": 92,
+   "heat": 2,
+   "topics": [
+    "mario",
+    "kirby",
+    "zelda"
+   ],
+   "angle": "Mario tips and highlights that help players enjoy the game more",
+   "site_page": "",
+   "suggested_format": [
+    "media",
+    "x-article"
+   ],
+   "best_dayparts": [
+    "late",
+    "afternoon"
+   ]
+  },
+  {
+   "date": "2027-02-01",
+   "weekday": "Mon",
+   "predicted_index": 112,
+   "heat": 4,
+   "topics": [
+    "disgaea",
+    "mario",
+    "kirby"
+   ],
+   "angle": "Disgaea tips and highlights that help players enjoy the game more",
+   "site_page": "",
+   "suggested_format": [
+    "media",
+    "x-article"
+   ],
+   "best_dayparts": [
+    "night",
+    "midday"
+   ]
+  },
+  {
+   "date": "2027-02-02",
+   "weekday": "Tue",
+   "predicted_index": 101,
+   "heat": 3,
+   "topics": [
+    "switch-2",
+    "mario",
+    "kirby"
+   ],
+   "angle": "February on Switch 2: Hyrule Warriors: Age of Calamity – Definitive Edition arrives 25 Feb, and Pokémon Day lands on 27 Feb",
+   "site_page": "https://apeloff1.github.io/rr-plays-network/news/release-calendar/",
+   "suggested_format": [
+    "media",
+    "x-article"
+   ],
+   "best_dayparts": [
+    "afternoon",
+    "late"
+   ]
+  },
+  {
+   "date": "2027-02-03",
+   "weekday": "Wed",
+   "predicted_index": 84,
+   "heat": 1,
+   "topics": [
+    "zelda",
+    "mario",
+    "kirby"
+   ],
+   "angle": "Zelda tips and highlights that help players enjoy the game more",
+   "site_page": "",
+   "suggested_format": [
+    "media",
+    "x-article"
+   ],
+   "best_dayparts": [
+    "night",
+    "afternoon"
+   ]
+  },
+  {
+   "date": "2027-02-04",
+   "weekday": "Thu",
+   "predicted_index": 90,
+   "heat": 2,
+   "topics": [
+    "disgaea",
+    "mario",
+    "kirby"
+   ],
+   "angle": "Disgaea tips and highlights that help players enjoy the game more",
+   "site_page": "",
+   "suggested_format": [
+    "media",
+    "x-article"
+   ],
+   "best_dayparts": [
+    "night",
+    "morning"
+   ]
+  },
+  {
+   "date": "2027-02-05",
+   "weekday": "Fri",
+   "predicted_index": 109,
+   "heat": 4,
+   "topics": [
+    "mario",
+    "kirby",
+    "zelda"
+   ],
+   "angle": "Mario tips and highlights that help players enjoy the game more",
+   "site_page": "",
+   "suggested_format": [
+    "media",
+    "x-article"
+   ],
+   "best_dayparts": [
+    "late",
+    "morning"
+   ]
+  },
+  {
+   "date": "2027-02-06",
+   "weekday": "Sat",
+   "predicted_index": 102,
+   "heat": 3,
+   "topics": [
+    "zelda",
+    "mario",
+    "kirby"
+   ],
+   "angle": "Zelda tips and highlights that help players enjoy the game more",
+   "site_page": "",
+   "suggested_format": [
+    "media",
+    "x-article"
+   ],
+   "best_dayparts": [
+    "night",
+    "morning"
+   ]
+  },
+  {
+   "date": "2027-02-07",
+   "weekday": "Sun",
+   "predicted_index": 92,
+   "heat": 2,
+   "topics": [
+    "mario",
+    "kirby",
+    "zelda"
+   ],
+   "angle": "Mario tips and highlights that help players enjoy the game more",
+   "site_page": "",
+   "suggested_format": [
+    "media",
+    "x-article"
+   ],
+   "best_dayparts": [
+    "late",
+    "afternoon"
+   ]
+  },
+  {
+   "date": "2027-02-08",
+   "weekday": "Mon",
+   "predicted_index": 112,
+   "heat": 4,
+   "topics": [
+    "disgaea",
+    "mario",
+    "kirby"
+   ],
+   "angle": "Disgaea tips and highlights that help players enjoy the game more",
+   "site_page": "",
+   "suggested_format": [
+    "media",
+    "x-article"
+   ],
+   "best_dayparts": [
+    "night",
+    "midday"
+   ]
+  },
+  {
+   "date": "2027-02-09",
+   "weekday": "Tue",
+   "predicted_index": 98,
+   "heat": 3,
+   "topics": [
+    "mario",
+    "kirby",
+    "zelda"
+   ],
+   "angle": "Mario tips and highlights that help players enjoy the game more",
+   "site_page": "",
+   "suggested_format": [
+    "media",
+    "x-article"
+   ],
+   "best_dayparts": [
+    "afternoon",
+    "late"
+   ]
+  },
+  {
+   "date": "2027-02-10",
+   "weekday": "Wed",
+   "predicted_index": 84,
+   "heat": 1,
+   "topics": [
+    "zelda",
+    "mario",
+    "kirby"
+   ],
+   "angle": "Zelda tips and highlights that help players enjoy the game more",
+   "site_page": "",
+   "suggested_format": [
+    "media",
+    "x-article"
+   ],
+   "best_dayparts": [
+    "night",
+    "afternoon"
+   ]
+  },
+  {
+   "date": "2027-02-11",
+   "weekday": "Thu",
+   "predicted_index": 94,
+   "heat": 2,
+   "topics": [
+    "kirby",
+    "disgaea",
+    "mario"
+   ],
+   "angle": "Kirby and the World Beyond: Star Energy powers up Copy Abilities for bigger challenges, says Nintendo",
+   "site_page": "https://apeloff1.github.io/rr-plays-network/kirby/",
+   "suggested_format": [
+    "media",
+    "x-article"
+   ],
+   "best_dayparts": [
+    "night",
+    "morning"
+   ]
+  },
+  {
+   "date": "2027-02-12",
+   "weekday": "Fri",
+   "predicted_index": 109,
+   "heat": 4,
+   "topics": [
+    "mario",
+    "kirby",
+    "zelda"
+   ],
+   "angle": "Mario tips and highlights that help players enjoy the game more",
+   "site_page": "",
+   "suggested_format": [
+    "media",
+    "x-article"
+   ],
+   "best_dayparts": [
+    "late",
+    "morning"
+   ]
+  },
+  {
+   "date": "2027-02-13",
+   "weekday": "Sat",
+   "predicted_index": 102,
+   "heat": 3,
+   "topics": [
+    "zelda",
+    "mario",
+    "kirby"
+   ],
+   "angle": "Zelda tips and highlights that help players enjoy the game more",
+   "site_page": "",
+   "suggested_format": [
+    "media",
+    "x-article"
+   ],
+   "best_dayparts": [
+    "night",
+    "morning"
+   ]
+  },
+  {
+   "date": "2027-02-14",
+   "weekday": "Sun",
+   "predicted_index": 95,
+   "heat": 2,
+   "topics": [
+    "mario",
+    "kirby",
+    "zelda"
+   ],
+   "angle": "Valentine's Day: two-player games on one Switch 2 make a sweet date night",
+   "site_page": "https://apeloff1.github.io/rr-plays-network/news/family-gaming/",
+   "suggested_format": [
+    "media",
+    "x-article"
+   ],
+   "best_dayparts": [
+    "late",
+    "afternoon"
+   ]
+  },
+  {
+   "date": "2027-02-15",
+   "weekday": "Mon",
+   "predicted_index": 112,
+   "heat": 4,
+   "topics": [
+    "disgaea",
+    "mario",
+    "kirby"
+   ],
+   "angle": "Disgaea tips and highlights that help players enjoy the game more",
+   "site_page": "",
+   "suggested_format": [
+    "media",
+    "x-article"
+   ],
+   "best_dayparts": [
+    "night",
+    "midday"
+   ]
+  },
+  {
+   "date": "2027-02-16",
+   "weekday": "Tue",
+   "predicted_index": 98,
+   "heat": 3,
+   "topics": [
+    "mario",
+    "kirby",
+    "zelda"
+   ],
+   "angle": "Mario tips and highlights that help players enjoy the game more",
+   "site_page": "",
+   "suggested_format": [
+    "media",
+    "x-article"
+   ],
+   "best_dayparts": [
+    "afternoon",
+    "late"
+   ]
+  },
+  {
+   "date": "2027-02-17",
+   "weekday": "Wed",
+   "predicted_index": 84,
+   "heat": 1,
+   "topics": [
+    "zelda",
+    "mario",
+    "kirby"
+   ],
+   "angle": "Zelda tips and highlights that help players enjoy the game more",
+   "site_page": "",
+   "suggested_format": [
+    "media",
+    "x-article"
+   ],
+   "best_dayparts": [
+    "night",
+    "afternoon"
+   ]
+  },
+  {
+   "date": "2027-02-18",
+   "weekday": "Thu",
+   "predicted_index": 94,
+   "heat": 2,
+   "topics": [
+    "zelda",
+    "disgaea",
+    "mario"
+   ],
+   "angle": "Hyrule Warriors: Age of Calamity – Definitive Edition: Nintendo dates it for 25 February 2027 on Switch 2",
+   "site_page": "https://apeloff1.github.io/rr-plays-network/news/zelda-series/",
+   "suggested_format": [
+    "media",
+    "x-article"
+   ],
+   "best_dayparts": [
+    "night",
+    "morning"
+   ]
+  },
+  {
+   "date": "2027-02-19",
+   "weekday": "Fri",
+   "predicted_index": 109,
+   "heat": 4,
+   "topics": [
+    "mario",
+    "kirby",
+    "zelda"
+   ],
+   "angle": "Mario tips and highlights that help players enjoy the game more",
+   "site_page": "",
+   "suggested_format": [
+    "media",
+    "x-article"
+   ],
+   "best_dayparts": [
+    "late",
+    "morning"
+   ]
+  },
+  {
+   "date": "2027-02-20",
+   "weekday": "Sat",
+   "predicted_index": 102,
+   "heat": 3,
+   "topics": [
+    "zelda",
+    "mario",
+    "kirby"
+   ],
+   "angle": "Zelda tips and highlights that help players enjoy the game more",
+   "site_page": "",
+   "suggested_format": [
+    "media",
+    "x-article"
+   ],
+   "best_dayparts": [
+    "night",
+    "morning"
+   ]
+  },
+  {
+   "date": "2027-02-21",
+   "weekday": "Sun",
+   "predicted_index": 98,
+   "heat": 3,
+   "topics": [
+    "zelda",
+    "mario",
+    "kirby"
+   ],
+   "angle": "The Legend of Zelda: the first game launched on 21 February 1986 for the Famicom Disk System in Japan",
+   "site_page": "https://apeloff1.github.io/rr-plays-network/news/zelda-series/",
+   "suggested_format": [
+    "media",
+    "x-article"
+   ],
+   "best_dayparts": [
+    "late",
+    "afternoon"
+   ]
+  },
+  {
+   "date": "2027-02-22",
+   "weekday": "Mon",
+   "predicted_index": 112,
+   "heat": 4,
+   "topics": [
+    "disgaea",
+    "mario",
+    "kirby"
+   ],
+   "angle": "Disgaea tips and highlights that help players enjoy the game more",
+   "site_page": "",
+   "suggested_format": [
+    "media",
+    "x-article"
+   ],
+   "best_dayparts": [
+    "night",
+    "midday"
+   ]
+  },
+  {
+   "date": "2027-02-23",
+   "weekday": "Tue",
+   "predicted_index": 98,
+   "heat": 3,
+   "topics": [
+    "mario",
+    "kirby",
+    "zelda"
+   ],
+   "angle": "Mario tips and highlights that help players enjoy the game more",
+   "site_page": "",
+   "suggested_format": [
+    "media",
+    "x-article"
+   ],
+   "best_dayparts": [
+    "afternoon",
+    "late"
+   ]
+  },
+  {
+   "date": "2027-02-24",
+   "weekday": "Wed",
+   "predicted_index": 84,
+   "heat": 1,
+   "topics": [
+    "zelda",
+    "mario",
+    "kirby"
+   ],
+   "angle": "Zelda tips and highlights that help players enjoy the game more",
+   "site_page": "",
+   "suggested_format": [
+    "media",
+    "x-article"
+   ],
+   "best_dayparts": [
+    "night",
+    "afternoon"
+   ]
+  },
+  {
+   "date": "2027-02-25",
+   "weekday": "Thu",
+   "predicted_index": 105,
+   "heat": 3,
+   "topics": [
+    "zelda",
+    "disgaea",
+    "mario"
+   ],
+   "angle": "Hyrule Warriors: Age of Calamity – Definitive Edition: the Definitive Edition is dated for today on Switch 2",
+   "site_page": "https://apeloff1.github.io/rr-plays-network/news/zelda-series/",
+   "suggested_format": [
+    "media",
+    "x-article"
+   ],
+   "best_dayparts": [
+    "night",
+    "morning"
+   ]
+  },
+  {
+   "date": "2027-02-26",
+   "weekday": "Fri",
+   "predicted_index": 109,
+   "heat": 4,
+   "topics": [
+    "mario",
+    "kirby",
+    "zelda"
+   ],
+   "angle": "Mario tips and highlights that help players enjoy the game more",
+   "site_page": "",
+   "suggested_format": [
+    "media",
+    "x-article"
+   ],
+   "best_dayparts": [
+    "late",
+    "morning"
+   ]
+  },
+  {
+   "date": "2027-02-27",
+   "weekday": "Sat",
+   "predicted_index": 108,
+   "heat": 4,
+   "topics": [
+    "pokemon",
+    "zelda",
+    "mario"
+   ],
+   "angle": "Pokémon Day: Pokémon Red and Green launched in Japan on 27 February 1996, which is why fans celebrate Pokémon Day today",
+   "site_page": "https://apeloff1.github.io/rr-plays-network/news/pokemon/",
+   "suggested_format": [
+    "media",
+    "x-article"
+   ],
+   "best_dayparts": [
+    "night",
+    "morning"
+   ]
+  },
+  {
+   "date": "2027-02-28",
+   "weekday": "Sun",
+   "predicted_index": 92,
+   "heat": 2,
+   "topics": [
+    "mario",
+    "kirby",
+    "zelda"
+   ],
+   "angle": "Mario tips and highlights that help players enjoy the game more",
+   "site_page": "",
+   "suggested_format": [
+    "media",
+    "x-article"
+   ],
+   "best_dayparts": [
+    "late",
+    "afternoon"
+   ]
+  },
+  {
+   "date": "2027-03-01",
+   "weekday": "Mon",
+   "predicted_index": 112,
+   "heat": 4,
+   "topics": [
+    "disgaea",
+    "mario",
+    "kirby"
+   ],
+   "angle": "Disgaea tips and highlights that help players enjoy the game more",
+   "site_page": "",
+   "suggested_format": [
+    "media",
+    "x-article"
+   ],
+   "best_dayparts": [
+    "night",
+    "midday"
+   ]
+  },
+  {
+   "date": "2027-03-02",
+   "weekday": "Tue",
+   "predicted_index": 98,
+   "heat": 3,
+   "topics": [
+    "mario",
+    "kirby",
+    "zelda"
+   ],
+   "angle": "Mario tips and highlights that help players enjoy the game more",
+   "site_page": "",
+   "suggested_format": [
+    "media",
+    "x-article"
+   ],
+   "best_dayparts": [
+    "afternoon",
+    "late"
+   ]
+  },
+  {
+   "date": "2027-03-03",
+   "weekday": "Wed",
+   "predicted_index": 90,
+   "heat": 2,
+   "topics": [
+    "switch-2",
+    "zelda",
+    "mario"
+   ],
+   "angle": "Nintendo Switch: the original Switch launched on 3 March 2017, the same day as The Legend of Zelda: Breath of the Wild",
+   "site_page": "https://apeloff1.github.io/rr-plays-network/news/switch-2-hardware/",
+   "suggested_format": [
+    "media",
+    "x-article"
+   ],
+   "best_dayparts": [
+    "night",
+    "afternoon"
+   ]
+  },
+  {
+   "date": "2027-03-04",
+   "weekday": "Thu",
+   "predicted_index": 105,
+   "heat": 3,
+   "topics": [
+    "kirby",
+    "disgaea",
+    "mario"
+   ],
+   "angle": "Kirby and the World Beyond: Nintendo lists it for today on Switch 2, with 1-2 player play on a single system",
+   "site_page": "https://apeloff1.github.io/rr-plays-network/kirby/",
+   "suggested_format": [
+    "media",
+    "x-article"
+   ],
+   "best_dayparts": [
+    "night",
+    "morning"
+   ]
+  },
+  {
+   "date": "2027-03-05",
+   "weekday": "Fri",
+   "predicted_index": 109,
+   "heat": 4,
+   "topics": [
+    "mario",
+    "kirby",
+    "zelda"
+   ],
+   "angle": "Mario tips and highlights that help players enjoy the game more",
+   "site_page": "",
+   "suggested_format": [
+    "media",
+    "x-article"
+   ],
+   "best_dayparts": [
+    "late",
+    "morning"
+   ]
+  },
+  {
+   "date": "2027-03-06",
+   "weekday": "Sat",
+   "predicted_index": 102,
+   "heat": 3,
+   "topics": [
+    "zelda",
+    "mario",
+    "kirby"
+   ],
+   "angle": "Zelda tips and highlights that help players enjoy the game more",
+   "site_page": "",
+   "suggested_format": [
+    "media",
+    "x-article"
+   ],
+   "best_dayparts": [
+    "night",
+    "morning"
+   ]
+  },
+  {
+   "date": "2027-03-07",
+   "weekday": "Sun",
+   "predicted_index": 92,
+   "heat": 2,
+   "topics": [
+    "mario",
+    "kirby",
+    "zelda"
+   ],
+   "angle": "Mario tips and highlights that help players enjoy the game more",
+   "site_page": "",
+   "suggested_format": [
+    "media",
+    "x-article"
+   ],
+   "best_dayparts": [
+    "late",
+    "afternoon"
+   ]
+  },
+  {
+   "date": "2027-03-08",
+   "weekday": "Mon",
+   "predicted_index": 112,
+   "heat": 4,
+   "topics": [
+    "disgaea",
+    "mario",
+    "kirby"
+   ],
+   "angle": "Disgaea tips and highlights that help players enjoy the game more",
+   "site_page": "",
+   "suggested_format": [
+    "media",
+    "x-article"
+   ],
+   "best_dayparts": [
+    "night",
+    "midday"
+   ]
+  },
+  {
+   "date": "2027-03-09",
+   "weekday": "Tue",
+   "predicted_index": 98,
+   "heat": 3,
+   "topics": [
+    "mario",
+    "kirby",
+    "zelda"
+   ],
+   "angle": "Mario tips and highlights that help players enjoy the game more",
+   "site_page": "",
+   "suggested_format": [
+    "media",
+    "x-article"
+   ],
+   "best_dayparts": [
+    "afternoon",
+    "late"
+   ]
+  },
+  {
+   "date": "2027-03-10",
+   "weekday": "Wed",
+   "predicted_index": 90,
+   "heat": 2,
+   "topics": [
+    "mario",
+    "zelda",
+    "kirby"
+   ],
+   "angle": "MAR10 Day: 10 March reads MAR10, so it has become Mario's day",
+   "site_page": "https://apeloff1.github.io/rr-plays-network/mario/mario-kart-world/",
+   "suggested_format": [
+    "media",
+    "x-article"
+   ],
+   "best_dayparts": [
+    "night",
+    "afternoon"
+   ]
+  },
+  {
+   "date": "2027-03-11",
+   "weekday": "Thu",
+   "predicted_index": 93,
+   "heat": 2,
+   "topics": [
+    "kirby",
+    "disgaea",
+    "mario"
+   ],
+   "angle": "Kirby and the World Beyond: new and returning Copy Abilities take Kirby across grasslands, wastelands and oceans, per Nintendo",
+   "site_page": "https://apeloff1.github.io/rr-plays-network/kirby/",
+   "suggested_format": [
+    "media",
+    "x-article"
+   ],
+   "best_dayparts": [
+    "night",
+    "morning"
+   ]
+  },
+  {
+   "date": "2027-03-12",
+   "weekday": "Fri",
+   "predicted_index": 109,
+   "heat": 4,
+   "topics": [
+    "mario",
+    "kirby",
+    "zelda"
+   ],
+   "angle": "Mario tips and highlights that help players enjoy the game more",
+   "site_page": "",
+   "suggested_format": [
+    "media",
+    "x-article"
+   ],
+   "best_dayparts": [
+    "late",
+    "morning"
+   ]
+  },
+  {
+   "date": "2027-03-13",
+   "weekday": "Sat",
+   "predicted_index": 102,
+   "heat": 3,
+   "topics": [
+    "zelda",
+    "mario",
+    "kirby"
+   ],
+   "angle": "Zelda tips and highlights that help players enjoy the game more",
+   "site_page": "",
+   "suggested_format": [
+    "media",
+    "x-article"
+   ],
+   "best_dayparts": [
+    "night",
+    "morning"
+   ]
+  },
+  {
+   "date": "2027-03-14",
+   "weekday": "Sun",
+   "predicted_index": 92,
+   "heat": 2,
+   "topics": [
+    "mario",
+    "kirby",
+    "zelda"
+   ],
+   "angle": "Mario tips and highlights that help players enjoy the game more",
+   "site_page": "",
+   "suggested_format": [
+    "media",
+    "x-article"
+   ],
+   "best_dayparts": [
+    "late",
+    "afternoon"
+   ]
+  },
+  {
+   "date": "2027-03-15",
+   "weekday": "Mon",
+   "predicted_index": 112,
+   "heat": 4,
+   "topics": [
+    "disgaea",
+    "mario",
+    "kirby"
+   ],
+   "angle": "Disgaea tips and highlights that help players enjoy the game more",
+   "site_page": "",
+   "suggested_format": [
+    "media",
+    "x-article"
+   ],
+   "best_dayparts": [
+    "night",
+    "midday"
+   ]
+  },
+  {
+   "date": "2027-03-16",
+   "weekday": "Tue",
+   "predicted_index": 98,
+   "heat": 3,
+   "topics": [
+    "mario",
+    "kirby",
+    "zelda"
+   ],
+   "angle": "Mario tips and highlights that help players enjoy the game more",
+   "site_page": "",
+   "suggested_format": [
+    "media",
+    "x-article"
+   ],
+   "best_dayparts": [
+    "afternoon",
+    "late"
+   ]
+  },
+  {
+   "date": "2027-03-17",
+   "weekday": "Wed",
+   "predicted_index": 84,
+   "heat": 1,
+   "topics": [
+    "zelda",
+    "mario",
+    "kirby"
+   ],
+   "angle": "Zelda tips and highlights that help players enjoy the game more",
+   "site_page": "",
+   "suggested_format": [
+    "media",
+    "x-article"
+   ],
+   "best_dayparts": [
+    "night",
+    "afternoon"
+   ]
+  },
+  {
+   "date": "2027-03-18",
+   "weekday": "Thu",
+   "predicted_index": 90,
+   "heat": 2,
+   "topics": [
+    "disgaea",
+    "mario",
+    "kirby"
+   ],
+   "angle": "Disgaea tips and highlights that help players enjoy the game more",
+   "site_page": "",
+   "suggested_format": [
+    "media",
+    "x-article"
+   ],
+   "best_dayparts": [
+    "night",
+    "morning"
+   ]
+  },
+  {
+   "date": "2027-03-19",
+   "weekday": "Fri",
+   "predicted_index": 109,
+   "heat": 4,
+   "topics": [
+    "mario",
+    "kirby",
+    "zelda"
+   ],
+   "angle": "Mario tips and highlights that help players enjoy the game more",
+   "site_page": "",
+   "suggested_format": [
+    "media",
+    "x-article"
+   ],
+   "best_dayparts": [
+    "late",
+    "morning"
+   ]
+  },
+  {
+   "date": "2027-03-20",
+   "weekday": "Sat",
+   "predicted_index": 102,
+   "heat": 3,
+   "topics": [
+    "zelda",
+    "mario",
+    "kirby"
+   ],
+   "angle": "Zelda tips and highlights that help players enjoy the game more",
+   "site_page": "",
+   "suggested_format": [
+    "media",
+    "x-article"
+   ],
+   "best_dayparts": [
+    "night",
+    "morning"
+   ]
+  },
+  {
+   "date": "2027-03-21",
+   "weekday": "Sun",
+   "predicted_index": 92,
+   "heat": 2,
+   "topics": [
+    "mario",
+    "kirby",
+    "zelda"
+   ],
+   "angle": "Mario tips and highlights that help players enjoy the game more",
+   "site_page": "",
+   "suggested_format": [
+    "media",
+    "x-article"
+   ],
+   "best_dayparts": [
+    "late",
+    "afternoon"
+   ]
+  },
+  {
+   "date": "2027-03-22",
+   "weekday": "Mon",
+   "predicted_index": 112,
+   "heat": 4,
+   "topics": [
+    "disgaea",
+    "mario",
+    "kirby"
+   ],
+   "angle": "Disgaea tips and highlights that help players enjoy the game more",
+   "site_page": "",
+   "suggested_format": [
+    "media",
+    "x-article"
+   ],
+   "best_dayparts": [
+    "night",
+    "midday"
+   ]
+  },
+  {
+   "date": "2027-03-23",
+   "weekday": "Tue",
+   "predicted_index": 98,
+   "heat": 3,
+   "topics": [
+    "mario",
+    "kirby",
+    "zelda"
+   ],
+   "angle": "Mario tips and highlights that help players enjoy the game more",
+   "site_page": "",
+   "suggested_format": [
+    "media",
+    "x-article"
+   ],
+   "best_dayparts": [
+    "afternoon",
+    "late"
+   ]
+  },
+  {
+   "date": "2027-03-24",
+   "weekday": "Wed",
+   "predicted_index": 84,
+   "heat": 1,
+   "topics": [
+    "zelda",
+    "mario",
+    "kirby"
+   ],
+   "angle": "Zelda tips and highlights that help players enjoy the game more",
+   "site_page": "",
+   "suggested_format": [
+    "media",
+    "x-article"
+   ],
+   "best_dayparts": [
+    "night",
+    "afternoon"
+   ]
+  },
+  {
+   "date": "2027-03-25",
+   "weekday": "Thu",
+   "predicted_index": 90,
+   "heat": 2,
+   "topics": [
+    "disgaea",
+    "mario",
+    "kirby"
+   ],
+   "angle": "Disgaea tips and highlights that help players enjoy the game more",
+   "site_page": "",
+   "suggested_format": [
+    "media",
+    "x-article"
+   ],
+   "best_dayparts": [
+    "night",
+    "morning"
+   ]
+  },
+  {
+   "date": "2027-03-26",
+   "weekday": "Fri",
+   "predicted_index": 109,
+   "heat": 4,
+   "topics": [
+    "mario",
+    "kirby",
+    "zelda"
+   ],
+   "angle": "Mario tips and highlights that help players enjoy the game more",
+   "site_page": "",
+   "suggested_format": [
+    "media",
+    "x-article"
+   ],
+   "best_dayparts": [
+    "late",
+    "morning"
+   ]
+  },
+  {
+   "date": "2027-03-27",
+   "weekday": "Sat",
+   "predicted_index": 102,
+   "heat": 3,
+   "topics": [
+    "zelda",
+    "mario",
+    "kirby"
+   ],
+   "angle": "Zelda tips and highlights that help players enjoy the game more",
+   "site_page": "",
+   "suggested_format": [
+    "media",
+    "x-article"
+   ],
+   "best_dayparts": [
+    "night",
+    "morning"
+   ]
+  },
+  {
+   "date": "2027-03-28",
+   "weekday": "Sun",
+   "predicted_index": 95,
+   "heat": 2,
+   "topics": [
+    "mario",
+    "kirby",
+    "zelda"
+   ],
+   "angle": "Easter Sunday: an egg hunt in your favourite Nintendo world is a happy way to spend the holiday",
+   "site_page": "https://apeloff1.github.io/rr-plays-network/news/family-gaming/",
+   "suggested_format": [
+    "media",
+    "x-article"
+   ],
+   "best_dayparts": [
+    "late",
+    "afternoon"
+   ]
+  },
+  {
+   "date": "2027-03-29",
+   "weekday": "Mon",
+   "predicted_index": 112,
+   "heat": 4,
+   "topics": [
+    "disgaea",
+    "mario",
+    "kirby"
+   ],
+   "angle": "Disgaea tips and highlights that help players enjoy the game more",
+   "site_page": "",
+   "suggested_format": [
+    "media",
+    "x-article"
+   ],
+   "best_dayparts": [
+    "night",
+    "midday"
+   ]
+  },
+  {
+   "date": "2027-03-30",
+   "weekday": "Tue",
+   "predicted_index": 98,
+   "heat": 3,
+   "topics": [
+    "mario",
+    "kirby",
+    "zelda"
+   ],
+   "angle": "Mario tips and highlights that help players enjoy the game more",
+   "site_page": "",
+   "suggested_format": [
+    "media",
+    "x-article"
+   ],
+   "best_dayparts": [
+    "afternoon",
+    "late"
+   ]
+  },
+  {
+   "date": "2027-03-31",
+   "weekday": "Wed",
+   "predicted_index": 92,
+   "heat": 2,
+   "topics": [
+    "zelda",
+    "mario",
+    "kirby"
+   ],
+   "angle": "The Legend of Zelda film: one month to go until 30 April 2027, with Shigeru Miyamoto and Avi Arad producing",
+   "site_page": "https://apeloff1.github.io/rr-plays-network/news/zelda-series/",
+   "suggested_format": [
+    "media",
+    "x-article"
+   ],
+   "best_dayparts": [
+    "night",
+    "afternoon"
+   ]
+  },
+  {
+   "date": "2027-04-01",
+   "weekday": "Thu",
+   "predicted_index": 93,
+   "heat": 2,
+   "topics": [
+    "disgaea",
+    "mario",
+    "kirby"
+   ],
+   "angle": "April for Nintendo fans: Mega Man: Dual Override (23 Apr), Kirby's 35th birthday (27 Apr), Mario Kart 8 Deluxe turning 10 (28 Apr) and the Zelda film (30 Apr)",
+   "site_page": "https://apeloff1.github.io/rr-plays-network/news/release-calendar/",
+   "suggested_format": [
+    "media",
+    "x-article"
+   ],
+   "best_dayparts": [
+    "night",
+    "morning"
+   ]
+  },
+  {
+   "date": "2027-04-02",
+   "weekday": "Fri",
+   "predicted_index": 109,
+   "heat": 4,
+   "topics": [
+    "mario",
+    "kirby",
+    "zelda"
+   ],
+   "angle": "Mario tips and highlights that help players enjoy the game more",
+   "site_page": "",
+   "suggested_format": [
+    "media",
+    "x-article"
+   ],
+   "best_dayparts": [
+    "late",
+    "morning"
+   ]
+  },
+  {
+   "date": "2027-04-03",
+   "weekday": "Sat",
+   "predicted_index": 102,
+   "heat": 3,
+   "topics": [
+    "zelda",
+    "mario",
+    "kirby"
+   ],
+   "angle": "Zelda tips and highlights that help players enjoy the game more",
+   "site_page": "",
+   "suggested_format": [
+    "media",
+    "x-article"
+   ],
+   "best_dayparts": [
+    "night",
+    "morning"
+   ]
+  },
+  {
+   "date": "2027-04-04",
+   "weekday": "Sun",
+   "predicted_index": 92,
+   "heat": 2,
+   "topics": [
+    "mario",
+    "kirby",
+    "zelda"
+   ],
+   "angle": "Mario tips and highlights that help players enjoy the game more",
+   "site_page": "",
+   "suggested_format": [
+    "media",
+    "x-article"
+   ],
+   "best_dayparts": [
+    "late",
+    "afternoon"
+   ]
+  },
+  {
+   "date": "2027-04-05",
+   "weekday": "Mon",
+   "predicted_index": 112,
+   "heat": 4,
+   "topics": [
+    "disgaea",
+    "mario",
+    "kirby"
+   ],
+   "angle": "Disgaea tips and highlights that help players enjoy the game more",
+   "site_page": "",
+   "suggested_format": [
+    "media",
+    "x-article"
+   ],
+   "best_dayparts": [
+    "night",
+    "midday"
+   ]
+  },
+  {
+   "date": "2027-04-06",
+   "weekday": "Tue",
+   "predicted_index": 98,
+   "heat": 3,
+   "topics": [
+    "mario",
+    "kirby",
+    "zelda"
+   ],
+   "angle": "Mario tips and highlights that help players enjoy the game more",
+   "site_page": "",
+   "suggested_format": [
+    "media",
+    "x-article"
+   ],
+   "best_dayparts": [
+    "afternoon",
+    "late"
+   ]
+  },
+  {
+   "date": "2027-04-07",
+   "weekday": "Wed",
+   "predicted_index": 84,
+   "heat": 1,
+   "topics": [
+    "zelda",
+    "mario",
+    "kirby"
+   ],
+   "angle": "Zelda tips and highlights that help players enjoy the game more",
+   "site_page": "",
+   "suggested_format": [
+    "media",
+    "x-article"
+   ],
+   "best_dayparts": [
+    "night",
+    "afternoon"
+   ]
+  },
+  {
+   "date": "2027-04-08",
+   "weekday": "Thu",
+   "predicted_index": 90,
+   "heat": 2,
+   "topics": [
+    "disgaea",
+    "mario",
+    "kirby"
+   ],
+   "angle": "Disgaea tips and highlights that help players enjoy the game more",
+   "site_page": "",
+   "suggested_format": [
+    "media",
+    "x-article"
+   ],
+   "best_dayparts": [
+    "night",
+    "morning"
+   ]
+  },
+  {
+   "date": "2027-04-09",
+   "weekday": "Fri",
+   "predicted_index": 109,
+   "heat": 4,
+   "topics": [
+    "mario",
+    "kirby",
+    "zelda"
+   ],
+   "angle": "Mario tips and highlights that help players enjoy the game more",
+   "site_page": "",
+   "suggested_format": [
+    "media",
+    "x-article"
+   ],
+   "best_dayparts": [
+    "late",
+    "morning"
+   ]
+  },
+  {
+   "date": "2027-04-10",
+   "weekday": "Sat",
+   "predicted_index": 102,
+   "heat": 3,
+   "topics": [
+    "zelda",
+    "mario",
+    "kirby"
+   ],
+   "angle": "Zelda tips and highlights that help players enjoy the game more",
+   "site_page": "",
+   "suggested_format": [
+    "media",
+    "x-article"
+   ],
+   "best_dayparts": [
+    "night",
+    "morning"
+   ]
+  },
+  {
+   "date": "2027-04-11",
+   "weekday": "Sun",
+   "predicted_index": 92,
+   "heat": 2,
+   "topics": [
+    "mario",
+    "kirby",
+    "zelda"
+   ],
+   "angle": "Mario tips and highlights that help players enjoy the game more",
+   "site_page": "",
+   "suggested_format": [
+    "media",
+    "x-article"
+   ],
+   "best_dayparts": [
+    "late",
+    "afternoon"
+   ]
+  },
+  {
+   "date": "2027-04-12",
+   "weekday": "Mon",
+   "predicted_index": 112,
+   "heat": 4,
+   "topics": [
+    "disgaea",
+    "mario",
+    "kirby"
+   ],
+   "angle": "Disgaea tips and highlights that help players enjoy the game more",
+   "site_page": "",
+   "suggested_format": [
+    "media",
+    "x-article"
+   ],
+   "best_dayparts": [
+    "night",
+    "midday"
+   ]
+  },
+  {
+   "date": "2027-04-13",
+   "weekday": "Tue",
+   "predicted_index": 98,
+   "heat": 3,
+   "topics": [
+    "mario",
+    "kirby",
+    "zelda"
+   ],
+   "angle": "Mario tips and highlights that help players enjoy the game more",
+   "site_page": "",
+   "suggested_format": [
+    "media",
+    "x-article"
+   ],
+   "best_dayparts": [
+    "afternoon",
+    "late"
+   ]
+  },
+  {
+   "date": "2027-04-14",
+   "weekday": "Wed",
+   "predicted_index": 84,
+   "heat": 1,
+   "topics": [
+    "zelda",
+    "mario",
+    "kirby"
+   ],
+   "angle": "Zelda tips and highlights that help players enjoy the game more",
+   "site_page": "",
+   "suggested_format": [
+    "media",
+    "x-article"
+   ],
+   "best_dayparts": [
+    "night",
+    "afternoon"
+   ]
+  },
+  {
+   "date": "2027-04-15",
+   "weekday": "Thu",
+   "predicted_index": 90,
+   "heat": 2,
+   "topics": [
+    "disgaea",
+    "mario",
+    "kirby"
+   ],
+   "angle": "Disgaea tips and highlights that help players enjoy the game more",
+   "site_page": "",
+   "suggested_format": [
+    "media",
+    "x-article"
+   ],
+   "best_dayparts": [
+    "night",
+    "morning"
+   ]
+  },
+  {
+   "date": "2027-04-16",
+   "weekday": "Fri",
+   "predicted_index": 113,
+   "heat": 4,
+   "topics": [
+    "mega-man",
+    "mario",
+    "kirby"
+   ],
+   "angle": "Mega Man: Dual Override: Capcom dates it for 23 April 2027",
+   "site_page": "https://apeloff1.github.io/rr-plays-network/mega-man/",
+   "suggested_format": [
+    "media",
+    "x-article"
+   ],
+   "best_dayparts": [
+    "late",
+    "morning"
+   ]
+  },
+  {
+   "date": "2027-04-17",
+   "weekday": "Sat",
+   "predicted_index": 102,
+   "heat": 3,
+   "topics": [
+    "zelda",
+    "mario",
+    "kirby"
+   ],
+   "angle": "Zelda tips and highlights that help players enjoy the game more",
+   "site_page": "",
+   "suggested_format": [
+    "media",
+    "x-article"
+   ],
+   "best_dayparts": [
+    "night",
+    "morning"
+   ]
+  },
+  {
+   "date": "2027-04-18",
+   "weekday": "Sun",
+   "predicted_index": 92,
+   "heat": 2,
+   "topics": [
+    "mario",
+    "kirby",
+    "zelda"
+   ],
+   "angle": "Mario tips and highlights that help players enjoy the game more",
+   "site_page": "",
+   "suggested_format": [
+    "media",
+    "x-article"
+   ],
+   "best_dayparts": [
+    "late",
+    "afternoon"
+   ]
+  },
+  {
+   "date": "2027-04-19",
+   "weekday": "Mon",
+   "predicted_index": 112,
+   "heat": 4,
+   "topics": [
+    "disgaea",
+    "mario",
+    "kirby"
+   ],
+   "angle": "Disgaea tips and highlights that help players enjoy the game more",
+   "site_page": "",
+   "suggested_format": [
+    "media",
+    "x-article"
+   ],
+   "best_dayparts": [
+    "night",
+    "midday"
+   ]
+  },
+  {
+   "date": "2027-04-20",
+   "weekday": "Tue",
+   "predicted_index": 98,
+   "heat": 3,
+   "topics": [
+    "mario",
+    "kirby",
+    "zelda"
+   ],
+   "angle": "Mario tips and highlights that help players enjoy the game more",
+   "site_page": "",
+   "suggested_format": [
+    "media",
+    "x-article"
+   ],
+   "best_dayparts": [
+    "afternoon",
+    "late"
+   ]
+  },
+  {
+   "date": "2027-04-21",
+   "weekday": "Wed",
+   "predicted_index": 90,
+   "heat": 2,
+   "topics": [
+    "retro",
+    "zelda",
+    "mario"
+   ],
+   "angle": "Game Boy: the Game Boy launched in Japan on 21 April 1989",
+   "site_page": "https://apeloff1.github.io/rr-plays-network/news/retro-nso/",
+   "suggested_format": [
+    "media",
+    "x-article"
+   ],
+   "best_dayparts": [
+    "night",
+    "afternoon"
+   ]
+  },
+  {
+   "date": "2027-04-22",
+   "weekday": "Thu",
+   "predicted_index": 90,
+   "heat": 2,
+   "topics": [
+    "disgaea",
+    "mario",
+    "kirby"
+   ],
+   "angle": "Disgaea tips and highlights that help players enjoy the game more",
+   "site_page": "",
+   "suggested_format": [
+    "media",
+    "x-article"
+   ],
+   "best_dayparts": [
+    "night",
+    "morning"
+   ]
+  },
+  {
+   "date": "2027-04-23",
+   "weekday": "Fri",
+   "predicted_index": 124,
+   "heat": 5,
+   "topics": [
+    "mega-man",
+    "mario",
+    "kirby"
+   ],
+   "angle": "Mega Man: Dual Override: Capcom's new Mega Man is dated for today",
+   "site_page": "https://apeloff1.github.io/rr-plays-network/mega-man/",
+   "suggested_format": [
+    "media",
+    "x-article"
+   ],
+   "best_dayparts": [
+    "late",
+    "morning"
+   ]
+  },
+  {
+   "date": "2027-04-24",
+   "weekday": "Sat",
+   "predicted_index": 102,
+   "heat": 3,
+   "topics": [
+    "zelda",
+    "mario",
+    "kirby"
+   ],
+   "angle": "Zelda tips and highlights that help players enjoy the game more",
+   "site_page": "",
+   "suggested_format": [
+    "media",
+    "x-article"
+   ],
+   "best_dayparts": [
+    "night",
+    "morning"
+   ]
+  },
+  {
+   "date": "2027-04-25",
+   "weekday": "Sun",
+   "predicted_index": 92,
+   "heat": 2,
+   "topics": [
+    "mario",
+    "kirby",
+    "zelda"
+   ],
+   "angle": "Mario tips and highlights that help players enjoy the game more",
+   "site_page": "",
+   "suggested_format": [
+    "media",
+    "x-article"
+   ],
+   "best_dayparts": [
+    "late",
+    "afternoon"
+   ]
+  },
+  {
+   "date": "2027-04-26",
+   "weekday": "Mon",
+   "predicted_index": 112,
+   "heat": 4,
+   "topics": [
+    "disgaea",
+    "mario",
+    "kirby"
+   ],
+   "angle": "Disgaea tips and highlights that help players enjoy the game more",
+   "site_page": "",
+   "suggested_format": [
+    "media",
+    "x-article"
+   ],
+   "best_dayparts": [
+    "night",
+    "midday"
+   ]
+  },
+  {
+   "date": "2027-04-27",
+   "weekday": "Tue",
+   "predicted_index": 104,
+   "heat": 3,
+   "topics": [
+    "kirby",
+    "mario",
+    "zelda"
+   ],
+   "angle": "Kirby: Kirby's Dream Land launched on Game Boy in Japan on 27 April 1992",
+   "site_page": "https://apeloff1.github.io/rr-plays-network/kirby/",
+   "suggested_format": [
+    "media",
+    "x-article"
+   ],
+   "best_dayparts": [
+    "afternoon",
+    "late"
+   ]
+  },
+  {
+   "date": "2027-04-28",
+   "weekday": "Wed",
+   "predicted_index": 90,
+   "heat": 2,
+   "topics": [
+    "mario",
+    "zelda",
+    "kirby"
+   ],
+   "angle": "Mario Kart 8 Deluxe: it launched on 28 April 2017",
+   "site_page": "https://apeloff1.github.io/rr-plays-network/mario/mario-kart-world/",
+   "suggested_format": [
+    "media",
+    "x-article"
+   ],
+   "best_dayparts": [
+    "night",
+    "afternoon"
+   ]
+  },
+  {
+   "date": "2027-04-29",
+   "weekday": "Thu",
+   "predicted_index": 94,
+   "heat": 2,
+   "topics": [
+    "zelda",
+    "disgaea",
+    "mario"
+   ],
+   "angle": "The Legend of Zelda film: it reaches theatres worldwide on 30 April 2027",
+   "site_page": "https://apeloff1.github.io/rr-plays-network/news/zelda-series/",
+   "suggested_format": [
+    "media",
+    "x-article"
+   ],
+   "best_dayparts": [
+    "night",
+    "morning"
+   ]
+  },
+  {
+   "date": "2027-04-30",
+   "weekday": "Fri",
+   "predicted_index": 117,
+   "heat": 4,
+   "topics": [
+    "zelda",
+    "mario",
+    "kirby"
+   ],
+   "angle": "The Legend of Zelda film: the live-action film opens in theatres worldwide today",
+   "site_page": "https://apeloff1.github.io/rr-plays-network/news/zelda-series/",
+   "suggested_format": [
+    "media",
+    "x-article"
+   ],
+   "best_dayparts": [
+    "late",
+    "morning"
+   ]
+  },
+  {
+   "date": "2027-05-01",
+   "weekday": "Sat",
+   "predicted_index": 102,
+   "heat": 3,
+   "topics": [
+    "zelda",
+    "mario",
+    "kirby"
+   ],
+   "angle": "Zelda tips and highlights that help players enjoy the game more",
+   "site_page": "",
+   "suggested_format": [
+    "media",
+    "x-article"
+   ],
+   "best_dayparts": [
+    "night",
+    "morning"
+   ]
+  },
+  {
+   "date": "2027-05-02",
+   "weekday": "Sun",
+   "predicted_index": 92,
+   "heat": 2,
+   "topics": [
+    "mario",
+    "kirby",
+    "zelda"
+   ],
+   "angle": "Mario tips and highlights that help players enjoy the game more",
+   "site_page": "",
+   "suggested_format": [
+    "media",
+    "x-article"
+   ],
+   "best_dayparts": [
+    "late",
+    "afternoon"
+   ]
+  },
+  {
+   "date": "2027-05-03",
+   "weekday": "Mon",
+   "predicted_index": 112,
+   "heat": 4,
+   "topics": [
+    "disgaea",
+    "mario",
+    "kirby"
+   ],
+   "angle": "Disgaea tips and highlights that help players enjoy the game more",
+   "site_page": "",
+   "suggested_format": [
+    "media",
+    "x-article"
+   ],
+   "best_dayparts": [
+    "night",
+    "midday"
+   ]
+  },
+  {
+   "date": "2027-05-04",
+   "weekday": "Tue",
+   "predicted_index": 98,
+   "heat": 3,
+   "topics": [
+    "mario",
+    "kirby",
+    "zelda"
+   ],
+   "angle": "Mario tips and highlights that help players enjoy the game more",
+   "site_page": "",
+   "suggested_format": [
+    "media",
+    "x-article"
+   ],
+   "best_dayparts": [
+    "afternoon",
+    "late"
+   ]
+  },
+  {
+   "date": "2027-05-05",
+   "weekday": "Wed",
+   "predicted_index": 87,
+   "heat": 2,
+   "topics": [
+    "pokemon",
+    "zelda",
+    "mario"
+   ],
+   "angle": "Pokémon Winds and Pokémon Waves: the first partners are Browt (Grass), Pombon (Fire) and Gecqua (Water), and two special Pikachu, Mr. Windychu and Ms. Wavychu, are on the way",
+   "site_page": "https://apeloff1.github.io/rr-plays-network/news/pokemon/",
+   "suggested_format": [
+    "media",
+    "x-article"
+   ],
+   "best_dayparts": [
+    "night",
+    "afternoon"
+   ]
+  },
+  {
+   "date": "2027-05-06",
+   "weekday": "Thu",
+   "predicted_index": 90,
+   "heat": 2,
+   "topics": [
+    "disgaea",
+    "mario",
+    "kirby"
+   ],
+   "angle": "Disgaea tips and highlights that help players enjoy the game more",
+   "site_page": "",
+   "suggested_format": [
+    "media",
+    "x-article"
+   ],
+   "best_dayparts": [
+    "night",
+    "morning"
+   ]
+  },
+  {
+   "date": "2027-05-07",
+   "weekday": "Fri",
+   "predicted_index": 109,
+   "heat": 4,
+   "topics": [
+    "mario",
+    "kirby",
+    "zelda"
+   ],
+   "angle": "Mario tips and highlights that help players enjoy the game more",
+   "site_page": "",
+   "suggested_format": [
+    "media",
+    "x-article"
+   ],
+   "best_dayparts": [
+    "late",
+    "morning"
+   ]
+  },
+  {
+   "date": "2027-05-08",
+   "weekday": "Sat",
+   "predicted_index": 102,
+   "heat": 3,
+   "topics": [
+    "zelda",
+    "mario",
+    "kirby"
+   ],
+   "angle": "Zelda tips and highlights that help players enjoy the game more",
+   "site_page": "",
+   "suggested_format": [
+    "media",
+    "x-article"
+   ],
+   "best_dayparts": [
+    "night",
+    "morning"
+   ]
+  },
+  {
+   "date": "2027-05-09",
+   "weekday": "Sun",
+   "predicted_index": 92,
+   "heat": 2,
+   "topics": [
+    "mario",
+    "kirby",
+    "zelda"
+   ],
+   "angle": "Mario tips and highlights that help players enjoy the game more",
+   "site_page": "",
+   "suggested_format": [
+    "media",
+    "x-article"
+   ],
+   "best_dayparts": [
+    "late",
+    "afternoon"
+   ]
+  },
+  {
+   "date": "2027-05-10",
+   "weekday": "Mon",
+   "predicted_index": 112,
+   "heat": 4,
+   "topics": [
+    "disgaea",
+    "mario",
+    "kirby"
+   ],
+   "angle": "Disgaea tips and highlights that help players enjoy the game more",
+   "site_page": "",
+   "suggested_format": [
+    "media",
+    "x-article"
+   ],
+   "best_dayparts": [
+    "night",
+    "midday"
+   ]
+  },
+  {
+   "date": "2027-05-11",
+   "weekday": "Tue",
+   "predicted_index": 98,
+   "heat": 3,
+   "topics": [
+    "mario",
+    "kirby",
+    "zelda"
+   ],
+   "angle": "Mario tips and highlights that help players enjoy the game more",
+   "site_page": "",
+   "suggested_format": [
+    "media",
+    "x-article"
+   ],
+   "best_dayparts": [
+    "afternoon",
+    "late"
+   ]
+  },
+  {
+   "date": "2027-05-12",
+   "weekday": "Wed",
+   "predicted_index": 84,
+   "heat": 1,
+   "topics": [
+    "zelda",
+    "mario",
+    "kirby"
+   ],
+   "angle": "Zelda tips and highlights that help players enjoy the game more",
+   "site_page": "",
+   "suggested_format": [
+    "media",
+    "x-article"
+   ],
+   "best_dayparts": [
+    "night",
+    "afternoon"
+   ]
+  },
+  {
+   "date": "2027-05-13",
+   "weekday": "Thu",
+   "predicted_index": 90,
+   "heat": 2,
+   "topics": [
+    "disgaea",
+    "mario",
+    "kirby"
+   ],
+   "angle": "Disgaea tips and highlights that help players enjoy the game more",
+   "site_page": "",
+   "suggested_format": [
+    "media",
+    "x-article"
+   ],
+   "best_dayparts": [
+    "night",
+    "morning"
+   ]
+  },
+  {
+   "date": "2027-05-14",
+   "weekday": "Fri",
+   "predicted_index": 109,
+   "heat": 4,
+   "topics": [
+    "mario",
+    "kirby",
+    "zelda"
+   ],
+   "angle": "Mario tips and highlights that help players enjoy the game more",
+   "site_page": "",
+   "suggested_format": [
+    "media",
+    "x-article"
+   ],
+   "best_dayparts": [
+    "late",
+    "morning"
+   ]
+  },
+  {
+   "date": "2027-05-15",
+   "weekday": "Sat",
+   "predicted_index": 102,
+   "heat": 3,
+   "topics": [
+    "zelda",
+    "mario",
+    "kirby"
+   ],
+   "angle": "Zelda tips and highlights that help players enjoy the game more",
+   "site_page": "",
+   "suggested_format": [
+    "media",
+    "x-article"
+   ],
+   "best_dayparts": [
+    "night",
+    "morning"
+   ]
+  },
+  {
+   "date": "2027-05-16",
+   "weekday": "Sun",
+   "predicted_index": 92,
+   "heat": 2,
+   "topics": [
+    "mario",
+    "kirby",
+    "zelda"
+   ],
+   "angle": "Mario tips and highlights that help players enjoy the game more",
+   "site_page": "",
+   "suggested_format": [
+    "media",
+    "x-article"
+   ],
+   "best_dayparts": [
+    "late",
+    "afternoon"
+   ]
+  },
+  {
+   "date": "2027-05-17",
+   "weekday": "Mon",
+   "predicted_index": 112,
+   "heat": 4,
+   "topics": [
+    "disgaea",
+    "mario",
+    "kirby"
+   ],
+   "angle": "Disgaea tips and highlights that help players enjoy the game more",
+   "site_page": "",
+   "suggested_format": [
+    "media",
+    "x-article"
+   ],
+   "best_dayparts": [
+    "night",
+    "midday"
+   ]
+  },
+  {
+   "date": "2027-05-18",
+   "weekday": "Tue",
+   "predicted_index": 98,
+   "heat": 3,
+   "topics": [
+    "mario",
+    "kirby",
+    "zelda"
+   ],
+   "angle": "Mario tips and highlights that help players enjoy the game more",
+   "site_page": "",
+   "suggested_format": [
+    "media",
+    "x-article"
+   ],
+   "best_dayparts": [
+    "afternoon",
+    "late"
+   ]
+  },
+  {
+   "date": "2027-05-19",
+   "weekday": "Wed",
+   "predicted_index": 84,
+   "heat": 1,
+   "topics": [
+    "zelda",
+    "mario",
+    "kirby"
+   ],
+   "angle": "Zelda tips and highlights that help players enjoy the game more",
+   "site_page": "",
+   "suggested_format": [
+    "media",
+    "x-article"
+   ],
+   "best_dayparts": [
+    "night",
+    "afternoon"
+   ]
+  },
+  {
+   "date": "2027-05-20",
+   "weekday": "Thu",
+   "predicted_index": 90,
+   "heat": 2,
+   "topics": [
+    "disgaea",
+    "mario",
+    "kirby"
+   ],
+   "angle": "Disgaea tips and highlights that help players enjoy the game more",
+   "site_page": "",
+   "suggested_format": [
+    "media",
+    "x-article"
+   ],
+   "best_dayparts": [
+    "night",
+    "morning"
+   ]
+  },
+  {
+   "date": "2027-05-21",
+   "weekday": "Fri",
+   "predicted_index": 109,
+   "heat": 4,
+   "topics": [
+    "mario",
+    "kirby",
+    "zelda"
+   ],
+   "angle": "Mario tips and highlights that help players enjoy the game more",
+   "site_page": "",
+   "suggested_format": [
+    "media",
+    "x-article"
+   ],
+   "best_dayparts": [
+    "late",
+    "morning"
+   ]
+  },
+  {
+   "date": "2027-05-22",
+   "weekday": "Sat",
+   "predicted_index": 102,
+   "heat": 3,
+   "topics": [
+    "zelda",
+    "mario",
+    "kirby"
+   ],
+   "angle": "Zelda tips and highlights that help players enjoy the game more",
+   "site_page": "",
+   "suggested_format": [
+    "media",
+    "x-article"
+   ],
+   "best_dayparts": [
+    "night",
+    "morning"
+   ]
+  },
+  {
+   "date": "2027-05-23",
+   "weekday": "Sun",
+   "predicted_index": 92,
+   "heat": 2,
+   "topics": [
+    "mario",
+    "kirby",
+    "zelda"
+   ],
+   "angle": "Mario tips and highlights that help players enjoy the game more",
+   "site_page": "",
+   "suggested_format": [
+    "media",
+    "x-article"
+   ],
+   "best_dayparts": [
+    "late",
+    "afternoon"
+   ]
+  },
+  {
+   "date": "2027-05-24",
+   "weekday": "Mon",
+   "predicted_index": 112,
+   "heat": 4,
+   "topics": [
+    "disgaea",
+    "mario",
+    "kirby"
+   ],
+   "angle": "Disgaea tips and highlights that help players enjoy the game more",
+   "site_page": "",
+   "suggested_format": [
+    "media",
+    "x-article"
+   ],
+   "best_dayparts": [
+    "night",
+    "midday"
+   ]
+  },
+  {
+   "date": "2027-05-25",
+   "weekday": "Tue",
+   "predicted_index": 98,
+   "heat": 3,
+   "topics": [
+    "mario",
+    "kirby",
+    "zelda"
+   ],
+   "angle": "Mario tips and highlights that help players enjoy the game more",
+   "site_page": "",
+   "suggested_format": [
+    "media",
+    "x-article"
+   ],
+   "best_dayparts": [
+    "afternoon",
+    "late"
+   ]
+  },
+  {
+   "date": "2027-05-26",
+   "weekday": "Wed",
+   "predicted_index": 88,
+   "heat": 2,
+   "topics": [
+    "switch-2",
+    "zelda",
+    "mario"
+   ],
+   "angle": "Nintendo Switch 2's 2nd birthday: Switch 2 launched on 5 June 2025",
+   "site_page": "https://apeloff1.github.io/rr-plays-network/news/switch-2-hardware/",
+   "suggested_format": [
+    "media",
+    "x-article"
+   ],
+   "best_dayparts": [
+    "night",
+    "afternoon"
+   ]
+  },
+  {
+   "date": "2027-05-27",
+   "weekday": "Thu",
+   "predicted_index": 90,
+   "heat": 2,
+   "topics": [
+    "disgaea",
+    "mario",
+    "kirby"
+   ],
+   "angle": "Disgaea tips and highlights that help players enjoy the game more",
+   "site_page": "",
+   "suggested_format": [
+    "media",
+    "x-article"
+   ],
+   "best_dayparts": [
+    "night",
+    "morning"
+   ]
+  },
+  {
+   "date": "2027-05-28",
+   "weekday": "Fri",
+   "predicted_index": 109,
+   "heat": 4,
+   "topics": [
+    "mario",
+    "kirby",
+    "zelda"
+   ],
+   "angle": "Mario tips and highlights that help players enjoy the game more",
+   "site_page": "",
+   "suggested_format": [
+    "media",
+    "x-article"
+   ],
+   "best_dayparts": [
+    "late",
+    "morning"
+   ]
+  },
+  {
+   "date": "2027-05-29",
+   "weekday": "Sat",
+   "predicted_index": 102,
+   "heat": 3,
+   "topics": [
+    "zelda",
+    "mario",
+    "kirby"
+   ],
+   "angle": "Zelda tips and highlights that help players enjoy the game more",
+   "site_page": "",
+   "suggested_format": [
+    "media",
+    "x-article"
+   ],
+   "best_dayparts": [
+    "night",
+    "morning"
+   ]
+  },
+  {
+   "date": "2027-05-30",
+   "weekday": "Sun",
+   "predicted_index": 92,
+   "heat": 2,
+   "topics": [
+    "mario",
+    "kirby",
+    "zelda"
+   ],
+   "angle": "Mario tips and highlights that help players enjoy the game more",
+   "site_page": "",
+   "suggested_format": [
+    "media",
+    "x-article"
+   ],
+   "best_dayparts": [
+    "late",
+    "afternoon"
+   ]
+  },
+  {
+   "date": "2027-05-31",
+   "weekday": "Mon",
+   "predicted_index": 112,
+   "heat": 4,
+   "topics": [
+    "disgaea",
+    "mario",
+    "kirby"
+   ],
+   "angle": "Disgaea tips and highlights that help players enjoy the game more",
+   "site_page": "",
+   "suggested_format": [
+    "media",
+    "x-article"
+   ],
+   "best_dayparts": [
+    "night",
+    "midday"
+   ]
+  },
+  {
+   "date": "2027-06-01",
+   "weekday": "Tue",
+   "predicted_index": 98,
+   "heat": 3,
+   "topics": [
+    "mario",
+    "kirby",
+    "zelda"
+   ],
+   "angle": "Mario tips and highlights that help players enjoy the game more",
+   "site_page": "",
+   "suggested_format": [
+    "media",
+    "x-article"
+   ],
+   "best_dayparts": [
+    "afternoon",
+    "late"
+   ]
+  },
+  {
+   "date": "2027-06-02",
+   "weekday": "Wed",
+   "predicted_index": 87,
+   "heat": 2,
+   "topics": [
+    "zelda",
+    "mario",
+    "kirby"
+   ],
+   "angle": "June for Nintendo fans: Switch 2 turns two on 5 June, and ARMS turns ten on 16 June",
+   "site_page": "https://apeloff1.github.io/rr-plays-network/news/release-calendar/",
+   "suggested_format": [
+    "media",
+    "x-article"
+   ],
+   "best_dayparts": [
+    "night",
+    "afternoon"
+   ]
+  },
+  {
+   "date": "2027-06-03",
+   "weekday": "Thu",
+   "predicted_index": 90,
+   "heat": 2,
+   "topics": [
+    "disgaea",
+    "mario",
+    "kirby"
+   ],
+   "angle": "Disgaea tips and highlights that help players enjoy the game more",
+   "site_page": "",
+   "suggested_format": [
+    "media",
+    "x-article"
+   ],
+   "best_dayparts": [
+    "night",
+    "morning"
+   ]
+  },
+  {
+   "date": "2027-06-04",
+   "weekday": "Fri",
+   "predicted_index": 109,
+   "heat": 4,
+   "topics": [
+    "mario",
+    "kirby",
+    "zelda"
+   ],
+   "angle": "Mario tips and highlights that help players enjoy the game more",
+   "site_page": "",
+   "suggested_format": [
+    "media",
+    "x-article"
+   ],
+   "best_dayparts": [
+    "late",
+    "morning"
+   ]
+  },
+  {
+   "date": "2027-06-05",
+   "weekday": "Sat",
+   "predicted_index": 108,
+   "heat": 4,
+   "topics": [
+    "switch-2",
+    "zelda",
+    "mario"
+   ],
+   "angle": "Nintendo Switch 2: Switch 2 launched on 5 June 2025",
+   "site_page": "https://apeloff1.github.io/rr-plays-network/news/switch-2-hardware/",
+   "suggested_format": [
+    "media",
+    "x-article"
+   ],
+   "best_dayparts": [
+    "night",
+    "morning"
+   ]
+  },
+  {
+   "date": "2027-06-06",
+   "weekday": "Sun",
+   "predicted_index": 92,
+   "heat": 2,
+   "topics": [
+    "mario",
+    "kirby",
+    "zelda"
+   ],
+   "angle": "Mario tips and highlights that help players enjoy the game more",
+   "site_page": "",
+   "suggested_format": [
+    "media",
+    "x-article"
+   ],
+   "best_dayparts": [
+    "late",
+    "afternoon"
+   ]
+  },
+  {
+   "date": "2027-06-07",
+   "weekday": "Mon",
+   "predicted_index": 112,
+   "heat": 4,
+   "topics": [
+    "disgaea",
+    "mario",
+    "kirby"
+   ],
+   "angle": "Disgaea tips and highlights that help players enjoy the game more",
+   "site_page": "",
+   "suggested_format": [
+    "media",
+    "x-article"
+   ],
+   "best_dayparts": [
+    "night",
+    "midday"
+   ]
+  },
+  {
+   "date": "2027-06-08",
+   "weekday": "Tue",
+   "predicted_index": 98,
+   "heat": 3,
+   "topics": [
+    "mario",
+    "kirby",
+    "zelda"
+   ],
+   "angle": "Mario tips and highlights that help players enjoy the game more",
+   "site_page": "",
+   "suggested_format": [
+    "media",
+    "x-article"
+   ],
+   "best_dayparts": [
+    "afternoon",
+    "late"
+   ]
+  },
+  {
+   "date": "2027-06-09",
+   "weekday": "Wed",
+   "predicted_index": 84,
+   "heat": 1,
+   "topics": [
+    "zelda",
+    "mario",
+    "kirby"
+   ],
+   "angle": "Zelda tips and highlights that help players enjoy the game more",
+   "site_page": "",
+   "suggested_format": [
+    "media",
+    "x-article"
+   ],
+   "best_dayparts": [
+    "night",
+    "afternoon"
+   ]
+  },
+  {
+   "date": "2027-06-10",
+   "weekday": "Thu",
+   "predicted_index": 90,
+   "heat": 2,
+   "topics": [
+    "disgaea",
+    "mario",
+    "kirby"
+   ],
+   "angle": "Disgaea tips and highlights that help players enjoy the game more",
+   "site_page": "",
+   "suggested_format": [
+    "media",
+    "x-article"
+   ],
+   "best_dayparts": [
+    "night",
+    "morning"
+   ]
+  },
+  {
+   "date": "2027-06-11",
+   "weekday": "Fri",
+   "predicted_index": 109,
+   "heat": 4,
+   "topics": [
+    "mario",
+    "kirby",
+    "zelda"
+   ],
+   "angle": "Mario tips and highlights that help players enjoy the game more",
+   "site_page": "",
+   "suggested_format": [
+    "media",
+    "x-article"
+   ],
+   "best_dayparts": [
+    "late",
+    "morning"
+   ]
+  },
+  {
+   "date": "2027-06-12",
+   "weekday": "Sat",
+   "predicted_index": 102,
+   "heat": 3,
+   "topics": [
+    "zelda",
+    "mario",
+    "kirby"
+   ],
+   "angle": "Zelda tips and highlights that help players enjoy the game more",
+   "site_page": "",
+   "suggested_format": [
+    "media",
+    "x-article"
+   ],
+   "best_dayparts": [
+    "night",
+    "morning"
+   ]
+  },
+  {
+   "date": "2027-06-13",
+   "weekday": "Sun",
+   "predicted_index": 92,
+   "heat": 2,
+   "topics": [
+    "mario",
+    "kirby",
+    "zelda"
+   ],
+   "angle": "Mario tips and highlights that help players enjoy the game more",
+   "site_page": "",
+   "suggested_format": [
+    "media",
+    "x-article"
+   ],
+   "best_dayparts": [
+    "late",
+    "afternoon"
+   ]
+  },
+  {
+   "date": "2027-06-14",
+   "weekday": "Mon",
+   "predicted_index": 112,
+   "heat": 4,
+   "topics": [
+    "disgaea",
+    "mario",
+    "kirby"
+   ],
+   "angle": "Disgaea tips and highlights that help players enjoy the game more",
+   "site_page": "",
+   "suggested_format": [
+    "media",
+    "x-article"
+   ],
+   "best_dayparts": [
+    "night",
+    "midday"
+   ]
+  },
+  {
+   "date": "2027-06-15",
+   "weekday": "Tue",
+   "predicted_index": 98,
+   "heat": 3,
+   "topics": [
+    "mario",
+    "kirby",
+    "zelda"
+   ],
+   "angle": "Mario tips and highlights that help players enjoy the game more",
+   "site_page": "",
+   "suggested_format": [
+    "media",
+    "x-article"
+   ],
+   "best_dayparts": [
+    "afternoon",
+    "late"
+   ]
+  },
+  {
+   "date": "2027-06-16",
+   "weekday": "Wed",
+   "predicted_index": 90,
+   "heat": 2,
+   "topics": [
+    "zelda",
+    "mario",
+    "kirby"
+   ],
+   "angle": "ARMS: ARMS launched on 16 June 2017",
+   "site_page": "https://apeloff1.github.io/rr-plays-network/news/family-gaming/",
+   "suggested_format": [
+    "media",
+    "x-article"
+   ],
+   "best_dayparts": [
+    "night",
+    "afternoon"
+   ]
+  },
+  {
+   "date": "2027-06-17",
+   "weekday": "Thu",
+   "predicted_index": 90,
+   "heat": 2,
+   "topics": [
+    "disgaea",
+    "mario",
+    "kirby"
+   ],
+   "angle": "Disgaea tips and highlights that help players enjoy the game more",
+   "site_page": "",
+   "suggested_format": [
+    "media",
+    "x-article"
+   ],
+   "best_dayparts": [
+    "night",
+    "morning"
+   ]
+  },
+  {
+   "date": "2027-06-18",
+   "weekday": "Fri",
+   "predicted_index": 109,
+   "heat": 4,
+   "topics": [
+    "mario",
+    "kirby",
+    "zelda"
+   ],
+   "angle": "Mario tips and highlights that help players enjoy the game more",
+   "site_page": "",
+   "suggested_format": [
+    "media",
+    "x-article"
+   ],
+   "best_dayparts": [
+    "late",
+    "morning"
+   ]
+  },
+  {
+   "date": "2027-06-19",
+   "weekday": "Sat",
+   "predicted_index": 102,
+   "heat": 3,
+   "topics": [
+    "zelda",
+    "mario",
+    "kirby"
+   ],
+   "angle": "Zelda tips and highlights that help players enjoy the game more",
+   "site_page": "",
+   "suggested_format": [
+    "media",
+    "x-article"
+   ],
+   "best_dayparts": [
+    "night",
+    "morning"
+   ]
+  },
+  {
+   "date": "2027-06-20",
+   "weekday": "Sun",
+   "predicted_index": 92,
+   "heat": 2,
+   "topics": [
+    "mario",
+    "kirby",
+    "zelda"
+   ],
+   "angle": "Mario tips and highlights that help players enjoy the game more",
+   "site_page": "",
+   "suggested_format": [
+    "media",
+    "x-article"
+   ],
+   "best_dayparts": [
+    "late",
+    "afternoon"
+   ]
+  },
+  {
+   "date": "2027-06-21",
+   "weekday": "Mon",
+   "predicted_index": 112,
+   "heat": 4,
+   "topics": [
+    "disgaea",
+    "mario",
+    "kirby"
+   ],
+   "angle": "Disgaea tips and highlights that help players enjoy the game more",
+   "site_page": "",
+   "suggested_format": [
+    "media",
+    "x-article"
+   ],
+   "best_dayparts": [
+    "night",
+    "midday"
+   ]
+  },
+  {
+   "date": "2027-06-22",
+   "weekday": "Tue",
+   "predicted_index": 98,
+   "heat": 3,
+   "topics": [
+    "mario",
+    "kirby",
+    "zelda"
+   ],
+   "angle": "Mario tips and highlights that help players enjoy the game more",
+   "site_page": "",
+   "suggested_format": [
+    "media",
+    "x-article"
+   ],
+   "best_dayparts": [
+    "afternoon",
+    "late"
+   ]
+  },
+  {
+   "date": "2027-06-23",
+   "weekday": "Wed",
+   "predicted_index": 90,
+   "heat": 2,
+   "topics": [
+    "mario",
+    "zelda",
+    "kirby"
+   ],
+   "angle": "Super Mario 64: Super Mario 64 launched in Japan on 23 June 1996, alongside the Nintendo 64",
+   "site_page": "https://apeloff1.github.io/rr-plays-network/news/retro-nso/",
+   "suggested_format": [
+    "media",
+    "x-article"
+   ],
+   "best_dayparts": [
+    "night",
+    "afternoon"
+   ]
+  },
+  {
+   "date": "2027-06-24",
+   "weekday": "Thu",
+   "predicted_index": 90,
+   "heat": 2,
+   "topics": [
+    "disgaea",
+    "mario",
+    "kirby"
+   ],
+   "angle": "Disgaea tips and highlights that help players enjoy the game more",
+   "site_page": "",
+   "suggested_format": [
+    "media",
+    "x-article"
+   ],
+   "best_dayparts": [
+    "night",
+    "morning"
+   ]
+  },
+  {
+   "date": "2027-06-25",
+   "weekday": "Fri",
+   "predicted_index": 109,
+   "heat": 4,
+   "topics": [
+    "mario",
+    "kirby",
+    "zelda"
+   ],
+   "angle": "Mario tips and highlights that help players enjoy the game more",
+   "site_page": "",
+   "suggested_format": [
+    "media",
+    "x-article"
+   ],
+   "best_dayparts": [
+    "late",
+    "morning"
+   ]
+  },
+  {
+   "date": "2027-06-26",
+   "weekday": "Sat",
+   "predicted_index": 102,
+   "heat": 3,
+   "topics": [
+    "zelda",
+    "mario",
+    "kirby"
+   ],
+   "angle": "Zelda tips and highlights that help players enjoy the game more",
+   "site_page": "",
+   "suggested_format": [
+    "media",
+    "x-article"
+   ],
+   "best_dayparts": [
+    "night",
+    "morning"
+   ]
+  },
+  {
+   "date": "2027-06-27",
+   "weekday": "Sun",
+   "predicted_index": 95,
+   "heat": 2,
+   "topics": [
+    "mario",
+    "kirby",
+    "zelda"
+   ],
+   "angle": "the first half of 2027: a big thank-you for every Nintendo moment we shared this half-year",
+   "site_page": "https://apeloff1.github.io/rr-plays-network/newsletter/",
+   "suggested_format": [
+    "media",
+    "x-article"
+   ],
+   "best_dayparts": [
+    "late",
+    "afternoon"
+   ]
+  }
+ ]
+}
