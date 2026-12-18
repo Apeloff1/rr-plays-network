@@ -1,5 +1,127 @@
 [
  {
+  "slug": "mario-doubles-picross-dec18",
+  "lane": "mario",
+  "topic": "mario",
+  "topic_name": "Mario",
+  "etype": "news",
+  "key": "mario|news|doubles-picross",
+  "title": "Mario’s Picross doubles up on Nintendo Music, Nintendo Life…",
+  "h1": "Mario news: what it means and how to jump in",
+  "desc": "Mario’s Picross doubles up on Nintendo Music, Nintendo Life reports: explained kindly, with then and now, practical tips and what it means for players.",
+  "lead": [
+   "Mario is the talk of the Nintendo community today: Digg shares “Mario’s Picross doubles up on Nintendo Music, Nintendo Life reports”. Here is the friendly version, with what it means and how to jump in.",
+   "From the first Mario days to this morning's headline: “Mario’s Picross doubles up on Nintendo Music, Nintendo Life reports”. Ray explains it kindly, with tips you can use tonight.",
+   "One headline, a whole community smiling: “Mario’s Picross doubles up on Nintendo Music, Nintendo Life reports”. Here is what it means for players and how to enjoy it.",
+   "Small news, big smiles: “Mario’s Picross doubles up on Nintendo Music, Nintendo Life reports”. Then and now, practical tips and where to find it, all in one place."
+  ],
+  "quick": [
+   "What: Mario’s Picross doubles up on Nintendo Music, Nintendo Life reports (Digg).",
+   "Who is sharing it: 2 outlets.",
+   "First spotted: 18 Dec, 02:07 Oslo time.",
+   "Best next step: what it means and how to jump in, below."
+  ],
+  "headlines": [
+   {
+    "title": "Mario’s Picross doubles up on Nintendo Music, Nintendo Life reports",
+    "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBSSHRrckpOMExpMVVvV3NKZHhSUFYwTVh0T2lZaVE3Ty10b21Xblg3amIyM3Z1QWRSOFVsMEhGN0ViV3pUb0Zj?oc=5",
+    "outlet": "Digg",
+    "dt": "2026-12-18T01:07:42+00:00"
+   },
+   {
+    "title": "Mario’s Picross and Super Picross added to Nintendo Music",
+    "link": "https://mynintendonews.com/2026/12/18/marios-picross-and-super-picross-added-to-nintendo-music/",
+    "outlet": "My Nintendo News",
+    "dt": "2026-12-18T05:50:23+00:00"
+   }
+  ],
+  "then_now": [
+   "In 1983, Mario Bros. arrived on Arcade. Today, Mario’s Picross doubles up on Nintendo Music, Nintendo Life reports carries the same spark. A small start and a big family, and both are loved.",
+   "Then, news like this travelled by magazine and playground chat. Now 2 outlets are sharing it within hours, and you can catch up in a minute right here.",
+   "Want to feel the then and the now yourself? Luigi's Mansion 2 HD (2024) is playable today: Native Nintendo Switch release."
+  ],
+  "tips": [
+   {
+    "h": "Read the original story",
+    "p": "Each headline on this page links straight to its source, so you get the details first-hand."
+   },
+   {
+    "h": "Follow the topic",
+    "p": "Subscribe to this lane's RSS feed and new stories land in your reader the moment they are explained here."
+   },
+   {
+    "h": "See where to play",
+    "p": "Our series pages show where each game can be played today on Nintendo Switch and Switch 2."
+   },
+   {
+    "h": "Talk about it live",
+    "p": "Ray reacts to Nintendo news live on X @RRendalsvik, and friendly questions are always welcome."
+   }
+  ],
+  "meaning": [
+   "Fresh news means more to look forward to. The headlines below link to every original source.",
+   "For Mario fans it is a lovely reason to revisit a favourite, try something new, and share the moment with a friend."
+  ],
+  "play_today": [
+   {
+    "fr": "mario",
+    "slug": "mario-bros",
+    "title": "Mario Bros.",
+    "year": 1983,
+    "why": "Mario Bros. is a platformer from Nintendo R&D1, first released in 1983 in arcades. It is a bright, welcoming stop on…"
+   },
+   {
+    "fr": "mario",
+    "slug": "mario-kart-world",
+    "title": "Mario Kart World",
+    "year": 2025,
+    "why": "Step into Mario Kart World, a kart racing game from Nintendo EPD first released in 2025 on Nintendo Switch 2, and…"
+   },
+   {
+    "fr": "mario",
+    "slug": "mario-tennis-fever",
+    "title": "Mario Tennis Fever",
+    "year": 2026,
+    "why": "From its 2026 debut on Nintendo Switch 2, Mario Tennis Fever has been a sports game that fans of Mario love to…"
+   },
+   {
+    "fr": "mario",
+    "slug": "yoshi-and-the-mysterious-book",
+    "title": "Yoshi and the Mysterious Book",
+    "year": 2026,
+    "why": "First released in 2026 on Nintendo Switch 2, Yoshi and the Mysterious Book brings a platformer full of Mario charm.…"
+   }
+  ],
+  "faq": [
+   [
+    "What is trending in Mario today?",
+    "Digg shares “Mario’s Picross doubles up on Nintendo Music, Nintendo Life reports”, and 2 outlets are covering it. Every source is linked on this page."
+   ],
+   [
+    "Where can I play Mario games today?",
+    "Mario Paint is a lovely pick: Nintendo Classics (SNES library) on Nintendo Switch / Switch 2 via Nintendo Switch Online. Our series pages list where every game can be played on Nintendo Switch and Switch 2."
+   ],
+   [
+    "How do I follow Mario news?",
+    "Subscribe to the Mario trending RSS feed on this site, read Ray's weekly Switch 2 Sunday newsletter, and follow X @RRendalsvik for live reactions."
+   ]
+  ],
+  "video": null,
+  "tags": [
+   "Mario",
+   "news",
+   "Nintendo",
+   "Switch 2",
+   "trending"
+  ],
+  "created": "2026-12-18T06:06:40.487446+00:00",
+  "updated": "2026-12-18T06:06:40.487446+00:00",
+  "score": 61,
+  "peak_score": 61,
+  "short_url": "https://tinyurl.com/rr-mario-doubles-picross-dec18",
+  "style_tag": "positive-heartfelt-juxtaposition-helpful"
+ },
+ {
   "slug": "zelda-ocarina-castle-dec17",
   "lane": "zelda",
   "topic": "zelda",
@@ -17,7 +139,7 @@
   ],
   "quick": [
    "What: Legend of Zelda: Ocarina of Time holiday discount now live from $55 for Prime members (9to5Toys).",
-   "Who is sharing it: 5 outlets.",
+   "Who is sharing it: 6 outlets.",
    "First spotted: 16 Dec, 15:45 Oslo time.",
    "Best next step: how to make the most of it, below."
   ],
@@ -27,6 +149,12 @@
     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNektVclpHTnhDZGNwVVlydUVlVzFYX2F2WUNNUlUzSEp3TmUtZUNuWHJuQVV0UEZ1dFdNU3NxdmJ6SlYtLUxNcnRDbEZ1VHpBZGZ6OXJMb3lIN2wzWXJ0VmVVYmw5QngydTlQLUxyZF96MG5Ob0VtZDRwQkM0VGp3N0J0djdJUQ?oc=5",
     "outlet": "9to5Toys",
     "dt": "2026-12-16T14:45:00+00:00"
+   },
+   {
+    "title": "Save $10 on preorders for Nintendo's 'The Legend of Zelda: Ocarina of Time' remake",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNa3VNclFaX1VpR0hudGFDbE5wRVBBaEFscVpGeGdGSjFyMVBjYjZGOEJyN1ViSDlHSUpHbHRsYUpQTDBSVEVhMzdZc0lyTW9mc2ZucnU1d3Q1VW93NGJjR3JZUUpVSzNCUU11RU1tbDdvTGFnTDd3OFNpZXZPOVVmRzhoYjR2cXN3NlM3NHRTMElmSkR4WEdhVDc0QzhzQXVPUHE5czVZM28?oc=5",
+    "outlet": "Mashable",
+    "dt": "2026-12-18T04:29:03+00:00"
    },
    {
     "title": "The Legend of Zelda: Ocarina of Time Free Download Released for Nintendo Switch Online",
@@ -55,7 +183,7 @@
   ],
   "then_now": [
    "In 1986 The Legend of Zelda opened a hand-drawn map of Hyrule on the Famicom Disk System, and the NES release came in that famous gold cartridge; today Breath of the Wild and Tears of the Kingdom have Nintendo Switch 2 Editions, so the same sense of wonder runs on the newest hardware.",
-   "Then, we waited for the next magazine. Now the news reaches every player at once, and 5 outlets are already sharing this one."
+   "Then, we waited for the next magazine. Now the news reaches every player at once, and 6 outlets are already sharing this one."
   ],
   "tips": [
    {
@@ -83,7 +211,7 @@
   "faq": [
    [
     "What is trending in Zelda today?",
-    "9to5Toys shares “Legend of Zelda: Ocarina of Time holiday discount now live from $55 for Prime members”, and 5 outlets are covering it. Every source is linked on this page."
+    "9to5Toys shares “Legend of Zelda: Ocarina of Time holiday discount now live from $55 for Prime members”, and 6 outlets are covering it. Every source is linked on this page."
    ],
    [
     "Where can I play Zelda games today?",
@@ -103,9 +231,9 @@
    "trending"
   ],
   "created": "2026-12-17T22:08:59.142722+00:00",
-  "updated": "2026-12-18T05:02:19.335037+00:00",
-  "score": 60,
-  "peak_score": 64,
+  "updated": "2026-12-18T06:06:40.487446+00:00",
+  "score": 72,
+  "peak_score": 72,
   "short_url": "https://tinyurl.com/rr-zelda-ocarina-castle-dec17",
   "style_tag": "positive-heartfelt-juxtaposition-helpful"
  },
