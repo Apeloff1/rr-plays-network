@@ -1,5 +1,615 @@
 [
  {
+  "slug": "zelda-ocarina-castle-dec17",
+  "lane": "zelda",
+  "topic": "zelda",
+  "topic_name": "Zelda",
+  "etype": "sale",
+  "key": "zelda|news|ocarina-castle",
+  "title": "Legend of Zelda: Ocarina of Time holiday discount now live from…",
+  "h1": "Zelda eShop sale: how to make the most of it",
+  "desc": "Legend of Zelda: Ocarina of Time holiday discount now live from $55 for Prime members: explained kindly, with then and now, practical tips and what it means for players.",
+  "lead": [
+   "Zelda is the talk of the Nintendo community today: 9to5Toys shares “Legend of Zelda: Ocarina of Time holiday discount now live from $55 for Prime members”. Here is the friendly version, with how to make the most of it.",
+   "From the first Zelda days to this morning's headline: “Legend of Zelda: Ocarina of Time holiday discount now live from $55 for Prime members”. Ray explains it kindly, with tips you can use tonight.",
+   "One headline, a whole community smiling: “Legend of Zelda: Ocarina of Time holiday discount now live from $55 for Prime members”. Here is what it means for players and how to enjoy it.",
+   "Small news, big smiles: “Legend of Zelda: Ocarina of Time holiday discount now live from $55 for Prime members”. Then and now, practical tips and where to find it, all in one place."
+  ],
+  "quick": [
+   "What: Legend of Zelda: Ocarina of Time holiday discount now live from $55 for Prime members (9to5Toys).",
+   "Who is sharing it: 5 outlets.",
+   "First spotted: 16 Dec, 15:45 Oslo time.",
+   "Best next step: how to make the most of it, below."
+  ],
+  "headlines": [
+   {
+    "title": "Legend of Zelda: Ocarina of Time holiday discount now live from $55 for Prime members",
+    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNektVclpHTnhDZGNwVVlydUVlVzFYX2F2WUNNUlUzSEp3TmUtZUNuWHJuQVV0UEZ1dFdNU3NxdmJ6SlYtLUxNcnRDbEZ1VHpBZGZ6OXJMb3lIN2wzWXJ0VmVVYmw5QngydTlQLUxyZF96MG5Ob0VtZDRwQkM0VGp3N0J0djdJUQ?oc=5",
+    "outlet": "9to5Toys",
+    "dt": "2026-12-16T14:45:00+00:00"
+   },
+   {
+    "title": "Zelda: Ocarina of Time icons now available for Switch Online members (UPDATE)",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNXpXRE1Ya012eU5FMmxNOXRKMHYxN0hFRU1oYjZSOWFzc3JuQ0t3OTY1Rk00M3NWUnVIOUhXajhBdDFwUnlFUHphbjZ4UlJGT3pBdnpKMVgydUVNUGxBUXprbUdPcFVJYnlqejM0cjJNZldxZDE3ZGJOR0VEUzdpOFcxcGhwTkNJWkpYWGozVEdENzdxLXZQQ09kZnFwVllOTFZzdUY1R2w?oc=5",
+    "outlet": "GoNintendo",
+    "dt": "2026-12-18T04:31:37+00:00"
+   },
+   {
+    "title": "Save $10 on preorders for Nintendo's 'The Legend of Zelda: Ocarina of Time' remake",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNa3VNclFaX1VpR0hudGFDbE5wRVBBaEFscVpGeGdGSjFyMVBjYjZGOEJyN1ViSDlHSUpHbHRsYUpQTDBSVEVhMzdZc0lyTW9mc2ZucnU1d3Q1VW93NGJjR3JZUUpVSzNCUU11RU1tbDdvTGFnTDd3OFNpZXZPOVVmRzhoYjR2cXN3NlM3NHRTMElmSkR4WEdhVDc0QzhzQXVPUHE5czVZM28?oc=5",
+    "outlet": "Mashable",
+    "dt": "2026-12-18T04:29:03+00:00"
+   },
+   {
+    "title": "The Legend of Zelda: Ocarina of Time Free Download Released for Nintendo Switch Online",
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVmlBX25sNWdaUEQxQWtXTjFHZGpSazNEeV9abEJhc2h5bG1xZGRsaXlhS3RLOWpGTXVZWmdFRHpIMlFsRUQ0RDdqejRPbWxoY1ZBRndTRnZkZm55djZkNzNsQ0xVaV9EdDNEOFlFOWFmOHRkWW5mN0drSF9jbTlSMFlzX09CRWZkZVZNRWljeGxBUU1VS0hKdW0xM3RFWVRJczVZaUR6YnNmUk0zUUNtUUh3Sm1EZlE?oc=5",
+    "outlet": "ComicBook.com",
+    "dt": "2026-12-17T13:57:39+00:00"
+   },
+   {
+    "title": "Zelda Ocarina of Time Nintendo Switch Online icons now available",
+    "link": "https://mynintendonews.com/2026/12/17/zelda-ocarina-of-time-nintendo-switch-online-icons-now-available/",
+    "outlet": "My Nintendo News",
+    "dt": "2026-12-17T11:09:40+00:00"
+   }
+  ],
+  "then_now": [
+   "In 1986 The Legend of Zelda opened a hand-drawn map of Hyrule on the Famicom Disk System, and the NES release came in that famous gold cartridge; today Breath of the Wild and Tears of the Kingdom have Nintendo Switch 2 Editions, so the same sense of wonder runs on the newest hardware.",
+   "Then, we waited for the next magazine. Now the news reaches every player at once, and 5 outlets are already sharing this one."
+  ],
+  "tips": [
+   {
+    "h": "Check the end date",
+    "p": "Every Nintendo eShop sale page shows when the price ends, so you can plan without rushing."
+   },
+   {
+    "h": "Use your wishlist",
+    "p": "Games on your eShop wishlist are the easiest to spot when they drop in price."
+   },
+   {
+    "h": "Try before you buy",
+    "p": "Many games have free demos in the eShop, which is a lovely way to be sure."
+   },
+   {
+    "h": "Prices differ by region",
+    "p": "Sale prices and dates can be different in each country's eShop, so check the store for your own region."
+   }
+  ],
+  "meaning": [
+   "A sale means a smaller price for a big adventure, a gentle way to try something new.",
+   "For Zelda fans it is a lovely reason to revisit a favourite, try something new, and share the moment with a friend."
+  ],
+  "play_today": [],
+  "faq": [
+   [
+    "What is trending in Zelda today?",
+    "9to5Toys shares “Legend of Zelda: Ocarina of Time holiday discount now live from $55 for Prime members”, and 5 outlets are covering it. Every source is linked on this page."
+   ],
+   [
+    "Where can I play Zelda games today?",
+    "Our series pages list where every game can be played on Nintendo Switch and Switch 2."
+   ],
+   [
+    "How do I follow Zelda news?",
+    "Subscribe to the Zelda trending RSS feed on this site, read Ray's weekly Switch 2 Sunday newsletter, and follow X @RRendalsvik for live reactions."
+   ]
+  ],
+  "video": null,
+  "tags": [
+   "Zelda",
+   "eShop sale",
+   "Nintendo",
+   "Switch 2",
+   "trending"
+  ],
+  "created": "2026-12-17T22:08:59.142722+00:00",
+  "updated": "2026-12-18T07:31:39.699772+00:00",
+  "score": 66,
+  "peak_score": 72,
+  "short_url": "https://tinyurl.com/rr-zelda-ocarina-castle-dec17",
+  "style_tag": "positive-heartfelt-juxtaposition-helpful"
+ },
+ {
+  "slug": "mario-theoretical-speedrun-dec18",
+  "lane": "mario",
+  "topic": "mario",
+  "topic_name": "Mario",
+  "etype": "milestone",
+  "key": "mario|milestone|theoretical-speedrun",
+  "title": "Niftski breaks Super Mario Bros. speedrun world record, two…",
+  "h1": "Mario big milestone: what it means for players",
+  "desc": "Niftski breaks Super Mario Bros. speedrun world record, two frames shy of theoretical limit: explained kindly, with then and now, practical tips and what it means for players.",
+  "lead": [
+   "Mario is the talk of the Nintendo community today: Digg shares “Niftski breaks Super Mario Bros. speedrun world record, two frames shy of theoretical limit”. Here is the friendly version, with what it means for players.",
+   "From the first Mario days to this morning's headline: “Niftski breaks Super Mario Bros. speedrun world record, two frames shy of theoretical limit”. Ray explains it kindly, with tips you can use tonight.",
+   "One headline, a whole community smiling: “Niftski breaks Super Mario Bros. speedrun world record, two frames shy of theoretical limit”. Here is what it means for players and how to enjoy it.",
+   "Small news, big smiles: “Niftski breaks Super Mario Bros. speedrun world record, two frames shy of theoretical limit”. Then and now, practical tips and where to find it, all in one place."
+  ],
+  "quick": [
+   "What: Niftski breaks Super Mario Bros. speedrun world record, two frames shy of theoretical limit (Digg).",
+   "Who is sharing it: 2 outlets.",
+   "First spotted: 16 Dec, 23:59 Oslo time.",
+   "Best next step: what it means for players, below."
+  ],
+  "headlines": [
+   {
+    "title": "Niftski breaks Super Mario Bros. speedrun world record, two frames shy of theoretical limit",
+    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB3dFVuelBxckJhQ1o0azhRWFdpN0xqSXZOZXFESTU4aFFWdjJaMzR1Y2N0b2ltNW1UWjFndEpVcVY0X2NIZFZNaERSVWUtQVZ5?oc=5",
+    "outlet": "Digg",
+    "dt": "2026-12-16T22:59:20+00:00"
+   },
+   {
+    "title": "Super Mario Bros Z is Gone.....",
+    "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE0wTUcyazREQl9KN01rcmY4T2JaTUdHaElaYnBEaEwtR28yVmtKYk5wY2hfdmtfNVFXdU5v?oc=5",
+    "outlet": "Howl.Link",
+    "dt": "2026-12-18T02:17:08+00:00"
+   }
+  ],
+  "then_now": [
+   "In 1983, Mario Bros. arrived on Arcade. Today, Niftski breaks Super Mario Bros. speedrun world record, two frames shy of theoretical limit carries the same spark. A small start and a big family, and both are loved.",
+   "Then, a single screenshot could keep a whole school talking for a week. Now the whole community is sharing this story together, across 2 outlets.",
+   "Want to feel the then and the now yourself? Mario's Super Picross (1995) is playable today: Nintendo Classics (SNES library) on Nintendo Switch / Switch 2 via Nintendo Switch Online."
+  ],
+  "tips": [
+   {
+    "h": "Join the celebration",
+    "p": "Big milestones mean lots of new players. It is a lovely time to share a favourite tip with someone just starting."
+   },
+   {
+    "h": "Find the hidden gems",
+    "p": "Popular series often have smaller entries that are just as charming. Our series pages list every one."
+   },
+   {
+    "h": "Play together",
+    "p": "Many of these games shine in local co-op, so hand a friend the second controller."
+   },
+   {
+    "h": "Keep up with what is next",
+    "p": "Milestones are often followed by new updates and events. Follow the news desk for the next step."
+   }
+  ],
+  "meaning": [
+   "A milestone means many more players are joining in, so there are more friends to play and swap tips with.",
+   "For Mario fans it is a lovely reason to revisit a favourite, try something new, and share the moment with a friend."
+  ],
+  "play_today": [
+   {
+    "fr": "mario",
+    "slug": "mario-bros",
+    "title": "Mario Bros.",
+    "year": 1983,
+    "why": "Mario Bros. is a platformer from Nintendo R&D1, first released in 1983 in arcades. It is a bright, welcoming stop on…"
+   },
+   {
+    "fr": "mario",
+    "slug": "mario-kart-world",
+    "title": "Mario Kart World",
+    "year": 2025,
+    "why": "Step into Mario Kart World, a kart racing game from Nintendo EPD first released in 2025 on Nintendo Switch 2, and…"
+   },
+   {
+    "fr": "mario",
+    "slug": "mario-tennis-fever",
+    "title": "Mario Tennis Fever",
+    "year": 2026,
+    "why": "From its 2026 debut on Nintendo Switch 2, Mario Tennis Fever has been a sports game that fans of Mario love to…"
+   },
+   {
+    "fr": "mario",
+    "slug": "yoshi-and-the-mysterious-book",
+    "title": "Yoshi and the Mysterious Book",
+    "year": 2026,
+    "why": "First released in 2026 on Nintendo Switch 2, Yoshi and the Mysterious Book brings a platformer full of Mario charm.…"
+   }
+  ],
+  "faq": [
+   [
+    "What is trending in Mario today?",
+    "Digg shares “Niftski breaks Super Mario Bros. speedrun world record, two frames shy of theoretical limit”, and 2 outlets are covering it. Every source is linked on this page."
+   ],
+   [
+    "Where can I play Mario games today?",
+    "Mario Paint is a lovely pick: Nintendo Classics (SNES library) on Nintendo Switch / Switch 2 via Nintendo Switch Online. Our series pages list where every game can be played on Nintendo Switch and Switch 2."
+   ],
+   [
+    "How do I follow Mario news?",
+    "Subscribe to the Mario trending RSS feed on this site, read Ray's weekly Switch 2 Sunday newsletter, and follow X @RRendalsvik for live reactions."
+   ]
+  ],
+  "video": null,
+  "tags": [
+   "Mario",
+   "big milestone",
+   "Nintendo",
+   "Switch 2",
+   "trending"
+  ],
+  "created": "2026-12-18T03:04:22.221813+00:00",
+  "updated": "2026-12-18T07:31:39.699772+00:00",
+  "score": 67,
+  "peak_score": 67,
+  "short_url": "https://tinyurl.com/rr-mario-theoretical-speedrun",
+  "style_tag": "positive-heartfelt-juxtaposition-helpful"
+ },
+ {
+  "slug": "mario-doubles-picross-dec18",
+  "lane": "mario",
+  "topic": "mario",
+  "topic_name": "Mario",
+  "etype": "news",
+  "key": "mario|news|doubles-picross",
+  "title": "Mario’s Picross doubles up on Nintendo Music, Nintendo Life…",
+  "h1": "Mario news: what it means and how to jump in",
+  "desc": "Mario’s Picross doubles up on Nintendo Music, Nintendo Life reports: explained kindly, with then and now, practical tips and what it means for players.",
+  "lead": [
+   "Mario is the talk of the Nintendo community today: Digg shares “Mario’s Picross doubles up on Nintendo Music, Nintendo Life reports”. Here is the friendly version, with what it means and how to jump in.",
+   "From the first Mario days to this morning's headline: “Mario’s Picross doubles up on Nintendo Music, Nintendo Life reports”. Ray explains it kindly, with tips you can use tonight.",
+   "One headline, a whole community smiling: “Mario’s Picross doubles up on Nintendo Music, Nintendo Life reports”. Here is what it means for players and how to enjoy it.",
+   "Small news, big smiles: “Mario’s Picross doubles up on Nintendo Music, Nintendo Life reports”. Then and now, practical tips and where to find it, all in one place."
+  ],
+  "quick": [
+   "What: Mario’s Picross doubles up on Nintendo Music, Nintendo Life reports (Digg).",
+   "Who is sharing it: 2 outlets.",
+   "First spotted: 18 Dec, 02:07 Oslo time.",
+   "Best next step: what it means and how to jump in, below."
+  ],
+  "headlines": [
+   {
+    "title": "Mario’s Picross doubles up on Nintendo Music, Nintendo Life reports",
+    "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBSSHRrckpOMExpMVVvV3NKZHhSUFYwTVh0T2lZaVE3Ty10b21Xblg3amIyM3Z1QWRSOFVsMEhGN0ViV3pUb0Zj?oc=5",
+    "outlet": "Digg",
+    "dt": "2026-12-18T01:07:42+00:00"
+   },
+   {
+    "title": "Mario’s Picross and Super Picross added to Nintendo Music",
+    "link": "https://mynintendonews.com/2026/12/18/marios-picross-and-super-picross-added-to-nintendo-music/",
+    "outlet": "My Nintendo News",
+    "dt": "2026-12-18T05:50:23+00:00"
+   }
+  ],
+  "then_now": [
+   "In 1983, Mario Bros. arrived on Arcade. Today, Mario’s Picross doubles up on Nintendo Music, Nintendo Life reports carries the same spark. A small start and a big family, and both are loved.",
+   "Then, news like this travelled by magazine and playground chat. Now 2 outlets are sharing it within hours, and you can catch up in a minute right here.",
+   "Want to feel the then and the now yourself? Luigi's Mansion 2 HD (2024) is playable today: Native Nintendo Switch release."
+  ],
+  "tips": [
+   {
+    "h": "Read the original story",
+    "p": "Each headline on this page links straight to its source, so you get the details first-hand."
+   },
+   {
+    "h": "Follow the topic",
+    "p": "Subscribe to this lane's RSS feed and new stories land in your reader the moment they are explained here."
+   },
+   {
+    "h": "See where to play",
+    "p": "Our series pages show where each game can be played today on Nintendo Switch and Switch 2."
+   },
+   {
+    "h": "Talk about it live",
+    "p": "Ray reacts to Nintendo news live on X @RRendalsvik, and friendly questions are always welcome."
+   }
+  ],
+  "meaning": [
+   "Fresh news means more to look forward to. The headlines below link to every original source.",
+   "For Mario fans it is a lovely reason to revisit a favourite, try something new, and share the moment with a friend."
+  ],
+  "play_today": [
+   {
+    "fr": "mario",
+    "slug": "mario-bros",
+    "title": "Mario Bros.",
+    "year": 1983,
+    "why": "Mario Bros. is a platformer from Nintendo R&D1, first released in 1983 in arcades. It is a bright, welcoming stop on…"
+   },
+   {
+    "fr": "mario",
+    "slug": "mario-kart-world",
+    "title": "Mario Kart World",
+    "year": 2025,
+    "why": "Step into Mario Kart World, a kart racing game from Nintendo EPD first released in 2025 on Nintendo Switch 2, and…"
+   },
+   {
+    "fr": "mario",
+    "slug": "mario-tennis-fever",
+    "title": "Mario Tennis Fever",
+    "year": 2026,
+    "why": "From its 2026 debut on Nintendo Switch 2, Mario Tennis Fever has been a sports game that fans of Mario love to…"
+   },
+   {
+    "fr": "mario",
+    "slug": "yoshi-and-the-mysterious-book",
+    "title": "Yoshi and the Mysterious Book",
+    "year": 2026,
+    "why": "First released in 2026 on Nintendo Switch 2, Yoshi and the Mysterious Book brings a platformer full of Mario charm.…"
+   }
+  ],
+  "faq": [
+   [
+    "What is trending in Mario today?",
+    "Digg shares “Mario’s Picross doubles up on Nintendo Music, Nintendo Life reports”, and 2 outlets are covering it. Every source is linked on this page."
+   ],
+   [
+    "Where can I play Mario games today?",
+    "Mario Paint is a lovely pick: Nintendo Classics (SNES library) on Nintendo Switch / Switch 2 via Nintendo Switch Online. Our series pages list where every game can be played on Nintendo Switch and Switch 2."
+   ],
+   [
+    "How do I follow Mario news?",
+    "Subscribe to the Mario trending RSS feed on this site, read Ray's weekly Switch 2 Sunday newsletter, and follow X @RRendalsvik for live reactions."
+   ]
+  ],
+  "video": null,
+  "tags": [
+   "Mario",
+   "news",
+   "Nintendo",
+   "Switch 2",
+   "trending"
+  ],
+  "created": "2026-12-18T06:06:40.487446+00:00",
+  "updated": "2026-12-18T07:31:39.699772+00:00",
+  "score": 71,
+  "peak_score": 71,
+  "short_url": "https://tinyurl.com/rr-mario-doubles-picross-dec18",
+  "style_tag": "positive-heartfelt-juxtaposition-helpful"
+ },
+ {
+  "slug": "disgaea-virtueless-announced-dec17",
+  "lane": "more-nintendo",
+  "topic": "disgaea",
+  "topic_name": "Disgaea",
+  "etype": "dlc",
+  "key": "disgaea|dlc|virtueless-announced",
+  "title": "Disgaea 7: Vows of the Virtueless DLC ‘Even More Bonus Stories’…",
+  "h1": "Disgaea new content: how to get it and where to start",
+  "desc": "Disgaea 7: Vows of the Virtueless DLC ‘Even More Bonus Stories’ and Ultimate Edition announced: explained kindly, with then and now, practical tips and what it means for players.",
+  "lead": [
+   "Disgaea is the talk of the Nintendo community today: Gematsu shares “Disgaea 7: Vows of the Virtueless DLC ‘Even More Bonus Stories’ and Ultimate Edition announced”. Here is the friendly version, with how to get it and where to start.",
+   "From the first Disgaea days to this morning's headline: “Disgaea 7: Vows of the Virtueless DLC ‘Even More Bonus Stories’ and Ultimate Edition announced”. Ray explains it kindly, with tips you can use tonight.",
+   "One headline, a whole community smiling: “Disgaea 7: Vows of the Virtueless DLC ‘Even More Bonus Stories’ and Ultimate Edition announced”. Here is what it means for players and how to enjoy it.",
+   "Small news, big smiles: “Disgaea 7: Vows of the Virtueless DLC ‘Even More Bonus Stories’ and Ultimate Edition announced”. Then and now, practical tips and where to find it, all in one place."
+  ],
+  "quick": [
+   "What: Disgaea 7: Vows of the Virtueless DLC ‘Even More Bonus Stories’ and Ultimate Edition announced (Gematsu).",
+   "Who is sharing it: 8 outlets.",
+   "First spotted: 17 Dec, 15:01 Oslo time.",
+   "Best next step: how to get it and where to start, below."
+  ],
+  "headlines": [
+   {
+    "title": "Disgaea 7: Vows of the Virtueless DLC ‘Even More Bonus Stories’ and Ultimate Edition announced",
+    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPVjJwRUt6SDYwNERSUjFuY2V3TUFCREZCLThNSmF0S1kzOEh1Y0lfdG10WDBKVTh6OHoyeVBFR1RwbUJmbXdjOE9kUzYtbGVOZU5JMUk0RkxhVmlTMmU2cXhSdTE1bnFUYVptQ2ZnQ2NFYllpQm5GbWFZdm82bU50NC02MGxMYXhsaFFDQmdpaTYyRVdDR2h3M1FIQUYzSFVTLWktcDgxWE5GU1JfbWJTejBoQUUtbloxb3F0aGNmeTI?oc=5",
+    "outlet": "Gematsu",
+    "dt": "2026-12-17T14:01:19+00:00"
+   },
+   {
+    "title": "Disgaea 7 Gets Ultimate Edition and Four New Bonus Stories",
+    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNT3MtSVh2OE51d0ptS2JTVzNyU2RJSER6aTEzNUNvWlE4c2o3bzFEYUVIWHVmNGFqbHFtSVdvTU13UTFhTkZiN1Y0UnVTVXNVanRIYWtIMUVpZ2pIRFBvbnlBQU9pSEI5TGluLWFxaHdiQVFkb19idlA1bTRXX2NRMzQ3dWNnOFU1aU9ldE83TmU?oc=5",
+    "outlet": "GamerBraves",
+    "dt": "2026-12-18T04:49:07+00:00"
+   },
+   {
+    "title": "Disgaea 7 Getting Crossover Character DLC and Ultimate Edition",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQYkNJVVRzU0ZVSkNWN0lINEc1dV9fRHFCTm83NVBhY0UxYUNhLVBjZlVUT1UtZ2E5R0t4NDFiMlE2UW12dWlQWGx0eW9XYWxWVzBCazNXSGt6QUx3eDdoQl9rSWZVS0w3bmpmbE9NdG5GMVdybDVYR1FyQzkwOEV6bzNwX3pPVVNMVVVPZGJEX2VoSE0x?oc=5",
+    "outlet": "Siliconera",
+    "dt": "2026-12-17T19:00:00+00:00"
+   },
+   {
+    "title": "Disgaea 7 \"Even More Bonus Stories\" DLC now available",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNbDBXdkIzeGN2czNTN0JJbGwxSGJQak1wVno2eWN5QlVnalJtS21qTUtFWXFjQmd5WWMzT1ZLYTA0WlFqVkZ3N0FNZG5SUUhGbVhmYVRJdEZzWmVQQ0JOS21yVFZPdm8wVTJZck9vZUp3TWdFVGV4c29hMUZyaU0wYWkzRXR4dnRub0oweXlzbDEza28?oc=5",
+    "outlet": "GoNintendo",
+    "dt": "2026-12-17T18:42:58+00:00"
+   },
+   {
+    "title": "Disgaea 7 Even More Bonus Stories DLC is Now Available on All Platforms",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOaHZPbFZMUHlXUy1rWTU5aXJXVnZLWWI5X04xMTUtVUtyLTZsNE9IUExPclg3RjFvcFU1ektPZUhkdVlZaHI1NVVpSlBKMnE3M3h0VjBlS0lFZUZRTU5Ybk1YbG1OdmhGTFE5SFFtWGw0SjZWS3pSUDhQODhuUHI1ajBhUWd2aUcwTngxMHFrdUdvMXAydU1vZTdGX2lpci1YYjJFZk5YWFhaQTg?oc=5",
+    "outlet": "Final Weapon",
+    "dt": "2026-12-17T17:12:25+00:00"
+   },
+   {
+    "title": "Disgaea 7 Gets Even More Bonus Stories DLC",
+    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5yMldLM0k1a0NXR0o1Qjk0d1BfTTl2cWdMb0FrRW9IMEoxQXd5NWJHQmtDcUhNRXJCMjcxcDNNU01QM2FTSjBvRjAwR2FkS3hoa3B3UzVnV3VZQndrSUlzU2lSRzFLaE9ONXRMd2I2bXd0YWEwVlJYemtrUQ?oc=5",
+    "outlet": "RPGamer",
+    "dt": "2026-12-17T15:20:10+00:00"
+   },
+   {
+    "title": "Disgaea 7 announces bonus story DLC, out today on Nintendo Switch 2 and Switch",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPMmd3Q3R2ODc4UDl2UmJ0YWhGS3VlNXV5cHg2VFh2OXB6bWxxQjVnaENsQUdjWnBBd2M3cUQ1akpqTlJIeU1sMkFyTDcyNmtOQ0Q0Qzh4VnRyTHd3Q2otYU8xTmNCdDZpTVJpazlNMUNWLTlvdS1tRmpjelJncTZ2ZVdqVzJmTFROQU5xTEd0NDFHUU9vaXVJOGZNYTN3RVpaQ0NYV0haQXZKeEdIN0E?oc=5",
+    "outlet": "Nintendo Everything",
+    "dt": "2026-12-17T14:39:00+00:00"
+   },
+   {
+    "title": "Disgaea 7 Adds Even More Bonus Stories DLC With 12 Recruitable Characters; Western Ultimate Edition Content Expanded",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNeEsyR3ZVNUNpR3kxbGhEOUZ5VTQ3MXRuMnZ1czZJbHpzLWFWekNNX19CN0owLWhTSGl0bTJPS1M2bzRYM2hjYnhJclFJdWpUSUR1QzNidUtzV3BmdmpURFF3RG9XdzByRkM0MnAybV9ZeVpfQjJ4TzBhaWNCWC0xLWctdEVVM1o0WEhpY1ZLTjVVZWIxOXI4ODdn?oc=5",
+    "outlet": "Noisy Pixel",
+    "dt": "2026-12-17T14:07:34+00:00"
+   }
+  ],
+  "then_now": [
+   "In 2003 Disgaea: Hour of Darkness brought Laharl and his Prinnies to life; today Disgaea keeps its big-number fun going on Nintendo Switch and Switch 2.",
+   "Then, we waited for the next magazine. Now the news reaches every player at once, and 8 outlets are already sharing this one."
+  ],
+  "tips": [
+   {
+    "h": "Where to find it",
+    "p": "Open the game's Nintendo eShop page and look for its add-on content section."
+   },
+   {
+    "h": "Update the base game first",
+    "p": "New content usually needs the latest version of the game, so update before you start."
+   },
+   {
+    "h": "Ease back in",
+    "p": "If it has been a while, replay a familiar level first to warm up your hands."
+   },
+   {
+    "h": "Bring a friend",
+    "p": "New content is a perfect reason for a co-op evening."
+   }
+  ],
+  "meaning": [
+   "New content means more of a world you already love, and a reason to bring friends back together.",
+   "For Disgaea fans it is a lovely reason to revisit a favourite, try something new, and share the moment with a friend."
+  ],
+  "play_today": [],
+  "faq": [
+   [
+    "What is trending in Disgaea today?",
+    "Gematsu shares “Disgaea 7: Vows of the Virtueless DLC ‘Even More Bonus Stories’ and Ultimate Edition announced”, and 8 outlets are covering it. Every source is linked on this page."
+   ],
+   [
+    "Where can I play Disgaea games today?",
+    "Our series pages list where every game can be played on Nintendo Switch and Switch 2."
+   ],
+   [
+    "How do I follow Disgaea news?",
+    "Subscribe to the Disgaea trending RSS feed on this site, read Ray's weekly Switch 2 Sunday newsletter, and follow X @RRendalsvik for live reactions."
+   ]
+  ],
+  "video": null,
+  "tags": [
+   "Disgaea",
+   "new content",
+   "Nintendo",
+   "Switch 2",
+   "trending"
+  ],
+  "created": "2026-12-17T15:05:17.397413+00:00",
+  "updated": "2026-12-18T07:31:39.699772+00:00",
+  "score": 74,
+  "peak_score": 74,
+  "short_url": "https://tinyurl.com/rr-disgaea-virtueless-dec17",
+  "style_tag": "positive-heartfelt-juxtaposition-helpful"
+ },
+ {
+  "slug": "mario-remastered-tracing-dec17",
+  "lane": "mario",
+  "topic": "mario",
+  "topic_name": "Mario",
+  "etype": "release",
+  "key": "mario|release|remastered-tracing",
+  "title": "Super Mario Galaxy 2 Remastered on PC With Path Tracing",
+  "h1": "Mario release news: where to get it and how to prepare",
+  "desc": "Super Mario Galaxy 2 Remastered on PC With Path Tracing: explained kindly, with then and now, practical tips and what it means for players.",
+  "lead": [
+   "Mario is the talk of the Nintendo community today: DSOGaming shares “Super Mario Galaxy 2 Remastered on PC With Path Tracing”. Here is the friendly version, with where to get it and how to prepare.",
+   "From the first Mario days to this morning's headline: “Super Mario Galaxy 2 Remastered on PC With Path Tracing”. Ray explains it kindly, with tips you can use tonight.",
+   "One headline, a whole community smiling: “Super Mario Galaxy 2 Remastered on PC With Path Tracing”. Here is what it means for players and how to enjoy it.",
+   "Small news, big smiles: “Super Mario Galaxy 2 Remastered on PC With Path Tracing”. Then and now, practical tips and where to find it, all in one place."
+  ],
+  "quick": [
+   "What: Super Mario Galaxy 2 Remastered on PC With Path Tracing (DSOGaming).",
+   "Who is sharing it: 3 outlets.",
+   "First spotted: 17 Dec, 14:06 Oslo time.",
+   "Best next step: where to get it and how to prepare, below."
+  ],
+  "headlines": [
+   {
+    "title": "Super Mario Galaxy 2 Remastered on PC With Path Tracing",
+    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNd0NxR05pWDFJSTN2U1BnSnM0Yll0a2gtM2FEQmx5UnJKVFZYaEZMNU0weEdYTmlUNDB4YzRmUkVDdTIwRjBldnZyX2dIQ0hKOVhDMVhsQ0JreWtGQXdMS3ZKSFB4a2lYXzZMZXJXeDUxOUJLLVFMWnpRV3hMYTRvb1pqMTFWT0RkVzZyNUtFSGU?oc=5",
+    "outlet": "DSOGaming",
+    "dt": "2026-12-17T13:06:49+00:00"
+   },
+   {
+    "title": "Super Mario Galaxy 2 Arrives on PC via FaceShip Native Recompilation with Path Tracing",
+    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPWEduQzJ2VURLc1BkTmUzS2F1ZlB3a3hxOXhyaGhWcGdHV1cwc0VEMUhucEdfTi1RM0ZUZUpzTUxXbVllSXc0U0lRQURXVS05MWxia3V1SExWUV8zLUNWa2JRUzg2NmxLem5RTHp5UkFub2FRQW50c2tON0xYbnRSRzdNNWZMSXM?oc=5",
+    "outlet": "TechEBlog -",
+    "dt": "2026-12-17T21:23:45+00:00"
+   },
+   {
+    "title": "Official Super Mario Galaxy Yoshi figure now just $5 Prime shipped (Up to 62% off)",
+    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5TQkh4ZlpKdFBOTjR3czJyQ3ZTT2FpVm5mYlJ6bUdjOFRjRWZqbUtMNm80YW5IM1NuRW9XNDVKT21KaUZ3R1JCYUtDcHk0cHpmMk9kenNwZjFENzNKbkVtcjd2MTZ0NC1FbTl4ZVpzcldxUQ?oc=5",
+    "outlet": "9to5Toys",
+    "dt": "2026-12-17T13:12:00+00:00"
+   }
+  ],
+  "then_now": [
+   "In 1983, Mario Bros. arrived on Arcade. Today, Super Mario Galaxy 2 Remastered on PC With Path Tracing carries the same spark. A small start and a big family, and both are loved.",
+   "Then, a single screenshot could keep a whole school talking for a week. Now the whole community is sharing this story together, across 3 outlets.",
+   "Want to feel the then and the now yourself? Yoshi (1991) is playable today: Nintendo Classics (Game Boy, NES library) on Nintendo Switch / Switch 2 via Nintendo Switch Online."
+  ],
+  "tips": [
+   {
+    "h": "Check the eShop page",
+    "p": "The game's Nintendo eShop page shows the release date, file size, languages and age rating, which is handy for families."
+   },
+   {
+    "h": "Pre-purchase and pre-load",
+    "p": "Many eShop games can be bought before launch and downloaded early, so they are ready the moment the clock strikes."
+   },
+   {
+    "h": "Free up space",
+    "p": "Look in System Settings > Data Management before launch day so the download never has to wait."
+   },
+   {
+    "h": "Start with the basics",
+    "p": "Play the opening hour slowly. Most Nintendo games teach their best tricks gently at the start."
+   }
+  ],
+  "meaning": [
+   "A release means a new adventure is ready to start. A little preparation (space, a pre-load, a free evening) makes day one feel wonderful.",
+   "For Mario fans it is a lovely reason to revisit a favourite, try something new, and share the moment with a friend."
+  ],
+  "play_today": [
+   {
+    "fr": "mario",
+    "slug": "mario-bros",
+    "title": "Mario Bros.",
+    "year": 1983,
+    "why": "Mario Bros. is a platformer from Nintendo R&D1, first released in 1983 in arcades. It is a bright, welcoming stop on…"
+   },
+   {
+    "fr": "mario",
+    "slug": "mario-kart-world",
+    "title": "Mario Kart World",
+    "year": 2025,
+    "why": "Step into Mario Kart World, a kart racing game from Nintendo EPD first released in 2025 on Nintendo Switch 2, and…"
+   },
+   {
+    "fr": "mario",
+    "slug": "mario-tennis-fever",
+    "title": "Mario Tennis Fever",
+    "year": 2026,
+    "why": "From its 2026 debut on Nintendo Switch 2, Mario Tennis Fever has been a sports game that fans of Mario love to…"
+   },
+   {
+    "fr": "mario",
+    "slug": "yoshi-and-the-mysterious-book",
+    "title": "Yoshi and the Mysterious Book",
+    "year": 2026,
+    "why": "First released in 2026 on Nintendo Switch 2, Yoshi and the Mysterious Book brings a platformer full of Mario charm.…"
+   }
+  ],
+  "faq": [
+   [
+    "What is trending in Mario today?",
+    "DSOGaming shares “Super Mario Galaxy 2 Remastered on PC With Path Tracing”, and 3 outlets are covering it. Every source is linked on this page."
+   ],
+   [
+    "Where can I play Mario games today?",
+    "Mario Paint is a lovely pick: Nintendo Classics (SNES library) on Nintendo Switch / Switch 2 via Nintendo Switch Online. Our series pages list where every game can be played on Nintendo Switch and Switch 2."
+   ],
+   [
+    "How do I follow Mario news?",
+    "Subscribe to the Mario trending RSS feed on this site, read Ray's weekly Switch 2 Sunday newsletter, and follow X @RRendalsvik for live reactions."
+   ]
+  ],
+  "video": null,
+  "tags": [
+   "Mario",
+   "release news",
+   "Nintendo",
+   "Switch 2",
+   "trending"
+  ],
+  "created": "2026-12-17T21:34:47.895962+00:00",
+  "updated": "2026-12-18T07:31:39.699772+00:00",
+  "score": 77,
+  "peak_score": 77,
+  "short_url": "https://tinyurl.com/rr-mario-remastered-tracing",
+  "style_tag": "positive-heartfelt-juxtaposition-helpful"
+ },
+ {
   "slug": "mega-man-override-release-dec17",
   "lane": "mega-man",
   "topic": "mega-man",
@@ -149,244 +759,6 @@
   "score": 56,
   "peak_score": 70,
   "short_url": "https://tinyurl.com/rr-mega-man-override-release",
-  "style_tag": "positive-heartfelt-juxtaposition-helpful"
- },
- {
-  "slug": "mario-doubles-picross-dec18",
-  "lane": "mario",
-  "topic": "mario",
-  "topic_name": "Mario",
-  "etype": "news",
-  "key": "mario|news|doubles-picross",
-  "title": "Mario’s Picross doubles up on Nintendo Music, Nintendo Life…",
-  "h1": "Mario news: what it means and how to jump in",
-  "desc": "Mario’s Picross doubles up on Nintendo Music, Nintendo Life reports: explained kindly, with then and now, practical tips and what it means for players.",
-  "lead": [
-   "Mario is the talk of the Nintendo community today: Digg shares “Mario’s Picross doubles up on Nintendo Music, Nintendo Life reports”. Here is the friendly version, with what it means and how to jump in.",
-   "From the first Mario days to this morning's headline: “Mario’s Picross doubles up on Nintendo Music, Nintendo Life reports”. Ray explains it kindly, with tips you can use tonight.",
-   "One headline, a whole community smiling: “Mario’s Picross doubles up on Nintendo Music, Nintendo Life reports”. Here is what it means for players and how to enjoy it.",
-   "Small news, big smiles: “Mario’s Picross doubles up on Nintendo Music, Nintendo Life reports”. Then and now, practical tips and where to find it, all in one place."
-  ],
-  "quick": [
-   "What: Mario’s Picross doubles up on Nintendo Music, Nintendo Life reports (Digg).",
-   "Who is sharing it: 2 outlets.",
-   "First spotted: 18 Dec, 02:07 Oslo time.",
-   "Best next step: what it means and how to jump in, below."
-  ],
-  "headlines": [
-   {
-    "title": "Mario’s Picross doubles up on Nintendo Music, Nintendo Life reports",
-    "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBSSHRrckpOMExpMVVvV3NKZHhSUFYwTVh0T2lZaVE3Ty10b21Xblg3amIyM3Z1QWRSOFVsMEhGN0ViV3pUb0Zj?oc=5",
-    "outlet": "Digg",
-    "dt": "2026-12-18T01:07:42+00:00"
-   },
-   {
-    "title": "Mario’s Picross and Super Picross added to Nintendo Music",
-    "link": "https://mynintendonews.com/2026/12/18/marios-picross-and-super-picross-added-to-nintendo-music/",
-    "outlet": "My Nintendo News",
-    "dt": "2026-12-18T05:50:23+00:00"
-   }
-  ],
-  "then_now": [
-   "In 1983, Mario Bros. arrived on Arcade. Today, Mario’s Picross doubles up on Nintendo Music, Nintendo Life reports carries the same spark. A small start and a big family, and both are loved.",
-   "Then, news like this travelled by magazine and playground chat. Now 2 outlets are sharing it within hours, and you can catch up in a minute right here.",
-   "Want to feel the then and the now yourself? Luigi's Mansion 2 HD (2024) is playable today: Native Nintendo Switch release."
-  ],
-  "tips": [
-   {
-    "h": "Read the original story",
-    "p": "Each headline on this page links straight to its source, so you get the details first-hand."
-   },
-   {
-    "h": "Follow the topic",
-    "p": "Subscribe to this lane's RSS feed and new stories land in your reader the moment they are explained here."
-   },
-   {
-    "h": "See where to play",
-    "p": "Our series pages show where each game can be played today on Nintendo Switch and Switch 2."
-   },
-   {
-    "h": "Talk about it live",
-    "p": "Ray reacts to Nintendo news live on X @RRendalsvik, and friendly questions are always welcome."
-   }
-  ],
-  "meaning": [
-   "Fresh news means more to look forward to. The headlines below link to every original source.",
-   "For Mario fans it is a lovely reason to revisit a favourite, try something new, and share the moment with a friend."
-  ],
-  "play_today": [
-   {
-    "fr": "mario",
-    "slug": "mario-bros",
-    "title": "Mario Bros.",
-    "year": 1983,
-    "why": "Mario Bros. is a platformer from Nintendo R&D1, first released in 1983 in arcades. It is a bright, welcoming stop on…"
-   },
-   {
-    "fr": "mario",
-    "slug": "mario-kart-world",
-    "title": "Mario Kart World",
-    "year": 2025,
-    "why": "Step into Mario Kart World, a kart racing game from Nintendo EPD first released in 2025 on Nintendo Switch 2, and…"
-   },
-   {
-    "fr": "mario",
-    "slug": "mario-tennis-fever",
-    "title": "Mario Tennis Fever",
-    "year": 2026,
-    "why": "From its 2026 debut on Nintendo Switch 2, Mario Tennis Fever has been a sports game that fans of Mario love to…"
-   },
-   {
-    "fr": "mario",
-    "slug": "yoshi-and-the-mysterious-book",
-    "title": "Yoshi and the Mysterious Book",
-    "year": 2026,
-    "why": "First released in 2026 on Nintendo Switch 2, Yoshi and the Mysterious Book brings a platformer full of Mario charm.…"
-   }
-  ],
-  "faq": [
-   [
-    "What is trending in Mario today?",
-    "Digg shares “Mario’s Picross doubles up on Nintendo Music, Nintendo Life reports”, and 2 outlets are covering it. Every source is linked on this page."
-   ],
-   [
-    "Where can I play Mario games today?",
-    "Mario Paint is a lovely pick: Nintendo Classics (SNES library) on Nintendo Switch / Switch 2 via Nintendo Switch Online. Our series pages list where every game can be played on Nintendo Switch and Switch 2."
-   ],
-   [
-    "How do I follow Mario news?",
-    "Subscribe to the Mario trending RSS feed on this site, read Ray's weekly Switch 2 Sunday newsletter, and follow X @RRendalsvik for live reactions."
-   ]
-  ],
-  "video": null,
-  "tags": [
-   "Mario",
-   "news",
-   "Nintendo",
-   "Switch 2",
-   "trending"
-  ],
-  "created": "2026-12-18T06:06:40.487446+00:00",
-  "updated": "2026-12-18T06:06:40.487446+00:00",
-  "score": 61,
-  "peak_score": 61,
-  "short_url": "https://tinyurl.com/rr-mario-doubles-picross-dec18",
-  "style_tag": "positive-heartfelt-juxtaposition-helpful"
- },
- {
-  "slug": "zelda-ocarina-castle-dec17",
-  "lane": "zelda",
-  "topic": "zelda",
-  "topic_name": "Zelda",
-  "etype": "sale",
-  "key": "zelda|news|ocarina-castle",
-  "title": "Legend of Zelda: Ocarina of Time holiday discount now live from…",
-  "h1": "Zelda eShop sale: how to make the most of it",
-  "desc": "Legend of Zelda: Ocarina of Time holiday discount now live from $55 for Prime members: explained kindly, with then and now, practical tips and what it means for players.",
-  "lead": [
-   "Zelda is the talk of the Nintendo community today: 9to5Toys shares “Legend of Zelda: Ocarina of Time holiday discount now live from $55 for Prime members”. Here is the friendly version, with how to make the most of it.",
-   "From the first Zelda days to this morning's headline: “Legend of Zelda: Ocarina of Time holiday discount now live from $55 for Prime members”. Ray explains it kindly, with tips you can use tonight.",
-   "One headline, a whole community smiling: “Legend of Zelda: Ocarina of Time holiday discount now live from $55 for Prime members”. Here is what it means for players and how to enjoy it.",
-   "Small news, big smiles: “Legend of Zelda: Ocarina of Time holiday discount now live from $55 for Prime members”. Then and now, practical tips and where to find it, all in one place."
-  ],
-  "quick": [
-   "What: Legend of Zelda: Ocarina of Time holiday discount now live from $55 for Prime members (9to5Toys).",
-   "Who is sharing it: 6 outlets.",
-   "First spotted: 16 Dec, 15:45 Oslo time.",
-   "Best next step: how to make the most of it, below."
-  ],
-  "headlines": [
-   {
-    "title": "Legend of Zelda: Ocarina of Time holiday discount now live from $55 for Prime members",
-    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNektVclpHTnhDZGNwVVlydUVlVzFYX2F2WUNNUlUzSEp3TmUtZUNuWHJuQVV0UEZ1dFdNU3NxdmJ6SlYtLUxNcnRDbEZ1VHpBZGZ6OXJMb3lIN2wzWXJ0VmVVYmw5QngydTlQLUxyZF96MG5Ob0VtZDRwQkM0VGp3N0J0djdJUQ?oc=5",
-    "outlet": "9to5Toys",
-    "dt": "2026-12-16T14:45:00+00:00"
-   },
-   {
-    "title": "Save $10 on preorders for Nintendo's 'The Legend of Zelda: Ocarina of Time' remake",
-    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNa3VNclFaX1VpR0hudGFDbE5wRVBBaEFscVpGeGdGSjFyMVBjYjZGOEJyN1ViSDlHSUpHbHRsYUpQTDBSVEVhMzdZc0lyTW9mc2ZucnU1d3Q1VW93NGJjR3JZUUpVSzNCUU11RU1tbDdvTGFnTDd3OFNpZXZPOVVmRzhoYjR2cXN3NlM3NHRTMElmSkR4WEdhVDc0QzhzQXVPUHE5czVZM28?oc=5",
-    "outlet": "Mashable",
-    "dt": "2026-12-18T04:29:03+00:00"
-   },
-   {
-    "title": "The Legend of Zelda: Ocarina of Time Free Download Released for Nintendo Switch Online",
-    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVmlBX25sNWdaUEQxQWtXTjFHZGpSazNEeV9abEJhc2h5bG1xZGRsaXlhS3RLOWpGTXVZWmdFRHpIMlFsRUQ0RDdqejRPbWxoY1ZBRndTRnZkZm55djZkNzNsQ0xVaV9EdDNEOFlFOWFmOHRkWW5mN0drSF9jbTlSMFlzX09CRWZkZVZNRWljeGxBUU1VS0hKdW0xM3RFWVRJczVZaUR6YnNmUk0zUUNtUUh3Sm1EZlE?oc=5",
-    "outlet": "ComicBook.com",
-    "dt": "2026-12-17T13:57:39+00:00"
-   },
-   {
-    "title": "Zelda: Ocarina of Time icons now available for Switch Online members (UPDATE)",
-    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNSUlteHBlMXMxSkFQLUg3UDA4d0ZtQTJmQWFFbGFDMF9OYUd4RFFOc05mUDJwS2dJZUhJeXA0amc4WDRjaUFoaWVxTDM5YVpIdDRrVWhRbVUxbkdReXh4Qk5BMEljR2h6YjVoVE1JUUlnLWxLMXpDZzdxVzVmbzNvb3REYi1BR0hBN05udGdoV2tEdXBucG5EX2VFRnZzaktodTZ5bTJBOS1zWFZSN3p2Zmx3?oc=5",
-    "outlet": "GoNintendo",
-    "dt": "2026-12-17T02:27:58+00:00"
-   },
-   {
-    "title": "“The Legend of Zelda: Ocarina of Time”: A Reimagining of One of the Most Beloved Games in the Medium.",
-    "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPSEVFMUZ3Zzh3LWgybzlZWjNveEo2MldPRkp2QXYzQnRMaTZZSmR5eVlydjV3TG5hc0xSZVZNMzJCU0xhZmsyVk1aV3NqTEZKYkFQU3dRQ1QxRHU5QWprVGtaR2lfMWswdTNKWWdOeW1DVWVXcnRsUWhfaEFHNXlXQ0VjR3JEekxDd3NGdV9xWlR5S2NRMXBnSnp5VTN4bVhCM01FRll5dnhIWVE3SUUyMS1JUnVzYTMza0lJYlF5TUViNkZHc25ST1pMYTR1b2lwV2haUXNQaFJkS1NhdmxhUnljOG5UeHd2Z0pF?oc=5",
-    "outlet": "MARIST CIRCLE",
-    "dt": "2026-12-16T18:42:58+00:00"
-   },
-   {
-    "title": "The Legend of Zelda: Ocarina of Time remake is 10 percent off",
-    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOandVTXpUNUxWUVVHR05RNWVXM0xiNWxTX0M0ZUxYT1duU28yaFdZaUxLdU9LTlFNdEtFNEpzTDgyMHNMWDcyOE1tcF9IMWRSSEp5cTJfRHdvcVpxXzcyTl9BaTJNYVZOZDdOQm4wdk5vTmRreU5OelNxWl8wU3JZSUNYQV9va2RKM3h2ZHI0bzhNUlMtSW5HVGhzcw?oc=5",
-    "outlet": "The Verge",
-    "dt": "2026-12-16T15:09:30+00:00"
-   }
-  ],
-  "then_now": [
-   "In 1986 The Legend of Zelda opened a hand-drawn map of Hyrule on the Famicom Disk System, and the NES release came in that famous gold cartridge; today Breath of the Wild and Tears of the Kingdom have Nintendo Switch 2 Editions, so the same sense of wonder runs on the newest hardware.",
-   "Then, we waited for the next magazine. Now the news reaches every player at once, and 6 outlets are already sharing this one."
-  ],
-  "tips": [
-   {
-    "h": "Check the end date",
-    "p": "Every Nintendo eShop sale page shows when the price ends, so you can plan without rushing."
-   },
-   {
-    "h": "Use your wishlist",
-    "p": "Games on your eShop wishlist are the easiest to spot when they drop in price."
-   },
-   {
-    "h": "Try before you buy",
-    "p": "Many games have free demos in the eShop, which is a lovely way to be sure."
-   },
-   {
-    "h": "Prices differ by region",
-    "p": "Sale prices and dates can be different in each country's eShop, so check the store for your own region."
-   }
-  ],
-  "meaning": [
-   "A sale means a smaller price for a big adventure, a gentle way to try something new.",
-   "For Zelda fans it is a lovely reason to revisit a favourite, try something new, and share the moment with a friend."
-  ],
-  "play_today": [],
-  "faq": [
-   [
-    "What is trending in Zelda today?",
-    "9to5Toys shares “Legend of Zelda: Ocarina of Time holiday discount now live from $55 for Prime members”, and 6 outlets are covering it. Every source is linked on this page."
-   ],
-   [
-    "Where can I play Zelda games today?",
-    "Our series pages list where every game can be played on Nintendo Switch and Switch 2."
-   ],
-   [
-    "How do I follow Zelda news?",
-    "Subscribe to the Zelda trending RSS feed on this site, read Ray's weekly Switch 2 Sunday newsletter, and follow X @RRendalsvik for live reactions."
-   ]
-  ],
-  "video": null,
-  "tags": [
-   "Zelda",
-   "eShop sale",
-   "Nintendo",
-   "Switch 2",
-   "trending"
-  ],
-  "created": "2026-12-17T22:08:59.142722+00:00",
-  "updated": "2026-12-18T06:06:40.487446+00:00",
-  "score": 72,
-  "peak_score": 72,
-  "short_url": "https://tinyurl.com/rr-zelda-ocarina-castle-dec17",
   "style_tag": "positive-heartfelt-juxtaposition-helpful"
  },
  {
@@ -855,128 +1227,6 @@
   ]
  },
  {
-  "slug": "mario-theoretical-speedrun-dec18",
-  "lane": "mario",
-  "topic": "mario",
-  "topic_name": "Mario",
-  "etype": "milestone",
-  "key": "mario|milestone|theoretical-speedrun",
-  "title": "Niftski breaks Super Mario Bros. speedrun world record, two…",
-  "h1": "Mario big milestone: what it means for players",
-  "desc": "Niftski breaks Super Mario Bros. speedrun world record, two frames shy of theoretical limit: explained kindly, with then and now, practical tips and what it means for players.",
-  "lead": [
-   "Mario is the talk of the Nintendo community today: Digg shares “Niftski breaks Super Mario Bros. speedrun world record, two frames shy of theoretical limit”. Here is the friendly version, with what it means for players.",
-   "From the first Mario days to this morning's headline: “Niftski breaks Super Mario Bros. speedrun world record, two frames shy of theoretical limit”. Ray explains it kindly, with tips you can use tonight.",
-   "One headline, a whole community smiling: “Niftski breaks Super Mario Bros. speedrun world record, two frames shy of theoretical limit”. Here is what it means for players and how to enjoy it.",
-   "Small news, big smiles: “Niftski breaks Super Mario Bros. speedrun world record, two frames shy of theoretical limit”. Then and now, practical tips and where to find it, all in one place."
-  ],
-  "quick": [
-   "What: Niftski breaks Super Mario Bros. speedrun world record, two frames shy of theoretical limit (Digg).",
-   "Who is sharing it: 2 outlets.",
-   "First spotted: 16 Dec, 23:59 Oslo time.",
-   "Best next step: what it means for players, below."
-  ],
-  "headlines": [
-   {
-    "title": "Niftski breaks Super Mario Bros. speedrun world record, two frames shy of theoretical limit",
-    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB3dFVuelBxckJhQ1o0azhRWFdpN0xqSXZOZXFESTU4aFFWdjJaMzR1Y2N0b2ltNW1UWjFndEpVcVY0X2NIZFZNaERSVWUtQVZ5?oc=5",
-    "outlet": "Digg",
-    "dt": "2026-12-16T22:59:20+00:00"
-   },
-   {
-    "title": "Super Mario Bros Z is Gone.....",
-    "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE0wTUcyazREQl9KN01rcmY4T2JaTUdHaElaYnBEaEwtR28yVmtKYk5wY2hfdmtfNVFXdU5v?oc=5",
-    "outlet": "Howl.Link",
-    "dt": "2026-12-18T02:17:08+00:00"
-   }
-  ],
-  "then_now": [
-   "In 1983, Mario Bros. arrived on Arcade. Today, Niftski breaks Super Mario Bros. speedrun world record, two frames shy of theoretical limit carries the same spark. A small start and a big family, and both are loved.",
-   "Then, a single screenshot could keep a whole school talking for a week. Now the whole community is sharing this story together, across 2 outlets.",
-   "Want to feel the then and the now yourself? Mario's Super Picross (1995) is playable today: Nintendo Classics (SNES library) on Nintendo Switch / Switch 2 via Nintendo Switch Online."
-  ],
-  "tips": [
-   {
-    "h": "Join the celebration",
-    "p": "Big milestones mean lots of new players. It is a lovely time to share a favourite tip with someone just starting."
-   },
-   {
-    "h": "Find the hidden gems",
-    "p": "Popular series often have smaller entries that are just as charming. Our series pages list every one."
-   },
-   {
-    "h": "Play together",
-    "p": "Many of these games shine in local co-op, so hand a friend the second controller."
-   },
-   {
-    "h": "Keep up with what is next",
-    "p": "Milestones are often followed by new updates and events. Follow the news desk for the next step."
-   }
-  ],
-  "meaning": [
-   "A milestone means many more players are joining in, so there are more friends to play and swap tips with.",
-   "For Mario fans it is a lovely reason to revisit a favourite, try something new, and share the moment with a friend."
-  ],
-  "play_today": [
-   {
-    "fr": "mario",
-    "slug": "mario-bros",
-    "title": "Mario Bros.",
-    "year": 1983,
-    "why": "Mario Bros. is a platformer from Nintendo R&D1, first released in 1983 in arcades. It is a bright, welcoming stop on…"
-   },
-   {
-    "fr": "mario",
-    "slug": "mario-kart-world",
-    "title": "Mario Kart World",
-    "year": 2025,
-    "why": "Step into Mario Kart World, a kart racing game from Nintendo EPD first released in 2025 on Nintendo Switch 2, and…"
-   },
-   {
-    "fr": "mario",
-    "slug": "mario-tennis-fever",
-    "title": "Mario Tennis Fever",
-    "year": 2026,
-    "why": "From its 2026 debut on Nintendo Switch 2, Mario Tennis Fever has been a sports game that fans of Mario love to…"
-   },
-   {
-    "fr": "mario",
-    "slug": "yoshi-and-the-mysterious-book",
-    "title": "Yoshi and the Mysterious Book",
-    "year": 2026,
-    "why": "First released in 2026 on Nintendo Switch 2, Yoshi and the Mysterious Book brings a platformer full of Mario charm.…"
-   }
-  ],
-  "faq": [
-   [
-    "What is trending in Mario today?",
-    "Digg shares “Niftski breaks Super Mario Bros. speedrun world record, two frames shy of theoretical limit”, and 2 outlets are covering it. Every source is linked on this page."
-   ],
-   [
-    "Where can I play Mario games today?",
-    "Mario Paint is a lovely pick: Nintendo Classics (SNES library) on Nintendo Switch / Switch 2 via Nintendo Switch Online. Our series pages list where every game can be played on Nintendo Switch and Switch 2."
-   ],
-   [
-    "How do I follow Mario news?",
-    "Subscribe to the Mario trending RSS feed on this site, read Ray's weekly Switch 2 Sunday newsletter, and follow X @RRendalsvik for live reactions."
-   ]
-  ],
-  "video": null,
-  "tags": [
-   "Mario",
-   "big milestone",
-   "Nintendo",
-   "Switch 2",
-   "trending"
-  ],
-  "created": "2026-12-18T03:04:22.221813+00:00",
-  "updated": "2026-12-18T03:04:22.221813+00:00",
-  "score": 61,
-  "peak_score": 61,
-  "short_url": "https://tinyurl.com/rr-mario-theoretical-speedrun",
-  "style_tag": "positive-heartfelt-juxtaposition-helpful"
- },
- {
   "slug": "pokemon-wonderful-waters-dec17",
   "lane": "pokemon",
   "topic": "pokemon",
@@ -1230,128 +1480,6 @@
   "score": 69,
   "peak_score": 76,
   "short_url": "https://tinyurl.com/rr-eshop-deals-spotlights",
-  "style_tag": "positive-heartfelt-juxtaposition-helpful"
- },
- {
-  "slug": "mario-remastered-tracing-dec17",
-  "lane": "mario",
-  "topic": "mario",
-  "topic_name": "Mario",
-  "etype": "release",
-  "key": "mario|release|remastered-tracing",
-  "title": "Super Mario Galaxy 2 Remastered on PC With Path Tracing",
-  "h1": "Mario release news: where to get it and how to prepare",
-  "desc": "Super Mario Galaxy 2 Remastered on PC With Path Tracing: explained kindly, with then and now, practical tips and what it means for players.",
-  "lead": [
-   "Mario is the talk of the Nintendo community today: DSOGaming shares “Super Mario Galaxy 2 Remastered on PC With Path Tracing”. Here is the friendly version, with where to get it and how to prepare.",
-   "From the first Mario days to this morning's headline: “Super Mario Galaxy 2 Remastered on PC With Path Tracing”. Ray explains it kindly, with tips you can use tonight.",
-   "One headline, a whole community smiling: “Super Mario Galaxy 2 Remastered on PC With Path Tracing”. Here is what it means for players and how to enjoy it.",
-   "Small news, big smiles: “Super Mario Galaxy 2 Remastered on PC With Path Tracing”. Then and now, practical tips and where to find it, all in one place."
-  ],
-  "quick": [
-   "What: Super Mario Galaxy 2 Remastered on PC With Path Tracing (DSOGaming).",
-   "Who is sharing it: 2 outlets.",
-   "First spotted: 17 Dec, 14:06 Oslo time.",
-   "Best next step: where to get it and how to prepare, below."
-  ],
-  "headlines": [
-   {
-    "title": "Super Mario Galaxy 2 Remastered on PC With Path Tracing",
-    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNd0NxR05pWDFJSTN2U1BnSnM0Yll0a2gtM2FEQmx5UnJKVFZYaEZMNU0weEdYTmlUNDB4YzRmUkVDdTIwRjBldnZyX2dIQ0hKOVhDMVhsQ0JreWtGQXdMS3ZKSFB4a2lYXzZMZXJXeDUxOUJLLVFMWnpRV3hMYTRvb1pqMTFWT0RkVzZyNUtFSGU?oc=5",
-    "outlet": "DSOGaming",
-    "dt": "2026-12-17T13:06:49+00:00"
-   },
-   {
-    "title": "Super Mario Galaxy 2 Arrives on PC via FaceShip Native Recompilation with Path Tracing",
-    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPWEduQzJ2VURLc1BkTmUzS2F1ZlB3a3hxOXhyaGhWcGdHV1cwc0VEMUhucEdfTi1RM0ZUZUpzTUxXbVllSXc0U0lRQURXVS05MWxia3V1SExWUV8zLUNWa2JRUzg2NmxLem5RTHp5UkFub2FRQW50c2tON0xYbnRSRzdNNWZMSXM?oc=5",
-    "outlet": "TechEBlog -",
-    "dt": "2026-12-17T21:23:45+00:00"
-   }
-  ],
-  "then_now": [
-   "In 1983, Mario Bros. arrived on Arcade. Today, Super Mario Galaxy 2 Remastered on PC With Path Tracing carries the same spark. A small start and a big family, and both are loved.",
-   "Then, a single screenshot could keep a whole school talking for a week. Now the whole community is sharing this story together, across 2 outlets.",
-   "Want to feel the then and the now yourself? Yoshi (1991) is playable today: Nintendo Classics (Game Boy, NES library) on Nintendo Switch / Switch 2 via Nintendo Switch Online."
-  ],
-  "tips": [
-   {
-    "h": "Check the eShop page",
-    "p": "The game's Nintendo eShop page shows the release date, file size, languages and age rating, which is handy for families."
-   },
-   {
-    "h": "Pre-purchase and pre-load",
-    "p": "Many eShop games can be bought before launch and downloaded early, so they are ready the moment the clock strikes."
-   },
-   {
-    "h": "Free up space",
-    "p": "Look in System Settings > Data Management before launch day so the download never has to wait."
-   },
-   {
-    "h": "Start with the basics",
-    "p": "Play the opening hour slowly. Most Nintendo games teach their best tricks gently at the start."
-   }
-  ],
-  "meaning": [
-   "A release means a new adventure is ready to start. A little preparation (space, a pre-load, a free evening) makes day one feel wonderful.",
-   "For Mario fans it is a lovely reason to revisit a favourite, try something new, and share the moment with a friend."
-  ],
-  "play_today": [
-   {
-    "fr": "mario",
-    "slug": "mario-bros",
-    "title": "Mario Bros.",
-    "year": 1983,
-    "why": "Mario Bros. is a platformer from Nintendo R&D1, first released in 1983 in arcades. It is a bright, welcoming stop on…"
-   },
-   {
-    "fr": "mario",
-    "slug": "mario-kart-world",
-    "title": "Mario Kart World",
-    "year": 2025,
-    "why": "Step into Mario Kart World, a kart racing game from Nintendo EPD first released in 2025 on Nintendo Switch 2, and…"
-   },
-   {
-    "fr": "mario",
-    "slug": "mario-tennis-fever",
-    "title": "Mario Tennis Fever",
-    "year": 2026,
-    "why": "From its 2026 debut on Nintendo Switch 2, Mario Tennis Fever has been a sports game that fans of Mario love to…"
-   },
-   {
-    "fr": "mario",
-    "slug": "yoshi-and-the-mysterious-book",
-    "title": "Yoshi and the Mysterious Book",
-    "year": 2026,
-    "why": "First released in 2026 on Nintendo Switch 2, Yoshi and the Mysterious Book brings a platformer full of Mario charm.…"
-   }
-  ],
-  "faq": [
-   [
-    "What is trending in Mario today?",
-    "DSOGaming shares “Super Mario Galaxy 2 Remastered on PC With Path Tracing”, and 2 outlets are covering it. Every source is linked on this page."
-   ],
-   [
-    "Where can I play Mario games today?",
-    "Mario Paint is a lovely pick: Nintendo Classics (SNES library) on Nintendo Switch / Switch 2 via Nintendo Switch Online. Our series pages list where every game can be played on Nintendo Switch and Switch 2."
-   ],
-   [
-    "How do I follow Mario news?",
-    "Subscribe to the Mario trending RSS feed on this site, read Ray's weekly Switch 2 Sunday newsletter, and follow X @RRendalsvik for live reactions."
-   ]
-  ],
-  "video": null,
-  "tags": [
-   "Mario",
-   "release news",
-   "Nintendo",
-   "Switch 2",
-   "trending"
-  ],
-  "created": "2026-12-17T21:34:47.895962+00:00",
-  "updated": "2026-12-18T02:05:43.193165+00:00",
-  "score": 72,
-  "peak_score": 72,
-  "short_url": "https://tinyurl.com/rr-mario-remastered-tracing",
   "style_tag": "positive-heartfelt-juxtaposition-helpful"
  },
  {
@@ -2176,128 +2304,6 @@
   "score": 68,
   "peak_score": 68,
   "short_url": "https://tinyurl.com/rr-castlevania-belmont-update",
-  "style_tag": "positive-heartfelt-juxtaposition-helpful"
- },
- {
-  "slug": "disgaea-virtueless-announced-dec17",
-  "lane": "more-nintendo",
-  "topic": "disgaea",
-  "topic_name": "Disgaea",
-  "etype": "dlc",
-  "key": "disgaea|dlc|virtueless-announced",
-  "title": "Disgaea 7: Vows of the Virtueless DLC ‘Even More Bonus Stories’…",
-  "h1": "Disgaea new content: how to get it and where to start",
-  "desc": "Disgaea 7: Vows of the Virtueless DLC ‘Even More Bonus Stories’ and Ultimate Edition announced: explained kindly, with then and now, practical tips and what it means for players.",
-  "lead": [
-   "Disgaea is the talk of the Nintendo community today: Gematsu shares “Disgaea 7: Vows of the Virtueless DLC ‘Even More Bonus Stories’ and Ultimate Edition announced”. Here is the friendly version, with how to get it and where to start.",
-   "From the first Disgaea days to this morning's headline: “Disgaea 7: Vows of the Virtueless DLC ‘Even More Bonus Stories’ and Ultimate Edition announced”. Ray explains it kindly, with tips you can use tonight.",
-   "One headline, a whole community smiling: “Disgaea 7: Vows of the Virtueless DLC ‘Even More Bonus Stories’ and Ultimate Edition announced”. Here is what it means for players and how to enjoy it.",
-   "Small news, big smiles: “Disgaea 7: Vows of the Virtueless DLC ‘Even More Bonus Stories’ and Ultimate Edition announced”. Then and now, practical tips and where to find it, all in one place."
-  ],
-  "quick": [
-   "What: Disgaea 7: Vows of the Virtueless DLC ‘Even More Bonus Stories’ and Ultimate Edition announced (Gematsu).",
-   "Who is sharing it: 7 outlets.",
-   "First spotted: 17 Dec, 15:01 Oslo time.",
-   "Best next step: how to get it and where to start, below."
-  ],
-  "headlines": [
-   {
-    "title": "Disgaea 7: Vows of the Virtueless DLC ‘Even More Bonus Stories’ and Ultimate Edition announced",
-    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPVjJwRUt6SDYwNERSUjFuY2V3TUFCREZCLThNSmF0S1kzOEh1Y0lfdG10WDBKVTh6OHoyeVBFR1RwbUJmbXdjOE9kUzYtbGVOZU5JMUk0RkxhVmlTMmU2cXhSdTE1bnFUYVptQ2ZnQ2NFYllpQm5GbWFZdm82bU50NC02MGxMYXhsaFFDQmdpaTYyRVdDR2h3M1FIQUYzSFVTLWktcDgxWE5GU1JfbWJTejBoQUUtbloxb3F0aGNmeTI?oc=5",
-    "outlet": "Gematsu",
-    "dt": "2026-12-17T14:01:19+00:00"
-   },
-   {
-    "title": "Disgaea 7 Getting Crossover Character DLC and Ultimate Edition",
-    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQYkNJVVRzU0ZVSkNWN0lINEc1dV9fRHFCTm83NVBhY0UxYUNhLVBjZlVUT1UtZ2E5R0t4NDFiMlE2UW12dWlQWGx0eW9XYWxWVzBCazNXSGt6QUx3eDdoQl9rSWZVS0w3bmpmbE9NdG5GMVdybDVYR1FyQzkwOEV6bzNwX3pPVVNMVVVPZGJEX2VoSE0x?oc=5",
-    "outlet": "Siliconera",
-    "dt": "2026-12-17T19:00:00+00:00"
-   },
-   {
-    "title": "Disgaea 7 \"Even More Bonus Stories\" DLC now available",
-    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNbDBXdkIzeGN2czNTN0JJbGwxSGJQak1wVno2eWN5QlVnalJtS21qTUtFWXFjQmd5WWMzT1ZLYTA0WlFqVkZ3N0FNZG5SUUhGbVhmYVRJdEZzWmVQQ0JOS21yVFZPdm8wVTJZck9vZUp3TWdFVGV4c29hMUZyaU0wYWkzRXR4dnRub0oweXlzbDEza28?oc=5",
-    "outlet": "GoNintendo",
-    "dt": "2026-12-17T18:42:58+00:00"
-   },
-   {
-    "title": "Disgaea 7 Even More Bonus Stories DLC is Now Available on All Platforms",
-    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOaHZPbFZMUHlXUy1rWTU5aXJXVnZLWWI5X04xMTUtVUtyLTZsNE9IUExPclg3RjFvcFU1ektPZUhkdVlZaHI1NVVpSlBKMnE3M3h0VjBlS0lFZUZRTU5Ybk1YbG1OdmhGTFE5SFFtWGw0SjZWS3pSUDhQODhuUHI1ajBhUWd2aUcwTngxMHFrdUdvMXAydU1vZTdGX2lpci1YYjJFZk5YWFhaQTg?oc=5",
-    "outlet": "Final Weapon",
-    "dt": "2026-12-17T17:12:25+00:00"
-   },
-   {
-    "title": "Disgaea 7 Gets Even More Bonus Stories DLC",
-    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5yMldLM0k1a0NXR0o1Qjk0d1BfTTl2cWdMb0FrRW9IMEoxQXd5NWJHQmtDcUhNRXJCMjcxcDNNU01QM2FTSjBvRjAwR2FkS3hoa3B3UzVnV3VZQndrSUlzU2lSRzFLaE9ONXRMd2I2bXd0YWEwVlJYemtrUQ?oc=5",
-    "outlet": "RPGamer",
-    "dt": "2026-12-17T15:20:10+00:00"
-   },
-   {
-    "title": "Disgaea 7 announces bonus story DLC, out today on Nintendo Switch 2 and Switch",
-    "link": "https://nintendoeverything.com/disgaea-7-announces-bonus-story-dlc-out-today-on-nintendo-switch-2-and-switch/",
-    "outlet": "Nintendo Everything",
-    "dt": "2026-12-17T14:35:02+00:00"
-   },
-   {
-    "title": "Disgaea 7 Adds Even More Bonus Stories DLC With 12 Recruitable Characters; Western Ultimate Edition Content Expanded",
-    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNeEsyR3ZVNUNpR3kxbGhEOUZ5VTQ3MXRuMnZ1czZJbHpzLWFWekNNX19CN0owLWhTSGl0bTJPS1M2bzRYM2hjYnhJclFJdWpUSUR1QzNidUtzV3BmdmpURFF3RG9XdzByRkM0MnAybV9ZeVpfQjJ4TzBhaWNCWC0xLWctdEVVM1o0WEhpY1ZLTjVVZWIxOXI4ODdn?oc=5",
-    "outlet": "Noisy Pixel",
-    "dt": "2026-12-17T14:07:34+00:00"
-   }
-  ],
-  "then_now": [
-   "In 2003 Disgaea: Hour of Darkness brought Laharl and his Prinnies to life; today Disgaea keeps its big-number fun going on Nintendo Switch and Switch 2.",
-   "Then, we waited for the next magazine. Now the news reaches every player at once, and 7 outlets are already sharing this one."
-  ],
-  "tips": [
-   {
-    "h": "Where to find it",
-    "p": "Open the game's Nintendo eShop page and look for its add-on content section."
-   },
-   {
-    "h": "Update the base game first",
-    "p": "New content usually needs the latest version of the game, so update before you start."
-   },
-   {
-    "h": "Ease back in",
-    "p": "If it has been a while, replay a familiar level first to warm up your hands."
-   },
-   {
-    "h": "Bring a friend",
-    "p": "New content is a perfect reason for a co-op evening."
-   }
-  ],
-  "meaning": [
-   "New content means more of a world you already love, and a reason to bring friends back together.",
-   "For Disgaea fans it is a lovely reason to revisit a favourite, try something new, and share the moment with a friend."
-  ],
-  "play_today": [],
-  "faq": [
-   [
-    "What is trending in Disgaea today?",
-    "Gematsu shares “Disgaea 7: Vows of the Virtueless DLC ‘Even More Bonus Stories’ and Ultimate Edition announced”, and 7 outlets are covering it. Every source is linked on this page."
-   ],
-   [
-    "Where can I play Disgaea games today?",
-    "Our series pages list where every game can be played on Nintendo Switch and Switch 2."
-   ],
-   [
-    "How do I follow Disgaea news?",
-    "Subscribe to the Disgaea trending RSS feed on this site, read Ray's weekly Switch 2 Sunday newsletter, and follow X @RRendalsvik for live reactions."
-   ]
-  ],
-  "video": null,
-  "tags": [
-   "Disgaea",
-   "new content",
-   "Nintendo",
-   "Switch 2",
-   "trending"
-  ],
-  "created": "2026-12-17T15:05:17.397413+00:00",
-  "updated": "2026-12-17T19:08:46.509255+00:00",
-  "score": 70,
-  "peak_score": 70,
-  "short_url": "https://tinyurl.com/rr-disgaea-virtueless-dec17",
   "style_tag": "positive-heartfelt-juxtaposition-helpful"
  },
  {
