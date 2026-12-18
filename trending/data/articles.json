@@ -1,5 +1,562 @@
 [
  {
+  "slug": "eshop-deals-spotlights-phoenixx-dec18",
+  "lane": "eshop-deals",
+  "topic": "eshop-deals",
+  "topic_name": "eShop deals",
+  "etype": "sale",
+  "key": "eshop-deals|sale|spotlights-phoenixx",
+  "title": "Nintendo Holiday Sale is Live: $50 Off Switch 2 Consoles and…",
+  "h1": "eShop deals eShop sale: how to make the most of it",
+  "desc": "Nintendo Holiday Sale is Live: $50 Off Switch 2 Consoles and Games: explained kindly, with then and now, practical tips and what it means for players.",
+  "lead": [
+   "eShop deals is the talk of the Nintendo community today: IGN shares “Nintendo Holiday Sale is Live: $50 Off Switch 2 Consoles and Games”. Here is the friendly version, with how to make the most of it.",
+   "From the first eShop deals days to this morning's headline: “Nintendo Holiday Sale is Live: $50 Off Switch 2 Consoles and Games”. Ray explains it kindly, with tips you can use tonight.",
+   "One headline, a whole community smiling: “Nintendo Holiday Sale is Live: $50 Off Switch 2 Consoles and Games”. Here is what it means for players and how to enjoy it.",
+   "Small news, big smiles: “Nintendo Holiday Sale is Live: $50 Off Switch 2 Consoles and Games”. Then and now, practical tips and where to find it, all in one place."
+  ],
+  "quick": [
+   "What: Nintendo Holiday Sale is Live: $50 Off Switch 2 Consoles and Games (IGN).",
+   "Who is sharing it: 5 outlets.",
+   "First spotted: 16 Dec, 12:19 Oslo time.",
+   "Best next step: how to make the most of it, below."
+  ],
+  "headlines": [
+   {
+    "title": "Nintendo Holiday Sale is Live: $50 Off Switch 2 Consoles and Games",
+    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxONVRPV3VUbnQyWVZOclBYNS0yaTJVMXQ5dFd3UWI0TjBMTFk0NTkxRG5FekJkS0dnWndYdVBzN0RfaHpROHVMMDhuRl84SkdFeTAydGxHc09mV0pCbnZscHBob1l1Q3JhS1ZJOGhTc0Q2WDMwVnZITzNpaHc4RU9KSklNZkxSM3N1ckE2VQ?oc=5",
+    "outlet": "IGN",
+    "dt": "2026-12-16T11:19:40+00:00"
+   },
+   {
+    "title": "When does the Nintendo holiday sale end? Switch 2 bundle deal ends December 19; eShop sale runs to January 3",
+    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQQllyNHlRMm5vTzZwcDRfOFJiWWN1a1FMalJBa1o1eno2ejhaRVk1WEV3NndHZ2JoWW5VX2RQcVZyVVJiMTZCekhYVTlIMXlPbzRIRzNaQ0E2eHNQaTQ1QTV6SmVCNHpYY19ocTEwZGNTTkVpazg0Y1p0Y0NwRHNiYzM0RU1pR2g5QzBzZUZicjJpTEtOSklYS1cwLTJ6Y0ZqaHoyYWNYdzVNOVJkYVFnVlA3UGhQZ3ZfZHJoWFVn?oc=5",
+    "outlet": "Nacionale",
+    "dt": "2026-12-18T01:43:03+00:00"
+   },
+   {
+    "title": "Nintendo Launches Holiday Sale for Switch and Switch 2 Games",
+    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1YQXNaZVdrRHljRFR2elJuZHJSNDZsaEFnRldFdWJwSWpvczFyU0VienFoSnNldjFoZ0ViZVdMaENqcWdsWndMVG1md0kxVUhUbWRhTHE4UkVab3o0ZXJ2RU55VmFLWG1USUJTLTVBdTFpckE?oc=5",
+    "outlet": "BeritaJejaring.co.id",
+    "dt": "2026-12-18T01:02:45+00:00"
+   },
+   {
+    "title": "Save up to 33% off Avatar Legends: The Fighting Game this holiday!",
+    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPSG5HaFJWdC1ZdlRhT3VvamU4Nk9Uc19TUHI4NDJ2ODR2TlBYWGtCbERrLTktLUN4aXJJU1ZKcGtuU1c4SzBjYzFRY3JRbTd1VElSOVYxcklLVnlFZFVqRHp2Y1dXVjdGZDFad0tjT05ZVW81czZPZGVEMk1KeTZqd0lkcjMyWF9MdVpvdXJmRXBMNTkwQTJKTDNwWnVhWldk0gGgAUFVX3lxTE9IbkdoUlZ0LVl2VGFPdW9qZTg2T1RzX1NQcjg0MnY4NHZOUFhYa0JsRGstOS0tQ3hpcklTVkpwa25TVzhLMGNjMVFjclFtN3VUSVI5VjFySUtWeUVkVWpEenZjV1dWN0ZkMVp3S2NPTllVbzVzNk9kZUQyTUp5Nmp3SWRyMzJYX0x1Wm91cmZFcEw1OTBBMkpMM3BadWFaV2Q?oc=5",
+    "outlet": "Gaming Age",
+    "dt": "2026-12-17T16:04:12+00:00"
+   },
+   {
+    "title": "Nintendo’s Holiday Sale on the Switch, Switch 2 eShop kicks off, with more to come",
+    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPMlRKQWUtWnpVMVNiTDRnVG9SNGc5Szh1SFNuM0lOS1VCMWdUZHlMMGhDd2ctWkNrNmRacXhqU3hRa3FpbEpyNnJtcW01WFJZUGNsTDhJekw4N3h5U0dVSWxTTVpTSkNJUVZIc3lwdHdPa08xc3ZUc24yVGVybmhQcGthSHlNc2lGeElpYVMyUEZGRkNsOTJwUGdMZ3ZGMVM4eUpKSw?oc=5",
+    "outlet": "Vooks",
+    "dt": "2026-12-17T15:20:44+00:00"
+   },
+   {
+    "title": "Nintendo’s Holiday Sale Includes up to 50% off Select Switch 2 Games for a Limited Time",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPNDE2MUFQR290UDVDYldfbURrTjEzZ2NnUTgtcGdMX2xRallmSGN6bUJFVERIYXlFb1hVa1d2ZEVFbmhHcVpab0N0R2hVbTdxTS1CNFdQVHRpWFA5aHlTMEd4Nkk4Nlg5OThWNEhXd3E0cUw3RjMxNVcxemc3VktVTXF2aWdOMGRkUmFCNUFyQXJkSnZiMW1IY3JPMzVBN0U2eGJOUWozeUV1dVhtcUJOYkZPbTQ?oc=5",
+    "outlet": "IGN",
+    "dt": "2026-12-16T14:36:41+00:00"
+   }
+  ],
+  "then_now": [
+   "In 2011 the Nintendo eShop opened its doors on the 3DS; today eShop sales on Switch and Switch 2 let one small budget stretch into several adventures.",
+   "Then, we waited for the next magazine. Now the news reaches every player at once, and 5 outlets are already sharing this one."
+  ],
+  "tips": [
+   {
+    "h": "Check the end date",
+    "p": "Every Nintendo eShop sale page shows when the price ends, so you can plan without rushing."
+   },
+   {
+    "h": "Use your wishlist",
+    "p": "Games on your eShop wishlist are the easiest to spot when they drop in price."
+   },
+   {
+    "h": "Try before you buy",
+    "p": "Many games have free demos in the eShop, which is a lovely way to be sure."
+   },
+   {
+    "h": "Prices differ by region",
+    "p": "Sale prices and dates can be different in each country's eShop, so check the store for your own region."
+   }
+  ],
+  "meaning": [
+   "A sale means a smaller price for a big adventure, a gentle way to try something new.",
+   "For eShop deals fans it is a lovely reason to revisit a favourite, try something new, and share the moment with a friend."
+  ],
+  "play_today": [],
+  "faq": [
+   [
+    "What is trending in eShop deals today?",
+    "IGN shares “Nintendo Holiday Sale is Live: $50 Off Switch 2 Consoles and Games”, and 5 outlets are covering it. Every source is linked on this page."
+   ],
+   [
+    "Where can I play eShop deals games today?",
+    "Our series pages list where every game can be played on Nintendo Switch and Switch 2."
+   ],
+   [
+    "How do I follow eShop deals news?",
+    "Subscribe to the eShop deals trending RSS feed on this site, read Ray's weekly Switch 2 Sunday newsletter, and follow X @RRendalsvik for live reactions."
+   ]
+  ],
+  "video": null,
+  "tags": [
+   "eShop deals",
+   "eShop sale",
+   "Nintendo",
+   "Switch 2",
+   "trending"
+  ],
+  "created": "2026-12-18T01:06:28.650874+00:00",
+  "updated": "2026-12-18T02:05:43.193165+00:00",
+  "score": 69,
+  "peak_score": 76,
+  "short_url": "https://tinyurl.com/rr-eshop-deals-spotlights",
+  "style_tag": "positive-heartfelt-juxtaposition-helpful"
+ },
+ {
+  "slug": "mega-man-override-dual-dec17",
+  "lane": "mega-man",
+  "topic": "mega-man",
+  "topic_name": "Mega Man",
+  "etype": "release",
+  "key": "mega-man|release|override-dual",
+  "title": "Mega Man: Dual Override Release Date Set for Big Reveal",
+  "h1": "Mega Man release news: where to get it and how to prepare",
+  "desc": "Mega Man: Dual Override Release Date Set for Big Reveal: explained kindly, with then and now, practical tips and what it means for players.",
+  "lead": [
+   "Mega Man is the talk of the Nintendo community today: NoobFeed shares “Mega Man: Dual Override Release Date Set for Big Reveal”. Here is the friendly version, with where to get it and how to prepare.",
+   "From the first Mega Man days to this morning's headline: “Mega Man: Dual Override Release Date Set for Big Reveal”. Ray explains it kindly, with tips you can use tonight.",
+   "One headline, a whole community smiling: “Mega Man: Dual Override Release Date Set for Big Reveal”. Here is what it means for players and how to enjoy it.",
+   "Small news, big smiles: “Mega Man: Dual Override Release Date Set for Big Reveal”. Then and now, practical tips and where to find it, all in one place."
+  ],
+  "quick": [
+   "What: Mega Man: Dual Override Release Date Set for Big Reveal (NoobFeed).",
+   "Who is sharing it: 41 outlets.",
+   "First spotted: 16 Dec, 19:06 Oslo time.",
+   "Best next step: where to get it and how to prepare, below."
+  ],
+  "headlines": [
+   {
+    "title": "Mega Man: Dual Override Release Date Set for Big Reveal",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBhWFJGbkpVY0EwTDRJcW9yUnVIb25oNDZEdjAyWmJ4ZlZzcE8tN05aSjRYNGF5bkhfZ01KV1lRc0V0MkJLVGJOdGFOVUgzMlNzMG5rcWtRNm4wZUR1NHBIYUV6a0lVYjFTbmhhSXFDUGk?oc=5",
+    "outlet": "NoobFeed",
+    "dt": "2026-12-16T18:06:08+00:00"
+   },
+   {
+    "title": "Mega Man: Dual Override Game's Trailer Reveals Robot Masters, April 23 Release",
+    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNajJvbEN4bXVyaWFLQjRuSlM4WUR2Y0pPemJubm5MelR6VHlMLXpTY1FGRldkQVBxOXpLTHVWb1hmS01CTmsyb1cwNVFJNG5zWTBXc01obGpiRmtvTW1MM1pHNTRCN1JaUTkxdnd3N1NxaWltS1kzZW1KcmRYaDFCLVp1VzB3aXh4Q2lLd2JTYUgtTndtVi15TTRYcUx4U0p2bE5iWDZ3Mk9SNXU5MHZTSVMyOG9reTg2b0RwSkVEX290SEVfUkxmQUN5UQ?oc=5",
+    "outlet": "Anime News Network",
+    "dt": "2026-12-17T22:00:00+00:00"
+   },
+   {
+    "title": "Mega Man Dual Override release date: April 23, 2027",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNVEw4UkFTeUhMWGY2UDVMZXY1VWZ6WmxYbWpYVHN1SzJ6TC1mWHlTRGI4OTZqTExtM2MzX3NXWHBBN2UwSVNkUW91WFN6aXAyWEpOOGRqWFpKRjRld2dRVF83VmQ4REpseHFjdnA4U0pFNjRNanZGRHh6bkFTRUdhc3VnUFQyVVh0QnNwRi03UTFYaDV0?oc=5",
+    "outlet": "Everything Edinburgh",
+    "dt": "2026-12-17T21:05:55+00:00"
+   },
+   {
+    "title": "Mega Man: Dual Override Release Date Set for April 23, 2027",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9kQ09QX0U5ZFhQMVZkQ2lSX0VqOHBMSEpuUVJKZ3pVZy10SjN3UDl3alRLem5sRXB5d1I5ZFpNSVptbE1veTF4QXpxOFlYUUtnS3FxSkZ0ZExqc2Y2TkM1QTEzNVZpQ191QXJxSk40Q1V3Y0FfN2c?oc=5",
+    "outlet": "GodisaGeek.com",
+    "dt": "2026-12-17T19:50:36+00:00"
+   },
+   {
+    "title": "Mega Man: Dual Override Release Date Announced",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQUzgzU21zc2dzb1ljbGx3QklmbjVEQW9yTUZpajU2eVM0WEJydWMwY1p4aGtkRm9McE5IWXJ0RExlQ2NxNXF0VDE2WUFXa3dxNzVOcEVjR2tLVzJzWE9iZHRabkpKeWxaM3NZU2lRbllERkpmbUJmUWFIYTdaWENLRzA2enNFYk1yQ2N3MHlVdmZlUGhDY0VjM253?oc=5",
+    "outlet": "Crunchyroll",
+    "dt": "2026-12-17T17:24:00+00:00"
+   },
+   {
+    "title": "Mega Man Dual Override Sets April 2027 Release Date",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBzQmFsREcxZXpwWVBZQlNIWUx4VHZVdUxGTTRwbld4V0x0OFk2S3FuQk9EMkpEMTU2R19VRnhRM3E5TjhVbmtMSmRuS1NTN0ZnUVJ1cXN1MG1DYnQtZW1kTDBKMGUxYzly?oc=5",
+    "outlet": "Limapagi",
+    "dt": "2026-12-17T16:20:59+00:00"
+   },
+   {
+    "title": "Mega Man: Dual Override Launching April 23",
+    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQakVnTmtxY0VYZzFvV3I4d2QtaVRQS1FlU1pDVG00X3M1ODJMRmJjVFlUVkxqY2xTZ29RV1FPQ3lza2lKOE9kLWV2OHJ6Y2JCOHpIR3BkQ21GdXEwakR3dlZjOG1maVYyMjZhMXVZR0l3c2dsOFJJcFlhM3VyaFc4UDVPakc0WmgtNVow?oc=5",
+    "outlet": "Gamers Heroes",
+    "dt": "2026-12-17T13:37:56+00:00"
+   },
+   {
+    "title": "Capcom Confirms Mega Man: Dual Override Release Date With New Trailer",
+    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQV1VvUnprWHlURTZyOFZJMFFLSWFybXdMd0h5MV9wTmV1TG9WVUVBWjQ4NVl3QjFxSDN2anI5Rm15WjlFdGpwaHFaVDVmN2s2bTNoNnFJUlc3VWM0ajNEU1VacG5obWRaY2lKb2VpU2FpYjhUcG9sNDFlOVJLNUVWTWR0VDZhSUZ6M0FldkY5ZTc0czY4V1FmeGZzTG85c2otS2ZyZQ?oc=5",
+    "outlet": "COGconnected",
+    "dt": "2026-12-17T13:24:19+00:00"
+   }
+  ],
+  "then_now": [
+   "In 1987, Mega Man arrived on Nintendo Entertainment System. Today, Mega Man: Dual Override Release Date Set for Big Reveal carries the same spark. A small start and a big family, and both are loved.",
+   "Then, we waited for the next magazine. Now the news reaches every player at once, and 41 outlets are already sharing this one.",
+   "Want to feel the then and the now yourself? Mega Man Legacy Collection 2 (2017) is playable today: Native Nintendo Switch release."
+  ],
+  "tips": [
+   {
+    "h": "Check the eShop page",
+    "p": "The game's Nintendo eShop page shows the release date, file size, languages and age rating, which is handy for families."
+   },
+   {
+    "h": "Pre-purchase and pre-load",
+    "p": "Many eShop games can be bought before launch and downloaded early, so they are ready the moment the clock strikes."
+   },
+   {
+    "h": "Free up space",
+    "p": "Look in System Settings > Data Management before launch day so the download never has to wait."
+   },
+   {
+    "h": "Start with the basics",
+    "p": "Play the opening hour slowly. Most Nintendo games teach their best tricks gently at the start."
+   }
+  ],
+  "meaning": [
+   "A release means a new adventure is ready to start. A little preparation (space, a pre-load, a free evening) makes day one feel wonderful.",
+   "For Mega Man fans it is a lovely reason to revisit a favourite, try something new, and share the moment with a friend."
+  ],
+  "play_today": [
+   {
+    "fr": "mega-man",
+    "slug": "mega-man",
+    "title": "Mega Man",
+    "year": 1987,
+    "why": "Mega Man is a platformer from Capcom, first released in 1987 on Nintendo Entertainment System. It is a bright,…"
+   },
+   {
+    "fr": "mega-man",
+    "slug": "mega-man-zero-zx-legacy-collection",
+    "title": "Mega Man Zero/ZX Legacy Collection",
+    "year": 2020,
+    "why": "Step into Mega Man Zero/ZX Legacy Collection, a collection from Capcom first released in 2020 on Nintendo Switch,…"
+   },
+   {
+    "fr": "mega-man",
+    "slug": "mega-man-battle-network-legacy-collection",
+    "title": "Mega Man Battle Network Legacy Collection",
+    "year": 2023,
+    "why": "Mega Man Battle Network Legacy Collection is a collection developed by Capcom and first released in 2023 on Nintendo…"
+   },
+   {
+    "fr": "mega-man",
+    "slug": "mega-man-star-force-legacy-collection",
+    "title": "Mega Man Star Force Legacy Collection",
+    "year": 2026,
+    "why": "From its 2026 debut on Nintendo Switch, Mega Man Star Force Legacy Collection has been a collection that fans of…"
+   }
+  ],
+  "faq": [
+   [
+    "What is trending in Mega Man today?",
+    "NoobFeed shares “Mega Man: Dual Override Release Date Set for Big Reveal”, and 41 outlets are covering it. Every source is linked on this page."
+   ],
+   [
+    "Where can I play Mega Man games today?",
+    "Mega Man Star Force Legacy Collection is a lovely pick: Native Nintendo Switch release. Our series pages list where every game can be played on Nintendo Switch and Switch 2."
+   ],
+   [
+    "How do I follow Mega Man news?",
+    "Subscribe to the Mega Man trending RSS feed on this site, read Ray's weekly Switch 2 Sunday newsletter, and follow X @RRendalsvik for live reactions."
+   ]
+  ],
+  "video": null,
+  "tags": [
+   "Mega Man",
+   "release news",
+   "Nintendo",
+   "Switch 2",
+   "trending"
+  ],
+  "created": "2026-12-17T12:58:05.407423+00:00",
+  "updated": "2026-12-18T02:05:43.193165+00:00",
+  "score": 70,
+  "peak_score": 80,
+  "short_url": "https://tinyurl.com/rr-mega-man-override-dual",
+  "style_tag": "positive-heartfelt-juxtaposition-helpful",
+  "facts": [
+   "Capcom announced Mega Man: Dual Override at the Mega Man 39th anniversary special.",
+   "Release date: 23 April 2027, on Nintendo Switch 2 and Nintendo Switch, and also on PlayStation 5, PlayStation 4, Xbox Series X|S, Xbox One and PC.",
+   "On Nintendo: look for it on Nintendo Switch 2 and Nintendo Switch. The Switch 2 physical edition is a game-key card, so the box holds a download key rather than the full game data.",
+   "Two heroes: you can play as Mega Man or Proto Man, each with his own fighting style.",
+   "New Override system: your robot can push past its limiters for a short burst of strength, so timing it well is part of the fun.",
+   "Custom Chips: a new system that lets you change and improve your robot's abilities, so you can build a setup that suits how you play.",
+   "Standard Edition: $39.99 / €39.99. Deluxe Edition: $49.99 / €49.99. Pre-orders are open now."
+  ],
+  "facts_sources": [
+   [
+    "Capcom store news, 17 Dec",
+    "https://us-store.captown.capcom.com/blogs/news/0000043"
+   ],
+   [
+    "PlayStation Blog, 16 Dec",
+    "https://blog.playstation.com/2026/12/16/mega-man-dual-override-launches-april-23-on-ps5-ps4/"
+   ],
+   [
+    "Xbox Wire, 16 Dec",
+    "https://news.xbox.com/en-us/2026/12/16/mega-man-dual-override-launches-april-23-2027-for-xbox/"
+   ],
+   [
+    "Gematsu, 16 Dec",
+    "https://www.gematsu.com/2026/12/mega-man-dual-override-launches-april-23-2027"
+   ]
+  ]
+ },
+ {
+  "slug": "mario-remastered-tracing-dec17",
+  "lane": "mario",
+  "topic": "mario",
+  "topic_name": "Mario",
+  "etype": "release",
+  "key": "mario|release|remastered-tracing",
+  "title": "Super Mario Galaxy 2 Remastered on PC With Path Tracing",
+  "h1": "Mario release news: where to get it and how to prepare",
+  "desc": "Super Mario Galaxy 2 Remastered on PC With Path Tracing: explained kindly, with then and now, practical tips and what it means for players.",
+  "lead": [
+   "Mario is the talk of the Nintendo community today: DSOGaming shares “Super Mario Galaxy 2 Remastered on PC With Path Tracing”. Here is the friendly version, with where to get it and how to prepare.",
+   "From the first Mario days to this morning's headline: “Super Mario Galaxy 2 Remastered on PC With Path Tracing”. Ray explains it kindly, with tips you can use tonight.",
+   "One headline, a whole community smiling: “Super Mario Galaxy 2 Remastered on PC With Path Tracing”. Here is what it means for players and how to enjoy it.",
+   "Small news, big smiles: “Super Mario Galaxy 2 Remastered on PC With Path Tracing”. Then and now, practical tips and where to find it, all in one place."
+  ],
+  "quick": [
+   "What: Super Mario Galaxy 2 Remastered on PC With Path Tracing (DSOGaming).",
+   "Who is sharing it: 2 outlets.",
+   "First spotted: 17 Dec, 14:06 Oslo time.",
+   "Best next step: where to get it and how to prepare, below."
+  ],
+  "headlines": [
+   {
+    "title": "Super Mario Galaxy 2 Remastered on PC With Path Tracing",
+    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNd0NxR05pWDFJSTN2U1BnSnM0Yll0a2gtM2FEQmx5UnJKVFZYaEZMNU0weEdYTmlUNDB4YzRmUkVDdTIwRjBldnZyX2dIQ0hKOVhDMVhsQ0JreWtGQXdMS3ZKSFB4a2lYXzZMZXJXeDUxOUJLLVFMWnpRV3hMYTRvb1pqMTFWT0RkVzZyNUtFSGU?oc=5",
+    "outlet": "DSOGaming",
+    "dt": "2026-12-17T13:06:49+00:00"
+   },
+   {
+    "title": "Super Mario Galaxy 2 Arrives on PC via FaceShip Native Recompilation with Path Tracing",
+    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPWEduQzJ2VURLc1BkTmUzS2F1ZlB3a3hxOXhyaGhWcGdHV1cwc0VEMUhucEdfTi1RM0ZUZUpzTUxXbVllSXc0U0lRQURXVS05MWxia3V1SExWUV8zLUNWa2JRUzg2NmxLem5RTHp5UkFub2FRQW50c2tON0xYbnRSRzdNNWZMSXM?oc=5",
+    "outlet": "TechEBlog -",
+    "dt": "2026-12-17T21:23:45+00:00"
+   }
+  ],
+  "then_now": [
+   "In 1983, Mario Bros. arrived on Arcade. Today, Super Mario Galaxy 2 Remastered on PC With Path Tracing carries the same spark. A small start and a big family, and both are loved.",
+   "Then, a single screenshot could keep a whole school talking for a week. Now the whole community is sharing this story together, across 2 outlets.",
+   "Want to feel the then and the now yourself? Yoshi (1991) is playable today: Nintendo Classics (Game Boy, NES library) on Nintendo Switch / Switch 2 via Nintendo Switch Online."
+  ],
+  "tips": [
+   {
+    "h": "Check the eShop page",
+    "p": "The game's Nintendo eShop page shows the release date, file size, languages and age rating, which is handy for families."
+   },
+   {
+    "h": "Pre-purchase and pre-load",
+    "p": "Many eShop games can be bought before launch and downloaded early, so they are ready the moment the clock strikes."
+   },
+   {
+    "h": "Free up space",
+    "p": "Look in System Settings > Data Management before launch day so the download never has to wait."
+   },
+   {
+    "h": "Start with the basics",
+    "p": "Play the opening hour slowly. Most Nintendo games teach their best tricks gently at the start."
+   }
+  ],
+  "meaning": [
+   "A release means a new adventure is ready to start. A little preparation (space, a pre-load, a free evening) makes day one feel wonderful.",
+   "For Mario fans it is a lovely reason to revisit a favourite, try something new, and share the moment with a friend."
+  ],
+  "play_today": [
+   {
+    "fr": "mario",
+    "slug": "mario-bros",
+    "title": "Mario Bros.",
+    "year": 1983,
+    "why": "Mario Bros. is a platformer from Nintendo R&D1, first released in 1983 in arcades. It is a bright, welcoming stop on…"
+   },
+   {
+    "fr": "mario",
+    "slug": "mario-kart-world",
+    "title": "Mario Kart World",
+    "year": 2025,
+    "why": "Step into Mario Kart World, a kart racing game from Nintendo EPD first released in 2025 on Nintendo Switch 2, and…"
+   },
+   {
+    "fr": "mario",
+    "slug": "mario-tennis-fever",
+    "title": "Mario Tennis Fever",
+    "year": 2026,
+    "why": "From its 2026 debut on Nintendo Switch 2, Mario Tennis Fever has been a sports game that fans of Mario love to…"
+   },
+   {
+    "fr": "mario",
+    "slug": "yoshi-and-the-mysterious-book",
+    "title": "Yoshi and the Mysterious Book",
+    "year": 2026,
+    "why": "First released in 2026 on Nintendo Switch 2, Yoshi and the Mysterious Book brings a platformer full of Mario charm.…"
+   }
+  ],
+  "faq": [
+   [
+    "What is trending in Mario today?",
+    "DSOGaming shares “Super Mario Galaxy 2 Remastered on PC With Path Tracing”, and 2 outlets are covering it. Every source is linked on this page."
+   ],
+   [
+    "Where can I play Mario games today?",
+    "Mario Paint is a lovely pick: Nintendo Classics (SNES library) on Nintendo Switch / Switch 2 via Nintendo Switch Online. Our series pages list where every game can be played on Nintendo Switch and Switch 2."
+   ],
+   [
+    "How do I follow Mario news?",
+    "Subscribe to the Mario trending RSS feed on this site, read Ray's weekly Switch 2 Sunday newsletter, and follow X @RRendalsvik for live reactions."
+   ]
+  ],
+  "video": null,
+  "tags": [
+   "Mario",
+   "release news",
+   "Nintendo",
+   "Switch 2",
+   "trending"
+  ],
+  "created": "2026-12-17T21:34:47.895962+00:00",
+  "updated": "2026-12-18T02:05:43.193165+00:00",
+  "score": 72,
+  "peak_score": 72,
+  "short_url": "https://tinyurl.com/rr-mario-remastered-tracing",
+  "style_tag": "positive-heartfelt-juxtaposition-helpful"
+ },
+ {
+  "slug": "pokemon-wonderful-waters-dec17",
+  "lane": "pokemon",
+  "topic": "pokemon",
+  "topic_name": "Pokémon",
+  "etype": "release",
+  "key": "pokemon|release|wonderful-waters",
+  "title": "Pokémon TCG: Wonderful Waters Mini Tin",
+  "h1": "Pokémon release news: where to get it and how to prepare",
+  "desc": "Pokémon TCG: Wonderful Waters Mini Tin: explained kindly, with then and now, practical tips and what it means for players.",
+  "lead": [
+   "Pokémon is the talk of the Nintendo community today: Pokemon.com shares “Pokémon TCG: Wonderful Waters Mini Tin”. Here is the friendly version, with where to get it and how to prepare.",
+   "From the first Pokémon days to this morning's headline: “Pokémon TCG: Wonderful Waters Mini Tin”. Ray explains it kindly, with tips you can use tonight.",
+   "One headline, a whole community smiling: “Pokémon TCG: Wonderful Waters Mini Tin”. Here is what it means for players and how to enjoy it.",
+   "Small news, big smiles: “Pokémon TCG: Wonderful Waters Mini Tin”. Then and now, practical tips and where to find it, all in one place."
+  ],
+  "quick": [
+   "What: Pokémon TCG: Wonderful Waters Mini Tin (Pokemon.com).",
+   "Who is sharing it: 3 outlets, including an official Nintendo source.",
+   "First spotted: 17 Dec, 14:16 Oslo time.",
+   "Best next step: where to get it and how to prepare, below."
+  ],
+  "headlines": [
+   {
+    "title": "Pokémon TCG: Wonderful Waters Mini Tin",
+    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOWnNHX2NET1Z4Qm5ydGxqNDhqaW9BWllXajBVSUFZSl9zbHgxZHc5X3VyT3lGV19DZEJjdjNhMzZwSk5keHJCS1JVemZLbFB2b0VSUkJtT245WFFGT19YbVdjZ0E1YnhyQTNhSHpNNFdmbkRqOTNhMktlTHNzcXk0aUtEdkF0R1k?oc=5",
+    "outlet": "Pokemon.com",
+    "dt": "2026-12-17T21:50:50+00:00"
+   },
+   {
+    "title": "The Pokémon TCG: 30th Celebration Mini Tin is 26% off at Amazon right now",
+    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9KNU90dmlCTVpfMkxieDZuaFdFSXd0NnlVaUliWFp3WU5VZ3pucTlyVDgzM2c0RlRsTUJEdU00QzVLazNVVEZHeWprSFlZWFFTX3I4V0ZzaVEzd3dsUTJyOWdncUh1dkpVTlZCMW4tVQ?oc=5",
+    "outlet": "Mashable",
+    "dt": "2026-12-17T19:48:00+00:00"
+   },
+   {
+    "title": "Pokemon TCG: Stacking Tin (Q1 2027) Revealed",
+    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZ2pWTjltbEs5OWRwYTRHRllEZGZOUlZ6b3VXeHhNYXJ6dkVPeTRnMm9Id09SVE5ERFdLa3dzRFNOWjYzb2FVS05qS0NTY3ViNVlOMUh4VGIzb1JBZV9WZGFQekVrVl9HZ2pBVkR6cWJ3SDNzWnRUT21yVUd3Ml91T2hYTU8?oc=5",
+    "outlet": "PokeGuardian",
+    "dt": "2026-12-17T16:39:36+00:00"
+   },
+   {
+    "title": "This Pokémon TCG: Mega Forces Tin is 27% off at Amazon and arrives before Christmas",
+    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1DdFdTN1BLZVFNS3hkNU9wSFRJZllGNE9na0lkemkzVEd6dk1hYjYxdlVTZjhrVDlKOExwc045c0JITnpjTEdvTmMwVDZBamc2LURNLWwyMnpoSkxWbzJZVHRWblcybW9LYlppTUZDZnFIeXlmMmpmaVZR?oc=5",
+    "outlet": "Mashable",
+    "dt": "2026-12-17T13:16:29+00:00"
+   }
+  ],
+  "then_now": [
+   "In 1996, Pokémon Red and Blue arrived on Game Boy. Today, Pokémon TCG: Wonderful Waters Mini Tin carries the same spark. A small start and a big family, and both are loved.",
+   "Then, we waited for the next magazine. Now the news reaches every player at once, and 3 outlets are already sharing this one.",
+   "Want to feel the then and the now yourself? Pokémon Yellow (1998) is playable today: Switch remake: Pokémon: Let's Go, Pikachu! and Let's Go, Eevee! (Nintendo Switch, 2018).."
+  ],
+  "tips": [
+   {
+    "h": "Check the eShop page",
+    "p": "The game's Nintendo eShop page shows the release date, file size, languages and age rating, which is handy for families."
+   },
+   {
+    "h": "Pre-purchase and pre-load",
+    "p": "Many eShop games can be bought before launch and downloaded early, so they are ready the moment the clock strikes."
+   },
+   {
+    "h": "Free up space",
+    "p": "Look in System Settings > Data Management before launch day so the download never has to wait."
+   },
+   {
+    "h": "Start with the basics",
+    "p": "Play the opening hour slowly. Most Nintendo games teach their best tricks gently at the start."
+   }
+  ],
+  "meaning": [
+   "A release means a new adventure is ready to start. A little preparation (space, a pre-load, a free evening) makes day one feel wonderful.",
+   "For Pokémon fans it is a lovely reason to revisit a favourite, try something new, and share the moment with a friend."
+  ],
+  "play_today": [
+   {
+    "fr": "pokemon",
+    "slug": "pokemon-yellow",
+    "title": "Pokémon Yellow",
+    "year": 1998,
+    "why": "First released in 1998 on Game Boy, Pokémon Yellow brings a role-playing adventure full of Pokémon charm. Developed…"
+   },
+   {
+    "fr": "pokemon",
+    "slug": "pokemon-legends-z-a",
+    "title": "Pokémon Legends: Z-A",
+    "year": 2025,
+    "why": "Step into Pokémon Legends: Z-A, a role-playing adventure from Game Freak first released in 2025 on Nintendo Switch…"
+   },
+   {
+    "fr": "pokemon",
+    "slug": "pokemon-champions",
+    "title": "Pokémon Champions",
+    "year": 2026,
+    "why": "Pokémon Champions is a strategy game from The Pokémon Works, first released in 2026 on Nintendo Switch. It is a…"
+   },
+   {
+    "fr": "pokemon",
+    "slug": "pokemon-pokopia",
+    "title": "Pokémon Pokopia",
+    "year": 2026,
+    "why": "Pokémon Pokopia is a simulation game developed by Game Freak and first released in 2026 on Nintendo Switch 2. It…"
+   }
+  ],
+  "faq": [
+   [
+    "What is trending in Pokémon today?",
+    "Pokemon.com shares “Pokémon TCG: Wonderful Waters Mini Tin”, and 3 outlets are covering it. Every source is linked on this page."
+   ],
+   [
+    "Where can I play Pokémon games today?",
+    "Pokémon Pokopia is a lovely pick: Native Nintendo Switch 2 release. Our series pages list where every game can be played on Nintendo Switch and Switch 2."
+   ],
+   [
+    "How do I follow Pokémon news?",
+    "Subscribe to the Pokémon trending RSS feed on this site, read Ray's weekly Switch 2 Sunday newsletter, and follow X @RRendalsvik for live reactions."
+   ]
+  ],
+  "video": null,
+  "tags": [
+   "Pokémon",
+   "release news",
+   "Nintendo",
+   "Switch 2",
+   "trending"
+  ],
+  "created": "2026-12-17T17:31:13.422542+00:00",
+  "updated": "2026-12-18T02:05:43.193165+00:00",
+  "score": 73,
+  "peak_score": 73,
+  "short_url": "https://tinyurl.com/rr-pokemon-wonderful-waters",
+  "style_tag": "positive-heartfelt-juxtaposition-helpful"
+ },
+ {
   "slug": "fire-emblem-fortune-update-dec17",
   "lane": "more-nintendo",
   "topic": "fire-emblem",
@@ -360,116 +917,6 @@
   "style_tag": "positive-heartfelt-juxtaposition-helpful"
  },
  {
-  "slug": "eshop-deals-spotlights-phoenixx-dec18",
-  "lane": "eshop-deals",
-  "topic": "eshop-deals",
-  "topic_name": "eShop deals",
-  "etype": "sale",
-  "key": "eshop-deals|sale|spotlights-phoenixx",
-  "title": "Phoenixx Unveils Holiday Sale With Up to 50% Off and Spotlights…",
-  "h1": "eShop deals eShop sale: how to make the most of it",
-  "desc": "Phoenixx Unveils Holiday Sale With Up to 50% Off and Spotlights Three New Titles: explained kindly, with then and now, practical tips and what it means for players.",
-  "lead": [
-   "eShop deals is the talk of the Nintendo community today: Games Press shares “Phoenixx Unveils Holiday Sale With Up to 50% Off and Spotlights Three New Titles”. Here is the friendly version, with how to make the most of it.",
-   "From the first eShop deals days to this morning's headline: “Phoenixx Unveils Holiday Sale With Up to 50% Off and Spotlights Three New Titles”. Ray explains it kindly, with tips you can use tonight.",
-   "One headline, a whole community smiling: “Phoenixx Unveils Holiday Sale With Up to 50% Off and Spotlights Three New Titles”. Here is what it means for players and how to enjoy it.",
-   "Small news, big smiles: “Phoenixx Unveils Holiday Sale With Up to 50% Off and Spotlights Three New Titles”. Then and now, practical tips and where to find it, all in one place."
-  ],
-  "quick": [
-   "What: Phoenixx Unveils Holiday Sale With Up to 50% Off and Spotlights Three New Titles (Games Press).",
-   "Who is sharing it: 4 outlets.",
-   "First spotted: 16 Dec, 02:46 Oslo time.",
-   "Best next step: how to make the most of it, below."
-  ],
-  "headlines": [
-   {
-    "title": "Phoenixx Unveils Holiday Sale With Up to 50% Off and Spotlights Three New Titles",
-    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPcDBjSExuallnUmQ0Z0xQLWhtRjJmamg2bDliNXFVN2EwTXZuZlNJUzlwSFNUeHpUZkFyU3JHQ2FVekg3LXNKQkpWWUsxbGlxYmFwWU1menNzeFBKRWVlYkFrX1hfd25sQXQxY0tyNFlZVlEyU1NWUUJUVFQ1Z3N2VTFxdHlpZVM3SURHb0kxXzVLTnoyZ1Q5WWRoQmRUb3lYVWtXMmZ3?oc=5",
-    "outlet": "Games Press",
-    "dt": "2026-12-16T01:46:58+00:00"
-   },
-   {
-    "title": "Nintendo Launches Holiday Sale for Switch and Switch 2 Games",
-    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1YQXNaZVdrRHljRFR2elJuZHJSNDZsaEFnRldFdWJwSWpvczFyU0VienFoSnNldjFoZ0ViZVdMaENqcWdsWndMVG1md0kxVUhUbWRhTHE4UkVab3o0ZXJ2RU55VmFLWG1USUJTLTVBdTFpckE?oc=5",
-    "outlet": "BeritaJejaring.co.id",
-    "dt": "2026-12-18T01:02:45+00:00"
-   },
-   {
-    "title": "Nintendo’s Holiday Sale on the Switch, Switch 2 eShop kicks off, with more to come",
-    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPMlRKQWUtWnpVMVNiTDRnVG9SNGc5Szh1SFNuM0lOS1VCMWdUZHlMMGhDd2ctWkNrNmRacXhqU3hRa3FpbEpyNnJtcW01WFJZUGNsTDhJekw4N3h5U0dVSWxTTVpTSkNJUVZIc3lwdHdPa08xc3ZUc24yVGVybmhQcGthSHlNc2lGeElpYVMyUEZGRkNsOTJwUGdMZ3ZGMVM4eUpKSw?oc=5",
-    "outlet": "Vooks",
-    "dt": "2026-12-17T15:20:44+00:00"
-   },
-   {
-    "title": "Nintendo’s Holiday Sale Includes up to 50% off Select Switch 2 Games for a Limited Time",
-    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPNDE2MUFQR290UDVDYldfbURrTjEzZ2NnUTgtcGdMX2xRallmSGN6bUJFVERIYXlFb1hVa1d2ZEVFbmhHcVpab0N0R2hVbTdxTS1CNFdQVHRpWFA5aHlTMEd4Nkk4Nlg5OThWNEhXd3E0cUw3RjMxNVcxemc3VktVTXF2aWdOMGRkUmFCNUFyQXJkSnZiMW1IY3JPMzVBN0U2eGJOUWozeUV1dVhtcUJOYkZPbTQ?oc=5",
-    "outlet": "IGN",
-    "dt": "2026-12-16T14:36:41+00:00"
-   },
-   {
-    "title": "Nintendo Holiday Sale is Live: $50 Off Switch 2 Consoles and Games",
-    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxONVRPV3VUbnQyWVZOclBYNS0yaTJVMXQ5dFd3UWI0TjBMTFk0NTkxRG5FekJkS0dnWndYdVBzN0RfaHpROHVMMDhuRl84SkdFeTAydGxHc09mV0pCbnZscHBob1l1Q3JhS1ZJOGhTc0Q2WDMwVnZITzNpaHc4RU9KSklNZkxSM3N1ckE2VQ?oc=5",
-    "outlet": "IGN",
-    "dt": "2026-12-16T11:19:40+00:00"
-   }
-  ],
-  "then_now": [
-   "In 2011 the Nintendo eShop opened its doors on the 3DS; today eShop sales on Switch and Switch 2 let one small budget stretch into several adventures.",
-   "Then, we waited for the next magazine. Now the news reaches every player at once, and 4 outlets are already sharing this one."
-  ],
-  "tips": [
-   {
-    "h": "Check the end date",
-    "p": "Every Nintendo eShop sale page shows when the price ends, so you can plan without rushing."
-   },
-   {
-    "h": "Use your wishlist",
-    "p": "Games on your eShop wishlist are the easiest to spot when they drop in price."
-   },
-   {
-    "h": "Try before you buy",
-    "p": "Many games have free demos in the eShop, which is a lovely way to be sure."
-   },
-   {
-    "h": "Prices differ by region",
-    "p": "Sale prices and dates can be different in each country's eShop, so check the store for your own region."
-   }
-  ],
-  "meaning": [
-   "A sale means a smaller price for a big adventure, a gentle way to try something new.",
-   "For eShop deals fans it is a lovely reason to revisit a favourite, try something new, and share the moment with a friend."
-  ],
-  "play_today": [],
-  "faq": [
-   [
-    "What is trending in eShop deals today?",
-    "Games Press shares “Phoenixx Unveils Holiday Sale With Up to 50% Off and Spotlights Three New Titles”, and 4 outlets are covering it. Every source is linked on this page."
-   ],
-   [
-    "Where can I play eShop deals games today?",
-    "Our series pages list where every game can be played on Nintendo Switch and Switch 2."
-   ],
-   [
-    "How do I follow eShop deals news?",
-    "Subscribe to the eShop deals trending RSS feed on this site, read Ray's weekly Switch 2 Sunday newsletter, and follow X @RRendalsvik for live reactions."
-   ]
-  ],
-  "video": null,
-  "tags": [
-   "eShop deals",
-   "eShop sale",
-   "Nintendo",
-   "Switch 2",
-   "trending"
-  ],
-  "created": "2026-12-18T01:06:28.650874+00:00",
-  "updated": "2026-12-18T01:06:28.650874+00:00",
-  "score": 76,
-  "peak_score": 76,
-  "short_url": "https://tinyurl.com/rr-eshop-deals-spotlights",
-  "style_tag": "positive-heartfelt-juxtaposition-helpful"
- },
- {
   "slug": "smash-championship-university-dec18",
   "lane": "more-nintendo",
   "topic": "smash",
@@ -560,313 +1007,6 @@
   "peak_score": 63,
   "short_url": "https://tinyurl.com/rr-smash-championship-dec18",
   "style_tag": "positive-heartfelt-juxtaposition-helpful"
- },
- {
-  "slug": "mario-remastered-tracing-dec17",
-  "lane": "mario",
-  "topic": "mario",
-  "topic_name": "Mario",
-  "etype": "release",
-  "key": "mario|release|remastered-tracing",
-  "title": "Super Mario Galaxy 2 Remastered on PC With Path Tracing",
-  "h1": "Mario release news: where to get it and how to prepare",
-  "desc": "Super Mario Galaxy 2 Remastered on PC With Path Tracing: explained kindly, with then and now, practical tips and what it means for players.",
-  "lead": [
-   "Mario is the talk of the Nintendo community today: DSOGaming shares “Super Mario Galaxy 2 Remastered on PC With Path Tracing”. Here is the friendly version, with where to get it and how to prepare.",
-   "From the first Mario days to this morning's headline: “Super Mario Galaxy 2 Remastered on PC With Path Tracing”. Ray explains it kindly, with tips you can use tonight.",
-   "One headline, a whole community smiling: “Super Mario Galaxy 2 Remastered on PC With Path Tracing”. Here is what it means for players and how to enjoy it.",
-   "Small news, big smiles: “Super Mario Galaxy 2 Remastered on PC With Path Tracing”. Then and now, practical tips and where to find it, all in one place."
-  ],
-  "quick": [
-   "What: Super Mario Galaxy 2 Remastered on PC With Path Tracing (DSOGaming).",
-   "Who is sharing it: 2 outlets.",
-   "First spotted: 17 Dec, 14:06 Oslo time.",
-   "Best next step: where to get it and how to prepare, below."
-  ],
-  "headlines": [
-   {
-    "title": "Super Mario Galaxy 2 Remastered on PC With Path Tracing",
-    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNd0NxR05pWDFJSTN2U1BnSnM0Yll0a2gtM2FEQmx5UnJKVFZYaEZMNU0weEdYTmlUNDB4YzRmUkVDdTIwRjBldnZyX2dIQ0hKOVhDMVhsQ0JreWtGQXdMS3ZKSFB4a2lYXzZMZXJXeDUxOUJLLVFMWnpRV3hMYTRvb1pqMTFWT0RkVzZyNUtFSGU?oc=5",
-    "outlet": "DSOGaming",
-    "dt": "2026-12-17T13:06:49+00:00"
-   },
-   {
-    "title": "Super Mario Galaxy 2 Arrives on PC via FaceShip Native Recompilation with Path Tracing",
-    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPWEduQzJ2VURLc1BkTmUzS2F1ZlB3a3hxOXhyaGhWcGdHV1cwc0VEMUhucEdfTi1RM0ZUZUpzTUxXbVllSXc0U0lRQURXVS05MWxia3V1SExWUV8zLUNWa2JRUzg2NmxLem5RTHp5UkFub2FRQW50c2tON0xYbnRSRzdNNWZMSXM?oc=5",
-    "outlet": "TechEBlog -",
-    "dt": "2026-12-17T21:23:45+00:00"
-   }
-  ],
-  "then_now": [
-   "In 1983, Mario Bros. arrived on Arcade. Today, Super Mario Galaxy 2 Remastered on PC With Path Tracing carries the same spark. A small start and a big family, and both are loved.",
-   "Then, a single screenshot could keep a whole school talking for a week. Now the whole community is sharing this story together, across 2 outlets.",
-   "Want to feel the then and the now yourself? Yoshi (1991) is playable today: Nintendo Classics (Game Boy, NES library) on Nintendo Switch / Switch 2 via Nintendo Switch Online."
-  ],
-  "tips": [
-   {
-    "h": "Check the eShop page",
-    "p": "The game's Nintendo eShop page shows the release date, file size, languages and age rating, which is handy for families."
-   },
-   {
-    "h": "Pre-purchase and pre-load",
-    "p": "Many eShop games can be bought before launch and downloaded early, so they are ready the moment the clock strikes."
-   },
-   {
-    "h": "Free up space",
-    "p": "Look in System Settings > Data Management before launch day so the download never has to wait."
-   },
-   {
-    "h": "Start with the basics",
-    "p": "Play the opening hour slowly. Most Nintendo games teach their best tricks gently at the start."
-   }
-  ],
-  "meaning": [
-   "A release means a new adventure is ready to start. A little preparation (space, a pre-load, a free evening) makes day one feel wonderful.",
-   "For Mario fans it is a lovely reason to revisit a favourite, try something new, and share the moment with a friend."
-  ],
-  "play_today": [
-   {
-    "fr": "mario",
-    "slug": "mario-bros",
-    "title": "Mario Bros.",
-    "year": 1983,
-    "why": "Mario Bros. is a platformer from Nintendo R&D1, first released in 1983 in arcades. It is a bright, welcoming stop on…"
-   },
-   {
-    "fr": "mario",
-    "slug": "mario-kart-world",
-    "title": "Mario Kart World",
-    "year": 2025,
-    "why": "Step into Mario Kart World, a kart racing game from Nintendo EPD first released in 2025 on Nintendo Switch 2, and…"
-   },
-   {
-    "fr": "mario",
-    "slug": "mario-tennis-fever",
-    "title": "Mario Tennis Fever",
-    "year": 2026,
-    "why": "From its 2026 debut on Nintendo Switch 2, Mario Tennis Fever has been a sports game that fans of Mario love to…"
-   },
-   {
-    "fr": "mario",
-    "slug": "yoshi-and-the-mysterious-book",
-    "title": "Yoshi and the Mysterious Book",
-    "year": 2026,
-    "why": "First released in 2026 on Nintendo Switch 2, Yoshi and the Mysterious Book brings a platformer full of Mario charm.…"
-   }
-  ],
-  "faq": [
-   [
-    "What is trending in Mario today?",
-    "DSOGaming shares “Super Mario Galaxy 2 Remastered on PC With Path Tracing”, and 2 outlets are covering it. Every source is linked on this page."
-   ],
-   [
-    "Where can I play Mario games today?",
-    "Mario Paint is a lovely pick: Nintendo Classics (SNES library) on Nintendo Switch / Switch 2 via Nintendo Switch Online. Our series pages list where every game can be played on Nintendo Switch and Switch 2."
-   ],
-   [
-    "How do I follow Mario news?",
-    "Subscribe to the Mario trending RSS feed on this site, read Ray's weekly Switch 2 Sunday newsletter, and follow X @RRendalsvik for live reactions."
-   ]
-  ],
-  "video": null,
-  "tags": [
-   "Mario",
-   "release news",
-   "Nintendo",
-   "Switch 2",
-   "trending"
-  ],
-  "created": "2026-12-17T21:34:47.895962+00:00",
-  "updated": "2026-12-17T23:01:42.390283+00:00",
-  "score": 66,
-  "peak_score": 66,
-  "short_url": "https://tinyurl.com/rr-mario-remastered-tracing",
-  "style_tag": "positive-heartfelt-juxtaposition-helpful"
- },
- {
-  "slug": "mega-man-override-dual-dec17",
-  "lane": "mega-man",
-  "topic": "mega-man",
-  "topic_name": "Mega Man",
-  "etype": "release",
-  "key": "mega-man|release|override-dual",
-  "title": "Mega Man: Dual Override launches April 23, 2027, with two ways…",
-  "h1": "Mega Man release news: where to get it and how to prepare",
-  "desc": "Mega Man: Dual Override launches April 23, 2027, with two ways to pick a robot fight: explained kindly, with then and now, practical tips and what it means for players.",
-  "lead": [
-   "Mega Man is the talk of the Nintendo community today: Digg shares “Mega Man: Dual Override launches April 23, 2027, with two ways to pick a robot fight”. Here is the friendly version, with where to get it and how to prepare.",
-   "From the first Mega Man days to this morning's headline: “Mega Man: Dual Override launches April 23, 2027, with two ways to pick a robot fight”. Ray explains it kindly, with tips you can use tonight.",
-   "One headline, a whole community smiling: “Mega Man: Dual Override launches April 23, 2027, with two ways to pick a robot fight”. Here is what it means for players and how to enjoy it.",
-   "Small news, big smiles: “Mega Man: Dual Override launches April 23, 2027, with two ways to pick a robot fight”. Then and now, practical tips and where to find it, all in one place."
-  ],
-  "quick": [
-   "What: Mega Man: Dual Override launches April 23, 2027, with two ways to pick a robot fight (Digg).",
-   "Who is sharing it: 54 outlets.",
-   "First spotted: 16 Dec, 09:00 Oslo time.",
-   "Best next step: where to get it and how to prepare, below."
-  ],
-  "headlines": [
-   {
-    "title": "Mega Man: Dual Override launches April 23, 2027, with two ways to pick a robot fight",
-    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBPbU00Wk1xQWV5TDRqMkdZWkxYTE1VOE1leEp5Nm93MkRsd3otQXZIazJ4ZFZSN1lDck1YTExmRXY5dFBtUjBfZ0RpUlBhQjlr?oc=5",
-    "outlet": "Digg",
-    "dt": "2026-12-16T08:00:00+00:00"
-   },
-   {
-    "title": "Mega Man: Dual Override Game's Trailer Reveals Robot Masters, April 23 Release",
-    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNajJvbEN4bXVyaWFLQjRuSlM4WUR2Y0pPemJubm5MelR6VHlMLXpTY1FGRldkQVBxOXpLTHVWb1hmS01CTmsyb1cwNVFJNG5zWTBXc01obGpiRmtvTW1MM1pHNTRCN1JaUTkxdnd3N1NxaWltS1kzZW1KcmRYaDFCLVp1VzB3aXh4Q2lLd2JTYUgtTndtVi15TTRYcUx4U0p2bE5iWDZ3Mk9SNXU5MHZTSVMyOG9reTg2b0RwSkVEX290SEVfUkxmQUN5UQ?oc=5",
-    "outlet": "Anime News Network",
-    "dt": "2026-12-17T22:00:00+00:00"
-   },
-   {
-    "title": "Capcom dates Mega Man: Dual Override for April 23, 2027, from $39.99",
-    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNUVFnQmczNFBaNi1Cc2R3dnpyUDRpMUphekl0VW1JSjk0VG1GdFlLejRWMzlCV1V3Q21yV1dSRjllS1I3S29leDJocUFFSnZmTGc1UHBSd2ZONVJBN1FMc3JQUXY4OHhZX25WWjZ3ZzVRUDF0cGJONXQxSjU3RElaVUdwOFNQZjRHZFE?oc=5",
-    "outlet": "PPC Land",
-    "dt": "2026-12-17T21:55:41+00:00"
-   },
-   {
-    "title": "Mega Man Dual Override release date: April 23, 2027",
-    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNVEw4UkFTeUhMWGY2UDVMZXY1VWZ6WmxYbWpYVHN1SzJ6TC1mWHlTRGI4OTZqTExtM2MzX3NXWHBBN2UwSVNkUW91WFN6aXAyWEpOOGRqWFpKRjRld2dRVF83VmQ4REpseHFjdnA4U0pFNjRNanZGRHh6bkFTRUdhc3VnUFQyVVh0QnNwRi03UTFYaDV0?oc=5",
-    "outlet": "Everything Edinburgh",
-    "dt": "2026-12-17T21:05:55+00:00"
-   },
-   {
-    "title": "Mega Man: Dual Override Release Date Set for April 23, 2027",
-    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9kQ09QX0U5ZFhQMVZkQ2lSX0VqOHBMSEpuUVJKZ3pVZy10SjN3UDl3alRLem5sRXB5d1I5ZFpNSVptbE1veTF4QXpxOFlYUUtnS3FxSkZ0ZExqc2Y2TkM1QTEzNVZpQ191QXJxSk40Q1V3Y0FfN2c?oc=5",
-    "outlet": "GodisaGeek.com",
-    "dt": "2026-12-17T19:50:59+00:00"
-   },
-   {
-    "title": "Mega Man: Dual Override coming April 2027, trailer reveals Sand Woman and Build Men",
-    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOaDAzNW9ZZ0dsQUpwTWMteFpUTW1WX2xCSWQ4M1V3QW51VjFMUmRuUWF6ZC1YY2paOXFIYl8zWUVOWk15VTZHaG56aElLSjZIOGZYNDlfcnFpZm1GcDBSRXllVlRhbHZMYlRjeEt0RllYWlN2UVRiOUxTUXE2V3ZNdElrQTVqY3B5aUwxbmN6MFJRQVhJdVZaUWxFN3YyRXk4cGxuVVBFcXBlQ3RybWR6aTJaeG5qZ0ZkWFhfbk5IeS0?oc=5",
-    "outlet": "Nintendo Wire",
-    "dt": "2026-12-17T17:46:52+00:00"
-   },
-   {
-    "title": "Let's Rock and Roll! Mega Man: Dual Override releases April 23rd",
-    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQRjctNnM3dXRBUWRxYXF0OHRJUEZxNDlheTR6Vk41TkhkdTNRcHpPMVJRN2g3dF9jTmlycmpjVk9uSmx0YnVBdDdTUjVuZkNFWVNsUFd3YThjMkRLM1ByQ3BQMkFSRU5SSHJMdDRFT0ZhS3ppQzZEMHhMNWpJWUkxTlpuX3p0UUJzM3lnZGd0S3ZRMjVRZkE?oc=5",
-    "outlet": "GamingTrend",
-    "dt": "2026-12-17T17:31:02+00:00"
-   },
-   {
-    "title": "Mega Man: Dual Override Release Date Announced",
-    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQUzgzU21zc2dzb1ljbGx3QklmbjVEQW9yTUZpajU2eVM0WEJydWMwY1p4aGtkRm9McE5IWXJ0RExlQ2NxNXF0VDE2WUFXa3dxNzVOcEVjR2tLVzJzWE9iZHRabkpKeWxaM3NZU2lRbllERkpmbUJmUWFIYTdaWENLRzA2enNFYk1yQ2N3MHlVdmZlUGhDY0VjM253?oc=5",
-    "outlet": "Crunchyroll",
-    "dt": "2026-12-17T17:24:00+00:00"
-   }
-  ],
-  "then_now": [
-   "In 1987, Mega Man arrived on Nintendo Entertainment System. Today, Mega Man: Dual Override launches April 23, 2027, with two ways to pick a robot fight carries the same spark. A small start and a big family, and both are loved.",
-   "Then, we waited for the next magazine. Now the news reaches every player at once, and 54 outlets are already sharing this one.",
-   "Want to feel the then and the now yourself? Mega Man Legacy Collection 2 (2017) is playable today: Native Nintendo Switch release."
-  ],
-  "tips": [
-   {
-    "h": "Check the eShop page",
-    "p": "The game's Nintendo eShop page shows the release date, file size, languages and age rating, which is handy for families."
-   },
-   {
-    "h": "Pre-purchase and pre-load",
-    "p": "Many eShop games can be bought before launch and downloaded early, so they are ready the moment the clock strikes."
-   },
-   {
-    "h": "Free up space",
-    "p": "Look in System Settings > Data Management before launch day so the download never has to wait."
-   },
-   {
-    "h": "Start with the basics",
-    "p": "Play the opening hour slowly. Most Nintendo games teach their best tricks gently at the start."
-   }
-  ],
-  "meaning": [
-   "A release means a new adventure is ready to start. A little preparation (space, a pre-load, a free evening) makes day one feel wonderful.",
-   "For Mega Man fans it is a lovely reason to revisit a favourite, try something new, and share the moment with a friend."
-  ],
-  "play_today": [
-   {
-    "fr": "mega-man",
-    "slug": "mega-man",
-    "title": "Mega Man",
-    "year": 1987,
-    "why": "Mega Man is a platformer from Capcom, first released in 1987 on Nintendo Entertainment System. It is a bright,…"
-   },
-   {
-    "fr": "mega-man",
-    "slug": "mega-man-zero-zx-legacy-collection",
-    "title": "Mega Man Zero/ZX Legacy Collection",
-    "year": 2020,
-    "why": "Step into Mega Man Zero/ZX Legacy Collection, a collection from Capcom first released in 2020 on Nintendo Switch,…"
-   },
-   {
-    "fr": "mega-man",
-    "slug": "mega-man-battle-network-legacy-collection",
-    "title": "Mega Man Battle Network Legacy Collection",
-    "year": 2023,
-    "why": "Mega Man Battle Network Legacy Collection is a collection developed by Capcom and first released in 2023 on Nintendo…"
-   },
-   {
-    "fr": "mega-man",
-    "slug": "mega-man-star-force-legacy-collection",
-    "title": "Mega Man Star Force Legacy Collection",
-    "year": 2026,
-    "why": "From its 2026 debut on Nintendo Switch, Mega Man Star Force Legacy Collection has been a collection that fans of…"
-   }
-  ],
-  "faq": [
-   [
-    "What is trending in Mega Man today?",
-    "Digg shares “Mega Man: Dual Override launches April 23, 2027, with two ways to pick a robot fight”, and 54 outlets are covering it. Every source is linked on this page."
-   ],
-   [
-    "Where can I play Mega Man games today?",
-    "Mega Man Star Force Legacy Collection is a lovely pick: Native Nintendo Switch release. Our series pages list where every game can be played on Nintendo Switch and Switch 2."
-   ],
-   [
-    "How do I follow Mega Man news?",
-    "Subscribe to the Mega Man trending RSS feed on this site, read Ray's weekly Switch 2 Sunday newsletter, and follow X @RRendalsvik for live reactions."
-   ]
-  ],
-  "video": null,
-  "tags": [
-   "Mega Man",
-   "release news",
-   "Nintendo",
-   "Switch 2",
-   "trending"
-  ],
-  "created": "2026-12-17T12:58:05.407423+00:00",
-  "updated": "2026-12-17T23:01:42.390283+00:00",
-  "score": 74,
-  "peak_score": 80,
-  "short_url": "https://tinyurl.com/rr-mega-man-override-dual",
-  "style_tag": "positive-heartfelt-juxtaposition-helpful",
-  "facts": [
-   "Capcom announced Mega Man: Dual Override at the Mega Man 39th anniversary special.",
-   "Release date: 23 April 2027, on Nintendo Switch 2 and Nintendo Switch, and also on PlayStation 5, PlayStation 4, Xbox Series X|S, Xbox One and PC.",
-   "On Nintendo: look for it on Nintendo Switch 2 and Nintendo Switch. The Switch 2 physical edition is a game-key card, so the box holds a download key rather than the full game data.",
-   "Two heroes: you can play as Mega Man or Proto Man, each with his own fighting style.",
-   "New Override system: your robot can push past its limiters for a short burst of strength, so timing it well is part of the fun.",
-   "Custom Chips: a new system that lets you change and improve your robot's abilities, so you can build a setup that suits how you play.",
-   "Standard Edition: $39.99 / €39.99. Deluxe Edition: $49.99 / €49.99. Pre-orders are open now."
-  ],
-  "facts_sources": [
-   [
-    "Capcom store news, 17 Dec",
-    "https://us-store.captown.capcom.com/blogs/news/0000043"
-   ],
-   [
-    "PlayStation Blog, 16 Dec",
-    "https://blog.playstation.com/2026/12/16/mega-man-dual-override-launches-april-23-on-ps5-ps4/"
-   ],
-   [
-    "Xbox Wire, 16 Dec",
-    "https://news.xbox.com/en-us/2026/12/16/mega-man-dual-override-launches-april-23-2027-for-xbox/"
-   ],
-   [
-    "Gematsu, 16 Dec",
-    "https://www.gematsu.com/2026/12/mega-man-dual-override-launches-april-23-2027"
-   ]
-  ]
  },
  {
   "slug": "zelda-ocarina-legend-dec17",
@@ -2052,134 +2192,6 @@
   "score": 55,
   "peak_score": 55,
   "short_url": "https://tinyurl.com/rr-pokemon-pokemon30-lavender",
-  "style_tag": "positive-heartfelt-juxtaposition-helpful"
- },
- {
-  "slug": "pokemon-wonderful-waters-dec17",
-  "lane": "pokemon",
-  "topic": "pokemon",
-  "topic_name": "Pokémon",
-  "etype": "release",
-  "key": "pokemon|release|wonderful-waters",
-  "title": "Pokémon TCG: Wonderful Waters Mini Tin",
-  "h1": "Pokémon release news: where to get it and how to prepare",
-  "desc": "Pokémon TCG: Wonderful Waters Mini Tin: explained kindly, with then and now, practical tips and what it means for players.",
-  "lead": [
-   "Pokémon is the talk of the Nintendo community today: Pokemon.com shares “Pokémon TCG: Wonderful Waters Mini Tin”. Here is the friendly version, with where to get it and how to prepare.",
-   "From the first Pokémon days to this morning's headline: “Pokémon TCG: Wonderful Waters Mini Tin”. Ray explains it kindly, with tips you can use tonight.",
-   "One headline, a whole community smiling: “Pokémon TCG: Wonderful Waters Mini Tin”. Here is what it means for players and how to enjoy it.",
-   "Small news, big smiles: “Pokémon TCG: Wonderful Waters Mini Tin”. Then and now, practical tips and where to find it, all in one place."
-  ],
-  "quick": [
-   "What: Pokémon TCG: Wonderful Waters Mini Tin (Pokemon.com).",
-   "Who is sharing it: 3 outlets, including an official Nintendo source.",
-   "First spotted: 17 Dec, 14:16 Oslo time.",
-   "Best next step: where to get it and how to prepare, below."
-  ],
-  "headlines": [
-   {
-    "title": "Pokémon TCG: Wonderful Waters Mini Tin",
-    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQYm1RZVFrenJTUHVGcjNJMVRDd3RGY05EYXVWNV9hQ2MwejhVZ2hDWHFNalNQcXRnSXp3Q25sVTRyUFBpSmhzLVg2aWdOY1ZkV0lxUVl2eTVuWUwzTUtJajM4d0tQQVZtVlhSUG5rU3VtRUlMdTd1cGM2SDRBclgwdTB5aGlPd28?oc=5",
-    "outlet": "Pokemon.com",
-    "dt": "2026-12-17T17:21:50+00:00"
-   },
-   {
-    "title": "Pokemon TCG: Stacking Tin (Q1 2027) Revealed",
-    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZ2pWTjltbEs5OWRwYTRHRllEZGZOUlZ6b3VXeHhNYXJ6dkVPeTRnMm9Id09SVE5ERFdLa3dzRFNOWjYzb2FVS05qS0NTY3ViNVlOMUh4VGIzb1JBZV9WZGFQekVrVl9HZ2pBVkR6cWJ3SDNzWnRUT21yVUd3Ml91T2hYTU8?oc=5",
-    "outlet": "PokeGuardian",
-    "dt": "2026-12-17T16:24:55+00:00"
-   },
-   {
-    "title": "This Pokémon TCG: Mega Forces Tin is 27% off at Amazon and arrives before Christmas",
-    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1DdFdTN1BLZVFNS3hkNU9wSFRJZllGNE9na0lkemkzVEd6dk1hYjYxdlVTZjhrVDlKOExwc045c0JITnpjTEdvTmMwVDZBamc2LURNLWwyMnpoSkxWbzJZVHRWblcybW9LYlppTUZDZnFIeXlmMmpmaVZR?oc=5",
-    "outlet": "Mashable",
-    "dt": "2026-12-17T13:16:29+00:00"
-   }
-  ],
-  "then_now": [
-   "In 1996, Pokémon Red and Blue arrived on Game Boy. Today, Pokémon TCG: Wonderful Waters Mini Tin carries the same spark. A small start and a big family, and both are loved.",
-   "Then, we waited for the next magazine. Now the news reaches every player at once, and 3 outlets are already sharing this one.",
-   "Want to feel the then and the now yourself? Pokémon Yellow (1998) is playable today: Switch remake: Pokémon: Let's Go, Pikachu! and Let's Go, Eevee! (Nintendo Switch, 2018).."
-  ],
-  "tips": [
-   {
-    "h": "Check the eShop page",
-    "p": "The game's Nintendo eShop page shows the release date, file size, languages and age rating, which is handy for families."
-   },
-   {
-    "h": "Pre-purchase and pre-load",
-    "p": "Many eShop games can be bought before launch and downloaded early, so they are ready the moment the clock strikes."
-   },
-   {
-    "h": "Free up space",
-    "p": "Look in System Settings > Data Management before launch day so the download never has to wait."
-   },
-   {
-    "h": "Start with the basics",
-    "p": "Play the opening hour slowly. Most Nintendo games teach their best tricks gently at the start."
-   }
-  ],
-  "meaning": [
-   "A release means a new adventure is ready to start. A little preparation (space, a pre-load, a free evening) makes day one feel wonderful.",
-   "For Pokémon fans it is a lovely reason to revisit a favourite, try something new, and share the moment with a friend."
-  ],
-  "play_today": [
-   {
-    "fr": "pokemon",
-    "slug": "pokemon-yellow",
-    "title": "Pokémon Yellow",
-    "year": 1998,
-    "why": "First released in 1998 on Game Boy, Pokémon Yellow brings a role-playing adventure full of Pokémon charm. Developed…"
-   },
-   {
-    "fr": "pokemon",
-    "slug": "pokemon-legends-z-a",
-    "title": "Pokémon Legends: Z-A",
-    "year": 2025,
-    "why": "Step into Pokémon Legends: Z-A, a role-playing adventure from Game Freak first released in 2025 on Nintendo Switch…"
-   },
-   {
-    "fr": "pokemon",
-    "slug": "pokemon-champions",
-    "title": "Pokémon Champions",
-    "year": 2026,
-    "why": "Pokémon Champions is a strategy game from The Pokémon Works, first released in 2026 on Nintendo Switch. It is a…"
-   },
-   {
-    "fr": "pokemon",
-    "slug": "pokemon-pokopia",
-    "title": "Pokémon Pokopia",
-    "year": 2026,
-    "why": "Pokémon Pokopia is a simulation game developed by Game Freak and first released in 2026 on Nintendo Switch 2. It…"
-   }
-  ],
-  "faq": [
-   [
-    "What is trending in Pokémon today?",
-    "Pokemon.com shares “Pokémon TCG: Wonderful Waters Mini Tin”, and 3 outlets are covering it. Every source is linked on this page."
-   ],
-   [
-    "Where can I play Pokémon games today?",
-    "Pokémon Pokopia is a lovely pick: Native Nintendo Switch 2 release. Our series pages list where every game can be played on Nintendo Switch and Switch 2."
-   ],
-   [
-    "How do I follow Pokémon news?",
-    "Subscribe to the Pokémon trending RSS feed on this site, read Ray's weekly Switch 2 Sunday newsletter, and follow X @RRendalsvik for live reactions."
-   ]
-  ],
-  "video": null,
-  "tags": [
-   "Pokémon",
-   "release news",
-   "Nintendo",
-   "Switch 2",
-   "trending"
-  ],
-  "created": "2026-12-17T17:31:13.422542+00:00",
-  "updated": "2026-12-17T17:31:13.422542+00:00",
-  "score": 73,
-  "peak_score": 73,
-  "short_url": "https://tinyurl.com/rr-pokemon-wonderful-waters",
   "style_tag": "positive-heartfelt-juxtaposition-helpful"
  },
  {
