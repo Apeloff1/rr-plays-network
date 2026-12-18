@@ -1,5 +1,133 @@
 [
  {
+  "slug": "zelda-ocarina-castle-dec17",
+  "lane": "zelda",
+  "topic": "zelda",
+  "topic_name": "Zelda",
+  "etype": "sale",
+  "key": "zelda|news|ocarina-castle",
+  "title": "Zelda eShop sale today (18 Dec 2026): how to make the most of it",
+  "h1": "Zelda eShop sale: how to make the most of it",
+  "desc": "Zelda : Ocarina of Time - Quick Sketch #zelda #game #nintendo #fanart #sketch: explained kindly, with then and now, practical tips and what it means for players.",
+  "lead": [
+   "Zelda is the talk of the Nintendo community today: NewsBreak: Local News & Alerts shares “Zelda : Ocarina of Time - Quick Sketch #zelda #game #nintendo #fanart #sketch”. Here is the friendly version, with how to make the most of it.",
+   "From the first Zelda days to this morning's headline: “Zelda : Ocarina of Time - Quick Sketch #zelda #game #nintendo #fanart #sketch”. Ray explains it kindly, with tips you can use tonight.",
+   "One headline, a whole community smiling: “Zelda : Ocarina of Time - Quick Sketch #zelda #game #nintendo #fanart #sketch”. Here is what it means for players and how to enjoy it.",
+   "Small news, big smiles: “Zelda : Ocarina of Time - Quick Sketch #zelda #game #nintendo #fanart #sketch”. Then and now, practical tips and where to find it, all in one place."
+  ],
+  "quick": [
+   "What: Zelda : Ocarina of Time - Quick Sketch #zelda #game #nintendo #fanart #sketch (NewsBreak: Local News & Alerts).",
+   "Who is sharing it: 11 outlets.",
+   "First spotted: 16 Dec, 03:11 Oslo time.",
+   "Best next step: how to make the most of it, below."
+  ],
+  "headlines": [
+   {
+    "title": "Zelda : Ocarina of Time - Quick Sketch #zelda #game #nintendo #fanart #sketch",
+    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPV0xxLVdtNmR1aGhaNm9qT2ZpWEFYTjA5bXVSSEVTNmY3c0RuNzFOVFFmOHUyb2ZXR1J0VFlUQ2xsRTdzRjBSUVdVeUlFU3lsaURIYXBzbnBTRUNFbm5nWTR2MnUwRHNlTGxmdFBwWnBDVnMzaXN5bjl1ODI2b3huSTU1RXZ0UU9QSGZ3N2hEMjg3c3lEazRwNDgxbUZ3cE9ucV9pUC1vUDMweF85aWVhVzVRdzlxOFkzSFlibWhBSjdyTm1uRDdoWnJTTVNQSXM?oc=5",
+    "outlet": "NewsBreak: Local News & Alerts",
+    "dt": "2026-12-16T02:11:46+00:00"
+   },
+   {
+    "title": "Zelda: Ocarina of Time on Switch 2 Costs $62.99 on Cartridge, $54.99 Digital",
+    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNaUt3elpWSGxSUVhUYWNDanQ3Q001RXpLMl9pbGZ5MUxZbnlaa0pZdzdlRGJWYUp3MXpsWGo4NmU4ZkF4dXh4Z0prdUNZc3lUa1JnT1ZQaGFkODFRcXNxam9BWlpGUzFNTGFKRUQ0WXZlMDg4U0N6aWRaV3kwM3Fyd0tPTGtWdml2WXBOeUJNTmVMWjh6UXc?oc=5",
+    "outlet": "Happy Gamer",
+    "dt": "2026-12-17T16:52:41+00:00"
+   },
+   {
+    "title": "The Legend of Zelda: Ocarina of Time Remake",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1WNm5ibmlWRWFoaW1aVVl3TTJ5aVhVaXFyOUpkaUppN0VyMHBxNktrYjlCQWFZZkpvWHZJOWFpX3VvYVRka2gxN24tMkpOcW9LSVBpVTFxdERidmFtZVk1NUY0bFo1MXJTaTFLTUVocDVvUnBDaFE?oc=5",
+    "outlet": "Polygon.com",
+    "dt": "2026-12-17T16:17:57+00:00"
+   },
+   {
+    "title": "The Legend of Zelda: Ocarina of Time Free Download Released for Nintendo Switch Online",
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVmlBX25sNWdaUEQxQWtXTjFHZGpSazNEeV9abEJhc2h5bG1xZGRsaXlhS3RLOWpGTXVZWmdFRHpIMlFsRUQ0RDdqejRPbWxoY1ZBRndTRnZkZm55djZkNzNsQ0xVaV9EdDNEOFlFOWFmOHRkWW5mN0drSF9jbTlSMFlzX09CRWZkZVZNRWljeGxBUU1VS0hKdW0xM3RFWVRJczVZaUR6YnNmUk0zUUNtUUh3Sm1EZlE?oc=5",
+    "outlet": "ComicBook.com",
+    "dt": "2026-12-17T13:57:39+00:00"
+   },
+   {
+    "title": "Zelda Ocarina of Time Nintendo Switch Online icons now available",
+    "link": "https://mynintendonews.com/2026/12/17/zelda-ocarina-of-time-nintendo-switch-online-icons-now-available/",
+    "outlet": "My Nintendo News",
+    "dt": "2026-12-17T11:09:40+00:00"
+   },
+   {
+    "title": "Zelda: Ocarina of Time Drops New Exclusive Release December 21",
+    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOTlo1aWhZaXk5SzhXQXc2X2pGUWRBaHlVY3k1eXdyZjFETzlHSVpwamZRMWcwU0FRajljN2g0RFdaNWptdjdYRnVuUkRLYV9KUm43YmRrMVZqTTM5QU9UZzF5aUNqU05DclUtLWJUeEtKYzYwUml0NDkwX1ZQUGY5Q0Y5V1RYWEoxX2c?oc=5",
+    "outlet": "Comic Book Resources",
+    "dt": "2026-12-17T02:30:12+00:00"
+   },
+   {
+    "title": "Zelda: Ocarina of Time icons now available for Switch Online members (UPDATE)",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNSUlteHBlMXMxSkFQLUg3UDA4d0ZtQTJmQWFFbGFDMF9OYUd4RFFOc05mUDJwS2dJZUhJeXA0amc4WDRjaUFoaWVxTDM5YVpIdDRrVWhRbVUxbkdReXh4Qk5BMEljR2h6YjVoVE1JUUlnLWxLMXpDZzdxVzVmbzNvb3REYi1BR0hBN05udGdoV2tEdXBucG5EX2VFRnZzaktodTZ5bTJBOS1zWFZSN3p2Zmx3?oc=5",
+    "outlet": "GoNintendo",
+    "dt": "2026-12-17T02:27:58+00:00"
+   },
+   {
+    "title": "Zelda: Ocarina of Time amiibo unlocks (Switch 2 remake)",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxObFk2VTY5anoyV2ZDVEtrMWVHMkV1bmRNQ3JqVF9MOHkza3lINXRPZmQ2OEdQWUZ5YW1qM1pMLTk5MGp2NnlTUXE5cVpRbGdocldZVFdYOEJyblZxZlZCWGVGRF9xUUNvS2xZYnFDOElOeDZia2VUWkk2QzBXYTNwR3FlQTRnR1NCd1QwelpnM21vSEk?oc=5",
+    "outlet": "Nintendo Life",
+    "dt": "2026-12-16T22:13:27+00:00"
+   }
+  ],
+  "then_now": [
+   "In 1986 The Legend of Zelda opened a hand-drawn map of Hyrule on the Famicom Disk System, and the NES release came in that famous gold cartridge; today Breath of the Wild and Tears of the Kingdom have Nintendo Switch 2 Editions, so the same sense of wonder runs on the newest hardware.",
+   "Then, we waited for the next magazine. Now the news reaches every player at once, and 11 outlets are already sharing this one."
+  ],
+  "tips": [
+   {
+    "h": "Check the end date",
+    "p": "Every Nintendo eShop sale page shows when the price ends, so you can plan without rushing."
+   },
+   {
+    "h": "Use your wishlist",
+    "p": "Games on your eShop wishlist are the easiest to spot when they drop in price."
+   },
+   {
+    "h": "Try before you buy",
+    "p": "Many games have free demos in the eShop, which is a lovely way to be sure."
+   },
+   {
+    "h": "Prices differ by region",
+    "p": "Sale prices and dates can be different in each country's eShop, so check the store for your own region."
+   }
+  ],
+  "meaning": [
+   "A sale means a smaller price for a big adventure, a gentle way to try something new.",
+   "For Zelda fans it is a lovely reason to revisit a favourite, try something new, and share the moment with a friend."
+  ],
+  "play_today": [],
+  "faq": [
+   [
+    "What is trending in Zelda today?",
+    "NewsBreak: Local News & Alerts shares “Zelda : Ocarina of Time - Quick Sketch #zelda #game #nintendo #fanart #sketch”, and 11 outlets are covering it. Every source is linked on this page."
+   ],
+   [
+    "Where can I play Zelda games today?",
+    "Our series pages list where every game can be played on Nintendo Switch and Switch 2."
+   ],
+   [
+    "How do I follow Zelda news?",
+    "Subscribe to the Zelda trending RSS feed on this site, read Ray's weekly Switch 2 Sunday newsletter, and follow X @RRendalsvik for live reactions."
+   ]
+  ],
+  "video": null,
+  "tags": [
+   "Zelda",
+   "eShop sale",
+   "Nintendo",
+   "Switch 2",
+   "trending"
+  ],
+  "created": "2026-12-17T22:08:59.142722+00:00",
+  "updated": "2026-12-18T01:06:28.650874+00:00",
+  "score": 64,
+  "peak_score": 64,
+  "short_url": "https://tinyurl.com/rr-zelda-ocarina-castle-dec17",
+  "style_tag": "positive-heartfelt-juxtaposition-helpful"
+ },
+ {
   "slug": "switch-2-uncensored-dispatch-dec18",
   "lane": "switch-2",
   "topic": "switch-2",
@@ -17,8 +145,8 @@
   ],
   "quick": [
    "What: Fully uncensored version of Dispatch coming to Switch and Switch 2 (GoNintendo).",
-   "Who is sharing it: 3 outlets.",
-   "First spotted: 17 Dec, 22:47 Oslo time.",
+   "Who is sharing it: 4 outlets.",
+   "First spotted: 17 Dec, 22:48 Oslo time.",
    "Best next step: where to get it and how to prepare, below."
   ],
   "headlines": [
@@ -26,7 +154,13 @@
     "title": "Fully uncensored version of Dispatch coming to Switch and Switch 2",
     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOUmxnVDVBZXdtdEc5OVdjczVrdnZFNnZTaHlMWkZfbDNIaFdYM2pMQmx1eFBQWWNjdVdwb2s5X2dsNWRSMG84RER1UDZnaEctdFBjeUUyT2JDektKUUVpSHhucmlqMGExUXVFVi1fNGRaaXRFaXBMR0xyZ2xwaUQ2SVMza3Z1bFFiZWNJMm1GQzVyb3puUVM2cURPckJHblJFcHpPZEpBTQ?oc=5",
     "outlet": "GoNintendo",
-    "dt": "2026-12-17T21:47:58+00:00"
+    "dt": "2026-12-17T21:48:51+00:00"
+   },
+   {
+    "title": "Dispatch Uncensored Version Announced for Nintendo Switch and Switch 2",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWkFuWDV3anNYczhtb0ZLNXdiM29PSzk3UEZCX3h5ZHdSX1dmckphcXJTOHdpRDE4dVZyc2NOMFhteXZndTZxZG80Vk5vemMxUGdLUlc4emNOWG1TVVp0UFJIVkZxQTV2ZGVuakx2RE9nODMtVDFDd1I0Y0ZLOU1CSUYwMUFycWpieWdYYzBXR0FJRExGelRtcXBMbERqVlZpUmdlZmRGY1RPZw?oc=5",
+    "outlet": "Final Weapon",
+    "dt": "2026-12-18T00:54:32+00:00"
    },
    {
     "title": "AdHoc Studio to bring uncensored Dispatch to Nintendo Switch and Switch 2",
@@ -43,7 +177,7 @@
   ],
   "then_now": [
    "In 2017 the first Nintendo Switch clicked its Joy-Con into place; since 5 June 2025 Nintendo Switch 2 carries that same couch-to-anywhere idea further.",
-   "Then, news like this travelled by magazine and playground chat. Now 3 outlets are sharing it within hours, and you can catch up in a minute right here."
+   "Then, news like this travelled by magazine and playground chat. Now 4 outlets are sharing it within hours, and you can catch up in a minute right here."
   ],
   "tips": [
    {
@@ -71,7 +205,7 @@
   "faq": [
    [
     "What is trending in Switch 2 today?",
-    "GoNintendo shares “Fully uncensored version of Dispatch coming to Switch and Switch 2”, and 3 outlets are covering it. Every source is linked on this page."
+    "GoNintendo shares “Fully uncensored version of Dispatch coming to Switch and Switch 2”, and 4 outlets are covering it. Every source is linked on this page."
    ],
    [
     "Where can I play Switch 2 games today?",
@@ -91,10 +225,120 @@
    "trending"
   ],
   "created": "2026-12-18T00:11:21.889527+00:00",
-  "updated": "2026-12-18T00:11:21.889527+00:00",
-  "score": 56,
-  "peak_score": 56,
+  "updated": "2026-12-18T01:06:28.650874+00:00",
+  "score": 75,
+  "peak_score": 75,
   "short_url": "https://tinyurl.com/rr-switch-2-uncensored-dec18",
+  "style_tag": "positive-heartfelt-juxtaposition-helpful"
+ },
+ {
+  "slug": "eshop-deals-spotlights-phoenixx-dec18",
+  "lane": "eshop-deals",
+  "topic": "eshop-deals",
+  "topic_name": "eShop deals",
+  "etype": "sale",
+  "key": "eshop-deals|sale|spotlights-phoenixx",
+  "title": "eShop deals eShop sale today (18 Dec 2026): how to make the most of it",
+  "h1": "eShop deals eShop sale: how to make the most of it",
+  "desc": "Phoenixx Unveils Holiday Sale With Up to 50% Off and Spotlights Three New Titles: explained kindly, with then and now, practical tips and what it means for players.",
+  "lead": [
+   "eShop deals is the talk of the Nintendo community today: Games Press shares “Phoenixx Unveils Holiday Sale With Up to 50% Off and Spotlights Three New Titles”. Here is the friendly version, with how to make the most of it.",
+   "From the first eShop deals days to this morning's headline: “Phoenixx Unveils Holiday Sale With Up to 50% Off and Spotlights Three New Titles”. Ray explains it kindly, with tips you can use tonight.",
+   "One headline, a whole community smiling: “Phoenixx Unveils Holiday Sale With Up to 50% Off and Spotlights Three New Titles”. Here is what it means for players and how to enjoy it.",
+   "Small news, big smiles: “Phoenixx Unveils Holiday Sale With Up to 50% Off and Spotlights Three New Titles”. Then and now, practical tips and where to find it, all in one place."
+  ],
+  "quick": [
+   "What: Phoenixx Unveils Holiday Sale With Up to 50% Off and Spotlights Three New Titles (Games Press).",
+   "Who is sharing it: 4 outlets.",
+   "First spotted: 16 Dec, 02:46 Oslo time.",
+   "Best next step: how to make the most of it, below."
+  ],
+  "headlines": [
+   {
+    "title": "Phoenixx Unveils Holiday Sale With Up to 50% Off and Spotlights Three New Titles",
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPcDBjSExuallnUmQ0Z0xQLWhtRjJmamg2bDliNXFVN2EwTXZuZlNJUzlwSFNUeHpUZkFyU3JHQ2FVekg3LXNKQkpWWUsxbGlxYmFwWU1menNzeFBKRWVlYkFrX1hfd25sQXQxY0tyNFlZVlEyU1NWUUJUVFQ1Z3N2VTFxdHlpZVM3SURHb0kxXzVLTnoyZ1Q5WWRoQmRUb3lYVWtXMmZ3?oc=5",
+    "outlet": "Games Press",
+    "dt": "2026-12-16T01:46:58+00:00"
+   },
+   {
+    "title": "Nintendo Launches Holiday Sale for Switch and Switch 2 Games",
+    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1YQXNaZVdrRHljRFR2elJuZHJSNDZsaEFnRldFdWJwSWpvczFyU0VienFoSnNldjFoZ0ViZVdMaENqcWdsWndMVG1md0kxVUhUbWRhTHE4UkVab3o0ZXJ2RU55VmFLWG1USUJTLTVBdTFpckE?oc=5",
+    "outlet": "BeritaJejaring.co.id",
+    "dt": "2026-12-18T01:02:45+00:00"
+   },
+   {
+    "title": "Nintendo’s Holiday Sale on the Switch, Switch 2 eShop kicks off, with more to come",
+    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPMlRKQWUtWnpVMVNiTDRnVG9SNGc5Szh1SFNuM0lOS1VCMWdUZHlMMGhDd2ctWkNrNmRacXhqU3hRa3FpbEpyNnJtcW01WFJZUGNsTDhJekw4N3h5U0dVSWxTTVpTSkNJUVZIc3lwdHdPa08xc3ZUc24yVGVybmhQcGthSHlNc2lGeElpYVMyUEZGRkNsOTJwUGdMZ3ZGMVM4eUpKSw?oc=5",
+    "outlet": "Vooks",
+    "dt": "2026-12-17T15:20:44+00:00"
+   },
+   {
+    "title": "Nintendo’s Holiday Sale Includes up to 50% off Select Switch 2 Games for a Limited Time",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPNDE2MUFQR290UDVDYldfbURrTjEzZ2NnUTgtcGdMX2xRallmSGN6bUJFVERIYXlFb1hVa1d2ZEVFbmhHcVpab0N0R2hVbTdxTS1CNFdQVHRpWFA5aHlTMEd4Nkk4Nlg5OThWNEhXd3E0cUw3RjMxNVcxemc3VktVTXF2aWdOMGRkUmFCNUFyQXJkSnZiMW1IY3JPMzVBN0U2eGJOUWozeUV1dVhtcUJOYkZPbTQ?oc=5",
+    "outlet": "IGN",
+    "dt": "2026-12-16T14:36:41+00:00"
+   },
+   {
+    "title": "Nintendo Holiday Sale is Live: $50 Off Switch 2 Consoles and Games",
+    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxONVRPV3VUbnQyWVZOclBYNS0yaTJVMXQ5dFd3UWI0TjBMTFk0NTkxRG5FekJkS0dnWndYdVBzN0RfaHpROHVMMDhuRl84SkdFeTAydGxHc09mV0pCbnZscHBob1l1Q3JhS1ZJOGhTc0Q2WDMwVnZITzNpaHc4RU9KSklNZkxSM3N1ckE2VQ?oc=5",
+    "outlet": "IGN",
+    "dt": "2026-12-16T11:19:40+00:00"
+   }
+  ],
+  "then_now": [
+   "In 2011 the Nintendo eShop opened its doors on the 3DS; today eShop sales on Switch and Switch 2 let one small budget stretch into several adventures.",
+   "Then, we waited for the next magazine. Now the news reaches every player at once, and 4 outlets are already sharing this one."
+  ],
+  "tips": [
+   {
+    "h": "Check the end date",
+    "p": "Every Nintendo eShop sale page shows when the price ends, so you can plan without rushing."
+   },
+   {
+    "h": "Use your wishlist",
+    "p": "Games on your eShop wishlist are the easiest to spot when they drop in price."
+   },
+   {
+    "h": "Try before you buy",
+    "p": "Many games have free demos in the eShop, which is a lovely way to be sure."
+   },
+   {
+    "h": "Prices differ by region",
+    "p": "Sale prices and dates can be different in each country's eShop, so check the store for your own region."
+   }
+  ],
+  "meaning": [
+   "A sale means a smaller price for a big adventure, a gentle way to try something new.",
+   "For eShop deals fans it is a lovely reason to revisit a favourite, try something new, and share the moment with a friend."
+  ],
+  "play_today": [],
+  "faq": [
+   [
+    "What is trending in eShop deals today?",
+    "Games Press shares “Phoenixx Unveils Holiday Sale With Up to 50% Off and Spotlights Three New Titles”, and 4 outlets are covering it. Every source is linked on this page."
+   ],
+   [
+    "Where can I play eShop deals games today?",
+    "Our series pages list where every game can be played on Nintendo Switch and Switch 2."
+   ],
+   [
+    "How do I follow eShop deals news?",
+    "Subscribe to the eShop deals trending RSS feed on this site, read Ray's weekly Switch 2 Sunday newsletter, and follow X @RRendalsvik for live reactions."
+   ]
+  ],
+  "video": null,
+  "tags": [
+   "eShop deals",
+   "eShop sale",
+   "Nintendo",
+   "Switch 2",
+   "trending"
+  ],
+  "created": "2026-12-18T01:06:28.650874+00:00",
+  "updated": "2026-12-18T01:06:28.650874+00:00",
+  "score": 76,
+  "peak_score": 76,
+  "short_url": "https://tinyurl.com/rr-eshop-deals-spotlights",
   "style_tag": "positive-heartfelt-juxtaposition-helpful"
  },
  {
@@ -623,116 +867,6 @@
     "https://www.gematsu.com/2026/12/mega-man-dual-override-launches-april-23-2027"
    ]
   ]
- },
- {
-  "slug": "zelda-ocarina-castle-dec17",
-  "lane": "zelda",
-  "topic": "zelda",
-  "topic_name": "Zelda",
-  "etype": "news",
-  "key": "zelda|news|ocarina-castle",
-  "title": "Zelda news today (17 Dec 2026): what it means and how to jump in",
-  "h1": "Zelda news: what it means and how to jump in",
-  "desc": "Random: Did You Know This Hyrule Castle Gate Secret In Ocarina Of Time?: explained kindly, with then and now, practical tips and what it means for players.",
-  "lead": [
-   "Zelda is the talk of the Nintendo community today: Nintendo Life shares “Random: Did You Know This Hyrule Castle Gate Secret In Ocarina Of Time?”. Here is the friendly version, with what it means and how to jump in.",
-   "From the first Zelda days to this morning's headline: “Random: Did You Know This Hyrule Castle Gate Secret In Ocarina Of Time?”. Ray explains it kindly, with tips you can use tonight.",
-   "One headline, a whole community smiling: “Random: Did You Know This Hyrule Castle Gate Secret In Ocarina Of Time?”. Here is what it means for players and how to enjoy it.",
-   "Small news, big smiles: “Random: Did You Know This Hyrule Castle Gate Secret In Ocarina Of Time?”. Then and now, practical tips and where to find it, all in one place."
-  ],
-  "quick": [
-   "What: Random: Did You Know This Hyrule Castle Gate Secret In Ocarina Of Time? (Nintendo Life).",
-   "Who is sharing it: 4 outlets.",
-   "First spotted: 16 Dec, 14:45 Oslo time.",
-   "Best next step: what it means and how to jump in, below."
-  ],
-  "headlines": [
-   {
-    "title": "Random: Did You Know This Hyrule Castle Gate Secret In Ocarina Of Time?",
-    "link": "https://www.nintendolife.com/news/2026/12/random-did-you-know-this-hyrule-castle-gate-secret-in-ocarina-of-time",
-    "outlet": "Nintendo Life",
-    "dt": "2026-12-16T13:45:00+00:00"
-   },
-   {
-    "title": "Zelda: Ocarina of Time on Switch 2 Costs $62.99 on Cartridge, $54.99 Digital",
-    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNaUt3elpWSGxSUVhUYWNDanQ3Q001RXpLMl9pbGZ5MUxZbnlaa0pZdzdlRGJWYUp3MXpsWGo4NmU4ZkF4dXh4Z0prdUNZc3lUa1JnT1ZQaGFkODFRcXNxam9BWlpGUzFNTGFKRUQ0WXZlMDg4U0N6aWRaV3kwM3Fyd0tPTGtWdml2WXBOeUJNTmVMWjh6UXc?oc=5",
-    "outlet": "Happy Gamer",
-    "dt": "2026-12-17T16:52:41+00:00"
-   },
-   {
-    "title": "The Legend of Zelda: Ocarina of Time Remake",
-    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1WNm5ibmlWRWFoaW1aVVl3TTJ5aVhVaXFyOUpkaUppN0VyMHBxNktrYjlCQWFZZkpvWHZJOWFpX3VvYVRka2gxN24tMkpOcW9LSVBpVTFxdERidmFtZVk1NUY0bFo1MXJTaTFLTUVocDVvUnBDaFE?oc=5",
-    "outlet": "Polygon.com",
-    "dt": "2026-12-17T16:17:57+00:00"
-   },
-   {
-    "title": "Zelda Ocarina of Time Nintendo Switch Online icons now available",
-    "link": "https://mynintendonews.com/2026/12/17/zelda-ocarina-of-time-nintendo-switch-online-icons-now-available/",
-    "outlet": "My Nintendo News",
-    "dt": "2026-12-17T11:09:40+00:00"
-   },
-   {
-    "title": "Zelda: Ocarina of Time amiibo unlocks (Switch 2 remake)",
-    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxObFk2VTY5anoyV2ZDVEtrMWVHMkV1bmRNQ3JqVF9MOHkza3lINXRPZmQ2OEdQWUZ5YW1qM1pMLTk5MGp2NnlTUXE5cVpRbGdocldZVFdYOEJyblZxZlZCWGVGRF9xUUNvS2xZYnFDOElOeDZia2VUWkk2QzBXYTNwR3FlQTRnR1NCd1QwelpnM21vSEk?oc=5",
-    "outlet": "Nintendo Life",
-    "dt": "2026-12-16T20:16:52+00:00"
-   }
-  ],
-  "then_now": [
-   "In 1986 The Legend of Zelda opened a hand-drawn map of Hyrule on the Famicom Disk System, and the NES release came in that famous gold cartridge; today Breath of the Wild and Tears of the Kingdom have Nintendo Switch 2 Editions, so the same sense of wonder runs on the newest hardware.",
-   "Then, we waited for the next magazine. Now the news reaches every player at once, and 4 outlets are already sharing this one."
-  ],
-  "tips": [
-   {
-    "h": "Read the original story",
-    "p": "Each headline on this page links straight to its source, so you get the details first-hand."
-   },
-   {
-    "h": "Follow the topic",
-    "p": "Subscribe to this lane's RSS feed and new stories land in your reader the moment they are explained here."
-   },
-   {
-    "h": "See where to play",
-    "p": "Our series pages show where each game can be played today on Nintendo Switch and Switch 2."
-   },
-   {
-    "h": "Talk about it live",
-    "p": "Ray reacts to Nintendo news live on X @RRendalsvik, and friendly questions are always welcome."
-   }
-  ],
-  "meaning": [
-   "Fresh news means more to look forward to. The headlines below link to every original source.",
-   "For Zelda fans it is a lovely reason to revisit a favourite, try something new, and share the moment with a friend."
-  ],
-  "play_today": [],
-  "faq": [
-   [
-    "What is trending in Zelda today?",
-    "Nintendo Life shares “Random: Did You Know This Hyrule Castle Gate Secret In Ocarina Of Time?”, and 4 outlets are covering it. Every source is linked on this page."
-   ],
-   [
-    "Where can I play Zelda games today?",
-    "Our series pages list where every game can be played on Nintendo Switch and Switch 2."
-   ],
-   [
-    "How do I follow Zelda news?",
-    "Subscribe to the Zelda trending RSS feed on this site, read Ray's weekly Switch 2 Sunday newsletter, and follow X @RRendalsvik for live reactions."
-   ]
-  ],
-  "video": null,
-  "tags": [
-   "Zelda",
-   "news",
-   "Nintendo",
-   "Switch 2",
-   "trending"
-  ],
-  "created": "2026-12-17T22:08:59.142722+00:00",
-  "updated": "2026-12-17T22:08:59.142722+00:00",
-  "score": 58,
-  "peak_score": 58,
-  "short_url": "https://tinyurl.com/rr-zelda-ocarina-castle-dec17",
-  "style_tag": "positive-heartfelt-juxtaposition-helpful"
  },
  {
   "slug": "zelda-ocarina-legend-dec17",
