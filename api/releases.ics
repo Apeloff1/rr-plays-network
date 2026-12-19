@@ -5,7 +5,7 @@ X-WR-CALNAME:Nintendo dates by RR Plays
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:nso-dec-20261222@rrplays
-DTSTAMP:20261218T220220Z
+DTSTAMP:20261219T051813Z
 DTSTART;VALUE=DATE:20261222
 SUMMARY:Nintendo Classics: SNES additions
 DESCRIPTION:Mr. Nutz\, Dragon View and Umihara Kawase joined the Super Nintendo Entertainment System – Nintendo Classics line-up for Switch Online members Source: https://www.nintendo.com/us/whatsnew/new-updates-for-the-nintendo-classics-library-of-games-dec-2026/ Follow Ray on X: https://x.com/RRendalsvik
@@ -13,7 +13,7 @@ URL:https://apeloff1.github.io/rr-plays-network/releases/
 END:VEVENT
 BEGIN:VEVENT
 UID:ravd-1-20270107@rrplays
-DTSTAMP:20261218T220220Z
+DTSTAMP:20261219T051813Z
 DTSTART;VALUE=DATE:20270107
 SUMMARY:Metroid Ravenous Direct
 DESCRIPTION:Nintendo says it airs 7 January at 6 a.m. PST (15:00 Oslo) with roughly 15 minutes of new information Source: https://www.nintendo.com/us/whatsnew/tune-in-to-the-metroid-ravenous-direct-on-jan-7-at-6am-pt/ Follow Ray on X: https://x.com/RRendalsvik
@@ -21,7 +21,7 @@ URL:https://apeloff1.github.io/rr-plays-network/releases/
 END:VEVENT
 BEGIN:VEVENT
 UID:rav-14-20270128@rrplays
-DTSTAMP:20261218T220220Z
+DTSTAMP:20261219T051813Z
 DTSTART;VALUE=DATE:20270128
 SUMMARY:Metroid Ravenous
 DESCRIPTION:Nintendo's store page lists it for 28 January 2027 on Switch 2\, with Samus stranded on an unfamiliar moon Source: https://www.nintendo.com/us/store/products/metroid-ravenous-switch-2/ Follow Ray on X: https://x.com/RRendalsvik
@@ -29,7 +29,7 @@ URL:https://apeloff1.github.io/rr-plays-network/releases/
 END:VEVENT
 BEGIN:VEVENT
 UID:zelda-41-20270221@rrplays
-DTSTAMP:20261218T220220Z
+DTSTAMP:20261219T051813Z
 DTSTART;VALUE=DATE:20270221
 SUMMARY:The Legend of Zelda
 DESCRIPTION:The first game launched on 21 February 1986 for the Famicom Disk System in Japan Source: https://en.wikipedia.org/wiki/The_Legend_of_Zelda_(video_game) Follow Ray on X: https://x.com/RRendalsvik
@@ -37,7 +37,7 @@ URL:https://apeloff1.github.io/rr-plays-network/releases/
 END:VEVENT
 BEGIN:VEVENT
 UID:hwa-7-20270225@rrplays
-DTSTAMP:20261218T220220Z
+DTSTAMP:20261219T051813Z
 DTSTART;VALUE=DATE:20270225
 SUMMARY:Hyrule Warriors: Age of Calamity – Definitive Edition
 DESCRIPTION:Nintendo dates it for 25 February 2027 on Switch 2 Source: https://www.nintendo.com/sg/news/article/5J7H0wFR4HoYaH14KipxRJ Follow Ray on X: https://x.com/RRendalsvik
@@ -45,7 +45,7 @@ URL:https://apeloff1.github.io/rr-plays-network/releases/
 END:VEVENT
 BEGIN:VEVENT
 UID:pokeday-20270227@rrplays
-DTSTAMP:20261218T220220Z
+DTSTAMP:20261219T051813Z
 DTSTART;VALUE=DATE:20270227
 SUMMARY:Pokémon Day
 DESCRIPTION:Pokémon Red and Green launched in Japan on 27 February 1996\, which is why fans celebrate Pokémon Day today Source: https://www.pokemon.com/us/pokemon-news/tags/pokemon-day Follow Ray on X: https://x.com/RRendalsvik
@@ -53,7 +53,7 @@ URL:https://apeloff1.github.io/rr-plays-network/releases/
 END:VEVENT
 BEGIN:VEVENT
 UID:switch-10-20270303@rrplays
-DTSTAMP:20261218T220220Z
+DTSTAMP:20261219T051813Z
 DTSTART;VALUE=DATE:20270303
 SUMMARY:Nintendo Switch
 DESCRIPTION:The original Switch launched on 3 March 2017\, the same day as The Legend of Zelda: Breath of the Wild Source: https://en.wikipedia.org/wiki/Nintendo_Switch Follow Ray on X: https://x.com/RRendalsvik
@@ -61,7 +61,7 @@ URL:https://apeloff1.github.io/rr-plays-network/releases/
 END:VEVENT
 BEGIN:VEVENT
 UID:kirby-date-20270304@rrplays
-DTSTAMP:20261218T220220Z
+DTSTAMP:20261219T051813Z
 DTSTART;VALUE=DATE:20270304
 SUMMARY:Kirby and the World Beyond
 DESCRIPTION:Nintendo lists it for 4 March 2027 on Switch 2: Kirby teams up with Thelecia to explore beyond a giant wall around Dream Land Source: https://www.nintendo.com/us/store/products/kirby-and-the-world-beyond-switch-2/ Follow Ray on X: https://x.com/RRendalsvik
@@ -69,7 +69,7 @@ URL:https://apeloff1.github.io/rr-plays-network/releases/
 END:VEVENT
 BEGIN:VEVENT
 UID:mar10-20270310@rrplays
-DTSTAMP:20261218T220220Z
+DTSTAMP:20261219T051813Z
 DTSTART;VALUE=DATE:20270310
 SUMMARY:MAR10 Day
 DESCRIPTION:10 March reads MAR10\, so it has become Mario's day Source: https://en.wikipedia.org/wiki/Mario_Day Follow Ray on X: https://x.com/RRendalsvik
@@ -77,7 +77,7 @@ URL:https://apeloff1.github.io/rr-plays-network/releases/
 END:VEVENT
 BEGIN:VEVENT
 UID:gb-38-20270421@rrplays
-DTSTAMP:20261218T220220Z
+DTSTAMP:20261219T051813Z
 DTSTART;VALUE=DATE:20270421
 SUMMARY:Game Boy
 DESCRIPTION:The Game Boy launched in Japan on 21 April 1989 Source: https://en.wikipedia.org/wiki/Game_Boy Follow Ray on X: https://x.com/RRendalsvik
@@ -85,7 +85,7 @@ URL:https://apeloff1.github.io/rr-plays-network/releases/
 END:VEVENT
 BEGIN:VEVENT
 UID:mm-7-20270423@rrplays
-DTSTAMP:20261218T220220Z
+DTSTAMP:20261219T051813Z
 DTSTART;VALUE=DATE:20270423
 SUMMARY:Mega Man: Dual Override
 DESCRIPTION:Capcom dates it for 23 April 2027 Source: https://www.gematsu.com/2026/12/mega-man-dual-override-launches-april-23-2027 Follow Ray on X: https://x.com/RRendalsvik
@@ -93,7 +93,7 @@ URL:https://apeloff1.github.io/rr-plays-network/releases/
 END:VEVENT
 BEGIN:VEVENT
 UID:kirby-35-20270427@rrplays
-DTSTAMP:20261218T220220Z
+DTSTAMP:20261219T051813Z
 DTSTART;VALUE=DATE:20270427
 SUMMARY:Kirby
 DESCRIPTION:Kirby's Dream Land launched on Game Boy in Japan on 27 April 1992 Source: https://en.wikipedia.org/wiki/Kirby%27s_Dream_Land Follow Ray on X: https://x.com/RRendalsvik
@@ -101,7 +101,7 @@ URL:https://apeloff1.github.io/rr-plays-network/releases/
 END:VEVENT
 BEGIN:VEVENT
 UID:mk8dx-10-20270428@rrplays
-DTSTAMP:20261218T220220Z
+DTSTAMP:20261219T051813Z
 DTSTART;VALUE=DATE:20270428
 SUMMARY:Mario Kart 8 Deluxe
 DESCRIPTION:It launched on 28 April 2017 Source: https://en.wikipedia.org/wiki/Mario_Kart_8_Deluxe Follow Ray on X: https://x.com/RRendalsvik
@@ -109,7 +109,7 @@ URL:https://apeloff1.github.io/rr-plays-network/releases/
 END:VEVENT
 BEGIN:VEVENT
 UID:zfilm-4m-20270430@rrplays
-DTSTAMP:20261218T220220Z
+DTSTAMP:20261219T051813Z
 DTSTART;VALUE=DATE:20270430
 SUMMARY:The Legend of Zelda film
 DESCRIPTION:The live-action film is set for theatres worldwide on 30 April 2027\, directed by Wes Ball\, with Bo Bragason as Zelda and Benjamin Evan Ainsworth as Link Source: https://www.nintendo.co.jp/corporate/release/en/2026/260908.html Follow Ray on X: https://x.com/RRendalsvik
@@ -117,7 +117,7 @@ URL:https://apeloff1.github.io/rr-plays-network/releases/
 END:VEVENT
 BEGIN:VEVENT
 UID:s2-10d-20270605@rrplays
-DTSTAMP:20261218T220220Z
+DTSTAMP:20261219T051813Z
 DTSTART;VALUE=DATE:20270605
 SUMMARY:Nintendo Switch 2's 2nd birthday
 DESCRIPTION:Switch 2 launched on 5 June 2025 Source: https://en.wikipedia.org/wiki/Nintendo_Switch_2 Follow Ray on X: https://x.com/RRendalsvik
@@ -125,7 +125,7 @@ URL:https://apeloff1.github.io/rr-plays-network/releases/
 END:VEVENT
 BEGIN:VEVENT
 UID:arms-10-20270616@rrplays
-DTSTAMP:20261218T220220Z
+DTSTAMP:20261219T051813Z
 DTSTART;VALUE=DATE:20270616
 SUMMARY:ARMS
 DESCRIPTION:ARMS launched on 16 June 2017 Source: https://en.wikipedia.org/wiki/Arms_(video_game) Follow Ray on X: https://x.com/RRendalsvik
@@ -133,7 +133,7 @@ URL:https://apeloff1.github.io/rr-plays-network/releases/
 END:VEVENT
 BEGIN:VEVENT
 UID:sm64-20270623@rrplays
-DTSTAMP:20261218T220220Z
+DTSTAMP:20261219T051813Z
 DTSTART;VALUE=DATE:20270623
 SUMMARY:Super Mario 64
 DESCRIPTION:Super Mario 64 launched in Japan on 23 June 1996\, alongside the Nintendo 64 Source: https://en.wikipedia.org/wiki/Super_Mario_64 Follow Ray on X: https://x.com/RRendalsvik
