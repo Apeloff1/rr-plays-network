@@ -1,0 +1,254 @@
+{
+  "generated_at_cet": "2026-12-20T18:55:00+01:00",
+  "channel": "RR Plays Nintendo",
+  "intro_version": "v2-crimson-walnut-hybrid",
+  "videos_count": 6,
+  "videos": [
+    {
+      "slug": "01-zelda-movie-direct-12-22-2026",
+      "title": "The Legend of Zelda Movie Direct (Dec 22): Exact Times, Official Scope & What Is Not Included",
+      "category": "Nintendo Direct",
+      "published_date": "2026-12-20",
+      "duration_sec": 74.2,
+      "resolution": "1920x1080",
+      "fps": 60,
+      "intro_version": "v2-crimson-walnut-hybrid",
+      "thumbnail_url": "https://apeloff1.github.io/rr-plays-network/media/videos/01-zelda-movie-direct-12-22-2026-thumb.png",
+      "official_sources": [
+        "https://www.nintendo.com/us/nintendo-direct/12-22-2026/"
+      ],
+      "chapters": [
+        {
+          "time": "0:00",
+          "label": "RR Plays Intro"
+        },
+        {
+          "time": "0:02",
+          "label": "Proof & Official Summary"
+        },
+        {
+          "time": "0:14",
+          "label": "Official Direct Breakdown"
+        },
+        {
+          "time": "0:32",
+          "label": "What Changes For Nintendo Fans"
+        },
+        {
+          "time": "0:50",
+          "label": "Verification & Limits"
+        },
+        {
+          "time": "1:04",
+          "label": "Next Step & Official Source"
+        }
+      ],
+      "watch_url": "https://www.youtube.com/@battlebrothers9934"
+    },
+    {
+      "slug": "02-metroid-ravenous-direct-jan-7-2027",
+      "title": "Metroid Ravenous Direct Set For Jan 7 (15 Min) Before Jan 28 Switch 2 Launch — Official Details",
+      "category": "Nintendo Switch 2",
+      "published_date": "2026-12-20",
+      "duration_sec": 74.2,
+      "resolution": "1920x1080",
+      "fps": 60,
+      "intro_version": "v2-crimson-walnut-hybrid",
+      "thumbnail_url": "https://apeloff1.github.io/rr-plays-network/media/videos/02-metroid-ravenous-direct-jan-7-2027-thumb.png",
+      "official_sources": [
+        "https://www.nintendo.com/us/whatsnew/tune-in-to-the-metroid-ravenous-direct-on-jan-7-at-6am-pt/"
+      ],
+      "chapters": [
+        {
+          "time": "0:00",
+          "label": "RR Plays Intro"
+        },
+        {
+          "time": "0:02",
+          "label": "Proof & Official Summary"
+        },
+        {
+          "time": "0:14",
+          "label": "Official Story & Schedule Facts"
+        },
+        {
+          "time": "0:32",
+          "label": "What To Watch In The Jan 7 Direct"
+        },
+        {
+          "time": "0:50",
+          "label": "Verification & Limits"
+        },
+        {
+          "time": "1:04",
+          "label": "Next Step & Official Source"
+        }
+      ],
+      "watch_url": "https://www.youtube.com/@battlebrothers9934"
+    },
+    {
+      "slug": "03-the-duskbloods-switch-2-march-18-2027",
+      "title": "FromSoftware's The Duskbloods Locks March 18, 2027 Switch 2 Exclusive Launch + Limited Console",
+      "category": "Nintendo Switch 2",
+      "published_date": "2026-12-20",
+      "duration_sec": 74.2,
+      "resolution": "1920x1080",
+      "fps": 60,
+      "intro_version": "v2-crimson-walnut-hybrid",
+      "thumbnail_url": "https://apeloff1.github.io/rr-plays-network/media/videos/03-the-duskbloods-switch-2-march-18-2027-thumb.png",
+      "official_sources": [
+        "https://www.nintendo.com/us/whatsnew/fromsoftwares-the-duskbloods-launch-date-announced-at-the-game-awards-2026-coming-exclusively-for-nintendo-switch-2-on-march-18-2027/"
+      ],
+      "chapters": [
+        {
+          "time": "0:00",
+          "label": "RR Plays Intro"
+        },
+        {
+          "time": "0:02",
+          "label": "Proof & Official Summary"
+        },
+        {
+          "time": "0:14",
+          "label": "Confirmed Editions & Hardware"
+        },
+        {
+          "time": "0:32",
+          "label": "What Players Should Verify First"
+        },
+        {
+          "time": "0:50",
+          "label": "Verification & Limits"
+        },
+        {
+          "time": "1:04",
+          "label": "Next Step & Official Source"
+        }
+      ],
+      "watch_url": "https://www.youtube.com/@battlebrothers9934"
+    },
+    {
+      "slug": "04-nintendo-classics-snes-dec-2026-update",
+      "title": "Nintendo Classics Dec 2026 Update: 3 Super NES Titles Added To Switch & Switch 2",
+      "category": "Nintendo Classics",
+      "published_date": "2026-12-20",
+      "duration_sec": 74.2,
+      "resolution": "1920x1080",
+      "fps": 60,
+      "intro_version": "v2-crimson-walnut-hybrid",
+      "thumbnail_url": "https://apeloff1.github.io/rr-plays-network/media/videos/04-nintendo-classics-snes-dec-2026-update-thumb.png",
+      "official_sources": [
+        "https://www.nintendo.com/us/whatsnew/new-updates-for-the-nintendo-classics-library-of-games-dec-2026/"
+      ],
+      "chapters": [
+        {
+          "time": "0:00",
+          "label": "RR Plays Intro"
+        },
+        {
+          "time": "0:02",
+          "label": "Proof & Official Summary"
+        },
+        {
+          "time": "0:14",
+          "label": "All 3 Added Super NES Games"
+        },
+        {
+          "time": "0:32",
+          "label": "How To Access Them Right Now"
+        },
+        {
+          "time": "0:50",
+          "label": "Verification & Limits"
+        },
+        {
+          "time": "1:04",
+          "label": "Next Step & Official Source"
+        }
+      ],
+      "watch_url": "https://www.youtube.com/@battlebrothers9934"
+    },
+    {
+      "slug": "05-minecraft-switch-2-mouse-mode-deep-freeze",
+      "title": "Minecraft On Switch 2 Adds Joy-Con 2 Mouse Mode & Expanded World Storage (Deep Freeze Drop)",
+      "category": "Switch 2 Features",
+      "published_date": "2026-12-20",
+      "duration_sec": 74.2,
+      "resolution": "1920x1080",
+      "fps": 60,
+      "intro_version": "v2-crimson-walnut-hybrid",
+      "thumbnail_url": "https://apeloff1.github.io/rr-plays-network/media/videos/05-minecraft-switch-2-mouse-mode-deep-freeze-thumb.png",
+      "official_sources": [
+        "https://www.nintendo.com/us/whatsnew/a-new-way-to-play-minecraft-on-nintendo-switch-2/"
+      ],
+      "chapters": [
+        {
+          "time": "0:00",
+          "label": "RR Plays Intro"
+        },
+        {
+          "time": "0:02",
+          "label": "Proof & Official Summary"
+        },
+        {
+          "time": "0:14",
+          "label": "What Changed In Deep Freeze"
+        },
+        {
+          "time": "0:32",
+          "label": "Practical Setup For Switch 2 Players"
+        },
+        {
+          "time": "0:50",
+          "label": "Verification & Limits"
+        },
+        {
+          "time": "1:04",
+          "label": "Next Step & Official Source"
+        }
+      ],
+      "watch_url": "https://www.youtube.com/@battlebrothers9934"
+    },
+    {
+      "slug": "06-spyro-a-realm-beyond-switch-2-april-2-2027",
+      "title": "Spyro: A Realm Beyond Soars April 2, 2027 On Switch 2 — Official Flight Mechanics & Editions",
+      "category": "Nintendo Switch 2",
+      "published_date": "2026-12-20",
+      "duration_sec": 74.2,
+      "resolution": "1920x1080",
+      "fps": 60,
+      "intro_version": "v2-crimson-walnut-hybrid",
+      "thumbnail_url": "https://apeloff1.github.io/rr-plays-network/media/videos/06-spyro-a-realm-beyond-switch-2-april-2-2027-thumb.png",
+      "official_sources": [
+        "https://www.nintendo.com/us/whatsnew/spyro-a-realm-beyond-soars-april-2-on-nintendo-switch-2/"
+      ],
+      "chapters": [
+        {
+          "time": "0:00",
+          "label": "RR Plays Intro"
+        },
+        {
+          "time": "0:02",
+          "label": "Proof & Official Summary"
+        },
+        {
+          "time": "0:14",
+          "label": "Confirmed Gameplay & Editions"
+        },
+        {
+          "time": "0:32",
+          "label": "Key Details Before Pre-Ordering"
+        },
+        {
+          "time": "0:50",
+          "label": "Verification & Limits"
+        },
+        {
+          "time": "1:04",
+          "label": "Next Step & Official Source"
+        }
+      ],
+      "watch_url": "https://www.youtube.com/@battlebrothers9934"
+    }
+  ]
+}

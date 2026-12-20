@@ -83,6 +83,58 @@ if(g&&A[g])go(g)})();</script>
 <nav class='pn' aria-label='Series navigation'><a class='sel prev' href='/rr-plays-network/mario/mario-kart-live-home-circuit/'><small>← Previous in Mario Kart</small>Mario Kart Live: Home Circuit</a></nav>
 <section class='reveal'><h2>Keep exploring</h2><p>Playing Mario Kart World live? Follow Ray on <a href='https://x.com/RRendalsvik' rel='noopener' data-goatcounter-click="x-follow-content" data-goatcounter-referrer="/rr-plays-network/mario/mario-kart-world/">X @RRendalsvik</a> for streams, polls and clips. See every game in <a href='/rr-plays-network/mario/mario-kart/'>Mario Kart</a> or the whole <a href='/rr-plays-network/mario/'>Mario Pages</a> guide, and catch the latest <a href='/rr-plays-network/mario/news/'>Mario news</a>.</p></section>
 <section class='sources'><h2>Sources</h2><ul><li><a href='https://en.wikipedia.org/wiki/Mario_Kart_World' rel='nofollow noopener'>en.wikipedia.org</a></li><li><a href='https://www.eurogamer.net/heres-how-mario-kart-worlds-grand-prix-and-free-roam-modes-work' rel='nofollow noopener'>www.eurogamer.net</a></li><li><a href='https://www.ign.com/articles/nintendo-switch-2-exclusive-mario-kart-world-every-playable-character-and-outfit-revealed' rel='nofollow noopener'>www.ign.com</a></li><li><a href='https://www.gamespot.com/articles/mario-kart-world-hands-on-the-conservative-switch-2-gets-a-bold-sequel/1100-6530583/' rel='nofollow noopener'>www.gamespot.com</a></li><li><a href='https://www.businesswire.com/news/home/20250416860422/en/Mario-Kart-World-Direct-Revs-up-New-Details-on-the-Biggest-Mario-Kart-Ever-Coming-to-Nintendo-Switch-2-at-Launch' rel='nofollow noopener'>www.businesswire.com</a></li></ul></section>
+<!-- RR-FUNNEL-CONV:START -->
+<!-- RR Plays Staged Drop-In Conversion Blocks & DK Pass 2 Split Widget (Ember Archive) -->
+<!-- Proof-first Ember Archive | Unofficial fan disclaimer | NOK 0 free-tier compliant -->
+
+<section class="rr-split-widget" aria-label="DK Pass 2 Three-Lap Split Calculator" style="background:#1D1230;border:1px solid rgba(200,182,255,0.28);border-radius:16px;padding:20px;color:#F8F7FC;max-width:680px;font-family:system-ui,sans-serif;">
+  <h3 style="margin:0 0 6px;color:#F59E0B;">DK Pass 2 Three-Lap Split Delta Calculator (v1.9.1+)</h3>
+  <p style="margin:0 0 14px;color:#B8AED0;font-size:0.9rem;">Enter your baseline and test lap times in seconds (same course &amp; kart loadout). Known fixture prefilled: -0.42s net gain.</p>
+  <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-bottom:12px;">
+    <label style="font-size:0.85rem;">Lap 1 Base (s)<input id="b1" type="number" step="0.01" value="38.40" style="width:100%;padding:8px;border-radius:8px;border:1px solid #C8B6FF;background:#0D0A14;color:#fff;"></label>
+    <label style="font-size:0.85rem;">Lap 2 Base (s)<input id="b2" type="number" step="0.01" value="37.90" style="width:100%;padding:8px;border-radius:8px;border:1px solid #C8B6FF;background:#0D0A14;color:#fff;"></label>
+    <label style="font-size:0.85rem;">Lap 3 Base (s)<input id="b3" type="number" step="0.01" value="37.85" style="width:100%;padding:8px;border-radius:8px;border:1px solid #C8B6FF;background:#0D0A14;color:#fff;"></label>
+    <label style="font-size:0.85rem;">Lap 1 Test (s)<input id="t1" type="number" step="0.01" value="38.35" style="width:100%;padding:8px;border-radius:8px;border:1px solid #F59E0B;background:#0D0A14;color:#fff;"></label>
+    <label style="font-size:0.85rem;">Lap 2 Test (s)<input id="t2" type="number" step="0.01" value="37.53" style="width:100%;padding:8px;border-radius:8px;border:1px solid #F59E0B;background:#0D0A14;color:#fff;"></label>
+    <label style="font-size:0.85rem;">Lap 3 Test (s)<input id="t3" type="number" step="0.01" value="37.85" style="width:100%;padding:8px;border-radius:8px;border:1px solid #F59E0B;background:#0D0A14;color:#fff;"></label>
+  </div>
+  <button type="button" onclick="rrCalcSplits()" style="background:#F59E0B;color:#0D0A14;border:none;border-radius:10px;padding:10px 16px;font-weight:700;cursor:pointer;">Calculate Net Delta</button>
+  <p id="rr-split-out" style="margin:12px 0 0;font-weight:700;color:#C8B6FF;">Fixture Result: Net delta -0.42s (Lap 1: -0.05s, Lap 2: -0.37s, Lap 3: +0.00s)</p>
+  <p style="margin:6px 0 0;font-size:0.8rem;color:#B8AED0;">Limit: Compare only identical patch versions and kart loadouts. Unofficial Nintendo fan tool by Ray.</p>
+</section>
+<script>
+function rrCalcSplits(){
+  var vals = ['b1','b2','b3','t1','t2','t3'].map(function(id){ return parseFloat(document.getElementById(id).value); });
+  var out = document.getElementById('rr-split-out');
+  if (vals.some(function(v){ return !isFinite(v) || v <= 0; })) {
+    out.textContent = 'Enter positive lap times in seconds (e.g. 38.40) for all six fields.';
+    return;
+  }
+  var d1 = vals[3]-vals[0], d2 = vals[4]-vals[1], d3 = vals[5]-vals[2], net = d1+d2+d3;
+  function fmt(n){ return (n >= 0 ? '+' : '') + n.toFixed(2) + 's'; }
+  out.textContent = 'Net delta ' + fmt(net) + ' (Lap 1: ' + fmt(d1) + ', Lap 2: ' + fmt(d2) + ', Lap 3: ' + fmt(d3) + ')';
+}
+</script>
+
+<section class="rr-end-bridge" aria-label="Optional Follow & Digest Bridges" style="margin-top:20px;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;max-width:680px;font-family:system-ui,sans-serif;">
+  <div style="background:#1D1230;border:1px solid rgba(200,182,255,0.24);border-radius:14px;padding:16px;color:#F8F7FC;">
+    <strong style="color:#F59E0B;">Switch 2 Sunday Digest</strong>
+    <p style="margin:6px 0 10px;font-size:0.88rem;color:#B8AED0;">One concise weekly Nintendo roundup with official source links and RSS/OPML feeds.</p>
+    <a href="/rr-plays-network/newsletter/?utm_source=rr_plays_site&utm_medium=conversion_block&utm_campaign=weekly_verified_digest&utm_content=footer_card" style="color:#C8B6FF;font-weight:700;">Open Newsletter &rarr;</a>
+  </div>
+  <div style="background:#1D1230;border:1px solid rgba(200,182,255,0.24);border-radius:14px;padding:16px;color:#F8F7FC;">
+    <strong style="color:#F59E0B;">X @RRendalsvik Hub</strong>
+    <p style="margin:6px 0 10px;font-size:0.88rem;color:#B8AED0;">Live streams, verified breaking Nintendo news, and daily proof cards.</p>
+    <a href="https://x.com/RRendalsvik" style="color:#C8B6FF;font-weight:700;">Follow @RRendalsvik &rarr;</a>
+  </div>
+  <div style="background:#1D1230;border:1px solid rgba(200,182,255,0.24);border-radius:14px;padding:16px;color:#F8F7FC;">
+    <strong style="color:#F59E0B;">Switch 2 Discord</strong>
+    <p style="margin:6px 0 10px;font-size:0.88rem;color:#B8AED0;">Share Time Trial splits, setup checks, and co-op rooms with Ray.</p>
+    <a href="https://discord.gg/n2mPDVCrST" style="color:#C8B6FF;font-weight:700;">Join Discord &rarr;</a>
+  </div>
+</section>
+
+<!-- RR-FUNNEL-CONV:END -->
 </main>
 <footer class="foot"><div class="wrap">
 <div class="cols">
