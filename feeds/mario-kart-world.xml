@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>RR Plays: Mario Kart World Proof Feed by Ray</title>
+  <link>https://apeloff1.github.io/rr-plays-network/mario/mario-kart-world/</link>
+  <atom:link href="https://apeloff1.github.io/rr-plays-network/feeds/mario-kart-world.xml" rel="self" type="application/rss+xml"/>
+  <atom:link rel="hub" href="https://pubsubhubbub.appspot.com/"/>
+  <description>Mario Kart World Switch 2 patch-driven route and split proof notes by Ray.</description>
+  <language>en</language>
+  <lastBuildDate>Sun, 20 Dec 2026 21:45:00 +0000</lastBuildDate>
+  <item>
+    <title>Mario Kart World: Revisit a patch-driven practice change from an already saved route</title>
+    <link>https://apeloff1.github.io/rr-plays-network/guides/feed-notes/n114-feed-revisit-a-patch-driven-practice-change-from-an-already/</link>
+    <guid isPermaLink="true">https://apeloff1.github.io/rr-plays-network/guides/feed-notes/n114-feed-revisit-a-patch-driven-practice-change-from-an-already/</guid>
+    <category>Mario Kart World</category>
+    <pubDate>Sun, 20 Dec 2026 21:45:00 +0000</pubDate>
+    <description>Whenever Nintendo ships a Mario Kart World patch (such as Ver. 1.9.0 / 1.9.1), re-run your saved baseline route with the exact same character and vehicle for 3 laps to verify whether shortcut physics, drift charge, or course boundaries shifted. (Checked 20 Dec 2026 · Mario Kart World (Nintendo Switch 2) — By Ray, unofficial Nintendo fan guide.)</description>
+  </item>
+</channel>
+</rss>

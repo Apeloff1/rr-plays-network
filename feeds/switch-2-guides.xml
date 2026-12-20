@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>RR Plays: Nintendo Switch 2 Guides Proof Feed by Ray</title>
+  <link>https://apeloff1.github.io/rr-plays-network/guides/proof/</link>
+  <atom:link href="https://apeloff1.github.io/rr-plays-network/feeds/switch-2-guides.xml" rel="self" type="application/rss+xml"/>
+  <atom:link rel="hub" href="https://pubsubhubbub.appspot.com/"/>
+  <description>Nintendo Switch 2 setup, capture, local time, and no-login proof reference notes by Ray.</description>
+  <language>en</language>
+  <lastBuildDate>Sun, 20 Dec 2026 21:45:00 +0000</lastBuildDate>
+  <item>
+    <title>Nintendo Switch 2 guides: jump to a replay moment without generic link hub detours</title>
+    <link>https://apeloff1.github.io/rr-plays-network/guides/feed-notes/n096-feed-jump-to-a-replay-moment-without-generic-link-hub-detou/</link>
+    <guid isPermaLink="true">https://apeloff1.github.io/rr-plays-network/guides/feed-notes/n096-feed-jump-to-a-replay-moment-without-generic-link-hub-detou/</guid>
+    <category>Nintendo Switch 2 guides</category>
+    <pubDate>Sun, 20 Dec 2026 21:45:00 +0000</pubDate>
+    <description>Link directly to the exact timestamped replay moment or canonical proof section using clean URL anchors (#) instead of forcing readers through three generic link-tree detours. (Checked 20 Dec 2026 · Nintendo Switch 2 · Global — By Ray, unofficial Nintendo fan guide.)</description>
+  </item>
+  <item>
+    <title>Nintendo Switch 2 guides: track a planned solo stream on the correct local time</title>
+    <link>https://apeloff1.github.io/rr-plays-network/guides/feed-notes/n097-feed-track-a-planned-solo-stream-on-the-correct-local-time/</link>
+    <guid isPermaLink="true">https://apeloff1.github.io/rr-plays-network/guides/feed-notes/n097-feed-track-a-planned-solo-stream-on-the-correct-local-time/</guid>
+    <category>Nintendo Switch 2 guides</category>
+    <pubDate>Sun, 20 Dec 2026 21:45:00 +0000</pubDate>
+    <description>Convert every planned solo stream or Nintendo Direct time into your own local time zone (for example CET/CEST, EST/EDT, JST) using an explicit UTC offset so you never miss a start by an hour during Daylight Saving shifts. (Checked 20 Dec 2026 · Nintendo Switch 2 · Global — By Ray, unofficial Nintendo fan guide.)</description>
+  </item>
+  <item>
+    <title>Nintendo Switch 2 guides: find a genuinely new guide update without joining Discord</title>
+    <link>https://apeloff1.github.io/rr-plays-network/guides/feed-notes/n098-feed-find-a-genuinely-new-guide-update-without-joining-disc/</link>
+    <guid isPermaLink="true">https://apeloff1.github.io/rr-plays-network/guides/feed-notes/n098-feed-find-a-genuinely-new-guide-update-without-joining-disc/</guid>
+    <category>Nintendo Switch 2 guides</category>
+    <pubDate>Sun, 20 Dec 2026 21:45:00 +0000</pubDate>
+    <description>Follow genuinely new RR Plays Switch 2 guide updates through open RSS 2.0, Atom 1.0, or OPML feeds — zero Discord server join, zero account creation, and zero chat clutter required. (Checked 20 Dec 2026 · Nintendo Switch 2 · Global — By Ray, unofficial Nintendo fan guide.)</description>
+  </item>
+  <item>
+    <title>Nintendo Switch 2 guides: save a one-page gaming reference on a console-adjacent phone</title>
+    <link>https://apeloff1.github.io/rr-plays-network/guides/feed-notes/n099-feed-save-a-one-page-gaming-reference-on-a-console-adjacent/</link>
+    <guid isPermaLink="true">https://apeloff1.github.io/rr-plays-network/guides/feed-notes/n099-feed-save-a-one-page-gaming-reference-on-a-console-adjacent/</guid>
+    <category>Nintendo Switch 2 guides</category>
+    <pubDate>Sun, 20 Dec 2026 21:45:00 +0000</pubDate>
+    <description>Save the RR Plays Proof Hub (/guides/proof/) as a single home-screen bookmark on a phone beside your Nintendo Switch 2 so every controller, camera, transfer, and split checklist loads in under 1 second with zero login. (Checked 20 Dec 2026 · Nintendo Switch 2 · Global — By Ray, unofficial Nintendo fan guide.)</description>
+  </item>
+  <item>
+    <title>Nintendo Switch 2 guides: pick one RR Plays tool when arriving with a named task</title>
+    <link>https://apeloff1.github.io/rr-plays-network/guides/feed-notes/n095-feed-pick-one-rr-plays-tool-when-arriving-with-a-named-task/</link>
+    <guid isPermaLink="true">https://apeloff1.github.io/rr-plays-network/guides/feed-notes/n095-feed-pick-one-rr-plays-tool-when-arriving-with-a-named-task/</guid>
+    <category>Nintendo Switch 2 guides</category>
+    <pubDate>Sun, 20 Dec 2026 21:45:00 +0000</pubDate>
+    <description>Arrive with a specific Nintendo Switch 2 task and jump straight to the matching RR Plays tool: use Proof Guides for quick hardware/mode checks, GitHub Releases for downloadable CSV split sheets, and Franchise Hubs for full game directories. (Checked 20 Dec 2026 · Nintendo Switch 2 · Global — By Ray, unofficial Nintendo fan guide.)</description>
+  </item>
+  <item>
+    <title>Nintendo Switch 2 guides: Make a no-login hub choose the specific game from the issue at hand</title>
+    <link>https://apeloff1.github.io/rr-plays-network/guides/feed-notes/n199-feed-make-a-no-login-hub-choose-the-specific-game-from-the/</link>
+    <guid isPermaLink="true">https://apeloff1.github.io/rr-plays-network/guides/feed-notes/n199-feed-make-a-no-login-hub-choose-the-specific-game-from-the/</guid>
+    <category>Nintendo Switch 2 guides</category>
+    <pubDate>Sun, 20 Dec 2026 21:45:00 +0000</pubDate>
+    <description>Start from the exact symptom or question you have right now — camera prompt, save transfer, lap split, or Starry Stage gate — and let the no-login RR Plays Proof Hub route you straight to the exact game guide without creating an account. (Checked 20 Dec 2026 · Nintendo Switch 2 · Global — By Ray, unofficial Nintendo fan guide.)</description>
+  </item>
+  <item>
+    <title>Nintendo Switch 2 guides: view a live stream only after finishing the exact guide</title>
+    <link>https://apeloff1.github.io/rr-plays-network/guides/feed-notes/n100-feed-view-a-live-stream-only-after-finishing-the-exact-guid/</link>
+    <guid isPermaLink="true">https://apeloff1.github.io/rr-plays-network/guides/feed-notes/n100-feed-view-a-live-stream-only-after-finishing-the-exact-guid/</guid>
+    <category>Nintendo Switch 2 guides</category>
+    <pubDate>Sun, 20 Dec 2026 21:45:00 +0000</pubDate>
+    <description>Finish the exact step-by-step guide first (with your console updated and save verified), and only then open a live stream or VOD if you want community hangouts or extra live demonstrations. (Checked 20 Dec 2026 · Nintendo Switch 2 · Global — By Ray, unofficial Nintendo fan guide.)</description>
+  </item>
+</channel>
+</rss>
