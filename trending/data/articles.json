@@ -142,6 +142,21 @@
    "Confirmed on an official Nintendo channel.",
    "Verified 2026-12-20 (Europe/Oslo). Regional eShop availability, edition differences, and release windows should be checked on your local Nintendo store page.",
    "Any details not explicitly stated in the linked primary sources below remain unconfirmed."
+  ],
+  "facts": [
+   "Coverage snapshot (Dec 20, 2026, Europe/Oslo CET): Gaming outlets reported on producer comments regarding future Pokémon Champions content updates and ongoing post-launch cadence.",
+   "Cadence caveat: Reported commentary discusses a roughly multi-month update rhythm, while specific release dates for upcoming waves have not been formally locked on Pokémon.com.",
+   "Cross-platform context: Pokémon Champions is designed around accessible battle play with Pokémon HOME connectivity — always confirm exact ruleset rotations inside the in-game news board and official Pokémon channels."
+  ],
+  "facts_sources": [
+   [
+    "Official Pokémon Portal",
+    "https://www.pokemon.com/us/"
+   ],
+   [
+    "My Nintendo News — Coverage",
+    "https://mynintendonews.com/2026/12/19/pokemon-champions-producer-talks-future-updates/"
+   ]
   ]
  },
  {
@@ -269,6 +284,17 @@
    "Confirmed on an official Nintendo channel.",
    "Verified 2026-12-20 (Europe/Oslo). Regional eShop availability, edition differences, and release windows should be checked on your local Nintendo store page.",
    "Any details not explicitly stated in the linked primary sources below remain unconfirmed."
+  ],
+  "facts": [
+   "Coverage snapshot (Dec 20, 2026, Europe/Oslo CET): Multiple gaming press outlets highlighted visual and character-model comparisons around the Wise Owl (Kaepora Gaebora) and Nintendo Switch 2 eShop availability.",
+   "Player verification note: Check your regional Nintendo eShop directly on Nintendo Switch 2 for current regional pricing, file size, and patch version before purchasing.",
+   "Nintendo Switch Online context: The original 1998 Nintendo 64 version of The Legend of Zelda: Ocarina of Time remains playable through Nintendo Switch Online + Expansion Pack (Nintendo 64 – Nintendo Classics)."
+  ],
+  "facts_sources": [
+   [
+    "Nintendo.com — Official Zelda Portal",
+    "https://www.nintendo.com/us/store/characters/zelda/"
+   ]
   ]
  },
  {
@@ -399,9 +425,26 @@
   "short_url": "https://tinyurl.com/rr-zelda-direct-legend-dec20",
   "style_tag": "positive-heartfelt-juxtaposition-helpful",
   "limits": [
-   "Confirmed on an official Nintendo channel.",
-   "Verified 2026-12-20 (Europe/Oslo). Regional eShop availability, edition differences, and release windows should be checked on your local Nintendo store page.",
-   "Any details not explicitly stated in the linked primary sources below remain unconfirmed."
+   "No game announcements: Nintendo's official 12.22.2026 Direct page explicitly notes that no video game information is included in this broadcast.",
+   "Runtime and exact cast/trailer breakdown are not published ahead of the 15:00 CET livestream; treat any unverified pre-air runtime leaks as unconfirmed.",
+   "Regional subtitle availability varies by Nintendo regional YouTube channel; pick Nintendo of Europe or Nintendo of America for English, or Nintendo Japan for Japanese."
+  ],
+  "facts": [
+   "Official schedule confirmed on Nintendo.com: The Legend of Zelda (Movie) Direct airs Tuesday, December 22, 2026 at 15:00 CET (6:00 AM PT / 9:00 AM ET / 14:00 GMT / 23:00 JST).",
+   "Format and scope: This presentation is dedicated specifically to the live-action The Legend of Zelda motion picture and delivers a first look at the film.",
+   "Explicit scope limit stated on the official Nintendo Direct page: no video game information will be included in this presentation.",
+   "Official watch channels: Nintendo.com's dedicated 12.22.2026 Direct page and official Nintendo YouTube channels (Nintendo of America, Nintendo of Europe, Nintendo Japan), with the full VOD replay remaining available immediately afterward.",
+   "Radar verification: Detected at score 88 across 31 outlets including an official Nintendo announcement, cross-verified on Nintendo.com on December 20, 2026 (Europe/Oslo CET)."
+  ],
+  "facts_sources": [
+   [
+    "Nintendo.com — The Legend of Zelda (Movie) Direct 12.22.2026",
+    "https://www.nintendo.com/us/nintendo-direct/12-22-2026/"
+   ],
+   [
+    "Nintendo Official YouTube Channel",
+    "https://www.youtube.com/@NintendoAmerica"
+   ]
   ]
  },
  {
