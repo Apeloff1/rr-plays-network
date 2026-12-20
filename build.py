@@ -484,7 +484,7 @@ def crumbs_html(crumbs):
 def ld_base(crumbs):
     person = {"@type": "Person", "@id": f"{BASE}/#ray", "name": "Ray", "alternateName": "RRendalsvik", "url": "https://x.com/RRendalsvik",
               "description": "Nintendo streamer and creator of the RR Plays fan network.", "sameAs": SAMEAS}
-    org = {"@type": "Organization", "@id": f"{BASE}/#org", "name": "RR Plays", "url": BASE + "/", "logo": f"{BASE}/media/cards/home.webp", "founder": {"@id": f"{BASE}/#ray"}, "sameAs": SAMEAS}
+    org = {"@type": "Organization", "@id": f"{BASE}/#org", "name": "RR Plays", "url": BASE + "/", "logo": {"@type": "ImageObject", "url": f"{BASE}/media/cards/home.webp", "width": 1200, "height": 630}, "founder": {"@id": f"{BASE}/#ray"}, "sameAs": SAMEAS}
     site = {"@type": "WebSite", "@id": f"{BASE}/#website", "url": f"{BASE}/", "name": "RR Plays Network", "inLanguage": ["en"] + LANGS,
             "description": "All-ages Nintendo fan guides, game facts and friendly news by Ray.", "publisher": {"@id": f"{BASE}/#org"},
             "potentialAction": {"@type": "SearchAction", "target": {"@type": "EntryPoint", "urlTemplate": f"{BASE}/?q={{search_term_string}}"}, "query-input": "required name=search_term_string"}}
@@ -558,6 +558,8 @@ def page(title, desc, canonical, body, crumbs, og_img=None, kind="website", grap
 <meta name="twitter:card" content="summary_large_image"><meta name="twitter:site" content="@RRendalsvik"><meta name="twitter:creator" content="@RRendalsvik">
 <meta name="twitter:title" content="{E(title)}"><meta name="twitter:description" content="{E(desc)}"><meta name="twitter:image" content="{og['abs']}"><meta name="twitter:image:alt" content="{E(og['alt'])}">
 {f'<meta property="article:author" content="https://x.com/RRendalsvik"><meta property="article:modified_time" content="{lastmod or TODAY.isoformat()}">' if kind == "article" else ""}
+<link rel="preconnect" href="https://gc.zgo.at" crossorigin>
+<link rel="dns-prefetch" href="https://i.ytimg.com">
 <link rel="preload" href="{P}/assets/fonts/anton.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="{P}/assets/site.css?v={ASSET_V}">
 <link rel="icon" href="{P}/assets/icon.svg" type="image/svg+xml">
@@ -1018,7 +1020,7 @@ def build_root(fr_counts, news_counts, groups_by_fr):
     body.insert(4, "<section class='reveal' id='languages'><h2>Ray's guides in your language</h2><div class='panel'><p>Every series guide, the most-loved game pages, the newsstand and Switch 2 Sunday are written for players in "
                 + str(len(LANGS)) + " more languages. Visitors are taken straight to their own language, and you can switch anytime with the language button at the top of every page.</p>"
                 + f"<div class='subnav' role='group' aria-label='Languages'>{langs}</div></div></section>")
-    write(os.path.join(OUT, "index.html"), page("RR Plays Network: Nintendo Game Guides, Facts & Switch 2 News by Ray", clip(v[0]), base, "\n".join(body), [("Home", f"{P}/")], og_img=hc, section="home", feed=f"{P}/news/feed.xml", images=imgs))
+    write(os.path.join(OUT, "index.html"), page("RR Plays: Nintendo Switch 2 News, Guides & Facts | Ray", "Proof-first Nintendo Switch 2 news, official Direct briefings, and 438 game guides across Pokémon, Mario, Zelda, Kirby, Metroid, Mega Man & Castlevania.", base, "\n".join(body), [("Home", f"{P}/")], og_img=hc, section="home", feed=f"{P}/news/feed.xml", images=imgs))
     reg("RR Plays Network home", base, "Home", "", 3)
     return imgs
 
@@ -1250,12 +1252,19 @@ def build_lang(lang, fr_counts, groups_by_fr, news_counts):
     return len(PAGES.get("lang:" + lang, []))
 
 # ---------------- llms.txt and robots ----------------
+SEARCH_BOTS = ["Googlebot", "Bingbot", "DuckDuckBot", "YandexBot", "Applebot"]
 AI_BOTS = ["GPTBot", "OAI-SearchBot", "ChatGPT-User", "PerplexityBot", "ClaudeBot", "Claude-SearchBot", "Google-Extended", "Applebot-Extended", "CCBot"]
 
 def robots_txt():
-    out = ["# RR Plays Network: all crawlers welcome, including AI search and assistant crawlers.", "User-agent: *", "Allow: /", ""]
-    for b in AI_BOTS: out += [f"User-agent: {b}", "Allow: /", ""]
-    out += [f"Sitemap: {BASE}/sitemap.xml", f"Sitemap: {BASE}/image-sitemap.xml"]
+    out = ["# RR Plays Network: all search engines and AI search crawlers welcome.", "User-agent: *", "Allow: /", ""]
+    for b in SEARCH_BOTS + AI_BOTS: out += [f"User-agent: {b}", "Allow: /", ""]
+    out += [
+        f"Sitemap: {BASE}/sitemap_index.xml",
+        f"Sitemap: {BASE}/sitemap.xml",
+        f"Sitemap: {BASE}/sitemap-news.xml",
+        f"Sitemap: {BASE}/sitemap-videos.xml",
+        f"Sitemap: {BASE}/sitemap-images.xml",
+    ]
     return "\n".join(out) + "\n"
 
 def build_llms(rows_by_fr, fr_counts):

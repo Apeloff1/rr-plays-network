@@ -214,3 +214,14 @@ html[data-theme="dark"] .ea-vcard .vmeta{color:#c4b5fd}
 .ea-checklist li{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:.7rem .9rem;line-height:1.5}
 .ea-checklist li b{color:var(--text)}
 @media (prefers-reduced-motion:reduce){.ea-visual,.ea-vcard,.ea-metric{transition:none!important;animation:none!important}}
+
+/* Proof-first Featured Snippet Table & Entity Topic Clusters */
+.proof-table{width:100%;border-collapse:collapse;margin:1rem 0;font-size:.93rem;background:#161224;color:#f5f3ff;border:1px solid #3b2d63;border-radius:12px;overflow:hidden}
+.proof-table caption{caption-side:top;text-align:left;font-weight:700;padding:.55rem .85rem;background:#231b3d;color:#fbbf24;font-size:.86rem;letter-spacing:.03em;text-transform:uppercase}
+.proof-table th,.proof-table td{padding:.65rem .85rem;border-bottom:1px solid #2b2147;text-align:left;vertical-align:top}
+.proof-table thead th{background:#1f1738;color:#c4b5fd;font-size:.82rem;text-transform:uppercase;letter-spacing:.04em}
+.proof-table tbody tr:last-child td,.proof-table tbody tr:last-child th{border-bottom:none}
+.proof-table a{color:#fbbf24}
+.entity-cluster{margin:1.25rem 0;padding:1rem 1.15rem;border:1px solid var(--line,#e2e8f0);border-radius:14px;background:var(--card,#fff)}
+.entity-cluster h2{margin-top:0}
+.entity-grid{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:.65rem}

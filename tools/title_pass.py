@@ -4,7 +4,7 @@
 trending layers, so every rebuild and the 6-hourly news refresh keep titles short."""
 
 import re, glob, os, html, collections
-MAX = 65
+MAX = 60
 SUFFIX = {
  " · {f} Game Facts, Release Dates & Switch Guide | RR Plays": [" · {f} Facts & Switch Guide", " · Facts & Switch Guide", " · {f} Facts", ""],
 }
@@ -51,7 +51,7 @@ def run(R):
         m = re.search(r"<title>(.*?)</title>", s, re.S)
         if not m: continue
         t = html.unescape(m.group(1))
-        if len(t) <= 70: continue
+        if len(t) <= 60: continue
         nt = shorten(t)
         if nt == t: continue
         s2 = s.replace(f"<title>{m.group(1)}</title>", f"<title>{html.escape(nt, quote=False)}</title>", 1)

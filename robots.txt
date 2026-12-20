@@ -1,5 +1,20 @@
-# RR Plays Network: all crawlers welcome, including AI search and assistant crawlers.
+# RR Plays Network: all search engines and AI search crawlers welcome.
 User-agent: *
+Allow: /
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: DuckDuckBot
+Allow: /
+
+User-agent: YandexBot
+Allow: /
+
+User-agent: Applebot
 Allow: /
 
 User-agent: GPTBot
@@ -29,5 +44,8 @@ Allow: /
 User-agent: CCBot
 Allow: /
 
+Sitemap: https://apeloff1.github.io/rr-plays-network/sitemap_index.xml
 Sitemap: https://apeloff1.github.io/rr-plays-network/sitemap.xml
-Sitemap: https://apeloff1.github.io/rr-plays-network/image-sitemap.xml
+Sitemap: https://apeloff1.github.io/rr-plays-network/sitemap-news.xml
+Sitemap: https://apeloff1.github.io/rr-plays-network/sitemap-videos.xml
+Sitemap: https://apeloff1.github.io/rr-plays-network/sitemap-images.xml

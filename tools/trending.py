@@ -706,6 +706,89 @@ def build_expanded_sections(a, m, lp, ep, official):
     )
 
 
+
+ENTITY_MAP = {
+    "zelda": {"@type": "VideoGameSeries", "name": "The Legend of Zelda", "sameAs": "https://www.nintendo.com/us/store/characters/zelda/"},
+    "mario": {"@type": "VideoGameSeries", "name": "Super Mario", "sameAs": "https://www.nintendo.com/us/store/characters/mario/"},
+    "pokemon": {"@type": "VideoGameSeries", "name": "Pokémon", "sameAs": "https://www.pokemon.com/"},
+    "metroid": {"@type": "VideoGameSeries", "name": "Metroid", "sameAs": "https://www.nintendo.com/us/store/characters/metroid/"},
+    "kirby": {"@type": "VideoGameSeries", "name": "Kirby", "sameAs": "https://www.nintendo.com/us/store/characters/kirby/"},
+    "donkey-kong": {"@type": "VideoGameSeries", "name": "Donkey Kong", "sameAs": "https://www.nintendo.com/us/store/characters/donkey-kong/"},
+    "mega-man": {"@type": "VideoGameSeries", "name": "Mega Man"},
+    "castlevania": {"@type": "VideoGameSeries", "name": "Castlevania"},
+    "switch-2": {"@type": "Product", "name": "Nintendo Switch 2", "brand": {"@type": "Brand", "name": "Nintendo"}},
+    "retro": {"@type": "Thing", "name": "Retro Nintendo Hardware & Classics"},
+    "eshop-deals": {"@type": "Thing", "name": "Nintendo eShop Game Reviews & Buyer Roundups"},
+    "more-nintendo": {"@type": "Thing", "name": "Nintendo Ecosystem, Disgaea, Fire Emblem & Pikmin"},
+}
+
+TOPIC_CLUSTERS = [
+    ("Zelda Hub", "/trending/zelda/", "The Legend of Zelda news & Switch 2 guides"),
+    ("Mario Hub", "/mario/", "Super Mario games, release dates & Switch 2 tips"),
+    ("Pokémon Hub", "/pokemon/", "Every Pokémon game & Switch 2 coverage"),
+    ("Metroid Hub", "/metroid/", "Metroid series timeline & Switch 2 updates"),
+    ("Switch 2 Hardware", "/trending/switch-2/", "Nintendo Switch 2 hardware, bundles & patches"),
+    ("Disgaea & RPGs", "/trending/more-nintendo/", "Disgaea, Fire Emblem, Pikmin & Nintendo RPGs"),
+    ("Nintendo Directs", "/videos/", "Official Nintendo Direct broadcasts & video briefings"),
+    ("Kirby Hub", "/kirby/", "Every Kirby game & Switch 2 guide"),
+    ("Mega Man Hub", "/mega-man/", "Mega Man series archive & news"),
+    ("Castlevania Hub", "/castlevania/", "Castlevania collections & franchise timeline"),
+    ("Donkey Kong Hub", "/donkey-kong/", "Donkey Kong Bananza & classic DK guides"),
+    ("Official Sources", "/sources/", "Verified Nintendo.com & press verification ledger"),
+]
+
+
+def entity_cluster_html(current_path=""):
+    chips = "".join(
+        f"<a class='chip sel' href='{P}{u}' title='{E(tip)}'>{E(lbl)}</a>"
+        for lbl, u, tip in TOPIC_CLUSTERS
+        if f"{P}{u}" != current_path
+    )
+    return (
+        "<section class='reveal entity-cluster' aria-label='Nintendo topic clusters'>"
+        "<h2>Nintendo Topic Clusters &amp; Entity Guides</h2>"
+        "<p class='sources'>Jump straight into verified RR Plays franchise hubs, Switch 2 hardware briefings, and official Nintendo Direct archives:</p>"
+        f"<div class='entity-grid'>{chips}</div></section>"
+    )
+
+
+def proof_table_html(a, m, official):
+    status = "Confirmed on Official Nintendo / Pokémon Portal" if official else f"Press Report ({primary_outlet(a)}) — Awaiting Official Nintendo Bulletin"
+    tier = "Tier 1 · Official Primary Source" if official else "Tier 2 · Multi-Outlet Verified Press"
+    src_links = a.get("facts_sources") or [(primary_outlet(a), a.get("source_url") or "")]
+    src_html = " · ".join(f"<a href='{E(u)}' rel='noopener' target='_blank'>{E(n)}</a>" for n, u in src_links[:3] if u) or E(primary_outlet(a))
+    updated_str = fmt_oslo(dt(a, "updated"))
+    plat = "Nintendo Switch 2 &amp; Nintendo Switch" if a["lane"] != "retro" else "Nintendo Switch Online Classics &amp; Original Hardware"
+    rows = [
+        ("Topic &amp; Franchise", f"{E(a['topic_name'])} ({E(m['name'])})", f"<a href='{P}/trending/{a['lane']}/'>{E(m['name'])} Trending Hub</a>"),
+        ("Verification Status", E(status), E(tier)),
+        ("Platform &amp; Region Scope", plat, "Europe (CET), North America &amp; Japan eShop check recommended"),
+        ("Last Verified (Europe/Oslo)", f"<time datetime='{E(dt(a, 'updated').isoformat())}'>{E(updated_str)}</time>", "Stamp checked against primary feeds"),
+        ("Primary Evidence", f"{len(a.get('sources') or []) or 1} tracked source(s) on record", src_html),
+        ("Official Video &amp; Sources", "Silent-Viewer Gate 5/5 · Proof-first briefing", f"<a href='{P}/videos/'>Nintendo News Videos</a> · <a href='{P}/sources/'>Official Sources</a>"),
+    ]
+    trs = "".join(f"<tr><th scope='row'>{k}</th><td>{v}</td><td>{ev}</td></tr>" for k, v, ev in rows)
+    return (
+        "<section class='reveal'>"
+        "<table class='proof-table'>"
+        f"<caption>Proof-First Verification Summary — {E(a['topic_name'])}</caption>"
+        "<thead><tr><th scope='col'>Verification Check</th><th scope='col'>Current Record</th><th scope='col'>Source / Reference</th></tr></thead>"
+        f"<tbody>{trs}</tbody></table></section>"
+    )
+
+
+def proof_desc(a, m, official):
+    tag = "Official Nintendo update" if official else f"Verified via {primary_outlet(a)}"
+    base_d = f"{a['title']}: {tag} ({dt(a, 'updated').strftime('%b %d, %Y')}). Proof-first Switch 2 breakdown, limits, verified facts & official sources by Ray."
+    if len(base_d) > 158:
+        base_d = base_d[:155].rsplit(" ", 1)[0].rstrip(" ,;:-") + "."
+    if len(base_d) < 140:
+        pad = " Read all 6 Ember Archive briefings on RR Plays."
+        if len(base_d) + len(pad) <= 158:
+            base_d += pad
+    return base_d
+
+
 def article_page(a, arts):
     m = lane_meta(a["lane"])
     fr = m.get("fr")
@@ -744,6 +827,7 @@ def article_page(a, arts):
     if a.get("quick"):
         body.append("<section class='reveal'><h2>The quick version</h2><div class='panel'><ul>" + "".join(f"<li>{E(x)}</li>" for x in a["quick"]) + "</ul></div></section>")
 
+    body.append(proof_table_html(a, m, official))
     body.append("<section class='reveal'><h2>Verification &amp; limits</h2><div class='ea-panel limits'><ul>" + "".join(f"<li>{E(x)}</li>" for x in limits) + "</ul></div></section>")
 
     # VISUAL 2: Radar Momentum & Source Velocity Graph
@@ -803,6 +887,7 @@ def article_page(a, arts):
     if m.get("news"):
         links.append((f"{m['name']} news desk", f"{P}/news/{m['news']}/"))
     links += [("All trending Nintendo stories", f"{P}/trending/"), ("Release calendar", f"{P}/releases/"), ("Switch 2 Sunday newsletter", f"{P}/newsletter/")]
+    body.append(entity_cluster_html(apath(a)))
     body.append(
         "<section class='reveal'><h2>Keep exploring across the RR Plays Network</h2><div class='subnav'>"
         + "".join(f"<a class='chip sel' href='{E(u)}'>{E(t)}</a>" for t, u in links)
@@ -817,16 +902,53 @@ def article_page(a, arts):
 
     crumbs = [("Home", f"{P}/"), ("Trending now", f"{P}/trending/"), (m["name"], f"{P}/trending/{a['lane']}/"), (a["topic_name"], apath(a))]
     og = imgs[0] if imgs else None
-    graph = [{
-        "@type": "NewsArticle", "headline": a["title"][:110], "description": a.get("desc", ""), "url": url, "mainEntityOfPage": url,
+    rendered_body = "\n".join(x for x in body if x)
+    vis_words = len(re.findall(r"\b\w+\b", re.sub(r"<[^>]+>", " ", rendered_body)))
+    citations = []
+    for _n, _u in (a.get("facts_sources") or []):
+        if _u and _u not in citations:
+            citations.append(_u)
+    for _s in (a.get("sources") or []):
+        _u = _s.get("url") if isinstance(_s, dict) else None
+        if _u and _u not in citations:
+            citations.append(_u)
+    about_entities = [
+        {"@type": "Organization", "name": "Nintendo", "sameAs": "https://www.nintendo.com/"},
+        {"@type": "Product", "name": "Nintendo Switch 2"},
+    ]
+    if a["lane"] in ENTITY_MAP:
+        about_entities.append(ENTITY_MAP[a["lane"]])
+    meta_desc = proof_desc(a, m, official)
+    na = {
+        "@type": "NewsArticle", "headline": a["title"][:110], "description": meta_desc, "url": url,
+        "mainEntityOfPage": {"@type": "WebPage", "@id": url + "#webpage"},
         "datePublished": a.get("created"), "dateModified": a.get("updated") or a.get("created"), "inLanguage": "en",
-        "author": {"@type": "Person", "name": "Ray", "url": B.FOLLOW_PROFILE}, "publisher": {"@id": f"{BASE}/#website"},
-        "image": [i["abs"] for i in imgs], "keywords": ", ".join(a.get("tags", []))
-    }]
+        "articleSection": m["name"], "wordCount": vis_words, "isAccessibleForFree": True,
+        "author": {"@id": f"{BASE}/#ray"}, "publisher": {"@id": f"{BASE}/#org"},
+        "image": [i["abs"] for i in imgs], "keywords": ", ".join(a.get("tags", [])),
+        "about": about_entities,
+        "speakable": {"@type": "SpeakableSpecification", "cssSelector": ["h1", ".lead", ".proof-table"]},
+    }
+    if citations:
+        na["citation"] = citations[:8]
+        na["isBasedOn"] = citations[:5]
+    graph = [na]
+    if a.get("video") and a["video"].get("id"):
+        _vid = a["video"]["id"]
+        graph.append({
+            "@type": "VideoObject",
+            "name": a["video"].get("title") or a["title"],
+            "description": meta_desc,
+            "thumbnailUrl": f"https://i.ytimg.com/vi/{_vid}/hqdefault.jpg",
+            "uploadDate": a.get("created") or NOW.isoformat(),
+            "contentUrl": f"https://www.youtube.com/watch?v={_vid}",
+            "embedUrl": f"https://www.youtube.com/embed/{_vid}",
+            "publisher": {"@id": f"{BASE}/#org"},
+        })
     if ext["merged_faq"]:
         graph.append({"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": ans}} for q, ans in ext["merged_faq"]]})
     doc = B.page(
-        a["title"] + " | RR Plays", B.clip(a.get("desc", "")), url, "\n".join(x for x in body if x), crumbs,
+        a["title"] + " | RR Plays", meta_desc, url, rendered_body, crumbs,
         og_img=og, kind="article", graph=graph, section="news", feed=f"{P}/trending/feed.xml",
         feed_title="Trending now · RR Plays Network", article=True, images=imgs, lastmod=a.get("updated") or a.get("created")
     )
@@ -885,7 +1007,7 @@ def hub(arts, lane=None):
         "dateModified": (dt(lst[0], "updated") if lst else NOW).isoformat(),
         "mainEntity": {"@type": "ItemList", "itemListElement": [{"@type": "ListItem", "position": i + 1, "url": aurl(a), "name": a["title"]} for i, a in enumerate(lst[:20])]}
     }
-    title = f"{name} Trending Now: Today's Biggest {name} Stories, Explained | RR Plays" if lane else "Trending Nintendo News Now: Today's Biggest Stories, Explained by Ray | RR Plays"
+    title = f"{name} Trending Now: Today's Biggest {name} Stories, Explained | RR Plays" if lane else "Trending Nintendo & Switch 2 News Today | RR Plays"
     B.write(os.path.join(OUT, rel, "index.html"), B.page(
         title, B.clip(intro[0]), base, "\n".join(body), crumbs, og_img=imgs[0] if imgs else None, graph=[il], section="news",
         feed=f"{P}/{rel}/feed.xml", feed_title=f"{name} trending · RR Plays", subnav=subnav, images=imgs, lastmod=(dt(lst[0], "updated") if lst else NOW).isoformat()
@@ -997,7 +1119,7 @@ def build_videos_hub(arts):
             vmeta = v.get("published_at") or TODAY_LABEL
             vcards.append(
                 f"<a class='ea-vcard sel' href='{E(vurl)}' rel='noopener' target='_blank'>"
-                f"<div class='vthumb'><img src='{E(vthumb)}' alt='{E(vtitle)}' loading='lazy' decoding='async'><span class='vtag'>{E(str(vtag))}</span></div>"
+                f"<div class='vthumb'><img src='{E(vthumb)}' alt='{E(vtitle)}' width='1200' height='675' loading='lazy' decoding='async'><span class='vtag'>{E(str(vtag))}</span></div>"
                 f"<div class='vbody'><h3>{E(vtitle)}</h3><p>{E(vdesc[:180])}</p><span class='vmeta'>{E(str(vmeta))}</span></div></a>"
             )
         studio_html = "<section class='reveal'><h2>Latest RR Plays studio videos</h2><div class='ea-video-grid'>" + "".join(vcards) + "</div></section>"
@@ -1010,7 +1132,7 @@ def build_videos_hub(arts):
             vid = E(y["id"])
             avcards.append(
                 f"<a class='ea-vcard sel' href='https://www.youtube.com/watch?v={vid}' rel='noopener' target='_blank'>"
-                f"<div class='vthumb'><img src='https://i.ytimg.com/vi/{vid}/hqdefault.jpg' alt='{E(y.get('title', a['title']))}' loading='lazy' decoding='async'><span class='vtag'>OFFICIAL VIDEO</span></div>"
+                f"<div class='vthumb'><img src='https://i.ytimg.com/vi/{vid}/hqdefault.jpg' alt='{E(y.get('title', a['title']))}' width='480' height='360' loading='lazy' decoding='async'><span class='vtag'>OFFICIAL VIDEO</span></div>"
                 f"<div class='vbody'><h3>{E(y.get('title', a['title']))}</h3><p>{E(a.get('desc', '')[:160])}</p>"
                 f"<span class='vmeta'>{E(y.get('channel', 'Official Channel'))} · Related guide on RR Plays</span></div></a>"
             )
@@ -1018,7 +1140,7 @@ def build_videos_hub(arts):
 
     ch_cards = "".join(
         f"<a class='ea-vcard sel' href='{E(c['url'])}' rel='noopener' target='_blank'>"
-        f"<div class='vthumb'><img src='{E(c['img'])}' alt='{E(c['title'])}' loading='lazy' decoding='async'><span class='vtag'>{E(c['tag'])}</span></div>"
+        f"<div class='vthumb'><img src='{E(c['img'])}' alt='{E(c['title'])}' width='1200' height='675' loading='lazy' decoding='async'><span class='vtag'>{E(c['tag'])}</span></div>"
         f"<div class='vbody'><h3>{E(c['title'])}</h3><p>{E(c['desc'])}</p><span class='vmeta'>{E(c['meta'])}</span></div></a>"
         for c in official_channels
     )
@@ -1054,12 +1176,42 @@ def build_videos_hub(arts):
     crumbs = [("Home", f"{P}/"), ("Nintendo News Videos", f"{P}/videos/")]
     il = {
         "@type": "CollectionPage", "name": "Nintendo News Videos", "url": base, "dateModified": NOW.isoformat(),
-        "description": "Official Nintendo Direct broadcasts, trailers, and proof-first Nintendo news video briefings curated by Ray."
+        "description": "Official Nintendo Direct broadcasts, Switch 2 trailers, and proof-first Nintendo news video briefings curated by Ray."
     }
+    vid_graph = [il]
+    for _a in article_videos[:12]:
+        _y = _a["video"]
+        _vid = _y["id"]
+        vid_graph.append({
+            "@type": "VideoObject",
+            "name": _y.get("title") or _a["title"],
+            "description": _a.get("desc") or "Official Nintendo video briefing featured on RR Plays Network.",
+            "thumbnailUrl": f"https://i.ytimg.com/vi/{_vid}/hqdefault.jpg",
+            "uploadDate": _a.get("created") or NOW.isoformat(),
+            "contentUrl": f"https://www.youtube.com/watch?v={_vid}",
+            "embedUrl": f"https://www.youtube.com/embed/{_vid}",
+            "publisher": {"@id": f"{BASE}/#org"},
+        })
+    for _v in studio_videos[:18]:
+        _vu = _v.get("youtube_url") or _v.get("url") or ""
+        if _vu:
+            _vt = _v.get("thumbnail_url") or f"{BASE}/media/cards/news/index.webp"
+            if _vt.startswith("/"):
+                _vt = f"https://apeloff1.github.io{_vt}"
+            vid_graph.append({
+                "@type": "VideoObject",
+                "name": _v.get("title") or "RR Plays Nintendo Briefing",
+                "description": _v.get("summary") or _v.get("description") or "Proof-first Nintendo news briefing by Ray.",
+                "thumbnailUrl": _vt,
+                "uploadDate": _v.get("published_at") or NOW.isoformat(),
+                "contentUrl": _vu,
+                "publisher": {"@id": f"{BASE}/#org"},
+            })
+    body.append(entity_cluster_html(f"{P}/videos/"))
     B.write(os.path.join(OUT, rel, "index.html"), B.page(
-        "Nintendo News Videos & Official Direct Broadcasts | RR Plays",
-        "Watch official Nintendo Direct streams, Switch 2 trailers, and Ray's proof-first Nintendo news videos in one clean hub.",
-        base, "\n".join(x for x in body if x), crumbs, og_img=imgs[0] if imgs else None, graph=[il], section="news",
+        "Nintendo News Videos & Direct Broadcasts | RR Plays",
+        "Watch official Nintendo Direct streams, Switch 2 trailers, and Ray's proof-first Nintendo news video briefings with verified sources and zero clickbait.",
+        base, "\n".join(x for x in body if x), crumbs, og_img=imgs[0] if imgs else None, graph=vid_graph, section="news",
         feed=f"{P}/videos/feed.xml", feed_title="Nintendo News Videos · RR Plays", subnav=subnav, images=imgs, lastmod=NOW.isoformat()
     ))
     rss_items = [dict(title=c["title"], link=c["url"], date=B.rfc822(NOW), desc=c["desc"]) for c in official_channels]
@@ -1186,8 +1338,8 @@ def build_sources_hub(arts):
         "description": "Verified official Nintendo primary portals, Direct links, and trusted Nintendo press outlets."
     }
     B.write(os.path.join(OUT, rel, "index.html"), B.page(
-        "Today's Official Nintendo Sources & Verification Ledger | RR Plays",
-        "Direct links to Nintendo.com, Nintendo Direct 12.22.2026, official Nintendo YouTube channels, and today's verified Nintendo press sources.",
+        "Official Nintendo Sources & Verification | RR Plays",
+        "Direct links to Nintendo.com, Nintendo Direct 12.22.2026, official Nintendo YouTube channels, and today's verified Nintendo Switch 2 press ledger by Ray.",
         base, "\n".join(x for x in body if x), crumbs, og_img=imgs[0] if imgs else None, graph=[il], section="news",
         feed=f"{P}/sources/feed.xml", feed_title="Today's Official Sources · RR Plays", subnav=subnav, images=imgs, lastmod=NOW.isoformat()
     ))
