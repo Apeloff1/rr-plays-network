@@ -92,19 +92,6 @@ Updated 2026-12-20. Each game page lists its sources at the bottom. Guides are a
 - [Full game list for language models](https://apeloff1.github.io/rr-plays-network/llms-full.txt)
 - [Sitemap](https://apeloff1.github.io/rr-plays-network/sitemap.xml)
 
-## Helpful hubs
-- [Nintendo questions answered](https://apeloff1.github.io/rr-plays-network/answers/)
-- [Nintendo release calendar](https://apeloff1.github.io/rr-plays-network/releases/)
-- [Nintendo eShop deals](https://apeloff1.github.io/rr-plays-network/deals/)
-- [Nintendo anniversaries](https://apeloff1.github.io/rr-plays-network/anniversaries/)
-- [Follow Ray on X](https://apeloff1.github.io/rr-plays-network/follow/)
-- [Open data API (JSON)](https://apeloff1.github.io/rr-plays-network/api/index.json)
-- [Every headline feed](https://apeloff1.github.io/rr-plays-network/feeds/all.xml)
-- [Trending now](https://apeloff1.github.io/rr-plays-network/trending/): today's biggest Nintendo stories, verified with 6 visual briefings and honest limits.
-- [Nintendo News Videos](https://apeloff1.github.io/rr-plays-network/videos/): official Nintendo Direct broadcasts, Switch 2 trailers, and Ray's proof-first video briefings.
-- [Today's Official Sources](https://apeloff1.github.io/rr-plays-network/sources/): verified primary Nintendo portals and daily press verification ledger.
-
-<!-- RR-LLMS-FLAGSHIP-START -->
 ## Flagship 20,000-Character Proof-First Nintendo Briefings
 - [Nintendo News Videos Hub](https://apeloff1.github.io/rr-plays-network/videos/): Official Nintendo Direct broadcasts, trailers, and Ray's proof-first video briefings.
 - [Today's Official Nintendo Sources](https://apeloff1.github.io/rr-plays-network/sources/): Direct verification ledger for Nintendo.com, Nintendo Direct, Pokemon.com, and Tier-1 official portals.
@@ -144,3 +131,12 @@ Updated 2026-12-20. Each game page lists its sources at the bottom. Guides are a
 - [ReVamp getting physical Switch & Switch 2 release](https://apeloff1.github.io/rr-plays-network/trending/switch-2/switch-2-physical-getting-dec17/): Switch 2 (2026-12-17) — ReVamp getting physical Switch & Switch 2 release: explained kindly, with then and now, practical tips and what it means for players.
 - [RollerCoaster Tycoon 3 Complete Edition just got a Nintendo…](https://apeloff1.github.io/rr-plays-network/trending/switch-2/switch-2-rollercoaster-complete-dec17/): Switch 2 (2026-12-17) — RollerCoaster Tycoon 3 Complete Edition just got a Nintendo Switch 2 version: explained kindly, with then and now, practical tips and what i
 <!-- RR-LLMS-FLAGSHIP-END -->
+
+## Helpful hubs
+- [Nintendo questions answered](https://apeloff1.github.io/rr-plays-network/answers/)
+- [Nintendo release calendar](https://apeloff1.github.io/rr-plays-network/releases/)
+- [Nintendo eShop deals](https://apeloff1.github.io/rr-plays-network/deals/)
+- [Nintendo anniversaries](https://apeloff1.github.io/rr-plays-network/anniversaries/)
+- [Follow Ray on X](https://apeloff1.github.io/rr-plays-network/follow/)
+- [Open data API (JSON)](https://apeloff1.github.io/rr-plays-network/api/index.json)
+- [Every headline feed](https://apeloff1.github.io/rr-plays-network/feeds/all.xml)
