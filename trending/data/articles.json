@@ -1,5 +1,283 @@
 [
  {
+  "slug": "mario-galaxy-movie-dec20",
+  "lane": "mario",
+  "topic": "mario",
+  "topic_name": "Mario",
+  "etype": "update",
+  "key": "mario|update|galaxy-movie",
+  "title": "The Super Mario Galaxy Movie",
+  "h1": "Mario update: what changed and how to grab it",
+  "desc": "The Super Mario Galaxy Movie: explained kindly, with then and now, practical tips and what it means for players.",
+  "lead": [
+   "The Super Mario Galaxy Movie — reported by FilmInk (20 Dec 2026). Reported by FilmInk (3 outlets); awaiting direct confirmation on Nintendo's official page. Below: the concrete takeaway, practical next steps, and what is still unconfirmed.",
+   "FilmInk reports “The Super Mario Galaxy Movie” (20 Dec 2026). Here is the proof-first breakdown for Mario players: what is confirmed today, what to check next, and the caveats.",
+   "New Mario update (20 Dec 2026): “The Super Mario Galaxy Movie” via FilmInk. Key facts first, followed by what changed and how to grab it and open questions.",
+   "Mario check-in (20 Dec 2026): FilmInk shares “The Super Mario Galaxy Movie”. Confirmed details, practical steps for tonight, and what still needs official verification."
+  ],
+  "quick": [
+   "What: The Super Mario Galaxy Movie (FilmInk).",
+   "Who is sharing it: 3 outlets.",
+   "First spotted: 19 Dec, 07:57 Oslo time.",
+   "Best next step: what changed and how to grab it, below."
+  ],
+  "limits": [
+   "Reported by FilmInk (3 outlets); awaiting direct confirmation on Nintendo's official page.",
+   "Verified 20 Dec 2026 (Europe/Oslo). Check your regional Nintendo eShop or official Nintendo page for local edition, patch, and release-window details before acting.",
+   "Details not stated in the linked primary source(s) below remain unconfirmed."
+  ],
+  "headlines": [
+   {
+    "title": "The Super Mario Galaxy Movie",
+    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5KM013eXJ1Z2JpbTk3anNkSl9OVmF4YXE1eGFuVk5scnREd2VsVE9Wc0NFTWpHT2Y4azVSanZoUEZVajRhTGFKcHJZLWhIbGJBUkoySHdfOW81Zy1SOVB2d2Fpb0ZKX3diZ19nVjdCc3BGUQ?oc=5",
+    "outlet": "FilmInk",
+    "dt": "2026-12-19T06:57:58+00:00"
+   },
+   {
+    "title": "Super Mario Galaxy 2 PC Update 1.1.1 Brings First-Person VR, Better Performances, Improved Path Tracing, and More",
+    "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPMVZXLTZnYmVWeE82Z0RvdkhfSVVXMnB3S1U5OVhKRFNtUmF6aDFBUVpxTzlPUU9aN29ORGlMT0pzRUlTd1BzWlJOdDU5dDgzeUZnTTQ0Q2lQZDBFUWRuRkp2M1R5djhrT3pfNFl5YWdVMjlzaUZocXhCbTBDN05mQTh1RENUTFVVbzdZRl9iYWM1cTA2b1lGZlA1T3pfVDVwMXhyQWs0SHpoSFY3cVI1ZWZfLTF3V002bWlNZHdnQm5XNXYwNmphWDJsODBEUERBNk9PUUZRMmIwSFNlUnZIcTRLb1c?oc=5",
+    "outlet": "DSOGaming",
+    "dt": "2026-12-20T21:02:55+00:00"
+   },
+   {
+    "title": "Super Mario Galaxy 2 Gets A Native PC Port With Path Tracing, NVIDIA DLSS Ray Reconstruction, HDR, And Uncapped FPS",
+    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQRHpjOVNERlRYaXRXWTgtOElJVkRfaFJKZVlDekNyeUNSai1mdW1TNVpNcFZkU3VBS1lCeTBZVWRiN1ZJdUlDMVZBdC16ZzM4eVVUaWYyYV9RelYxckJSV3oxZ3MwM05Fclg4YlM1T1pESENtejlITEZpYkMyUFdiTU5TQ1p5UWFPOEl2SUE3MHBVTm1vVWFpcU1BWjBhNFBSN0RkQjl5ZGNaNHpmOERpa3VNYjBxSENzOVFHSkVIblBSaXZRUGNWOHVwOERZaG_SAdQBQVVfeXFMT0E5cHlRWGIzQzhhWUdFRzBWbVZ6UDlYZjZ4dkRxRlk3eldGT3p6dlZ5Y3RkNHhkUXJsTXhDU3lYY1RsaDBMRFBGTlZJaldrZzlXbUw2WVBhM2l1Y3A0UmRNc0dNU2p3eHVzOWlEbEg2WmFjMWJWRVUxSkRRWTJzd3Jfdy1oX1VjdzdOenRSVGQ1YWwxelNCNXJOZ2JJR2pUaktSQTZ3RVNiaC1WS2VNZ29fNXZ3c1lIMmdUTHFYOVM1SGZUZ2FKQlhTX29TamdvejVsSWQ?oc=5",
+    "outlet": "Wccftech",
+    "dt": "2026-12-19T13:28:58+00:00"
+   }
+  ],
+  "then_now": [
+   "In 1983, Mario Bros. arrived on Arcade. Today, The Super Mario Galaxy Movie carries the same spark. A small start and a big family, and both are loved.",
+   "Then, a single screenshot could keep a whole school talking for a week. Now the whole community is sharing this story together, across 3 outlets.",
+   "Want to feel the then and the now yourself? Mario Clash (1995) is playable today: Nintendo Classics (Virtual Boy library) on Nintendo Switch / Switch 2 via Nintendo Switch Online + Expansion Pack."
+  ],
+  "tips": [
+   {
+    "h": "How to update in a few seconds",
+    "p": "On the HOME Menu, highlight the game, press the + or − button, choose Software Update, then Via the Internet. Your save data stays on your system."
+   },
+   {
+    "h": "Read the official notes",
+    "p": "Nintendo's support site lists the notes for its games' updates, so you know exactly what is new before you jump back in."
+   },
+   {
+    "h": "Make room first",
+    "p": "If the download pauses, check System Settings > Data Management to see your free space and archive a game you are not playing right now."
+   },
+   {
+    "h": "Try the new bits first",
+    "p": "Jump straight to whatever the update added. A fresh mode or track is the best excuse to invite a friend back in."
+   }
+  ],
+  "meaning": [
+   "An update means the game you already own just grew a little. Same cartridge or download, more to enjoy.",
+   "For Mario fans it is a lovely reason to revisit a favourite, try something new, and share the moment with a friend."
+  ],
+  "play_today": [
+   {
+    "fr": "mario",
+    "slug": "mario-bros",
+    "title": "Mario Bros.",
+    "year": 1983,
+    "why": "Mario Bros. is a platformer from Nintendo R&D1, first released in 1983 in arcades. It is a bright, welcoming stop on…"
+   },
+   {
+    "fr": "mario",
+    "slug": "mario-kart-world",
+    "title": "Mario Kart World",
+    "year": 2025,
+    "why": "Step into Mario Kart World, a kart racing game from Nintendo EPD first released in 2025 on Nintendo Switch 2, and…"
+   },
+   {
+    "fr": "mario",
+    "slug": "mario-tennis-fever",
+    "title": "Mario Tennis Fever",
+    "year": 2026,
+    "why": "From its 2026 debut on Nintendo Switch 2, Mario Tennis Fever has been a sports game that fans of Mario love to…"
+   },
+   {
+    "fr": "mario",
+    "slug": "yoshi-and-the-mysterious-book",
+    "title": "Yoshi and the Mysterious Book",
+    "year": 2026,
+    "why": "First released in 2026 on Nintendo Switch 2, Yoshi and the Mysterious Book brings a platformer full of Mario charm.…"
+   }
+  ],
+  "faq": [
+   [
+    "What is trending in Mario today?",
+    "FilmInk shares “The Super Mario Galaxy Movie”, and 3 outlets are covering it. Every source is linked on this page."
+   ],
+   [
+    "Where can I play Mario games today?",
+    "Mario Paint is a lovely pick: Nintendo Classics (SNES library) on Nintendo Switch / Switch 2 via Nintendo Switch Online. Our series pages list where every game can be played on Nintendo Switch and Switch 2."
+   ],
+   [
+    "How do I follow Mario news?",
+    "Subscribe to the Mario trending RSS feed on this site, read Ray's weekly Switch 2 Sunday newsletter, and follow X @RRendalsvik for live reactions."
+   ]
+  ],
+  "video": null,
+  "tags": [
+   "Mario",
+   "update",
+   "Nintendo",
+   "Switch 2",
+   "trending"
+  ],
+  "created": "2026-12-20T21:35:19.232005+00:00",
+  "updated": "2026-12-20T21:35:19.232005+00:00",
+  "score": 60,
+  "peak_score": 60,
+  "short_url": "https://tinyurl.com/rr-mario-galaxy-movie-dec20",
+  "style_tag": "positive-heartfelt-juxtaposition-helpful"
+ },
+ {
+  "slug": "pokemon-silvally-memory-dec20",
+  "lane": "pokemon",
+  "topic": "pokemon",
+  "topic_name": "Pokémon",
+  "etype": "news",
+  "key": "pokemon|news|silvally-memory",
+  "title": "Pokémon GO Tour: Type: Null, Silvally and Memory Shards",
+  "h1": "Pokémon news: what it means and how to jump in",
+  "desc": "Pokémon GO Tour: Type: Null, Silvally and Memory Shards: explained kindly, with then and now, practical tips and what it means for players.",
+  "lead": [
+   "Pokémon GO Tour: Type: Null, Silvally and Memory Shards — reported by Pokémon GO Hub (20 Dec 2026). Reported by Pokémon GO Hub (5 outlets); awaiting direct confirmation on Nintendo's official page. Below: the concrete takeaway, practical next steps, and what is still unconfirmed.",
+   "Pokémon GO Hub reports “Pokémon GO Tour: Type: Null, Silvally and Memory Shards” (20 Dec 2026). Here is the proof-first breakdown for Pokémon players: what is confirmed today, what to check next, and the caveats.",
+   "New Pokémon update (20 Dec 2026): “Pokémon GO Tour: Type: Null, Silvally and Memory Shards” via Pokémon GO Hub. Key facts first, followed by what it means and how to jump in and open questions.",
+   "Pokémon check-in (20 Dec 2026): Pokémon GO Hub shares “Pokémon GO Tour: Type: Null, Silvally and Memory Shards”. Confirmed details, practical steps for tonight, and what still needs official verification."
+  ],
+  "quick": [
+   "What: Pokémon GO Tour: Type: Null, Silvally and Memory Shards (Pokémon GO Hub).",
+   "Who is sharing it: 5 outlets.",
+   "First spotted: 19 Dec, 01:00 Oslo time.",
+   "Best next step: what it means and how to jump in, below."
+  ],
+  "limits": [
+   "Reported by Pokémon GO Hub (5 outlets); awaiting direct confirmation on Nintendo's official page.",
+   "Verified 20 Dec 2026 (Europe/Oslo). Check your regional Nintendo eShop or official Nintendo page for local edition, patch, and release-window details before acting.",
+   "Details not stated in the linked primary source(s) below remain unconfirmed."
+  ],
+  "headlines": [
+   {
+    "title": "Pokémon GO Tour: Type: Null, Silvally and Memory Shards",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNdVN3VWVLWnJub0QxVFlSdjJrTDlxVjM5VWRFTlQ0cFRvQ3JLckliaXFmQVpYeGNJeDZUSWpPS1VzbjdaTjVMWWZ6b3BzWF81dUxXbGxoQUktWmt5TEpYSjJ2Y0VuLXUxZHJ0a1NYdUo4cjVBd1BucUFRakYzWFNCVmhERUlPMlNCZHdjMU9faU1vbmlu?oc=5",
+    "outlet": "Pokémon GO Hub",
+    "dt": "2026-12-19T00:00:39+00:00"
+   },
+   {
+    "title": "How Silvally and Type: Null Will Work in Pokemon GO",
+    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE52RlNiM3ZaQUV4OXdwdkw2aTRvVk5HdjdKZk5CbEhIaTcwTGhOVkJSaVJNR2lldE9jR0VtUHk5ZzdKRDhtdThTREZGd0FnMFUyeEFHcWwxLW9hWTMtUVVtNQ?oc=5",
+    "outlet": "GameRant",
+    "dt": "2026-12-20T21:27:15+00:00"
+   },
+   {
+    "title": "Pokémon GO: Silvally, Memory Shards and Multi-Attack",
+    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQNzY1VThYbm9qMnd5OTRBeHZ5RC1vUjhiamt6Y2dqUGphU1hoNnNkOVRaT2ViMzM4cC1helpFTlJWSkRyTERaNWlZR1FxT3ZkUklwalJyLTI5TzVJa05EamNWUFN3dGk5OVlSUTZ0dTFkOXZxXzNpdG9LaWlFTkxWTnl2MGl2UHdDTmxkUEdQZkpfZjY3aFlVSmVUaGxzYlBnMFNBNGNZcEhtS2RRV19oeGc2RHJkbVJYZ2xCVUVBYjMtTFVzMy0xTEdpNnhfam9Gc2lVdA?oc=5",
+    "outlet": "Pokemon-France.com",
+    "dt": "2026-12-19T08:03:03+00:00"
+   },
+   {
+    "title": "Pokemon GO Adds Type Null and Silvally for Alola Tour 2027",
+    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9ONzhEbmhCUnJjNW1rZzdSbkJvbktKb1JRZWpDZmpFNlpjcHZJaE5SMGl1WnFvOTFId1A5ZGlFUGVEbVhodTFxZmpNZm1jd2U4aEFXNGFONTNVNmRDVC1VWERDcGVlV0U5cFhJ?oc=5",
+    "outlet": "Peradaban.id",
+    "dt": "2026-12-19T02:16:17+00:00"
+   },
+   {
+    "title": "Type: Null and Silvally arrive in Pokémon GO during Pokémon GO Tour: Alola!",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9HWFJXZnRTM0FPRE40ZFllV2loWkZvZXJXUmVoSHJNS1lKdG1jd0hJZTVPTnpXczdpRzl3SHRfVHBzLXpnSWM5bUt5VDdxc3VfVG1iNjc3R1RiYnBmckE?oc=5",
+    "outlet": "Pokémon GO",
+    "dt": "2026-12-19T00:29:01+00:00"
+   }
+  ],
+  "then_now": [
+   "In 1996, Pokémon Red and Blue arrived on Game Boy. Today, Pokémon GO Tour: Type: Null, Silvally and Memory Shards carries the same spark. A small start and a big family, and both are loved.",
+   "Then, a single screenshot could keep a whole school talking for a week. Now the whole community is sharing this story together, across 5 outlets.",
+   "Want to feel the then and the now yourself? Pokémon Mystery Dungeon: Rescue Team DX (2020) is playable today: Native Nintendo Switch release."
+  ],
+  "tips": [
+   {
+    "h": "Read the original story",
+    "p": "Each headline on this page links straight to its source, so you get the details first-hand."
+   },
+   {
+    "h": "Follow the topic",
+    "p": "Subscribe to this lane's RSS feed and new stories land in your reader the moment they are explained here."
+   },
+   {
+    "h": "See where to play",
+    "p": "Our series pages show where each game can be played today on Nintendo Switch and Switch 2."
+   },
+   {
+    "h": "Talk about it live",
+    "p": "Ray reacts to Nintendo news live on X @RRendalsvik, and friendly questions are always welcome."
+   }
+  ],
+  "meaning": [
+   "Fresh news means more to look forward to. The headlines below link to every original source.",
+   "For Pokémon fans it is a lovely reason to revisit a favourite, try something new, and share the moment with a friend."
+  ],
+  "play_today": [
+   {
+    "fr": "pokemon",
+    "slug": "pokemon-yellow",
+    "title": "Pokémon Yellow",
+    "year": 1998,
+    "why": "First released in 1998 on Game Boy, Pokémon Yellow brings a role-playing adventure full of Pokémon charm. Developed…"
+   },
+   {
+    "fr": "pokemon",
+    "slug": "pokemon-legends-z-a",
+    "title": "Pokémon Legends: Z-A",
+    "year": 2025,
+    "why": "Step into Pokémon Legends: Z-A, a role-playing adventure from Game Freak first released in 2025 on Nintendo Switch…"
+   },
+   {
+    "fr": "pokemon",
+    "slug": "pokemon-champions",
+    "title": "Pokémon Champions",
+    "year": 2026,
+    "why": "Pokémon Champions is a strategy game from The Pokémon Works, first released in 2026 on Nintendo Switch. It is a…"
+   },
+   {
+    "fr": "pokemon",
+    "slug": "pokemon-pokopia",
+    "title": "Pokémon Pokopia",
+    "year": 2026,
+    "why": "Pokémon Pokopia is a simulation game developed by Game Freak and first released in 2026 on Nintendo Switch 2. It…"
+   }
+  ],
+  "faq": [
+   [
+    "What is trending in Pokémon today?",
+    "Pokémon GO Hub shares “Pokémon GO Tour: Type: Null, Silvally and Memory Shards”, and 5 outlets are covering it. Every source is linked on this page."
+   ],
+   [
+    "Where can I play Pokémon games today?",
+    "Pokémon Pokopia is a lovely pick: Native Nintendo Switch 2 release. Our series pages list where every game can be played on Nintendo Switch and Switch 2."
+   ],
+   [
+    "How do I follow Pokémon news?",
+    "Subscribe to the Pokémon trending RSS feed on this site, read Ray's weekly Switch 2 Sunday newsletter, and follow X @RRendalsvik for live reactions."
+   ]
+  ],
+  "video": null,
+  "tags": [
+   "Pokémon",
+   "news",
+   "Nintendo",
+   "Switch 2",
+   "trending"
+  ],
+  "created": "2026-12-20T21:35:19.232005+00:00",
+  "updated": "2026-12-20T21:35:19.232005+00:00",
+  "score": 65,
+  "peak_score": 65,
+  "short_url": "https://tinyurl.com/rr-pokemon-silvally-memory",
+  "style_tag": "positive-heartfelt-juxtaposition-helpful"
+ },
+ {
   "slug": "switch-2-dragonwilds-performance-dec20",
   "lane": "switch-2",
   "topic": "switch-2",
