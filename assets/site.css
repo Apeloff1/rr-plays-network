@@ -225,3 +225,25 @@ html[data-theme="dark"] .ea-vcard .vmeta{color:#c4b5fd}
 .entity-cluster{margin:1.25rem 0;padding:1rem 1.15rem;border:1px solid var(--line,#e2e8f0);border-radius:14px;background:var(--card,#fff)}
 .entity-cluster h2{margin-top:0}
 .entity-grid{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:.65rem}
+
+/* === RR flagship animated borders (2027) === */
+@property --rr-border-angle{syntax:"<angle>";inherits:false;initial-value:0deg}
+:root{--rr-beam:conic-gradient(from var(--rr-border-angle),color-mix(in srgb,#c8102e 55%,var(--line)) 0deg,#ff5a63 50deg,#d1121f 95deg,color-mix(in srgb,#86adff 70%,var(--line)) 140deg,color-mix(in srgb,#c8102e 40%,var(--line)) 200deg,var(--line) 260deg,color-mix(in srgb,#ff5a63 60%,var(--line)) 320deg,color-mix(in srgb,#c8102e 55%,var(--line)) 360deg)}
+.hero .gallery .g-slide,.panel,.tile,.spider-card,.hub-card,.video-card,.card,.buyer-card,video{border:1.5px solid transparent;background:linear-gradient(var(--surface),var(--surface)) padding-box,var(--rr-beam) border-box;animation:rr-border-flow 9s linear infinite}
+.tile:nth-child(3n+2),.spider-card:nth-child(3n+2),.hub-card:nth-child(3n+2){animation-delay:-3s}
+.tile:nth-child(3n),.spider-card:nth-child(3n),.hub-card:nth-child(3n){animation-delay:-6s}
+.g-slide{animation-duration:10s}
+video{border-radius:var(--r);max-width:100%;height:auto;display:block;background:linear-gradient(#000,#000) padding-box,var(--rr-beam) border-box;box-shadow:0 18px 40px -22px rgba(200,16,46,.55)}
+.hero .gallery{border-radius:calc(var(--r) + 6px)}
+.gallery .g-slide{box-shadow:0 0 0 1px transparent,0 22px 46px -26px rgba(200,16,46,.55)}
+.tile:hover,.tile:focus-visible,.spider-card:hover,.spider-card:focus-within,.hub-card:hover,.hub-card:focus-within,.video-card:hover,.panel:focus-within,.g-slide:hover{animation-duration:7s;box-shadow:0 0 0 1px color-mix(in srgb,#ff5a63 35%,transparent),0 14px 34px -14px rgba(200,16,46,.6),0 0 28px -10px rgba(134,173,255,.45)}
+.follow{border:1.5px solid transparent;background:linear-gradient(120deg,#a80d18,#e0242b 55%,#ff5c46) padding-box,conic-gradient(from var(--rr-border-angle),#ffd2d5,#ff5a63 25%,#86adff 50%,#ff5a63 75%,#ffd2d5) border-box;animation:rr-border-flow 10s linear infinite}
+@keyframes rr-border-flow{to{--rr-border-angle:360deg}}
+/* polish fixes */
+.panel h2:first-child,.panel > :first-child{margin-top:0}
+img,video,iframe{max-width:100%}
+.grid > *{min-width:0}
+.tile b,.tile .blurb{overflow-wrap:anywhere}
+@media (max-width:520px){.cta-row,.ctas{flex-wrap:wrap}.pill{white-space:normal}}
+@media (prefers-reduced-motion:reduce){.hero .gallery .g-slide,.panel,.tile,.spider-card,.hub-card,.video-card,.card,.buyer-card,video,.follow{animation:none!important;--rr-border-angle:135deg}}
+
