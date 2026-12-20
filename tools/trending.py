@@ -81,6 +81,8 @@ def article_page(a, arts):
             B.blurb("p", a.get("lead", []), cls="lead blurb"), B.gallery(imgs, f"{a['topic_name']} pictures")]
     if a.get("quick"):
         body.append("<section class='reveal'><h2>The quick version</h2><div class='panel'><ul>" + "".join(f"<li>{E(x)}</li>" for x in a["quick"]) + "</ul></div></section>")
+    if a.get("limits"):
+        body.append("<section class='reveal'><h2>Verification &amp; limits</h2><div class='panel'><ul>" + "".join(f"<li>{E(x)}</li>" for x in a["limits"]) + "</ul></div></section>")
     if a.get("headlines"):
         body.append("<section class='reveal'><h2>What everyone is sharing</h2><ul class='news-list'>" + "".join(
             f"<li><a class='news-item sel' href='{E(h['link'])}' rel='noopener nofollow' target='_blank'><b>{E(h['title'])}</b><span class='o'>{E(h.get('outlet') or 'Source')} · opens the original story</span></a></li>" for h in a["headlines"][:8]) + "</ul></section>")
