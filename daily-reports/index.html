@@ -36,7 +36,91 @@ a{color:#C9B6FF}a:hover{color:#F5A623}
     <h2>Today's Verified Sources (15/15 Live HTTP 200)</h2>
     <ul><li><a href="https://www.youtube.com/@NintendoAmerica" rel="noopener noreferrer" target="_blank">Nintendo of America (Official YouTube)</a> (US · HTTP 200 · 15 items)</li><li><a href="https://www.youtube.com/@NintendoJP" rel="noopener noreferrer" target="_blank">Nintendo Japan (Official YouTube)</a> (JP · HTTP 200 · 15 items)</li><li><a href="https://www.youtube.com/@pokemon" rel="noopener noreferrer" target="_blank">The Official Pokémon YouTube Channel</a> (Global · HTTP 200 · 15 items)</li><li><a href="https://www.nintendo.com/us/whatsnew/" rel="noopener noreferrer" target="_blank">Nintendo US What&#x27;s New</a> (US · HTTP 200 · 8 items)</li><li><a href="https://www.nintendo.com/us/nintendo-direct/" rel="noopener noreferrer" target="_blank">Nintendo Direct Archive (US)</a> (US · HTTP 200 · 1 items)</li><li><a href="https://www.nintendo.com/en-gb/News/" rel="noopener noreferrer" target="_blank">Nintendo UK News</a> (EU/UK · HTTP 200 · 8 items)</li><li><a href="https://www.nintendo.com/jp/topics/" rel="noopener noreferrer" target="_blank">Nintendo Japan Topics</a> (JP · HTTP 200 · 1 items)</li><li><a href="https://www.nintendolife.com/" rel="noopener noreferrer" target="_blank">Nintendo Life</a> (Global · HTTP 200 · 23 items)</li><li><a href="https://www.gematsu.com/tag/nintendo" rel="noopener noreferrer" target="_blank">Gematsu (Nintendo)</a> (Global · HTTP 200 · 20 items)</li><li><a href="https://nintendoeverything.com/" rel="noopener noreferrer" target="_blank">Nintendo Everything</a> (Global · HTTP 200 · 10 items)</li><li><a href="https://mynintendonews.com/" rel="noopener noreferrer" target="_blank">My Nintendo News</a> (Global · HTTP 200 · 14 items)</li><li><a href="https://nintendosoup.com/" rel="noopener noreferrer" target="_blank">NintendoSoup</a> (Global · HTTP 200 · 10 items)</li><li><a href="https://www.videogameschronicle.com/" rel="noopener noreferrer" target="_blank">VGC</a> (Global · HTTP 200 · 1 items)</li><li><a href="https://www.eurogamer.net/" rel="noopener noreferrer" target="_blank">Eurogamer News</a> (EU/UK · HTTP 200 · 1 items)</li><li><a href="https://www.siliconera.com/" rel="noopener noreferrer" target="_blank">Siliconera</a> (Global · HTTP 200 · 1 items)</li></ul>
   </section>
-  <footer><p>Unofficial Nintendo fan publication curated by Ray. Not affiliated with, endorsed by, or sponsored by Nintendo Co., Ltd. All trademarks, characters, and official media remain the property of their respective owners.</p></footer>
+  <!-- RR-NEWS-CAROUSEL:START -->
+<section class="rrc-wrap reveal" id="rr-daily-carousel" aria-roledescription="carousel" aria-label="Nintendo News Carousel · Today&#x27;s Official-Source Highlights">
+  <style>
+    .rrc-wrap{margin:24px 0;background:linear-gradient(155deg,#1B1328,#110B1C);border:1px solid rgba(200,182,255,0.28);border-radius:18px;padding:18px;color:#F8F7FC;box-shadow:0 16px 40px rgba(0,0,0,0.32)}
+    .rrc-head{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;margin-bottom:14px}
+    .rrc-head h2{margin:0;font-size:clamp(1.15rem,2.4vw,1.45rem);color:#F8F7FC}
+    .rrc-controls{display:flex;align-items:center;gap:8px}
+    .rrc-nav{background:#2A1B3D;color:#F8F7FC;border:1px solid rgba(200,182,255,0.35);border-radius:10px;padding:7px 12px;font-weight:700;cursor:pointer;transition:background .2s,border-color .2s}
+    .rrc-nav:hover,.rrc-nav:focus-visible{background:#F59E0B;color:#0D0A14;border-color:#F59E0B;outline:none}
+    .rrc-viewport{overflow:hidden;border-radius:14px}
+    .rrc-track{display:flex;transition:transform .48s cubic-bezier(.22,1,.36,1);will-change:transform}
+    @media (prefers-reduced-motion:reduce){.rrc-track{transition:none}}
+    .rrc-slide{min-width:100%;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:18px;align-items:center;background:#140E21;border-radius:14px;padding:14px;box-sizing:border-box}
+    @media (max-width:760px){.rrc-slide{grid-template-columns:1fr}}
+    .rrc-media img{width:100%;height:auto;display:block;border-radius:10px;aspect-ratio:16/9;object-fit:cover;border:1px solid rgba(200,182,255,0.22)}
+    .rrc-badge{display:inline-block;padding:4px 10px;border:1px solid #F59E0B;border-radius:999px;color:#F59E0B;font-size:0.74rem;font-weight:700;letter-spacing:0.04em;margin-bottom:8px}
+    .rrc-copy h3{margin:0 0 8px;font-size:clamp(1.08rem,2vw,1.35rem);line-height:1.25;color:#fff}
+    .rrc-copy p{margin:0 0 14px;color:#C8BEDF;font-size:0.94rem;line-height:1.5}
+    .rrc-actions{display:flex;flex-wrap:wrap;gap:10px}
+    .rrc-btn{display:inline-block;text-decoration:none;background:#F59E0B;color:#0D0A14;font-weight:700;padding:9px 14px;border-radius:10px;font-size:0.88rem}
+    .rrc-btn-alt{background:transparent;color:#C8B6FF;border:1px solid rgba(200,182,255,0.5)}
+    .rrc-dots{display:flex;justify-content:center;gap:8px;margin-top:14px}
+    .rrc-dot{width:11px;height:11px;border-radius:999px;border:0;background:rgba(200,182,255,0.32);cursor:pointer;padding:0;transition:width .2s,background .2s}
+    .rrc-dot.is-active{width:28px;background:#F59E0B}
+    .rrc-foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;margin-top:12px;padding-top:10px;border-top:1px solid rgba(200,182,255,0.16);font-size:0.82rem;color:#B8AED0}
+    .rrc-foot a{color:#C8B6FF}
+  </style>
+  <div class="rrc-head">
+    <h2>Nintendo News Carousel · Today&#x27;s Official-Source Highlights</h2>
+    <div class="rrc-controls">
+      <button type="button" class="rrc-nav" data-rrc-prev aria-label="Previous news slide">&larr; Prev</button>
+      <button type="button" class="rrc-nav" data-rrc-next aria-label="Next news slide">Next &rarr;</button>
+    </div>
+  </div>
+  <div class="rrc-viewport" tabindex="0" aria-label="Use left and right arrow keys to browse Nintendo news slides">
+    <div class="rrc-track"><article class="rrc-slide" role="group" aria-roledescription="slide" aria-label="Slide 1 of 6"><div class="rrc-media"><img src="/rr-plays-network/media/videos/01-zelda-movie-direct-12-22-2026-thumb.png" alt="The Legend of Zelda Movie Direct December 22 official briefing" width="1280" height="720" loading="eager" decoding="async"></div><div class="rrc-copy"><span class="rrc-badge">OFFICIAL SOURCE BRIEF · DEC 20, 2026</span><h3>The Legend of Zelda Movie Direct (Dec 22): Exact Times &amp; Scope</h3><p>Confirmed 15:00 CET Nintendo Direct broadcast details, official scope limits, and playable 1080p60 studio briefing.</p><div class="rrc-actions"><a class="rrc-btn" href="/rr-plays-network/videos/#vid-01-zelda-movie-direct-12-22-2026">Watch Embedded Briefing</a><a class="rrc-btn rrc-btn-alt" href="/rr-plays-network/trending/zelda/zelda-direct-legend-dec20/">Read 20k Briefing</a></div></div></article><article class="rrc-slide" role="group" aria-roledescription="slide" aria-label="Slide 2 of 6"><div class="rrc-media"><img src="/rr-plays-network/media/videos/02-metroid-ravenous-direct-jan-7-2027-thumb.png" alt="Metroid Ravenous Direct January 7 Switch 2 official briefing" width="1280" height="720" loading="lazy" decoding="async"></div><div class="rrc-copy"><span class="rrc-badge">SWITCH 2 OFFICIAL · JAN 7 DIRECT</span><h3>Metroid Ravenous Direct (Jan 7) &amp; Switch 2 Launch (Jan 28, 2027)</h3><p>15-minute showcase breakdown, verified Switch 2 launch specs, and zero-spoiler official source citations.</p><div class="rrc-actions"><a class="rrc-btn" href="/rr-plays-network/videos/#vid-02-metroid-ravenous-direct-jan-7-2027">Watch Embedded Briefing</a><a class="rrc-btn rrc-btn-alt" href="/rr-plays-network/metroid/">Explore Metroid Hub</a></div></div></article><article class="rrc-slide" role="group" aria-roledescription="slide" aria-label="Slide 3 of 6"><div class="rrc-media"><img src="/rr-plays-network/media/videos/03-the-duskbloods-switch-2-march-18-2027-thumb.png" alt="FromSoftware The Duskbloods Switch 2 exclusive briefing" width="1280" height="720" loading="lazy" decoding="async"></div><div class="rrc-copy"><span class="rrc-badge">SWITCH 2 EXCLUSIVE · MAR 18, 2027</span><h3>FromSoftware&#x27;s The Duskbloods Locks March 18 Launch + Limited Console</h3><p>Verified Switch 2 exclusive release date, hardware bundle details, and proof-first breakdown from Nintendo.com.</p><div class="rrc-actions"><a class="rrc-btn" href="/rr-plays-network/videos/#vid-03-the-duskbloods-switch-2-march-18-2027">Watch Embedded Briefing</a><a class="rrc-btn rrc-btn-alt" href="/rr-plays-network/start/">Switch 2 Task Hub</a></div></div></article><article class="rrc-slide" role="group" aria-roledescription="slide" aria-label="Slide 4 of 6"><div class="rrc-media"><img src="/rr-plays-network/media/videos/04-nintendo-classics-snes-dec-2026-update-thumb.png" alt="Nintendo Daily News Report December 20 2026 official sources" width="1280" height="720" loading="lazy" decoding="async"></div><div class="rrc-copy"><span class="rrc-badge">DAILY OFFICIAL SOURCES · 15 LIVE FEEDS</span><h3>Nintendo Daily News Report (Dec 20, 2026): 142 Verified Dispatches</h3><p>Compiled directly from Nintendo of America, Nintendo UK, Nintendo Japan, official YouTube feeds, and vetted Nintendo newsrooms.</p><div class="rrc-actions"><a class="rrc-btn" href="/rr-plays-network/daily-reports/2026-12-20/">Open Dec 20 Daily Report</a><a class="rrc-btn rrc-btn-alt" href="/rr-plays-network/sources/">Official Sources Ledger</a></div></div></article><article class="rrc-slide" role="group" aria-roledescription="slide" aria-label="Slide 5 of 6"><div class="rrc-media"><img src="/rr-plays-network/media/videos/05-minecraft-switch-2-mouse-mode-deep-freeze-thumb.png" alt="Minecraft on Switch 2 Joy-Con 2 Mouse Mode briefing" width="1280" height="720" loading="lazy" decoding="async"></div><div class="rrc-copy"><span class="rrc-badge">SWITCH 2 HARDWARE · JOY-CON 2 MOUSE MODE</span><h3>Minecraft Deep Freeze Drop Adds Joy-Con 2 Mouse Mode &amp; Expanded Storage</h3><p>Official Switch 2 control update breakdown plus docked 120 Hz verification and proof-first task guides.</p><div class="rrc-actions"><a class="rrc-btn" href="/rr-plays-network/videos/#vid-05-minecraft-switch-2-mouse-mode-deep-freeze">Watch Embedded Briefing</a><a class="rrc-btn rrc-btn-alt" href="/rr-plays-network/trending/">Trending 20k Articles</a></div></div></article><article class="rrc-slide" role="group" aria-roledescription="slide" aria-label="Slide 6 of 6"><div class="rrc-media"><img src="/rr-plays-network/media/videos/06-spyro-a-realm-beyond-switch-2-april-2-2027-thumb.png" alt="Spyro A Realm Beyond Switch 2 launch briefing" width="1280" height="720" loading="lazy" decoding="async"></div><div class="rrc-copy"><span class="rrc-badge">SWITCH 2 LAUNCH · APR 2, 2027</span><h3>Spyro: A Realm Beyond Soars April 2, 2027 on Nintendo Switch 2</h3><p>Official flight mechanics, edition comparisons, and family-friendly Switch 2 co-op guides by Ray.</p><div class="rrc-actions"><a class="rrc-btn" href="/rr-plays-network/videos/#vid-06-spyro-a-realm-beyond-switch-2-april-2-2027">Watch Embedded Briefing</a><a class="rrc-btn rrc-btn-alt" href="https://x.com/RRendalsvik" rel="noopener noreferrer" target="_blank">Follow @RRendalsvik on X</a></div></div></article></div>
+  </div>
+  <div class="rrc-dots" role="tablist" aria-label="Carousel slide selector"><button type="button" class="rrc-dot is-active" data-rrc-dot="0" aria-label="Show slide 1" aria-pressed="true"></button><button type="button" class="rrc-dot" data-rrc-dot="1" aria-label="Show slide 2" aria-pressed="false"></button><button type="button" class="rrc-dot" data-rrc-dot="2" aria-label="Show slide 3" aria-pressed="false"></button><button type="button" class="rrc-dot" data-rrc-dot="3" aria-label="Show slide 4" aria-pressed="false"></button><button type="button" class="rrc-dot" data-rrc-dot="4" aria-label="Show slide 5" aria-pressed="false"></button><button type="button" class="rrc-dot" data-rrc-dot="5" aria-label="Show slide 6" aria-pressed="false"></button></div>
+  <div class="rrc-foot">
+    <span>Verified official Nintendo sources &amp; Ray's 1080p60 news briefings</span>
+    <span><a href="/rr-plays-network/start/">Switch 2 Task Hub</a> · <a href="/rr-plays-network/daily-reports/">Daily Reports</a> · <a href="https://x.com/RRendalsvik" rel="noopener noreferrer" target="_blank">X @RRendalsvik</a></span>
+  </div>
+  <script>
+  (function(){
+    var root=document.getElementById("rr-daily-carousel");
+    if(!root)return;
+    var track=root.querySelector(".rrc-track");
+    var slides=root.querySelectorAll(".rrc-slide");
+    var dots=root.querySelectorAll("[data-rrc-dot]");
+    var prev=root.querySelector("[data-rrc-prev]");
+    var next=root.querySelector("[data-rrc-next]");
+    var vp=root.querySelector(".rrc-viewport");
+    var n=slides.length, i=0, timer=null, paused=false, sx=0;
+    var reduce=window.matchMedia&&window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    function go(idx){
+      i=(idx+n)%n;
+      track.style.transform="translateX(-"+(i*100)+"%)";
+      dots.forEach(function(d,k){d.classList.toggle("is-active",k===i);d.setAttribute("aria-pressed",k===i?"true":"false");});
+    }
+    function start(){if(reduce||paused)return;stop();timer=setInterval(function(){go(i+1);},6500);}
+    function stop(){if(timer){clearInterval(timer);timer=null;}}
+    if(prev)prev.addEventListener("click",function(){go(i-1);start();});
+    if(next)next.addEventListener("click",function(){go(i+1);start();});
+    dots.forEach(function(d){d.addEventListener("click",function(){go(parseInt(d.getAttribute("data-rrc-dot"),10)||0);start();});});
+    root.addEventListener("mouseenter",function(){paused=true;stop();});
+    root.addEventListener("mouseleave",function(){paused=false;start();});
+    root.addEventListener("focusin",function(){paused=true;stop();});
+    root.addEventListener("focusout",function(){paused=false;start();});
+    if(vp){
+      vp.addEventListener("keydown",function(e){
+        if(e.key==="ArrowLeft"){e.preventDefault();go(i-1);}
+        else if(e.key==="ArrowRight"){e.preventDefault();go(i+1);}
+      });
+      vp.addEventListener("touchstart",function(e){sx=e.touches[0].clientX;},{passive:true});
+      vp.addEventListener("touchend",function(e){
+        var dx=e.changedTouches[0].clientX-sx;
+        if(Math.abs(dx)>40){go(dx<0?i+1:i-1);start();}
+      },{passive:true});
+    }
+    start();
+  })();
+  <\/script>
+</section>
+<!-- RR-NEWS-CAROUSEL:END -->
+<footer><p>Unofficial Nintendo fan publication curated by Ray. Not affiliated with, endorsed by, or sponsored by Nintendo Co., Ltd. All trademarks, characters, and official media remain the property of their respective owners.</p></footer>
 </div>
 <script data-goatcounter="https://rrplays.goatcounter.com/count" async src="//gc.zgo.at/count.js"><\/script>
 </body>
