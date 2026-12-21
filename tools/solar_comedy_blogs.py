@@ -485,11 +485,15 @@ def generate_solar_calendars() -> dict[str, Any]:
         "beyond_horizon_outlook": beyond_horizon_outlook,
     }
 
-    SOCIAL_SOLAR_OUT.parent.mkdir(parents=True, exist_ok=True)
     REPO_SOLAR_OUT.parent.mkdir(parents=True, exist_ok=True)
     serialized = json.dumps(payload, indent=2, ensure_ascii=False) + "\n"
-    SOCIAL_SOLAR_OUT.write_text(serialized, encoding="utf-8")
     REPO_SOLAR_OUT.write_text(serialized, encoding="utf-8")
+    if Path("/workspace").exists():
+        try:
+            SOCIAL_SOLAR_OUT.parent.mkdir(parents=True, exist_ok=True)
+            SOCIAL_SOLAR_OUT.write_text(serialized, encoding="utf-8")
+        except OSError:
+            pass
     return payload
 
 
