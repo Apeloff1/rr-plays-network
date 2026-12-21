@@ -1,9 +1,9 @@
 {
   "schema_version": "2027.1",
-  "generated_utc": "2026-12-21T14:17:29+00:00",
+  "generated_utc": "2026-12-21T17:44:51+00:00",
   "horizon_start": "2026-12-21",
   "horizon_end": "2027-06-27",
-  "earth_nintendo_events_in_horizon": 31,
+  "earth_nintendo_events_in_horizon": 0,
   "worlds": {
     "venus": {
       "name": "Venus Cloud-City",
@@ -31,28 +31,7 @@
           "earth_distance_au": 0.6117,
           "one_way_light_min": 5.09,
           "round_trip_light_min": 10.18,
-          "earth_nintendo_overlaps": [
-            {
-              "date": "2026-12-22",
-              "title": "The Legend of Zelda (Movie) Nintendo Direct",
-              "day_offset": -4
-            },
-            {
-              "date": "2026-12-22",
-              "title": "Nintendo Classics SNES December Wave & Demon Turf (Switch 2)",
-              "day_offset": -4
-            },
-            {
-              "date": "2026-12-24",
-              "title": "Christmas Eve Switch 2 Wave (Big Hops Together & Vivid World)",
-              "day_offset": -2
-            },
-            {
-              "date": "2026-12-26",
-              "title": "Post-Christmas New Switch 2 Owners Setup & Accessories Wave",
-              "day_offset": 0
-            }
-          ]
+          "earth_nintendo_overlaps": []
         },
         {
           "date": "2027-01-03",
@@ -64,18 +43,7 @@
           "earth_distance_au": 0.6724,
           "one_way_light_min": 5.59,
           "round_trip_light_min": 11.18,
-          "earth_nintendo_overlaps": [
-            {
-              "date": "2027-01-01",
-              "title": "New Year 2027 Switch 2 Setup & Q1–Q4 Release Roadmap",
-              "day_offset": -2
-            },
-            {
-              "date": "2027-01-07",
-              "title": "Metroid Ravenous Direct",
-              "day_offset": 4
-            }
-          ]
+          "earth_nintendo_overlaps": []
         },
         {
           "date": "2027-02-20",
@@ -87,13 +55,7 @@
           "earth_distance_au": 1.0277,
           "one_way_light_min": 8.55,
           "round_trip_light_min": 17.09,
-          "earth_nintendo_overlaps": [
-            {
-              "date": "2027-02-21",
-              "title": "The Legend of Zelda 41st Anniversary",
-              "day_offset": 1
-            }
-          ]
+          "earth_nintendo_overlaps": []
         },
         {
           "date": "2027-04-17",
@@ -105,13 +67,7 @@
           "earth_distance_au": 1.3848,
           "one_way_light_min": 11.52,
           "round_trip_light_min": 23.03,
-          "earth_nintendo_overlaps": [
-            {
-              "date": "2027-04-21",
-              "title": "Game Boy 38th Anniversary",
-              "day_offset": 4
-            }
-          ]
+          "earth_nintendo_overlaps": []
         },
         {
           "date": "2027-06-27",
@@ -123,18 +79,7 @@
           "earth_distance_au": 1.6797,
           "one_way_light_min": 13.97,
           "round_trip_light_min": 27.94,
-          "earth_nintendo_overlaps": [
-            {
-              "date": "2027-06-23",
-              "title": "Super Mario 64 & Nintendo 64 31st Anniversary",
-              "day_offset": -4
-            },
-            {
-              "date": "2027-06-30",
-              "title": "Late-June Switch 2 Wave (Ninjala 2, Turok: Origins, Everbloom, Kitsune)",
-              "day_offset": 3
-            }
-          ]
+          "earth_nintendo_overlaps": []
         }
       ],
       "recurring_schedule_to_horizon": [
@@ -458,28 +403,7 @@
           "earth_distance_au": 0.9913,
           "one_way_light_min": 8.24,
           "round_trip_light_min": 16.49,
-          "earth_nintendo_overlaps": [
-            {
-              "date": "2026-12-22",
-              "title": "The Legend of Zelda (Movie) Nintendo Direct",
-              "day_offset": 0
-            },
-            {
-              "date": "2026-12-22",
-              "title": "Nintendo Classics SNES December Wave & Demon Turf (Switch 2)",
-              "day_offset": 0
-            },
-            {
-              "date": "2026-12-24",
-              "title": "Christmas Eve Switch 2 Wave (Big Hops Together & Vivid World)",
-              "day_offset": 2
-            },
-            {
-              "date": "2026-12-26",
-              "title": "Post-Christmas New Switch 2 Owners Setup & Accessories Wave",
-              "day_offset": 4
-            }
-          ]
+          "earth_nintendo_overlaps": []
         },
         {
           "date": "2027-02-19",
@@ -491,13 +415,7 @@
           "earth_distance_au": 0.6778,
           "one_way_light_min": 5.64,
           "round_trip_light_min": 11.27,
-          "earth_nintendo_overlaps": [
-            {
-              "date": "2027-02-21",
-              "title": "The Legend of Zelda 41st Anniversary",
-              "day_offset": 2
-            }
-          ]
+          "earth_nintendo_overlaps": []
         },
         {
           "date": "2027-02-20",
@@ -509,13 +427,7 @@
           "earth_distance_au": 0.6778,
           "one_way_light_min": 5.64,
           "round_trip_light_min": 11.27,
-          "earth_nintendo_overlaps": [
-            {
-              "date": "2027-02-21",
-              "title": "The Legend of Zelda 41st Anniversary",
-              "day_offset": 1
-            }
-          ]
+          "earth_nintendo_overlaps": []
         },
         {
           "date": "2027-03-04",
@@ -527,18 +439,7 @@
           "earth_distance_au": 0.6953,
           "one_way_light_min": 5.78,
           "round_trip_light_min": 11.56,
-          "earth_nintendo_overlaps": [
-            {
-              "date": "2027-03-03",
-              "title": "Nintendo Switch & Breath of the Wild 10th Anniversary",
-              "day_offset": -1
-            },
-            {
-              "date": "2027-03-04",
-              "title": "Kirby and the World Beyond (Switch 2 Exclusive)",
-              "day_offset": 0
-            }
-          ]
+          "earth_nintendo_overlaps": []
         },
         {
           "date": "2027-04-16",
@@ -562,18 +463,7 @@
           "earth_distance_au": 1.5404,
           "one_way_light_min": 12.81,
           "round_trip_light_min": 25.62,
-          "earth_nintendo_overlaps": [
-            {
-              "date": "2027-06-23",
-              "title": "Super Mario 64 & Nintendo 64 31st Anniversary",
-              "day_offset": -4
-            },
-            {
-              "date": "2027-06-30",
-              "title": "Late-June Switch 2 Wave (Ninjala 2, Turok: Origins, Everbloom, Kitsune)",
-              "day_offset": 3
-            }
-          ]
+          "earth_nintendo_overlaps": []
         }
       ],
       "recurring_schedule_to_horizon": [
@@ -763,28 +653,7 @@
           "one_way_light_min": 0.02,
           "round_trip_light_min": 0.04,
           "one_way_light_sec": 1.28,
-          "earth_nintendo_overlaps": [
-            {
-              "date": "2026-12-22",
-              "title": "The Legend of Zelda (Movie) Nintendo Direct",
-              "day_offset": -2
-            },
-            {
-              "date": "2026-12-22",
-              "title": "Nintendo Classics SNES December Wave & Demon Turf (Switch 2)",
-              "day_offset": -2
-            },
-            {
-              "date": "2026-12-24",
-              "title": "Christmas Eve Switch 2 Wave (Big Hops Together & Vivid World)",
-              "day_offset": 0
-            },
-            {
-              "date": "2026-12-26",
-              "title": "Post-Christmas New Switch 2 Owners Setup & Accessories Wave",
-              "day_offset": 2
-            }
-          ]
+          "earth_nintendo_overlaps": []
         },
         {
           "date": "2027-01-07",
@@ -797,13 +666,7 @@
           "one_way_light_min": 0.02,
           "round_trip_light_min": 0.04,
           "one_way_light_sec": 1.28,
-          "earth_nintendo_overlaps": [
-            {
-              "date": "2027-01-07",
-              "title": "Metroid Ravenous Direct",
-              "day_offset": 0
-            }
-          ]
+          "earth_nintendo_overlaps": []
         },
         {
           "date": "2027-01-22",
@@ -829,13 +692,7 @@
           "one_way_light_min": 0.02,
           "round_trip_light_min": 0.04,
           "one_way_light_sec": 1.28,
-          "earth_nintendo_overlaps": [
-            {
-              "date": "2027-02-04",
-              "title": "Nintendo FY2027 Q3 (9-Month) Earnings & Muramasa: Revenant Blades",
-              "day_offset": -2
-            }
-          ]
+          "earth_nintendo_overlaps": []
         },
         {
           "date": "2027-02-20",
@@ -848,13 +705,7 @@
           "one_way_light_min": 0.02,
           "round_trip_light_min": 0.04,
           "one_way_light_sec": 1.28,
-          "earth_nintendo_overlaps": [
-            {
-              "date": "2027-02-21",
-              "title": "The Legend of Zelda 41st Anniversary",
-              "day_offset": 1
-            }
-          ]
+          "earth_nintendo_overlaps": []
         },
         {
           "date": "2027-03-08",
@@ -867,18 +718,7 @@
           "one_way_light_min": 0.02,
           "round_trip_light_min": 0.04,
           "one_way_light_sec": 1.28,
-          "earth_nintendo_overlaps": [
-            {
-              "date": "2027-03-04",
-              "title": "Kirby and the World Beyond (Switch 2 Exclusive)",
-              "day_offset": -4
-            },
-            {
-              "date": "2027-03-10",
-              "title": "MAR10 Day 2027",
-              "day_offset": 2
-            }
-          ]
+          "earth_nintendo_overlaps": []
         },
         {
           "date": "2027-03-22",
@@ -891,13 +731,7 @@
           "one_way_light_min": 0.02,
           "round_trip_light_min": 0.04,
           "one_way_light_sec": 1.28,
-          "earth_nintendo_overlaps": [
-            {
-              "date": "2027-03-18",
-              "title": "The Duskbloods (FromSoftware Switch 2 Exclusive) & Limited Console",
-              "day_offset": -4
-            }
-          ]
+          "earth_nintendo_overlaps": []
         },
         {
           "date": "2027-04-06",
@@ -910,18 +744,7 @@
           "one_way_light_min": 0.02,
           "round_trip_light_min": 0.04,
           "one_way_light_sec": 1.28,
-          "earth_nintendo_overlaps": [
-            {
-              "date": "2027-04-02",
-              "title": "Spyro: A Realm Beyond (Switch 2)",
-              "day_offset": -4
-            },
-            {
-              "date": "2027-04-08",
-              "title": "Final Fantasy VII Revelation (Switch 2)",
-              "day_offset": 2
-            }
-          ]
+          "earth_nintendo_overlaps": []
         },
         {
           "date": "2027-04-20",
@@ -934,18 +757,7 @@
           "one_way_light_min": 0.02,
           "round_trip_light_min": 0.04,
           "one_way_light_sec": 1.28,
-          "earth_nintendo_overlaps": [
-            {
-              "date": "2027-04-21",
-              "title": "Game Boy 38th Anniversary",
-              "day_offset": 1
-            },
-            {
-              "date": "2027-04-23",
-              "title": "Mega Man: Dual Override (Capcom, Switch 2)",
-              "day_offset": 3
-            }
-          ]
+          "earth_nintendo_overlaps": []
         },
         {
           "date": "2027-05-06",
@@ -958,13 +770,7 @@
           "one_way_light_min": 0.02,
           "round_trip_light_min": 0.04,
           "one_way_light_sec": 1.28,
-          "earth_nintendo_overlaps": [
-            {
-              "date": "2027-05-07",
-              "title": "Nintendo FY2027 Full-Year Earnings & FY2028 Forecast Window",
-              "day_offset": 1
-            }
-          ]
+          "earth_nintendo_overlaps": []
         },
         {
           "date": "2027-05-20",
@@ -977,13 +783,7 @@
           "one_way_light_min": 0.02,
           "round_trip_light_min": 0.04,
           "one_way_light_sec": 1.28,
-          "earth_nintendo_overlaps": [
-            {
-              "date": "2027-05-20",
-              "title": "Persona 4 Revival (Switch 2)",
-              "day_offset": 0
-            }
-          ]
+          "earth_nintendo_overlaps": []
         },
         {
           "date": "2027-06-04",
@@ -996,23 +796,7 @@
           "one_way_light_min": 0.02,
           "round_trip_light_min": 0.04,
           "one_way_light_sec": 1.28,
-          "earth_nintendo_overlaps": [
-            {
-              "date": "2027-05-31",
-              "title": "Haunted Paws (Switch 2 Co-op Indie)",
-              "day_offset": -4
-            },
-            {
-              "date": "2027-06-05",
-              "title": "Nintendo Switch 2 — 2nd Anniversary",
-              "day_offset": 1
-            },
-            {
-              "date": "2027-06-06",
-              "title": "Summer Game Fest 2027 & June Nintendo Direct Window",
-              "day_offset": 2
-            }
-          ]
+          "earth_nintendo_overlaps": []
         },
         {
           "date": "2027-06-19",
@@ -1025,13 +809,7 @@
           "one_way_light_min": 0.02,
           "round_trip_light_min": 0.04,
           "one_way_light_sec": 1.28,
-          "earth_nintendo_overlaps": [
-            {
-              "date": "2027-06-23",
-              "title": "Super Mario 64 & Nintendo 64 31st Anniversary",
-              "day_offset": 4
-            }
-          ]
+          "earth_nintendo_overlaps": []
         },
         {
           "date": "2027-06-27",
@@ -1044,18 +822,7 @@
           "one_way_light_min": 0.02,
           "round_trip_light_min": 0.04,
           "one_way_light_sec": 1.28,
-          "earth_nintendo_overlaps": [
-            {
-              "date": "2027-06-23",
-              "title": "Super Mario 64 & Nintendo 64 31st Anniversary",
-              "day_offset": -4
-            },
-            {
-              "date": "2027-06-30",
-              "title": "Late-June Switch 2 Wave (Ninjala 2, Turok: Origins, Everbloom, Kitsune)",
-              "day_offset": 3
-            }
-          ]
+          "earth_nintendo_overlaps": []
         }
       ],
       "recurring_schedule_to_horizon": [
@@ -1229,28 +996,7 @@
       "earth_distance_au": 0.9913,
       "one_way_light_min": 8.24,
       "round_trip_light_min": 16.49,
-      "earth_nintendo_overlaps": [
-        {
-          "date": "2026-12-22",
-          "title": "The Legend of Zelda (Movie) Nintendo Direct",
-          "day_offset": 0
-        },
-        {
-          "date": "2026-12-22",
-          "title": "Nintendo Classics SNES December Wave & Demon Turf (Switch 2)",
-          "day_offset": 0
-        },
-        {
-          "date": "2026-12-24",
-          "title": "Christmas Eve Switch 2 Wave (Big Hops Together & Vivid World)",
-          "day_offset": 2
-        },
-        {
-          "date": "2026-12-26",
-          "title": "Post-Christmas New Switch 2 Owners Setup & Accessories Wave",
-          "day_offset": 4
-        }
-      ]
+      "earth_nintendo_overlaps": []
     },
     {
       "date": "2026-12-24",
@@ -1263,28 +1009,7 @@
       "one_way_light_min": 0.02,
       "round_trip_light_min": 0.04,
       "one_way_light_sec": 1.28,
-      "earth_nintendo_overlaps": [
-        {
-          "date": "2026-12-22",
-          "title": "The Legend of Zelda (Movie) Nintendo Direct",
-          "day_offset": -2
-        },
-        {
-          "date": "2026-12-22",
-          "title": "Nintendo Classics SNES December Wave & Demon Turf (Switch 2)",
-          "day_offset": -2
-        },
-        {
-          "date": "2026-12-24",
-          "title": "Christmas Eve Switch 2 Wave (Big Hops Together & Vivid World)",
-          "day_offset": 0
-        },
-        {
-          "date": "2026-12-26",
-          "title": "Post-Christmas New Switch 2 Owners Setup & Accessories Wave",
-          "day_offset": 2
-        }
-      ]
+      "earth_nintendo_overlaps": []
     },
     {
       "date": "2026-12-26",
@@ -1296,28 +1021,7 @@
       "earth_distance_au": 0.6117,
       "one_way_light_min": 5.09,
       "round_trip_light_min": 10.18,
-      "earth_nintendo_overlaps": [
-        {
-          "date": "2026-12-22",
-          "title": "The Legend of Zelda (Movie) Nintendo Direct",
-          "day_offset": -4
-        },
-        {
-          "date": "2026-12-22",
-          "title": "Nintendo Classics SNES December Wave & Demon Turf (Switch 2)",
-          "day_offset": -4
-        },
-        {
-          "date": "2026-12-24",
-          "title": "Christmas Eve Switch 2 Wave (Big Hops Together & Vivid World)",
-          "day_offset": -2
-        },
-        {
-          "date": "2026-12-26",
-          "title": "Post-Christmas New Switch 2 Owners Setup & Accessories Wave",
-          "day_offset": 0
-        }
-      ]
+      "earth_nintendo_overlaps": []
     },
     {
       "date": "2027-01-03",
@@ -1329,18 +1033,7 @@
       "earth_distance_au": 0.6724,
       "one_way_light_min": 5.59,
       "round_trip_light_min": 11.18,
-      "earth_nintendo_overlaps": [
-        {
-          "date": "2027-01-01",
-          "title": "New Year 2027 Switch 2 Setup & Q1–Q4 Release Roadmap",
-          "day_offset": -2
-        },
-        {
-          "date": "2027-01-07",
-          "title": "Metroid Ravenous Direct",
-          "day_offset": 4
-        }
-      ]
+      "earth_nintendo_overlaps": []
     },
     {
       "date": "2027-01-07",
@@ -1353,13 +1046,7 @@
       "one_way_light_min": 0.02,
       "round_trip_light_min": 0.04,
       "one_way_light_sec": 1.28,
-      "earth_nintendo_overlaps": [
-        {
-          "date": "2027-01-07",
-          "title": "Metroid Ravenous Direct",
-          "day_offset": 0
-        }
-      ]
+      "earth_nintendo_overlaps": []
     },
     {
       "date": "2027-01-22",
@@ -1385,13 +1072,7 @@
       "one_way_light_min": 0.02,
       "round_trip_light_min": 0.04,
       "one_way_light_sec": 1.28,
-      "earth_nintendo_overlaps": [
-        {
-          "date": "2027-02-04",
-          "title": "Nintendo FY2027 Q3 (9-Month) Earnings & Muramasa: Revenant Blades",
-          "day_offset": -2
-        }
-      ]
+      "earth_nintendo_overlaps": []
     },
     {
       "date": "2027-02-19",
@@ -1403,13 +1084,7 @@
       "earth_distance_au": 0.6778,
       "one_way_light_min": 5.64,
       "round_trip_light_min": 11.27,
-      "earth_nintendo_overlaps": [
-        {
-          "date": "2027-02-21",
-          "title": "The Legend of Zelda 41st Anniversary",
-          "day_offset": 2
-        }
-      ]
+      "earth_nintendo_overlaps": []
     },
     {
       "date": "2027-02-20",
@@ -1422,13 +1097,7 @@
       "one_way_light_min": 0.02,
       "round_trip_light_min": 0.04,
       "one_way_light_sec": 1.28,
-      "earth_nintendo_overlaps": [
-        {
-          "date": "2027-02-21",
-          "title": "The Legend of Zelda 41st Anniversary",
-          "day_offset": 1
-        }
-      ]
+      "earth_nintendo_overlaps": []
     },
     {
       "date": "2027-02-20",
@@ -1440,13 +1109,7 @@
       "earth_distance_au": 0.6778,
       "one_way_light_min": 5.64,
       "round_trip_light_min": 11.27,
-      "earth_nintendo_overlaps": [
-        {
-          "date": "2027-02-21",
-          "title": "The Legend of Zelda 41st Anniversary",
-          "day_offset": 1
-        }
-      ]
+      "earth_nintendo_overlaps": []
     },
     {
       "date": "2027-02-20",
@@ -1458,13 +1121,7 @@
       "earth_distance_au": 1.0277,
       "one_way_light_min": 8.55,
       "round_trip_light_min": 17.09,
-      "earth_nintendo_overlaps": [
-        {
-          "date": "2027-02-21",
-          "title": "The Legend of Zelda 41st Anniversary",
-          "day_offset": 1
-        }
-      ]
+      "earth_nintendo_overlaps": []
     },
     {
       "date": "2027-03-04",
@@ -1476,18 +1133,7 @@
       "earth_distance_au": 0.6953,
       "one_way_light_min": 5.78,
       "round_trip_light_min": 11.56,
-      "earth_nintendo_overlaps": [
-        {
-          "date": "2027-03-03",
-          "title": "Nintendo Switch & Breath of the Wild 10th Anniversary",
-          "day_offset": -1
-        },
-        {
-          "date": "2027-03-04",
-          "title": "Kirby and the World Beyond (Switch 2 Exclusive)",
-          "day_offset": 0
-        }
-      ]
+      "earth_nintendo_overlaps": []
     },
     {
       "date": "2027-03-08",
@@ -1500,18 +1146,7 @@
       "one_way_light_min": 0.02,
       "round_trip_light_min": 0.04,
       "one_way_light_sec": 1.28,
-      "earth_nintendo_overlaps": [
-        {
-          "date": "2027-03-04",
-          "title": "Kirby and the World Beyond (Switch 2 Exclusive)",
-          "day_offset": -4
-        },
-        {
-          "date": "2027-03-10",
-          "title": "MAR10 Day 2027",
-          "day_offset": 2
-        }
-      ]
+      "earth_nintendo_overlaps": []
     },
     {
       "date": "2027-03-22",
@@ -1524,13 +1159,7 @@
       "one_way_light_min": 0.02,
       "round_trip_light_min": 0.04,
       "one_way_light_sec": 1.28,
-      "earth_nintendo_overlaps": [
-        {
-          "date": "2027-03-18",
-          "title": "The Duskbloods (FromSoftware Switch 2 Exclusive) & Limited Console",
-          "day_offset": -4
-        }
-      ]
+      "earth_nintendo_overlaps": []
     },
     {
       "date": "2027-04-06",
@@ -1543,18 +1172,7 @@
       "one_way_light_min": 0.02,
       "round_trip_light_min": 0.04,
       "one_way_light_sec": 1.28,
-      "earth_nintendo_overlaps": [
-        {
-          "date": "2027-04-02",
-          "title": "Spyro: A Realm Beyond (Switch 2)",
-          "day_offset": -4
-        },
-        {
-          "date": "2027-04-08",
-          "title": "Final Fantasy VII Revelation (Switch 2)",
-          "day_offset": 2
-        }
-      ]
+      "earth_nintendo_overlaps": []
     },
     {
       "date": "2027-04-16",
@@ -1578,13 +1196,7 @@
       "earth_distance_au": 1.3848,
       "one_way_light_min": 11.52,
       "round_trip_light_min": 23.03,
-      "earth_nintendo_overlaps": [
-        {
-          "date": "2027-04-21",
-          "title": "Game Boy 38th Anniversary",
-          "day_offset": 4
-        }
-      ]
+      "earth_nintendo_overlaps": []
     },
     {
       "date": "2027-04-20",
@@ -1597,18 +1209,7 @@
       "one_way_light_min": 0.02,
       "round_trip_light_min": 0.04,
       "one_way_light_sec": 1.28,
-      "earth_nintendo_overlaps": [
-        {
-          "date": "2027-04-21",
-          "title": "Game Boy 38th Anniversary",
-          "day_offset": 1
-        },
-        {
-          "date": "2027-04-23",
-          "title": "Mega Man: Dual Override (Capcom, Switch 2)",
-          "day_offset": 3
-        }
-      ]
+      "earth_nintendo_overlaps": []
     },
     {
       "date": "2027-05-06",
@@ -1621,13 +1222,7 @@
       "one_way_light_min": 0.02,
       "round_trip_light_min": 0.04,
       "one_way_light_sec": 1.28,
-      "earth_nintendo_overlaps": [
-        {
-          "date": "2027-05-07",
-          "title": "Nintendo FY2027 Full-Year Earnings & FY2028 Forecast Window",
-          "day_offset": 1
-        }
-      ]
+      "earth_nintendo_overlaps": []
     },
     {
       "date": "2027-05-20",
@@ -1640,13 +1235,7 @@
       "one_way_light_min": 0.02,
       "round_trip_light_min": 0.04,
       "one_way_light_sec": 1.28,
-      "earth_nintendo_overlaps": [
-        {
-          "date": "2027-05-20",
-          "title": "Persona 4 Revival (Switch 2)",
-          "day_offset": 0
-        }
-      ]
+      "earth_nintendo_overlaps": []
     },
     {
       "date": "2027-06-04",
@@ -1659,23 +1248,7 @@
       "one_way_light_min": 0.02,
       "round_trip_light_min": 0.04,
       "one_way_light_sec": 1.28,
-      "earth_nintendo_overlaps": [
-        {
-          "date": "2027-05-31",
-          "title": "Haunted Paws (Switch 2 Co-op Indie)",
-          "day_offset": -4
-        },
-        {
-          "date": "2027-06-05",
-          "title": "Nintendo Switch 2 — 2nd Anniversary",
-          "day_offset": 1
-        },
-        {
-          "date": "2027-06-06",
-          "title": "Summer Game Fest 2027 & June Nintendo Direct Window",
-          "day_offset": 2
-        }
-      ]
+      "earth_nintendo_overlaps": []
     },
     {
       "date": "2027-06-19",
@@ -1688,13 +1261,7 @@
       "one_way_light_min": 0.02,
       "round_trip_light_min": 0.04,
       "one_way_light_sec": 1.28,
-      "earth_nintendo_overlaps": [
-        {
-          "date": "2027-06-23",
-          "title": "Super Mario 64 & Nintendo 64 31st Anniversary",
-          "day_offset": 4
-        }
-      ]
+      "earth_nintendo_overlaps": []
     },
     {
       "date": "2027-06-27",
@@ -1707,18 +1274,7 @@
       "one_way_light_min": 0.02,
       "round_trip_light_min": 0.04,
       "one_way_light_sec": 1.28,
-      "earth_nintendo_overlaps": [
-        {
-          "date": "2027-06-23",
-          "title": "Super Mario 64 & Nintendo 64 31st Anniversary",
-          "day_offset": -4
-        },
-        {
-          "date": "2027-06-30",
-          "title": "Late-June Switch 2 Wave (Ninjala 2, Turok: Origins, Everbloom, Kitsune)",
-          "day_offset": 3
-        }
-      ]
+      "earth_nintendo_overlaps": []
     },
     {
       "date": "2027-06-27",
@@ -1730,18 +1286,7 @@
       "earth_distance_au": 1.5404,
       "one_way_light_min": 12.81,
       "round_trip_light_min": 25.62,
-      "earth_nintendo_overlaps": [
-        {
-          "date": "2027-06-23",
-          "title": "Super Mario 64 & Nintendo 64 31st Anniversary",
-          "day_offset": -4
-        },
-        {
-          "date": "2027-06-30",
-          "title": "Late-June Switch 2 Wave (Ninjala 2, Turok: Origins, Everbloom, Kitsune)",
-          "day_offset": 3
-        }
-      ]
+      "earth_nintendo_overlaps": []
     },
     {
       "date": "2027-06-27",
@@ -1753,177 +1298,10 @@
       "earth_distance_au": 1.6797,
       "one_way_light_min": 13.97,
       "round_trip_light_min": 27.94,
-      "earth_nintendo_overlaps": [
-        {
-          "date": "2027-06-23",
-          "title": "Super Mario 64 & Nintendo 64 31st Anniversary",
-          "day_offset": -4
-        },
-        {
-          "date": "2027-06-30",
-          "title": "Late-June Switch 2 Wave (Ninjala 2, Turok: Origins, Everbloom, Kitsune)",
-          "day_offset": 3
-        }
-      ]
+      "earth_nintendo_overlaps": []
     }
   ],
-  "earth_nintendo_horizon_events": [
-    {
-      "date": "2026-12-22",
-      "title": "The Legend of Zelda (Movie) Nintendo Direct",
-      "category": "broadcast"
-    },
-    {
-      "date": "2026-12-22",
-      "title": "Nintendo Classics SNES December Wave & Demon Turf (Switch 2)",
-      "category": "release"
-    },
-    {
-      "date": "2026-12-24",
-      "title": "Christmas Eve Switch 2 Wave (Big Hops Together & Vivid World)",
-      "category": "release"
-    },
-    {
-      "date": "2026-12-26",
-      "title": "Post-Christmas New Switch 2 Owners Setup & Accessories Wave",
-      "category": "seasonal_anchor"
-    },
-    {
-      "date": "2027-01-01",
-      "title": "New Year 2027 Switch 2 Setup & Q1–Q4 Release Roadmap",
-      "category": "seasonal_anchor"
-    },
-    {
-      "date": "2027-01-07",
-      "title": "Metroid Ravenous Direct",
-      "category": "broadcast"
-    },
-    {
-      "date": "2027-01-14",
-      "title": "Danganronpa 2x2 & Terranigma (Switch 2)",
-      "category": "release"
-    },
-    {
-      "date": "2027-01-28",
-      "title": "Metroid Ravenous (Switch 2 Exclusive) + Witchbrook & EDF 6",
-      "category": "major_launch"
-    },
-    {
-      "date": "2027-02-04",
-      "title": "Nintendo FY2027 Q3 (9-Month) Earnings & Muramasa: Revenant Blades",
-      "category": "corporate_and_release"
-    },
-    {
-      "date": "2027-02-12",
-      "title": "Tomb Raider: Legacy of Atlantis (Switch 2)",
-      "category": "release"
-    },
-    {
-      "date": "2027-02-21",
-      "title": "The Legend of Zelda 41st Anniversary",
-      "category": "anniversary"
-    },
-    {
-      "date": "2027-02-25",
-      "title": "Hyrule Warriors: Age of Calamity – Definitive Edition (Switch 2)",
-      "category": "major_launch"
-    },
-    {
-      "date": "2027-02-27",
-      "title": "Pokémon Day 2027 (31st Anniversary) & Pokémon Presents Window",
-      "category": "franchise_event"
-    },
-    {
-      "date": "2027-03-03",
-      "title": "Nintendo Switch & Breath of the Wild 10th Anniversary",
-      "category": "major_anniversary"
-    },
-    {
-      "date": "2027-03-04",
-      "title": "Kirby and the World Beyond (Switch 2 Exclusive)",
-      "category": "major_launch"
-    },
-    {
-      "date": "2027-03-10",
-      "title": "MAR10 Day 2027",
-      "category": "franchise_event"
-    },
-    {
-      "date": "2027-03-18",
-      "title": "The Duskbloods (FromSoftware Switch 2 Exclusive) & Limited Console",
-      "category": "major_launch"
-    },
-    {
-      "date": "2027-04-02",
-      "title": "Spyro: A Realm Beyond (Switch 2)",
-      "category": "release"
-    },
-    {
-      "date": "2027-04-08",
-      "title": "Final Fantasy VII Revelation (Switch 2)",
-      "category": "major_launch"
-    },
-    {
-      "date": "2027-04-21",
-      "title": "Game Boy 38th Anniversary",
-      "category": "anniversary"
-    },
-    {
-      "date": "2027-04-23",
-      "title": "Mega Man: Dual Override (Capcom, Switch 2)",
-      "category": "major_launch"
-    },
-    {
-      "date": "2027-04-27",
-      "title": "Injustice 3 (Switch 2) & Kirby 35th Anniversary",
-      "category": "release"
-    },
-    {
-      "date": "2027-04-28",
-      "title": "Mario Kart 8 Deluxe 10th Anniversary",
-      "category": "anniversary"
-    },
-    {
-      "date": "2027-04-30",
-      "title": "The Legend of Zelda Live-Action Film Worldwide Release",
-      "category": "major_event"
-    },
-    {
-      "date": "2027-05-07",
-      "title": "Nintendo FY2027 Full-Year Earnings & FY2028 Forecast Window",
-      "category": "corporate_anchor"
-    },
-    {
-      "date": "2027-05-13",
-      "title": "The Eminence in Shadow: Phantom Echoes (Switch 2)",
-      "category": "release"
-    },
-    {
-      "date": "2027-05-20",
-      "title": "Persona 4 Revival (Switch 2)",
-      "category": "major_launch"
-    },
-    {
-      "date": "2027-05-31",
-      "title": "Haunted Paws (Switch 2 Co-op Indie)",
-      "category": "release"
-    },
-    {
-      "date": "2027-06-05",
-      "title": "Nintendo Switch 2 — 2nd Anniversary",
-      "category": "major_anniversary"
-    },
-    {
-      "date": "2027-06-06",
-      "title": "Summer Game Fest 2027 & June Nintendo Direct Window",
-      "category": "industry_event"
-    },
-    {
-      "date": "2027-06-23",
-      "title": "Super Mario 64 & Nintendo 64 31st Anniversary",
-      "category": "anniversary"
-    }
-  ],
+  "earth_nintendo_horizon_events": [],
   "beyond_horizon_outlook": [
     {
       "date": "2027-08-08",
