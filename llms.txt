@@ -83,6 +83,15 @@ Updated 2026-12-21. Each game page lists its sources at the bottom. Guides are a
 - [日本語](https://apeloff1.github.io/rr-plays-network/ja/)
 - [简体中文](https://apeloff1.github.io/rr-plays-network/zh-Hans/)
 
+## Niche category hubs & Playstyle Quiz
+- [Switch 2 Playstyle Quiz & Custom Proof Pack](https://apeloff1.github.io/rr-plays-network/quiz/): 60-second interactive questionnaire that matches your Nintendo niche, delivers Switch 2 Sunday by email, and routes into Ray's Discord and X community
+- [Indie & Hidden Gems](https://apeloff1.github.io/rr-plays-network/indie-gems/): 60fps eShop standouts, inventive Metroidvanias, and under-€20 hidden gems tested on Switch 2.
+- [Tactical RPGs & Disgaea](https://apeloff1.github.io/rr-plays-network/tactical-rpgs/): Disgaea Item World notes, grid strategy builds, and deep turn-based RPGs built for long Switch 2 sessions.
+- [Speedruns, Mechanics & Benchmarks](https://apeloff1.github.io/rr-plays-network/benchmarks/): Docked 120 Hz checks, Mario Kart World lap splits, frame-time proof, and clean movement mechanics.
+- [Accessories, Controllers & Handheld Tech](https://apeloff1.github.io/rr-plays-network/accessories/): Joy-Con 2 ergonomics, Pro controllers, HDMI 2.1 docks, microSD Express storage, and travel setups.
+- [Co-op & Local Multiplayer](https://apeloff1.github.io/rr-plays-network/coop-multiplayer/): Couch co-op sessions, 4-player Mario Kart World & Jamboree nights, and all-ages local multiplayer.
+- [Game Collecting & Physical Editions](https://apeloff1.github.io/rr-plays-network/collecting/): Physical Switch 2 cartridges, collector editions, retro preservation, and complete franchise checklists.
+
 ## News and newsletter
 - [RR Plays Newsstand](https://apeloff1.github.io/rr-plays-network/news/): Nintendo news by topic, each headline links to its original source
 - [Switch 2 Sunday](https://apeloff1.github.io/rr-plays-network/newsletter/): Ray's free weekly Nintendo newsletter

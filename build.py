@@ -533,7 +533,7 @@ def page(title, desc, canonical, body, crumbs, og_img=None, kind="website", grap
     graph = ld_base(crumbs) + [webpage] + (graph or [])
     root = f"{P}/" if lang == "en" else f"{P}/{lang}/"
     if lang == "en":
-        nav_items = [(u["home"], root, "home"), (u["news"], root + "news/", "news"), ("Videos", f"{P}/videos/", "videos"), ("Guides", f"{P}/guides/", "guides"), ("Releases", f"{P}/releases/", "releases"), ("Deals", f"{P}/deals/", "deals")]
+        nav_items = [(u["home"], root, "home"), (u["news"], root + "news/", "news"), ("Videos", f"{P}/videos/", "videos"), ("Guides", f"{P}/guides/", "guides"), ("Releases", f"{P}/releases/", "releases"), ("Deals", f"{P}/deals/", "deals"), ("Quiz", f"{P}/quiz/", "quiz")]
     else:
         nav_items = [(u["home"], root, "home"), (u["series"], root + "#series", "series"), (u["news"], root + "news/", "news"), (u["newsletter"], root + "newsletter/", "newsletter")]
     nav = "".join(f'<a href="{u2}"' + (' aria-current="page"' if section == k else "") + f">{E(n)}</a>" for n, u2, k in nav_items)
@@ -622,7 +622,7 @@ def page(title, desc, canonical, body, crumbs, og_img=None, kind="website", grap
 <div class="ea-foot-disclaimer"><div class="wrap"><p><strong>Unofficial Nintendo Fan Site:</strong> {E(u["footer_about"]) if lang != "en" else "RR Plays is an independent, all-ages Nintendo Switch 2 news, video, and guide hub run by Ray. Not affiliated with, endorsed by, or sponsored by Nintendo Co., Ltd. or its partners. All game titles, trademarks, and official artwork belong to their respective owners."}</p></div></div>
 <div class="wrap">
 <div class="cols">
-<div><h3>RR Plays Network</h3><p><a href="{gox('gh-footer')}" rel="noopener">{E(u["ray_on_x"])}</a> · <a href="{P}/toolkit/">Switch 2 Toolkit</a> · <a href="{P}/support/">Support &amp; Disclosures</a> · <a href="{P}/opml.xml">{E(u["all_feeds"])}</a> · <a href="{P}/sitemap.xml">{E(u["sitemap"])}</a></p><p class="langs">{langlinks}</p></div>
+<div><h3>RR Plays Network</h3><p><a href="{gox('gh-footer')}" rel="noopener">{E(u["ray_on_x"])}</a> · <a href="{P}/toolkit/">Switch 2 Toolkit</a> · <a href="{P}/quiz/">Playstyle Quiz</a> · <a href="{P}/support/">Support &amp; Disclosures</a> · <a href="{P}/opml.xml">{E(u["all_feeds"])}</a> · <a href="{P}/sitemap.xml">{E(u["sitemap"])}</a></p><p class="langs">{langlinks}</p></div>
 <div><h3>{E(u["footer_series"])}</h3><ul>{series}</ul></div>
 <div><h3>{E(u["footer_find"])}</h3><nav aria-label="Ray on social"><ul>{accounts}</ul></nav></div>
 <div><h3>{E(u["footer_blogs"])}</h3><ul>{blogs}</ul></div>
@@ -1800,6 +1800,8 @@ def main():
             shutil.copyfile(os.path.join(OUT, "news", d, "feed.xml"), os.path.join(OUT, fr, "news", "feed.xml"))
     home_imgs = build_root(fr_counts, news_counts, groups_by_fr, archive)
     ft_url, ft_imgs = build_toolkit()
+    from tools.niche_and_quiz import run_niche_and_quiz_pass
+    niche_urls, quiz_url, quiz_imgs = run_niche_and_quiz_pass(sys.modules[__name__])
     json.dump(archive, open(arch_path, "w"), indent=0)
     if only_news:
         goatcounter_pass()
@@ -1915,7 +1917,16 @@ def videos_hub_pass():
         og_img=vc, graph=[cp] + v_ld, section="videos", feed=f"{P}/videos/feed.xml"
     ))
 
+def niches_only_pass():
+    from tools.niche_and_quiz import run_niche_and_quiz_pass
+    niche_urls, quiz_url, quiz_imgs = run_niche_and_quiz_pass(sys.modules[__name__])
+    goatcounter_pass()
+    print("built niches+quiz:", len(niche_urls), "hubs +", quiz_url)
+
 if __name__ == "__main__":
+    if "--niches-only" in sys.argv:
+        niches_only_pass()
+        sys.exit(0)
     main()
     systems_pass()
     trending_pass()
