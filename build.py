@@ -16,7 +16,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 SRC = os.path.join(HERE, "data") if os.path.isdir(os.path.join(HERE, "data")) else os.path.join(HERE, "..", "franchises")
 OUT = HERE if os.path.isdir(os.path.join(HERE, ".github")) else os.path.join(HERE, "site")
 BASE = "https://apeloff1.github.io/rr-plays-network"
-HUB = "https://rr-plays.apps.grok.bot"   # data source only (news/newsletter feeds are fetched from it); never linked: that host sends x-robots-tag noindex
+HUB = os.environ.get("RR_HUB_URL", "https://rr-plays.apps.grok.bot")   # data source only; never linked in public HTML
 X = "https://x.com/RRendalsvik"
 E = html.escape
 
@@ -254,7 +254,7 @@ NL_UI = {
 NEWSLETTER_ENDPOINT = FIT   # the popup form posts to follow.it (see assets/site.js)
 NEWSLETTER_PAGE = BASE + "/newsletter/#subscribe"
 TODAY = datetime.now(timezone.utc)
-ASSET_V = TODAY.strftime("%Y%m%d%H")
+ASSET_V = "2026122103"
 ACCOUNTS = [
  ("X", "https://x.com/RRendalsvik"), ("TikTok", "https://www.tiktok.com/@fenris1332"),
  ("YouTube", "https://www.youtube.com/@battlebrothers9934"), ("YouTube Kids", "https://www.youtube.com/@RRPlaysKids"),
@@ -484,10 +484,22 @@ def crumbs_html(crumbs):
 def ld_base(crumbs):
     person = {"@type": "Person", "@id": f"{BASE}/#ray", "name": "Ray", "alternateName": "RRendalsvik", "url": "https://x.com/RRendalsvik",
               "description": "Nintendo streamer and creator of the RR Plays fan network.", "sameAs": SAMEAS}
-    org = {"@type": "Organization", "@id": f"{BASE}/#org", "name": "RR Plays", "url": BASE + "/", "logo": {"@type": "ImageObject", "url": f"{BASE}/media/cards/home.webp", "width": 1200, "height": 630}, "founder": {"@id": f"{BASE}/#ray"}, "sameAs": SAMEAS}
-    site = {"@type": "WebSite", "@id": f"{BASE}/#website", "url": f"{BASE}/", "name": "RR Plays Network", "inLanguage": ["en"] + LANGS,
+    org = {
+        "@type": ["NewsMediaOrganization", "Organization"],
+        "@id": f"{BASE}/#org",
+        "name": "RR Plays Network",
+        "url": BASE + "/",
+        "logo": {"@type": "ImageObject", "url": f"{BASE}/media/cards/home.jpg", "width": 1200, "height": 630},
+        "founder": {"@id": f"{BASE}/#ray"},
+        "description": "Unofficial, all-ages Nintendo fan network: proof-first Switch 2 news, guides and video briefings. Not affiliated with Nintendo.",
+        "publishingPrinciples": f"{BASE}/support/",
+        "correctionsPolicy": f"{BASE}/support/",
+        "actionableFeedbackPolicy": f"{BASE}/support/",
+        "sameAs": SAMEAS,
+    }
+    site = {"@type": "WebSite", "@id": f"{BASE}/#website", "url": f"{BASE}/", "name": "RR Plays Network", "alternateName": "RR Plays", "inLanguage": ["en"] + LANGS,
             "description": "All-ages Nintendo fan guides, game facts and friendly news by Ray.", "publisher": {"@id": f"{BASE}/#org"},
-            "potentialAction": {"@type": "SearchAction", "target": {"@type": "EntryPoint", "urlTemplate": f"{BASE}/?q={{search_term_string}}"}, "query-input": "required name=search_term_string"}}
+            "potentialAction": {"@type": "SearchAction", "target": {"@type": "EntryPoint", "urlTemplate": f"{BASE}/search.json?q={{search_term_string}}"}, "query-input": "required name=search_term_string"}}
     bc = {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": n, "item": (u if u.startswith("http") else BASE + u[len(P):])} for i, (n, u) in enumerate(crumbs)]}
     return [site, org, person, bc]
 
@@ -500,7 +512,7 @@ ICON_SND = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-wi
 ICON_SRCH = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>'
 
 BOOT = ("(function(){var h=document.documentElement;try{var t=localStorage.getItem('rr-theme');"
-        "if(!t)t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';h.dataset.theme=t}catch(e){h.dataset.theme='light'}"
+        "if(!t)t='dark';h.dataset.theme=t}catch(e){h.dataset.theme='dark'}"
         "h.classList.add('js')})();")
 
 # Geo + language landing: on an English page, send first-time human visitors to their own language version
@@ -520,10 +532,24 @@ def page(title, desc, canonical, body, crumbs, og_img=None, kind="website", grap
                "isPartOf": {"@id": f"{BASE}/#website"}, "dateModified": lastmod or TODAY.isoformat()}
     graph = ld_base(crumbs) + [webpage] + (graph or [])
     root = f"{P}/" if lang == "en" else f"{P}/{lang}/"
-    nav_items = [(u["home"], root, "home"), (u["series"], root + "#series", "series"), (u["news"], root + "news/", "news"), (u["newsletter"], root + "newsletter/", "newsletter")]
+    if lang == "en":
+        nav_items = [(u["home"], root, "home"), (u["news"], root + "news/", "news"), ("Videos", f"{P}/videos/", "videos"), ("Guides", f"{P}/guides/", "guides"), ("Releases", f"{P}/releases/", "releases"), ("Deals", f"{P}/deals/", "deals")]
+    else:
+        nav_items = [(u["home"], root, "home"), (u["series"], root + "#series", "series"), (u["news"], root + "news/", "news"), (u["newsletter"], root + "newsletter/", "newsletter")]
     nav = "".join(f'<a href="{u2}"' + (' aria-current="page"' if section == k else "") + f">{E(n)}</a>" for n, u2, k in nav_items)
     feedlink = f'<link rel="alternate" type="application/rss+xml" title="{E(feed_title or title)}" href="{feed}">' if feed else ""
-    robots = "index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1"
+    robots = "index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1" if index else "noindex,follow"
+    og_abs = og["abs"]
+    if og_abs.endswith("/media/cards/home.webp"):
+        og_abs = og_abs[:-5] + ".jpg"
+    og_type = "image/jpeg" if og_abs.endswith(".jpg") else "image/webp"
+    hero_preload = ""
+    event_bar = (f'<div class="ea-event-bar" role="region" aria-label="Upcoming Nintendo Direct"><div class="wrap">'
+                 f'<span class="ea-event-pill">Next Direct</span>'
+                 f'<span>The Legend of Zelda Movie Direct · Dec 22, 15:00 CET</span>'
+                 f'<span data-ea-countdown="2026-12-22T15:00:00+01:00"></span>'
+                 f'<a href="{P}/videos/">Watch Briefing &rarr;</a>'
+                 f'</div></div>') if lang == "en" else ""
     accounts = "".join(f'<li><a href="{u2}" rel="me noopener" target="_blank">{E(n)}</a></li>' for n, u2 in ACCOUNTS)
     blogs = "".join(f'<li><a href="{u2}" rel="noopener" target="_blank">{E(n)}</a></li>' for n, u2 in BLOGS)
     if lang == "en":
@@ -538,7 +564,7 @@ def page(title, desc, canonical, body, crumbs, og_img=None, kind="website", grap
     cfg = json.dumps({"nlEndpoint": NEWSLETTER_ENDPOINT, "nlPage": NEWSLETTER_PAGE, "nlFeed": f"{P}/newsletter/feed.xml", "lang": lang, "nl": NL_UI.get(lang, NL_UI["en"])})
     if images is not None: SEEN_IMG[canonical] = images
     return f"""<!doctype html>
-<html lang="{lang}" data-root="{P}" data-theme="light">
+<html lang="{lang}" data-root="{P}" data-theme="dark">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
@@ -550,17 +576,21 @@ def page(title, desc, canonical, body, crumbs, og_img=None, kind="website", grap
 <script>{GEO}</script>
 <meta name="robots" content="{robots}">
 <meta name="author" content="Ray">
-<meta name="theme-color" content="#e0242b" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#120a0c" media="(prefers-color-scheme: dark)">
-<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#120a0c">
+<meta name="color-scheme" content="dark light">
 <meta property="og:site_name" content="RR Plays Network"><meta property="og:locale" content="{OG_LOCALE.get(lang, 'en_US')}">{ogalt}
 <meta property="og:type" content="{kind}"><meta property="og:title" content="{E(title)}"><meta property="og:description" content="{E(desc)}"><meta property="og:url" content="{canonical}">
-<meta property="og:image" content="{og['abs']}"><meta property="og:image:width" content="{og['w']}"><meta property="og:image:height" content="{og['h']}"><meta property="og:image:alt" content="{E(og['alt'])}">
+<meta property="og:image" content="{og_abs}"><meta property="og:image:secure_url" content="{og_abs}"><meta property="og:image:type" content="{og_type}"><meta property="og:image:width" content="{og['w']}"><meta property="og:image:height" content="{og['h']}"><meta property="og:image:alt" content="{E(og['alt'])}">
+<meta property="article:publisher" content="https://www.facebook.com/profile.php?id=61597705705423">
 <meta name="twitter:card" content="summary_large_image"><meta name="twitter:site" content="@RRendalsvik"><meta name="twitter:creator" content="@RRendalsvik">
-<meta name="twitter:title" content="{E(title)}"><meta name="twitter:description" content="{E(desc)}"><meta name="twitter:image" content="{og['abs']}"><meta name="twitter:image:alt" content="{E(og['alt'])}">
+<meta name="twitter:title" content="{E(title)}"><meta name="twitter:description" content="{E(desc)}"><meta name="twitter:image" content="{og_abs}"><meta name="twitter:image:alt" content="{E(og['alt'])}">
 {f'<meta property="article:author" content="https://x.com/RRendalsvik"><meta property="article:modified_time" content="{lastmod or TODAY.isoformat()}">' if kind == "article" else ""}
-<link rel="preconnect" href="https://gc.zgo.at" crossorigin>
-<link rel="dns-prefetch" href="https://i.ytimg.com">
+<link rel="preconnect" href="https://i.ytimg.com" crossorigin>
+<link rel="preconnect" href="https://www.youtube-nocookie.com">
+<link rel="dns-prefetch" href="https://gc.zgo.at">
 <link rel="preload" href="{P}/assets/fonts/anton.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="{P}/assets/fonts/inter-var.woff2" as="font" type="font/woff2" crossorigin>
+{hero_preload}
 <link rel="stylesheet" href="{P}/assets/site.css?v={ASSET_V}">
 <link rel="icon" href="{P}/assets/icon.svg" type="image/svg+xml">
 <link rel="me" href="https://x.com/RRendalsvik"><link rel="me" href="https://mastodon.social/@rrendalsvik">
@@ -572,6 +602,7 @@ def page(title, desc, canonical, body, crumbs, og_img=None, kind="website", grap
 <body>
 <a class="skip" href="#main">{E(u["skip"])}</a>
 {'<div class="progress" aria-hidden="true"><span></span></div>' if article else ''}
+{event_bar}
 <header class="top"><div class="wrap">
 <a class="brand" href="{root}" aria-label="RR Plays Network"><span class="brand-mark" aria-hidden="true">RR</span><span class="bt">RR Plays</span></a>
 <nav class="mainnav" aria-label="Main">{nav}</nav>
@@ -587,11 +618,13 @@ def page(title, desc, canonical, body, crumbs, og_img=None, kind="website", grap
 {subnav}
 {body}
 </main>
-<footer class="foot"><div class="wrap">
+<footer class="foot">
+<div class="ea-foot-disclaimer"><div class="wrap"><p><strong>Unofficial Nintendo Fan Site:</strong> {E(u["footer_about"]) if lang != "en" else "RR Plays is an independent, all-ages Nintendo Switch 2 news, video, and guide hub run by Ray. Not affiliated with, endorsed by, or sponsored by Nintendo Co., Ltd. or its partners. All game titles, trademarks, and official artwork belong to their respective owners."}</p></div></div>
+<div class="wrap">
 <div class="cols">
-<div><h3>RR Plays Network</h3><p>{E(u["footer_about"])}</p><p><a href="{gox('gh-footer')}" rel="noopener">{E(u["ray_on_x"])}</a> · <a href="{P}/opml.xml">{E(u["all_feeds"])}</a> · <a href="{P}/sitemap.xml">{E(u["sitemap"])}</a></p><p class="langs">{langlinks}</p></div>
+<div><h3>RR Plays Network</h3><p><a href="{gox('gh-footer')}" rel="noopener">{E(u["ray_on_x"])}</a> · <a href="{P}/support/">Support &amp; Policy</a> · <a href="{P}/opml.xml">{E(u["all_feeds"])}</a> · <a href="{P}/sitemap.xml">{E(u["sitemap"])}</a></p><p class="langs">{langlinks}</p></div>
 <div><h3>{E(u["footer_series"])}</h3><ul>{series}</ul></div>
-<div><h3>{E(u["footer_find"])}</h3><ul>{accounts}</ul></div>
+<div><h3>{E(u["footer_find"])}</h3><nav aria-label="Ray on social"><ul>{accounts}</ul></nav></div>
 <div><h3>{E(u["footer_blogs"])}</h3><ul>{blogs}</ul></div>
 </div></div></footer>
 <button class="totop" type="button" aria-label="↑ Top">↑</button>
@@ -928,11 +961,26 @@ def build_news(slug, title, feeds, src, accent="#e0242b", accent2="#2a6df4", pat
     else:
         crumbs = [("Home", f"{P}/"), ("News", f"{P}/news/"), (f"{n} News", f"{P}/{rel}/")]
     subnav = "<nav class='subnav' aria-label='News topics'>" + f"<a class='chip' href='{P}/news/'>All topics</a>" + "".join(f"<a class='chip' href='{P}/news/{s}/'>{E(nm)}</a>" for s, nm in NEWS.items()) + "</nav>"
-    il = {"@type": "CollectionPage", "name": f"{n} News", "url": base, "dateModified": (items[0]["dt"] if items else TODAY).isoformat(),
-          "mainEntity": {"@type": "ItemList", "itemListElement": [{"@type": "ListItem", "position": i + 1, "url": it["source"], "name": it["title"]} for i, it in enumerate(items[:20])]}}
     lm = items[0]["dt"] if items else TODAY
+    lm_cet = lm.astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%S+01:00")
+    il = {"@type": "CollectionPage", "name": f"{n} News", "url": base, "dateModified": lm_cet,
+          "mainEntity": {"@type": "ItemList", "itemListElement": [{"@type": "ListItem", "position": i + 1, "url": it["source"], "name": it["title"]} for i, it in enumerate(items[:20])]}}
+    ngraph = [il]
+    if items:
+        lead = items[0]
+        ngraph.append({
+            "@type": "NewsArticle",
+            "headline": clip(lead["title"], 110),
+            "image": [f"{BASE}/media/cards/home.jpg", nc["abs"]],
+            "datePublished": lead["dt"].astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%S+01:00"),
+            "dateModified": lm_cet,
+            "author": {"@id": f"{BASE}/#ray"},
+            "publisher": {"@id": f"{BASE}/#org"},
+            "mainEntityOfPage": base,
+            "isBasedOn": lead["source"],
+        })
     d = os.path.join(OUT, rel)
-    write(os.path.join(d, "index.html"), page(f"{n} News Today: Latest Nintendo {n} Headlines | RR Plays", clip(news_intro(n, about)[0]), base, "\n".join(body), crumbs, og_img=nc, graph=[il], section="news", feed=f"{P}/{rel}/feed.xml", feed_title=title, subnav=subnav, images=imgs, lastmod=lm.isoformat()))
+    write(os.path.join(d, "index.html"), page(f"{n} News Today: Latest Nintendo {n} Headlines | RR Plays", clip(news_intro(n, about)[0]), base, "\n".join(body), crumbs, og_img=nc, graph=ngraph, section="news", feed=f"{P}/{rel}/feed.xml", feed_title=title, subnav=subnav, images=imgs, lastmod=lm_cet))
     ritems = [dict(title=i["title"], link=i["source"], date=rfc822(i["dt"]), desc=(f"From {i['outlet']}. " if i["outlet"] else "") + f"More Nintendo news and streams: follow @RRendalsvik on X {X}") for i in items[:50]]
     write(os.path.join(d, "feed.xml"), rss(title, base, f"{n} news: friendly Nintendo headlines gathered by Ray, each linking to its source.", ritems, base + "feed.xml"))
     write(os.path.join(d, "sitemap.xml"), sitemap([(base, lm.strftime("%Y-%m-%d"), imgs)]))
@@ -994,33 +1042,208 @@ def build_newsletter(archive):
     write(os.path.join(d, "sitemap.xml"), sitemap([(base, TODAY.strftime("%Y-%m-%d"), imgs)]))
     reg("Switch 2 Sunday newsletter", base, "Weekly newsletter", "email subscribe", 2)
 
-def build_root(fr_counts, news_counts, groups_by_fr):
+def _load_json_safe(rel, default):
+    p = os.path.join(HERE, rel)
+    if os.path.exists(p):
+        try: return json.load(open(p, encoding="utf-8"))
+        except Exception: return default
+    return default
+
+def _showcase_tags(title, cat=""):
+    s = f"{title} {cat}".lower()
+    tags = ["all", "studio-videos"]
+    if "direct" in s: tags.append("nintendo-direct")
+    if any(k in s for k in ("switch 2", "hardware", "joy-con", "mouse mode", "120fps")): tags.append("switch-2-hardware")
+    if any(k in s for k in ("mario", "kart", "galaxy", "jamboree")): tags.append("mario")
+    if any(k in s for k in ("zelda", "hyrule", "ocarina")): tags.append("zelda")
+    if any(k in s for k in ("pokémon", "pokemon", "pikachu", "silvally")): tags.append("pokemon")
+    if any(k in s for k in ("metroid", "samus", "ravenous", "prime")): tags.append("metroid")
+    if any(k in s for k in ("deal", "eshop", "sale", "offer", "bundle")): tags.append("deals")
+    return ",".join(dict.fromkeys(tags))
+
+def build_root(fr_counts, news_counts, groups_by_fr, archive=None):
     base = BASE + "/"
     hc = card("media/cards/home.webp", "RR Plays Network: Nintendo fan guides and news by Ray", "RR Plays Network · by Ray")
     imgs = [i for i in [hc] + pool_pick(["switch2"], "home", 3) if i]
     total = sum(fr_counts.values())
-    v = [f"Nintendo game guides, fun facts and happy Nintendo Switch 2 news: {total} games across Pokémon, Mario, Donkey Kong, Kirby, Mega Man, Castlevania and Metroid, made by Ray for players of every age.",
-         "Pick a series, find a game, and learn something lovely about it in under a minute.",
-         "From beloved classics to brand-new Switch 2 adventures, find friendly Nintendo pages, sweet news and a Sunday newsletter, all in one cosy place.",
-         "Built for curious players: quick facts, clear release dates and where to play today."]
-    chips = "<div class='subnav' role='group' aria-label='Favourite series'><span class='sources' style='align-self:center'>Your favourites first:</span>" + "".join(f"<button class='chip sel' type='button' data-fav='{fr}' aria-pressed='false'>{E(m['name'])}</button>" for fr, m in FR.items()) + "</div>"
+
+    trending_items = _load_json_safe("api/trending.json", [])[:5]
+    vmanifest = _load_json_safe("api/videos-manifest.json", {})
+    studio_vids = vmanifest.get("videos", [])[:6]
+    arch = archive or _load_json_safe("news-archive.json", {})
+
+    hero_card = (
+        "<article class='ea-card ea-card--hero ea-col-8'>"
+        "<!-- text-free Ember Archive layered CSS hero backdrop -->"
+        "<div class='ea-hero-body'>"
+        "<span class='ea-kicker'>Switch 2 Flagship Hub · Updated Daily by Ray</span>"
+        "<h1>Nintendo Switch 2 news, video briefings <span class='accent'>&amp; 438 game guides</span></h1>"
+        f"<p class='ea-deck'>Proof-first Nintendo Direct briefings, Switch 2 hardware coverage, and {total} all-ages game guides across Pokémon, Mario, Zelda, Donkey Kong, Kirby, Metroid, Mega Man &amp; Castlevania.</p>"
+        "<div class='ea-hero-actions'>"
+        f"<a class='btn' href='{P}/news/switch-2-hardware/'>Switch 2 Hub &rarr;</a>"
+        f"<a class='btn ghost' href='{P}/videos/'>Watch Studio Briefings</a>"
+        f"<a class='btn ghost' href='{P}/guides/'>Browse Guides</a>"
+        "</div></div></article>"
+    )
+
+    rail_rows = []
+    for idx, tr in enumerate(trending_items, 1):
+        u = tr.get("url", f"{P}/trending/")
+        if u.startswith(BASE): u = P + u[len(BASE):]
+        topic = tr.get("topic", "Switch 2")
+        rail_rows.append(
+            f"<li><a href='{E(u)}'><span class='ea-rank'>{idx:02d}</span>"
+            f"<span><span class='ea-rail-title'>{E(tr.get('title', 'Nintendo Update'))}</span>"
+            f"<span class='ea-rail-sub'>{E(topic)}</span></span></a></li>"
+        )
+    if not rail_rows:
+        rail_rows.append(f"<li><a href='{P}/news/switch-2-hardware/'><span class='ea-rank'>01</span><span><span class='ea-rail-title'>Switch 2 Hardware &amp; Direct Hub</span><span class='ea-rail-sub'>Switch 2</span></span></a></li>")
+    trending_rail = (
+        "<aside class='ea-trending-rail ea-card ea-col-4' aria-labelledby='trending-rail-h'>"
+        f"<div class='ea-rail-head'><h2 id='trending-rail-h'>Trending Now</h2><a class='ea-meta' href='{P}/trending/'>All &rarr;</a></div>"
+        "<ol class='ea-rail-list'>" + "".join(rail_rows) + "</ol></aside>"
+    )
+
+    lead_vid = studio_vids[0] if studio_vids else {}
+    spot_1_img = lead_vid.get("poster_url") or f"{P}/media/cards/news/index.webp"
+    spotlights = (
+        f"<a class='ea-card ea-card--spot ea-col-4' href='{P}/videos/'>"
+        f"<div class='ea-spot-img'><img src='{E(spot_1_img)}' width='1280' height='720' loading='lazy' decoding='async' alt='RR Plays 60fps Studio Video Briefings'></div>"
+        "<div class='ea-spot-body'><span class='ea-kicker'>Studio Briefings</span>"
+        "<h3>60fps Switch 2 Video Briefings &amp; Official Directs</h3>"
+        "<p>Watch Ray's concise Switch 2 video dispatches and official Nintendo trailers in one ad-free player.</p>"
+        f"<span class='ea-meta'>{len(studio_vids)} Studio Videos + Official Trailers</span></div></a>"
+
+        f"<a class='ea-card ea-card--spot ea-col-4' href='{P}/deals/'>"
+        f"<div class='ea-spot-img'><img src='{P}/media/cards/mario/index.webp' width='1200' height='630' loading='lazy' decoding='async' alt='Nintendo eShop Deals and Switch 2 Releases'></div>"
+        "<div class='ea-spot-body'><span class='ea-kicker'>Deals &amp; Calendar</span>"
+        "<h3>eShop Deals &amp; Upcoming Switch 2 Releases</h3>"
+        "<p>Track verified Nintendo eShop discounts, release dates, and family-friendly picks for Switch &amp; Switch 2.</p>"
+        "<span class='ea-meta'>Updated Daily · All-Ages Picks</span></div></a>"
+
+        f"<a class='ea-card ea-card--spot ea-col-4' href='{P}/start/'>"
+        f"<div class='ea-spot-img'><img src='{P}/media/cards/pokemon/index.webp' width='1200' height='630' loading='lazy' decoding='async' alt='Switch 2 Starter Pack and Guides'></div>"
+        "<div class='ea-spot-body'><span class='ea-kicker'>Starter Pack</span>"
+        "<h3>New to Switch 2? Start Here</h3>"
+        "<p>Quick-setup tips, 120fps display checks, Virtual Game Cards, and where to play Nintendo's greatest series.</p>"
+        f"<span class='ea-meta'>{total} Guides · 14 Languages</span></div></a>"
+    )
+
+    filter_defs = [
+        ("all", "All"), ("nintendo-direct", "Nintendo Direct"), ("switch-2-hardware", "Switch 2 Hardware"),
+        ("studio-videos", "Studio Videos"), ("official-trailers", "Official Trailers"),
+        ("mario", "Mario"), ("zelda", "Zelda"), ("pokemon", "Pokémon"), ("metroid", "Metroid"), ("deals", "Deals"),
+    ]
+    filter_btns = "".join(
+        f"<button class='chip' type='button' data-filter='{k}' aria-pressed='{'true' if k == 'all' else 'false'}'>{E(lbl)}</button>"
+        for k, lbl in filter_defs
+    )
+    vid_cards = []
+    video_ld = []
+    for v in studio_vids:
+        dur_s = int(round(float(v.get("duration_sec", 60))))
+        mm, ss = divmod(dur_s, 60)
+        dur_txt = f"{mm:02d}:{ss:02d}"
+        dur_iso = f"PT{mm}M{ss}S"
+        vtitle = v.get("title", "Switch 2 Briefing")
+        vposter = v.get("poster_url", f"{P}/media/cards/home.webp")
+        vmedia = v.get("media_url", "")
+        vpub = v.get("published_date", TODAY.strftime("%Y-%m-%d"))
+        vcat = v.get("category", "Switch 2")
+        vtags = _showcase_tags(vtitle, vcat)
+        vid_cards.append(
+            f"<article class='ea-video-card ea-card' data-tags='{E(vtags)}'>"
+            "<div class='ea-video-media'>"
+            f"<button class='ea-vfacade' type='button' data-video-type='mp4' data-src='{E(vmedia)}' data-poster='{E(vposter)}' data-title='{E(vtitle)}' aria-label='Play video: {E(vtitle)}'>"
+            f"<img src='{E(vposter)}' width='1280' height='720' loading='lazy' decoding='async' alt='{E(vtitle)}'>"
+            "<span class='ea-vpill studio'>Studio Briefing</span>"
+            f"<span class='ea-duration'>{dur_txt}</span>"
+            "<span class='ea-play-medallion' aria-hidden='true'><svg viewBox='0 0 24 24' width='22' height='22' fill='currentColor'><path d='M8 5v14l11-7z'/></svg></span>"
+            "</button></div>"
+            f"<div class='ea-vbody'><span class='ea-kicker'>{E(vcat)}</span><h3>{E(vtitle)}</h3>"
+            f"<div class='ea-vfoot'><time class='ea-meta' datetime='{E(vpub)}'>{E(vpub)}</time><a href='{P}/videos/'>Full Video Hub &rarr;</a></div></div></article>"
+        )
+        video_ld.append({
+            "@type": "VideoObject",
+            "name": vtitle,
+            "description": f"{vtitle} — proof-first Switch 2 video briefing by Ray ({vcat}, {vpub}).",
+            "thumbnailUrl": [v.get("poster_url_abs", f"{BASE}/media/cards/home.jpg")],
+            "uploadDate": f"{vpub}T18:00:00+01:00",
+            "duration": dur_iso,
+            "contentUrl": v.get("media_url_abs", ""),
+            "publisher": {"@id": f"{BASE}/#org"},
+            "inLanguage": "en",
+            "isFamilyFriendly": True,
+        })
+
+    showcase_html = (
+        "<section class='ea-showcase ea-section' aria-labelledby='showcase-h' data-ea-showcase data-yt-limit='6'>"
+        "<div class='ea-showcase-head'>"
+        "<div><span class='ea-kicker'>Interactive Switch 2 Hub</span><h2 id='showcase-h'>Switch 2 Video Briefings &amp; Official Trailers</h2></div>"
+        f"<a class='btn ghost' href='{P}/videos/'>Open Full Video Hub &rarr;</a>"
+        "</div>"
+        f"<div class='ea-filter-bar' role='toolbar' aria-label='Filter Switch 2 showcase'>{filter_btns}</div>"
+        f"<p class='vh' role='status' aria-live='polite' data-ea-status>Showing {len(vid_cards)} Switch 2 items</p>"
+        "<div class='ea-showcase-grid'>" + "".join(vid_cards) + "</div></section>"
+    )
+
+    chips = "<div class='subnav' role='group' aria-label='Favourite series'><span class='sources' style='align-self:center'>Pin your favourites:</span>" + "".join(f"<button class='chip sel' type='button' data-fav='{fr}' aria-pressed='false'>{E(m['name'])}</button>" for fr, m in FR.items()) + "</div>"
     tiles = []
     for fr, m in FR.items():
-        g = groups_by_fr.get(fr, {})
-        ic = card(f"media/cards/{fr}/index.webp", "")
-        tiles.append(tile(f"{P}/{fr}/", m["site"], m["name"], [f"{fr_counts[fr]} {m['name']} games with facts, release dates and Nintendo Switch tips", f"{len(g)} {m['name']} series lines to explore", f"Everything {m['name']}, all ages, all smiles", f"Pick a {m['name']} game and dive in"], n=f"{fr_counts[fr]} games", fr=fr, img=ic))
-    news_tiles = "".join(tile(f"{P}/news/{s}/", f"{n} news", "News", [NEWS_ABOUT[s][0].upper() + NEWS_ABOUT[s][1:], f"{news_counts.get(s, 0)} friendly headlines right now", f"{n} news, refreshed through the day", f"Follow {n} by RSS"], n=f"{news_counts.get(s, 0)} headlines") for s, n in NEWS.items())
-    body = ["<section class='hero'><h1>Nintendo guides, game facts <span class='accent'>&amp; happy news</span></h1>", blurb("p", v, cls="lead blurb"), "</section>", gallery(imgs, "RR Plays Network pictures"),
-            "<section class='reveal' id='series'><h2>Series sites</h2>" + chips + "<div class='grid wide' data-favgrid style='margin-top:1rem'>" + "".join(tiles) + "</div></section>",
-            follow_box(follow_lines("Nintendo")),
-            "<section class='reveal'><h2>News by topic</h2><div class='grid'>" + tile(f"{P}/news/", "RR Plays Newsstand", "All topics", ["Every Nintendo news topic on one friendly front page", "All the happy headlines, sorted by topic", "Start your Nintendo news day here", "Switch 2, Zelda, Pokémon and more"], big=True) + news_tiles + "</div></section>",
-            f"<section class='reveal'><h2>Switch 2 Sunday</h2><div class='panel'>" + blurb("p", ["Ray's free weekly Nintendo newsletter with the happiest Switch 2 news of the week.", "One cheerful round-up of the Nintendo week, every Sunday.", "New games, sweet updates and tips, gathered for you weekly.", "The best of the Nintendo week in a few friendly minutes."]) + f"<p><a class='btn sel' href='{P}/newsletter/'>Read Switch 2 Sunday</a></p></div></section>",
-            f"<section class='reveal'><h2>About Ray</h2><div class='panel'><p>Hi, I'm Ray. I stream Nintendo Switch 2 games, from Mario Kart World to Donkey Kong Bananza, and I built the RR Plays Network as a happy, all-ages place to learn about the games we love. Come say hi on <a href='{gox('gh-root-about')}' rel='noopener'>X @RRendalsvik</a>, where the streams and polls happen.</p><p>Every guide, wiki page and news desk lives on the <a href='{BASE}/'>RR Plays Network</a>.</p></div></section>"]
+        ic = card(f"media/cards/{fr}/index.webp", f"{m['site']} guide hub")
+        tiles.append(tile(f"{P}/{fr}/", m["site"], m["name"], [f"{fr_counts[fr]} {m['name']} games with facts, release dates and Switch 2 tips"], n=f"{fr_counts[fr]} games", fr=fr, img=ic))
+    news_tiles = "".join(tile(f"{P}/news/{s}/", f"{n} news", "News", [NEWS_ABOUT[s][0].upper() + NEWS_ABOUT[s][1:]], n=f"{news_counts.get(s, 0)} headlines") for s, n in NEWS.items())
     langs = "".join(f"<a class='chip sel' href='{P}/{l}/' hreflang='{l}' lang='{l}' data-lang-pick>{E(LANG_NAMES[l])}</a>" for l in LANGS)
-    body.insert(4, "<section class='reveal' id='languages'><h2>Ray's guides in your language</h2><div class='panel'><p>Every series guide, the most-loved game pages, the newsstand and Switch 2 Sunday are written for players in "
-                + str(len(LANGS)) + " more languages. Visitors are taken straight to their own language, and you can switch anytime with the language button at the top of every page.</p>"
-                + f"<div class='subnav' role='group' aria-label='Languages'>{langs}</div></div></section>")
-    write(os.path.join(OUT, "index.html"), page("RR Plays: Nintendo Switch 2 News, Guides & Facts | Ray", "Proof-first Nintendo Switch 2 news, official Direct briefings, and 438 game guides across Pokémon, Mario, Zelda, Kirby, Metroid, Mega Man & Castlevania.", base, "\n".join(body), [("Home", f"{P}/")], og_img=hc, section="home", feed=f"{P}/news/feed.xml", images=imgs))
+
+    feat_raw = []
+    for k in ("switch-2-hardware", "nintendo-direct", "release-calendar"):
+        for it in arch.get(k, [])[:6]:
+            if ok_item(it): feat_raw.append(it)
+    feat_raw.sort(key=lambda x: x.get("dt", ""), reverse=True)
+    feat_seen, feat_items = set(), []
+    for it in feat_raw:
+        t = it.get("title", "")
+        if t in feat_seen: continue
+        feat_seen.add(t)
+        feat_items.append(it)
+        if len(feat_items) >= 10: break
+
+    featured_ld = {
+        "@type": "ItemList",
+        "@id": f"{BASE}/#featured",
+        "name": "Featured Switch 2 stories",
+        "itemListOrder": "https://schema.org/ItemListOrderDescending",
+        "numberOfItems": len(feat_items),
+        "itemListElement": [
+            {"@type": "ListItem", "position": i + 1, "url": it.get("link") or f"{BASE}/news/switch-2-hardware/", "name": it.get("title", "")}
+            for i, it in enumerate(feat_items)
+        ],
+    }
+
+    body = [
+        f"<section class='ea-bento' aria-label='Featured Switch 2 coverage'>{hero_card}{trending_rail}{spotlights}</section>",
+        showcase_html,
+        "<section class='ea-section reveal' id='series'><h2>Series guide hubs</h2>" + chips + "<div class='grid wide' data-favgrid style='margin-top:1rem'>" + "".join(tiles) + "</div></section>",
+        follow_box(follow_lines("Nintendo")),
+        "<section class='ea-section reveal' aria-labelledby='news-topics-h'><h2 id='news-topics-h'>News by topic</h2><div class='grid'>" + tile(f"{P}/news/", "RR Plays Newsstand", "All topics", ["Every Nintendo news topic on one friendly front page"], big=True) + news_tiles + "</div></section>",
+        "<section class='ea-bento ea-section reveal' aria-label='Newsletter and creator profile'>"
+        f"<div class='panel ea-col-7'><h2>Switch 2 Sunday</h2><p>Ray's free weekly Nintendo newsletter with the happiest Switch 2 news, release dates, eShop deals, and tips every Sunday.</p><p><a class='btn' href='{P}/newsletter/'>Read Switch 2 Sunday &rarr;</a></p></div>"
+        f"<div class='panel ea-col-5'><h2>About Ray</h2><p>Hi, I'm Ray. I stream Nintendo Switch 2 games and run the RR Plays Network as an independent, all-ages hub for proof-first news and game guides. Say hi on <a href='{gox('gh-root-about')}' rel='noopener'>X @RRendalsvik</a>.</p></div>"
+        "</section>",
+        "<section class='ea-section reveal' id='languages'><h2>Ray's guides in your language</h2><div class='panel'><p>Every series guide, the most-loved game pages, the newsstand and Switch 2 Sunday are written for players in "
+        + str(len(LANGS)) + " more languages. Switch anytime with the language menu in the header.</p>"
+        + f"<div class='subnav' role='group' aria-label='Languages'>{langs}</div></div></section>",
+    ]
+
+    build_iso = TODAY.astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%S+01:00")
+    hero_img_ld = {"@type": "ImageObject", "@id": f"{BASE}/#hero", "url": f"{BASE}/media/cards/home.jpg", "width": 1200, "height": 630, "caption": "RR Plays Network: Nintendo fan guides and news by Ray"}
+    write(os.path.join(OUT, "index.html"), page(
+        "RR Plays: Nintendo Switch 2 News, Guides & Facts | Ray",
+        "Proof-first Nintendo Switch 2 news, official Direct briefings, and 438 game guides across Pokémon, Mario, Zelda, Kirby, Metroid, Mega Man & Castlevania.",
+        base, "\n".join(body), [("Home", f"{P}/")], og_img=hc,
+        graph=[hero_img_ld, featured_ld] + video_ld,
+        section="home", feed=f"{P}/news/feed.xml", images=imgs, lastmod=build_iso
+    ))
     reg("RR Plays Network home", base, "Home", "", 3)
     return imgs
 
@@ -1048,9 +1271,10 @@ def build_404():
             "<section><h2>Popular series</h2><div class='grid'>" + "".join(tile(f"{P}/{fr}/", m["site"], m["name"], [f"Every {m['name']} game with facts and Switch tips"], fr=fr) for fr, m in FR.items()) + "</div></section>")
     write(os.path.join(OUT, "404.html"), page("Page not found | RR Plays Network", "This page is not here, but every Nintendo series guide is one click away.", f"{BASE}/404.html", body, [("Home", f"{P}/")], index=False))
 
-def redirect_page(rel, target, label):
+def redirect_page(rel, target, label, noindex=False):
     t = f"{BASE}{target}"
-    write(os.path.join(OUT, rel, "index.html"), f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Moved to {E(label)}</title><meta name="robots" content="index,follow"><link rel="canonical" href="{t}"><meta http-equiv="refresh" content="0; url={P}{target}"><script>location.replace("{P}{target}")</script></head><body><p>This page moved to <a href="{P}{target}">{E(label)}</a>.</p></body></html>""")
+    rob = "noindex,follow" if noindex else "index,follow"
+    write(os.path.join(OUT, rel, "index.html"), f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Moved to {E(label)}</title><meta name="robots" content="{rob}"><link rel="canonical" href="{t}"><meta http-equiv="refresh" content="0; url={P}{target}"><script>location.replace("{P}{target}")</script></head><body><p>This page moved to <a href="{P}{target}">{E(label)}</a>.</p></body></html>""")
 
 
 def write_all_news(archive):
@@ -1403,7 +1627,7 @@ def main():
         if d and os.path.exists(os.path.join(OUT, "news", d, "feed.xml")):
             os.makedirs(os.path.join(OUT, fr, "news"), exist_ok=True)
             shutil.copyfile(os.path.join(OUT, "news", d, "feed.xml"), os.path.join(OUT, fr, "news", "feed.xml"))
-    home_imgs = build_root(fr_counts, news_counts, groups_by_fr)
+    home_imgs = build_root(fr_counts, news_counts, groups_by_fr, archive)
     json.dump(archive, open(arch_path, "w"), indent=0)
     if only_news:
         goatcounter_pass()
@@ -1420,10 +1644,10 @@ def main():
     write(os.path.join(OUT, ".nojekyll"), "")
     ol = [(m["site"], f"{BASE}/{fr}/feed.xml") for fr, m in FR.items()] + [(f"{n} News", f"{BASE}/news/{s}/feed.xml") for s, n in NEWS.items()] + [(f"{m['name']} News", f"{BASE}/{fr}/news/feed.xml") for fr, m in FR.items() if m["feeds"] and not news_dup(fr)] + [("Switch 2 Sunday", f"{BASE}/newsletter/feed.xml")]
     write(os.path.join(OUT, "opml.xml"), '<?xml version="1.0" encoding="UTF-8"?>\n<opml version="2.0"><head><title>RR Plays Network feeds by Ray</title></head><body>' + "".join(f'<outline type="rss" text="{E(t)}" title="{E(t)}" xmlUrl="{u}"/>' for t, u in ol) + "</body></opml>\n")
-    redirect_page("fan-wire", "/news/", "RR Plays Newsstand")
+    redirect_page("fan-wire", "/news/", "RR Plays Newsstand", noindex=True)
     for fr in FR:
         if news_dup(fr): redirect_page(f"{fr}/news", f"/news/{news_dup(fr)}/", f"{FR[fr]['name']} News")
-    redirect_page("news/fan-wire", "/news/", "RR Plays Newsstand")
+    redirect_page("news/fan-wire", "/news/", "RR Plays Newsstand", noindex=True)
     build_404()
     REGISTRY.sort(key=lambda x: -x["p"])
     write(os.path.join(OUT, "search.json"), json.dumps(REGISTRY, ensure_ascii=False, separators=(",", ":")))
@@ -1449,8 +1673,79 @@ def title_pass():
     if os.path.exists(f):
         import subprocess; subprocess.run([sys.executable, f], check=False)
 
+
+def videos_hub_pass():
+    """Upgrade /videos/index.html with zero-CLS interactive Switch 2 Video Hub, explicit img dims, and VideoObject JSON-LD."""
+    vm = _load_json_safe("api/videos-manifest.json", {})
+    vids = vm.get("videos", [])
+    if not vids:
+        return
+    filter_defs = [
+        ("all", "All"), ("nintendo-direct", "Nintendo Direct"), ("switch-2-hardware", "Switch 2 Hardware"),
+        ("studio-videos", "Studio Videos"), ("official-trailers", "Official Trailers"),
+        ("mario", "Mario"), ("zelda", "Zelda"), ("pokemon", "Pokémon"), ("metroid", "Metroid"), ("deals", "Deals"),
+    ]
+    fbtns = "".join(f"<button class='chip' type='button' data-filter='{k}' aria-pressed='{'true' if k == 'all' else 'false'}'>{E(lbl)}</button>" for k, lbl in filter_defs)
+    vcards, v_ld = [], []
+    for idx, v in enumerate(vids):
+        dur_s = int(round(float(v.get("duration_sec", 60))))
+        mm, ss = divmod(dur_s, 60)
+        dur_txt = f"{mm:02d}:{ss:02d}"
+        dur_iso = f"PT{mm}M{ss}S"
+        t = v.get("title", "Switch 2 Briefing")
+        poster = v.get("poster_url", f"{P}/media/cards/home.webp")
+        media = v.get("media_url", "")
+        pub = v.get("published_date", TODAY.strftime("%Y-%m-%d"))
+        cat = v.get("category", "Switch 2")
+        ld_attr = "loading='eager' fetchpriority='high'" if idx == 0 else "loading='lazy'"
+        vcards.append(
+            f"<article class='ea-video-card ea-card' data-tags='{E(_showcase_tags(t, cat))}'>"
+            "<div class='ea-video-media'>"
+            f"<button class='ea-vfacade' type='button' data-video-type='mp4' data-src='{E(media)}' data-poster='{E(poster)}' data-title='{E(t)}' aria-label='Play video: {E(t)}'>"
+            f"<img src='{E(poster)}' width='1280' height='720' {ld_attr} decoding='async' alt='{E(t)}'>"
+            "<span class='ea-vpill studio'>Studio Briefing</span>"
+            f"<span class='ea-duration'>{dur_txt}</span>"
+            "<span class='ea-play-medallion' aria-hidden='true'><svg viewBox='0 0 24 24' width='22' height='22' fill='currentColor'><path d='M8 5v14l11-7z'/></svg></span>"
+            "</button></div>"
+            f"<div class='ea-vbody'><span class='ea-kicker'>{E(cat)}</span><h3>{E(t)}</h3>"
+            f"<div class='ea-vfoot'><time class='ea-meta' datetime='{E(pub)}'>{E(pub)}</time><a href='{E(media)}' download>MP4 &rarr;</a></div></div></article>"
+        )
+        v_ld.append({
+            "@type": "VideoObject",
+            "name": t,
+            "description": f"{t} — proof-first Switch 2 video briefing by Ray ({cat}, {pub}).",
+            "thumbnailUrl": [v.get("poster_url_abs", f"{BASE}/media/cards/home.jpg")],
+            "uploadDate": f"{pub}T18:00:00+01:00",
+            "duration": dur_iso,
+            "contentUrl": v.get("media_url_abs", ""),
+            "publisher": {"@id": f"{BASE}/#org"},
+            "inLanguage": "en",
+            "isFamilyFriendly": True,
+        })
+    body = (
+        "<section class='hero'>"
+        "<span class='ea-kicker'>60fps Studio Briefings &amp; Official Nintendo Directs</span>"
+        "<h1>Switch 2 Video Hub <span class='accent'>&amp; Official Trailers</span></h1>"
+        "<p class='lead'>Play Ray's proof-first Switch 2 video briefings inline with zero layout shift, or browse verified official Nintendo trailers without leaving the page.</p>"
+        "</section>"
+        "<section class='ea-showcase' aria-labelledby='videos-hub-h' data-ea-showcase data-yt-limit='18'>"
+        f"<div class='ea-showcase-head'><h2 id='videos-hub-h'>All Switch 2 Videos &amp; Directs</h2><a class='btn ghost' href='{P}/guides/watch/'>Watch Companion Guides &rarr;</a></div>"
+        f"<div class='ea-filter-bar' role='toolbar' aria-label='Filter Switch 2 videos'>{fbtns}</div>"
+        f"<p class='vh' role='status' aria-live='polite' data-ea-status>Showing {len(vcards)} Switch 2 items</p>"
+        "<div class='ea-showcase-grid'>" + "".join(vcards) + "</div></section>"
+    )
+    vc = card("media/cards/home.webp", "RR Plays Switch 2 Video Hub by Ray")
+    cp = {"@type": "CollectionPage", "name": "Switch 2 Video Hub", "url": f"{BASE}/videos/"}
+    write(os.path.join(OUT, "videos", "index.html"), page(
+        "Nintendo News Videos & Official Direct Broadcasts | RR Plays",
+        "Watch official Nintendo Direct streams, Switch 2 trailers, and Ray's proof-first 60fps Nintendo news video briefings in one ad-free hub.",
+        f"{BASE}/videos/", body, [("Home", f"{P}/"), ("Videos", f"{P}/videos/")],
+        og_img=vc, graph=[cp] + v_ld, section="videos", feed=f"{P}/videos/feed.xml"
+    ))
+
 if __name__ == "__main__":
     main()
     systems_pass()
     trending_pass()
+    videos_hub_pass()
     title_pass()

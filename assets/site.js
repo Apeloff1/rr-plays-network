@@ -73,10 +73,7 @@ if(bl.length){
  const idle=window.requestIdleCallback||(f=>setTimeout(f,400));
  idle(()=>{bl.forEach(el=>{const v=el._v;let mx=0;const o=el.textContent;for(const t of v){el.textContent=t;mx=Math.max(mx,el.offsetHeight)}el.textContent=o;if(mx)el.style.minHeight=mx+"px";
   const start=(visit-1)%v.length;if(start&&!RM){el._i=start;el.textContent=v[start]}})});
- if(!RM){const seen=new Set();const io=("IntersectionObserver" in window)?new IntersectionObserver(es=>es.forEach(en=>en.isIntersecting?seen.add(en.target):seen.delete(en.target))):null;
-  if(io)bl.forEach(x=>io.observe(x));
-  setInterval(()=>{if(d.hidden)return;bl.forEach((el,j)=>{if(io&&!seen.has(el))return;if(el.closest(".sel:hover"))return;
-   setTimeout(()=>{el.classList.add("swap");setTimeout(()=>{el._i=(el._i+1)%el._v.length;el.textContent=el._v[el._i];el.classList.remove("swap")},360)},(j%6)*140)})},6000)}
+ /* 2027 calm reading: static blurbs, no timed text-swap flicker */
 }
 
 /* favourite series chips reorder the home grid */
@@ -138,4 +135,195 @@ if(depth>=3&&!ls.g(NL)&&!location.pathname.includes("/newsletter/"))setTimeout(s
 /* journeys layer (Starter Pack, follow paths, welcome back, saved games): loaded after the page settles so it never slows the first paint */
 const jl=()=>{if(window.__rrj||d.getElementById("rrj-js"))return;const me=d.querySelector("script[src*='/assets/site.js']"),v=me?(me.src.split("?v=")[1]||""):"";const s=d.createElement("script");s.id="rrj-js";s.src=R+"/assets/journey.js"+(v?"?v="+v:"");s.defer=true;d.body.appendChild(s)};
 if(d.readyState==="complete")setTimeout(jl,200);else addEventListener("load",()=>setTimeout(jl,200),{once:true});
+
+/* === 2027 Switch 2 Showcase: Category Filter Toolbar, Zero-CLS Inline MP4 & YouTube Facade === */
+let activeMedia = null;
+const stopActiveMedia = () => {
+  if (!activeMedia) return;
+  const { box, btn } = activeMedia;
+  const vid = box.querySelector("video");
+  if (vid) { try { vid.pause(); } catch(e){} }
+  box.innerHTML = "";
+  box.appendChild(btn);
+  activeMedia = null;
+};
+
+const activateFacade = (btn) => {
+  const box = btn.closest(".ea-video-media");
+  if (!box) return;
+  stopActiveMedia();
+  const type = btn.dataset.videoType || "mp4";
+  const src = btn.dataset.src || "";
+  const poster = btn.dataset.poster || "";
+  const title = btn.dataset.title || "RR Plays video";
+  activeMedia = { box, btn };
+  if (type === "youtube") {
+    const ifr = d.createElement("iframe");
+    ifr.src = "https://www.youtube-nocookie.com/embed/" + encodeURIComponent(src) + "?autoplay=1&rel=0";
+    ifr.title = title;
+    ifr.allow = "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture";
+    ifr.allowFullscreen = true;
+    ifr.loading = "eager";
+    box.innerHTML = "";
+    box.appendChild(ifr);
+    ifr.focus();
+  } else {
+    const v = d.createElement("video");
+    v.controls = true;
+    v.autoplay = true;
+    v.playsInline = true;
+    v.preload = "metadata";
+    if (poster) v.poster = poster;
+    v.width = 1280;
+    v.height = 720;
+    const s = d.createElement("source");
+    s.src = src;
+    s.type = "video/mp4";
+    v.appendChild(s);
+    v.addEventListener("error", () => {
+      box.innerHTML = '<div style="padding:1rem;color:#F8FAFC">Playback unavailable. <a href="' + esc(src) + '" target="_blank" rel="noopener">Open video directly &rarr;</a></div>';
+    });
+    box.innerHTML = "";
+    box.appendChild(v);
+    v.focus();
+  }
+};
+
+d.addEventListener("click", (e) => {
+  const btn = e.target && e.target.closest ? e.target.closest(".ea-vfacade") : null;
+  if (btn) { e.preventDefault(); activateFacade(btn); }
+});
+
+/* Showcase Filter Toolbar (roving tabindex + aria-live + live JSON hydration) */
+const fmtDur = (sec) => {
+  const s = Math.max(0, Math.round(Number(sec) || 0));
+  const m = Math.floor(s / 60), r = s % 60;
+  return String(m).padStart(2, "0") + ":" + String(r).padStart(2, "0");
+};
+const ytIdOf = (u) => {
+  const m = String(u || "").match(/(?:v=|youtu\.be\/|embed\/|shorts\/)([A-Za-z0-9_-]{11})/);
+  return m ? m[1] : "";
+};
+const tagFor = (text, cat) => {
+  const s = (String(text || "") + " " + String(cat || "")).toLowerCase();
+  const tags = ["all"];
+  if (/direct/.test(s)) tags.push("nintendo-direct");
+  if (/switch 2|hardware|joy-con|mouse mode|120fps|hdr/.test(s)) tags.push("switch-2-hardware");
+  if (/mario|kart|galaxy|jamboree/.test(s)) tags.push("mario");
+  if (/zelda|hyrule|ocarina|link/.test(s)) tags.push("zelda");
+  if (/pok[eé]mon|pikachu|silvally|legends/.test(s)) tags.push("pokemon");
+  if (/metroid|samus|prime|ravenous/.test(s)) tags.push("metroid");
+  if (/deal|eshop|sale|discount|bundle|offer/.test(s)) tags.push("deals");
+  return tags;
+};
+
+$$("[data-ea-showcase]").forEach((root) => {
+  const bar = root.querySelector(".ea-filter-bar");
+  const grid = root.querySelector(".ea-showcase-grid");
+  const status = root.querySelector("[data-ea-status]");
+  if (!bar || !grid) return;
+
+  const chips = [...bar.querySelectorAll("button[data-filter]")];
+  let activeFilter = "all";
+
+  const applyFilter = (f) => {
+    activeFilter = f || "all";
+    chips.forEach((c) => {
+      const on = c.dataset.filter === activeFilter;
+      c.setAttribute("aria-pressed", String(on));
+      c.tabIndex = on ? 0 : -1;
+    });
+    const cards = [...grid.querySelectorAll("[data-tags]")];
+    let shown = 0;
+    cards.forEach((card) => {
+      const t = (card.dataset.tags || "").split(",");
+      const match = activeFilter === "all" || t.includes(activeFilter);
+      card.hidden = !match;
+      if (match) shown++;
+    });
+    const emptyEl = grid.querySelector(".ea-empty");
+    if (emptyEl) emptyEl.remove();
+    if (shown === 0) {
+      const label = (chips.find((c) => c.dataset.filter === activeFilter) || {}).textContent || activeFilter;
+      const box = d.createElement("div");
+      box.className = "ea-empty";
+      box.innerHTML = '<p>No items match <strong>' + esc(label) + '</strong> today.</p><button class="btn" type="button" data-reset-filter>Reset to All</button>';
+      box.querySelector("[data-reset-filter]").addEventListener("click", () => applyFilter("all"));
+      grid.appendChild(box);
+    }
+    if (status) status.textContent = "Showing " + shown + " Switch 2 items";
+  };
+
+  chips.forEach((c, idx) => {
+    c.tabIndex = idx === 0 ? 0 : -1;
+    c.addEventListener("click", () => applyFilter(c.dataset.filter));
+    c.addEventListener("keydown", (e) => {
+      let next = -1;
+      if (e.key === "ArrowRight") next = (idx + 1) % chips.length;
+      else if (e.key === "ArrowLeft") next = (idx - 1 + chips.length) % chips.length;
+      else if (e.key === "Home") next = 0;
+      else if (e.key === "End") next = chips.length - 1;
+      if (next >= 0) { e.preventDefault(); chips[next].focus(); applyFilter(chips[next].dataset.filter); }
+    });
+  });
+
+  // Progressive hydration: enrich with official YouTube trailers from api/daily-news.json
+  const limit = Number(root.dataset.ytLimit || 6);
+  if (limit > 0 && typeof fetch === "function") {
+    const idle = window.requestIdleCallback || ((fn) => setTimeout(fn, 350));
+    idle(() => {
+      fetch(R + "/api/daily-news.json").then((r) => r.ok ? r.json() : null).then((data) => {
+        const vids = (data && data.official_videos) || [];
+        const existing = new Set([...grid.querySelectorAll("[data-src]")].map((x) => x.dataset.src));
+        let added = 0;
+        for (const v of vids) {
+          if (added >= limit) break;
+          const id = ytIdOf(v.url);
+          if (!id || existing.has(id)) continue;
+          existing.add(id);
+          const tags = [...new Set([...tagFor(v.title, v.source), "official-trailers"])];
+          const art = d.createElement("article");
+          art.className = "ea-video-card ea-card";
+          art.dataset.tags = tags.join(",");
+          const pub = String(v.published || "").slice(0, 10);
+          art.innerHTML =
+            '<div class="ea-video-media">' +
+              '<button class="ea-vfacade" type="button" data-video-type="youtube" data-src="' + esc(id) + '" data-title="' + esc(v.title) + '" aria-label="Play video: ' + esc(v.title) + '">' +
+                '<img src="https://i.ytimg.com/vi/' + esc(id) + '/hqdefault.jpg" width="480" height="360" loading="lazy" decoding="async" alt="' + esc(v.title) + '">' +
+                '<span class="ea-vpill">Official Trailer</span>' +
+                '<span class="ea-play-medallion" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span>' +
+              '</button>' +
+            '</div>' +
+            '<div class="ea-vbody">' +
+              '<span class="ea-kicker">' + esc(v.source || "Nintendo") + '</span>' +
+              '<h3>' + esc(v.title) + '</h3>' +
+              '<div class="ea-vfoot"><time class="ea-meta" datetime="' + esc(pub) + '">' + esc(pub) + '</time><a href="' + esc(v.url) + '" target="_blank" rel="noopener">Watch on YouTube &rarr;</a></div>' +
+            '</div>';
+          grid.appendChild(art);
+          added++;
+        }
+        if (added > 0) applyFilter(activeFilter);
+      }).catch(() => {});
+    });
+  }
+});
+
+/* Optional Event Countdown Bar (updates once per minute, zero per-second DOM churn) */
+const evEl = d.querySelector("[data-ea-countdown]");
+if (evEl) {
+  const target = Date.parse(evEl.dataset.eaCountdown || "");
+  const tick = () => {
+    if (!target || isNaN(target)) return;
+    const diff = target - Date.now();
+    if (diff <= 0) { evEl.textContent = "Live / Archive Ready"; return; }
+    const mins = Math.floor(diff / 60000);
+    const days = Math.floor(mins / 1440);
+    const hrs = Math.floor((mins % 1440) / 60);
+    const m = mins % 60;
+    evEl.textContent = (days ? days + "d " : "") + hrs + "h " + String(m).padStart(2, "0") + "m";
+  };
+  tick();
+  setInterval(tick, 60000);
+}
+
 })();
