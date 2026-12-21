@@ -1806,6 +1806,8 @@ def main():
     run_gear_hub_pass(sys.modules[__name__])
     from tools.solar_comedy_blogs import main as run_solar_comedy_pass
     run_solar_comedy_pass()
+    from tools.storefronts_2027 import main as run_storefronts_pass
+    run_storefronts_pass()
     json.dump(archive, open(arch_path, "w"), indent=0)
     if only_news:
         goatcounter_pass()

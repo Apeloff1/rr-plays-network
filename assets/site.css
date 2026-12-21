@@ -864,3 +864,83 @@ video{border-radius:var(--ea-radius-md);background:#000;border:1px solid var(--e
   .ea-nc-slide,.ea-nc-dot{transition:none!important}
   .ea-yt-track{scroll-behavior:auto}
 }
+
+/* === RR Plays 2027 Storefronts, Left/Right Advert Rails & Universal Spiderweb Bar === */
+.shop-hero{padding:1.6rem 1.5rem;border:1px solid var(--line);border-radius:var(--r);background:linear-gradient(145deg,var(--surface),var(--bg2));box-shadow:var(--shadow)}
+.shop-kpi-bar{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:.75rem;margin-top:1.15rem}
+.shop-kpi{background:rgba(255,255,255,.03);border:1px solid var(--line);border-radius:12px;padding:.75rem .9rem;display:flex;flex-direction:column;gap:.15rem}
+.shop-kpi strong{font-size:1.3rem;color:var(--ea-amber-bright,#FCD34D);line-height:1.1}
+.shop-kpi span{font-size:.78rem;color:var(--muted)}
+.shop-filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;margin:1.25rem 0 1rem}
+.shop-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(285px,1fr));gap:1.1rem}
+.shop-card{display:flex;flex-direction:column;overflow:hidden;border:1px solid var(--line);border-radius:var(--r);background:var(--surface);box-shadow:var(--shadow);transition:transform .2s ease,border-color .2s ease}
+.shop-card:hover{transform:translateY(-2px);border-color:var(--ea-border-active,#F59E0B)}
+.shop-card-media{position:relative;aspect-ratio:16/10;background:var(--bg2);overflow:hidden}
+.shop-card-media img{width:100%;height:100%;object-fit:cover;display:block}
+.shop-stock-pill,.shop-tier-pill{position:absolute;top:.6rem;padding:.22rem .58rem;border-radius:999px;font-size:.72rem;font-weight:700;letter-spacing:.02em;backdrop-filter:blur(6px)}
+.shop-stock-pill{left:.6rem;background:rgba(16,185,129,.92);color:#041b12}
+.shop-tier-pill{right:.6rem;background:rgba(13,9,20,.86);color:#f8fafc;border:1px solid rgba(255,255,255,.18)}
+.shop-tier-pill.tier-local{border-color:#F59E0B;color:#FCD34D}
+.shop-tier-pill.tier-continental{border-color:#A78BFA;color:#DDD6FE}
+.shop-card-body{padding:1.05rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.shop-card-meta{display:flex;justify-content:space-between;align-items:center;gap:.5rem;font-size:.74rem}
+.shop-highlight{padding:.16rem .5rem;border-radius:999px;background:rgba(245,158,11,.14);color:var(--ea-amber-bright,#FCD34D);border:1px solid rgba(245,158,11,.35);font-weight:600}
+.shop-card h3{font-size:1.05rem;line-height:1.3;margin:0}
+.shop-summary{font-size:.88rem;line-height:1.5;color:var(--muted);margin:0;flex:1}
+.shop-price-row{display:flex;justify-content:space-between;align-items:baseline;gap:.5rem;padding-top:.4rem;border-top:1px solid var(--line)}
+.shop-price-row strong{font-size:1rem;color:var(--text)}
+.shop-card-actions{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:.35rem}
+.shop-card-actions .btn{font-size:.84rem;padding:.5rem .85rem}
+
+/* Left & Right Sticky Desktop Advert Rails (>= 1380px) */
+.rr-ad-rail{display:none}
+@media (min-width:1380px){
+  .rr-ad-rail{
+    display:flex;flex-direction:column;gap:.65rem;
+    position:fixed;top:92px;width:168px;z-index:35;
+    padding:.85rem .8rem;border-radius:16px;
+    background:linear-gradient(165deg,rgba(33,20,24,.96),rgba(18,10,12,.96));
+    border:1px solid rgba(245,158,11,.42);
+    box-shadow:0 14px 32px -12px rgba(0,0,0,.78);
+    color:var(--text,#f7eef0);
+  }
+  .rr-ad-rail-left{left:14px;border-color:rgba(200,16,46,.55)}
+  .rr-ad-rail-right{right:14px;border-color:rgba(167,139,250,.55)}
+  [data-theme="light"] .rr-ad-rail{
+    background:linear-gradient(165deg,rgba(255,250,250,.98),rgba(247,239,241,.98));
+    color:#1d1215;box-shadow:0 12px 26px -12px rgba(0,0,0,.22);
+  }
+}
+.rr-ad-kicker{font-size:.66rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:#FCD34D;display:flex;justify-content:space-between;align-items:center}
+.rr-ad-rail-left .rr-ad-kicker{color:#ff8a7e}
+.rr-ad-rail-right .rr-ad-kicker{color:#C4B5FD}
+[data-theme="light"] .rr-ad-rail-left .rr-ad-kicker{color:#b01028}
+[data-theme="light"] .rr-ad-rail-right .rr-ad-kicker{color:#5b21b6}
+.rr-ad-title{font-size:.92rem;font-weight:800;line-height:1.25;margin:0}
+.rr-ad-item{padding:.6rem;border-radius:10px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.1);display:flex;flex-direction:column;gap:.25rem;min-height:92px}
+[data-theme="light"] .rr-ad-item{background:rgba(0,0,0,.03);border-color:rgba(0,0,0,.1)}
+.rr-ad-item-name{font-size:.8rem;font-weight:700;line-height:1.28}
+.rr-ad-item-meta{font-size:.72rem;color:var(--muted,#d0bcc1)}
+.rr-ad-stock{font-size:.68rem;font-weight:700;color:#34d399}
+[data-theme="light"] .rr-ad-stock{color:#047857}
+.rr-ad-cta{display:inline-flex;justify-content:center;align-items:center;text-align:center;padding:.5rem .65rem;border-radius:10px;font-size:.78rem;font-weight:800;text-decoration:none;background:#c8102e;color:#fff;border:1px solid rgba(255,255,255,.14)}
+.rr-ad-cta:hover{filter:brightness(1.1)}
+.rr-ad-rail-right .rr-ad-cta{background:#6d28d9}
+
+/* Mobile & Tablet Dual-Card Shop Strip (< 1380px) */
+.rr-ad-mobile-strip{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:.85rem;max-width:1180px;margin:1.75rem auto 1rem;padding:0 1rem}
+@media (min-width:1380px){.rr-ad-mobile-strip{display:none}}
+.rr-ad-mobile-card{display:flex;flex-direction:column;gap:.35rem;padding:1rem 1.1rem;border-radius:14px;background:var(--surface,#211418);border:1px solid var(--line,#3b232a);text-decoration:none;color:var(--text,#f7eef0)}
+.rr-ad-mobile-card.reseller{border-color:rgba(200,16,46,.55)}
+.rr-ad-mobile-card.retro{border-color:rgba(167,139,250,.55)}
+.rr-ad-mobile-card strong{font-size:.98rem}
+.rr-ad-mobile-card span{font-size:.82rem;color:var(--muted,#d0bcc1)}
+
+/* Universal Spiderweb Network Hub Strip */
+.rr-spiderweb-bar{margin-top:1.15rem;padding-top:1rem;border-top:1px solid var(--line,#3b232a)}
+.rr-spiderweb-head{font-size:.74rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--ea-amber-bright,#FCD34D);margin-bottom:.55rem}
+.rr-spiderweb-links{display:flex;flex-wrap:wrap;gap:.42rem .55rem}
+.rr-spiderweb-links a{font-size:.78rem;padding:.24rem .58rem;border-radius:999px;background:rgba(255,255,255,.04);border:1px solid var(--line,#3b232a);color:var(--text,#f7eef0);text-decoration:none;transition:border-color .15s ease}
+.rr-spiderweb-links a:hover{border-color:var(--ea-border-active,#F59E0B)}
+@media (prefers-reduced-motion:reduce){.shop-card{transition:none}.shop-card:hover{transform:none}}
+

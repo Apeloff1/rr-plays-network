@@ -667,3 +667,148 @@ if (evEl) {
   if(document.readyState === 'loading') document.addEventListener('DOMContentLoaded', boot2027);
   else boot2027();
 })();
+
+/* RR Plays 2027 Left/Right Sticky Advert Rails + Universal Spiderweb Network Bar */
+(function(){
+  "use strict";
+  var d = document, h = d.documentElement, R = h.dataset.root || "/rr-plays-network";
+  var RM = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var esc = function(s){ return String(s).replace(/[&<>"']/g, function(c){ return ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"})[c]; }); };
+
+  var FALLBACK_RESELLER = [
+    { name: "Switch 2 GameChat Camera", price_display: "$54.99 MSRP", merchant: "Official Nintendo", fulfillment_tier: "Local Fast-Ship" },
+    { name: "Switch 2 Pro Controller", price_display: "$84.99 MSRP", merchant: "Official Nintendo", fulfillment_tier: "Local Fast-Ship" },
+    { name: "Elgato Game Capture 4K S", price_display: "$159.99", merchant: "Elgato Official", fulfillment_tier: "Global" },
+    { name: "SanDisk microSD Express", price_display: "$59.99+", merchant: "SanDisk Official", fulfillment_tier: "Global" }
+  ];
+  var FALLBACK_RETRO = [
+    { name: "NSO Classic Wireless Pads", price_display: "$49.99 – $64.99", merchant: "Official Nintendo", fulfillment_tier: "Local Fast-Ship" },
+    { name: "Analogue FPGA Consoles", price_display: "$219.99+", merchant: "Analogue Official", fulfillment_tier: "Global" },
+    { name: "RetroTINK 4K & 5X-Pro", price_display: "$325.00+", merchant: "RetroTINK Official", fulfillment_tier: "Global" },
+    { name: "RetroProtection PET Cases", price_display: "$12.99+", merchant: "RetroProtection", fulfillment_tier: "Continental" }
+  ];
+
+  var SPIDER_HUBS = [
+    ["Home", R + "/"],
+    ["Gear Hub", R + "/gear/"],
+    ["Reseller Shop", R + "/shop/reseller/"],
+    ["Retro Shop", R + "/shop/retro/"],
+    ["Global (45k Cities)", R + "/global/cities/"],
+    ["NZ Release Cascade", R + "/global/release-cascade/"],
+    ["Retro + Forum", R + "/retro/"],
+    ["Rumor Desk", R + "/rumors/"],
+    ["Community Pulse", R + "/pulse/"],
+    ["LAN Directory", R + "/events/"],
+    ["Nintendo Travel", R + "/travel/"],
+    ["19-Layer Network", R + "/network/"],
+    ["Lunar Base", R + "/lunar-base/"],
+    ["Venus Cloud", R + "/venus-cloud/"],
+    ["Mars Outpost", R + "/mars-outpost/"],
+    ["Playstyle Quiz", R + "/quiz/"],
+    ["X @RRendalsvik", "https://x.com/RRendalsvik"],
+    ["YouTube", "https://www.youtube.com/@RRPlays"],
+    ["Discord", R + "/follow/"]
+  ];
+
+  function buildRail(side, kicker, title, ctaText, href, fallbackItems, jsonUrl){
+    if (d.querySelector(".rr-ad-rail-" + side)) return;
+    var aside = d.createElement("aside");
+    aside.className = "rr-ad-rail rr-ad-rail-" + side;
+    aside.setAttribute("aria-label", title + " Spotlight");
+    aside.innerHTML =
+      '<div class="rr-ad-kicker"><span>' + esc(kicker) + '</span><span>LIVE</span></div>' +
+      '<p class="rr-ad-title">' + esc(title) + '</p>' +
+      '<div class="rr-ad-item" data-rr-rail-slot></div>' +
+      '<a class="rr-ad-cta" href="' + esc(href) + '">' + esc(ctaText) + ' &rarr;</a>';
+    d.body.appendChild(aside);
+
+    var slot = aside.querySelector("[data-rr-rail-slot]");
+    var list = fallbackItems.slice();
+    var idx = 0, paused = false;
+
+    function paint(){
+      if (!slot || !list.length) return;
+      var it = list[idx % list.length];
+      slot.innerHTML =
+        '<span class="rr-ad-stock">● In Stock · ' + esc(it.fulfillment_tier || "Verified") + '</span>' +
+        '<span class="rr-ad-item-name">' + esc(it.name) + '</span>' +
+        '<span class="rr-ad-item-meta">' + esc(it.price_display || "") + ' · ' + esc(it.merchant || "") + '</span>';
+    }
+    paint();
+
+    aside.addEventListener("mouseenter", function(){ paused = true; });
+    aside.addEventListener("mouseleave", function(){ paused = false; });
+    aside.addEventListener("focusin", function(){ paused = true; });
+    aside.addEventListener("focusout", function(){ paused = false; });
+
+    if (!RM) {
+      setInterval(function(){
+        if (!paused && list.length > 1) { idx = (idx + 1) % list.length; paint(); }
+      }, 8000);
+    }
+
+    if (typeof fetch === "function") {
+      fetch(jsonUrl, { credentials: "same-origin" })
+        .then(function(r){ return r.ok ? r.json() : null; })
+        .then(function(data){
+          if (!data || !Array.isArray(data.items)) return;
+          var live = data.items.filter(function(x){ return x.stock_status === "in_stock"; });
+          var featured = live.filter(function(x){ return x.featured_rail; });
+          if (featured.length) { list = featured; idx = 0; paint(); }
+          else if (live.length) { list = live.slice(0, 6); idx = 0; paint(); }
+        })
+        .catch(function(){});
+    }
+  }
+
+  function injectMobileStrip(){
+    if (d.querySelector(".rr-ad-mobile-strip")) return;
+    var foot = d.querySelector("footer");
+    if (!foot || !foot.parentNode) return;
+    var wrap = d.createElement("section");
+    wrap.className = "rr-ad-mobile-strip";
+    wrap.setAttribute("aria-label", "Featured RR Plays Shops");
+    wrap.innerHTML =
+      '<a class="rr-ad-mobile-card reseller" href="' + esc(R + "/shop/reseller/") + '">' +
+        '<span class="rr-ad-kicker" style="color:#ff8a7e">OFFICIAL RESELLER SHOP · IN STOCK</span>' +
+        '<strong>Switch 2 Consoles, GameChat Camera &amp; 4K60 Capture &rarr;</strong>' +
+        '<span>Weekly verified stock across official Nintendo &amp; Pro creator gear.</span>' +
+      '</a>' +
+      '<a class="rr-ad-mobile-card retro" href="' + esc(R + "/shop/retro/") + '">' +
+        '<span class="rr-ad-kicker" style="color:#C4B5FD">RETRO NINTENDO SHOP · IN STOCK</span>' +
+        '<strong>NSO Classic Pads, FPGA Consoles &amp; Collector Vault &rarr;</strong>' +
+        '<span>Archival cartridge cases, 4K scalers, and official Nintendo lore books.</span>' +
+      '</a>';
+    foot.parentNode.insertBefore(wrap, foot);
+  }
+
+  function injectSpiderweb(){
+    if (d.querySelector(".rr-spiderweb-bar")) return;
+    var foot = d.querySelector("footer");
+    if (!foot) return;
+    var container = foot.querySelector(".wrap") || foot;
+    var nav = d.createElement("nav");
+    nav.className = "rr-spiderweb-bar";
+    nav.setAttribute("aria-label", "RR Plays Full Network Spiderweb");
+    var links = SPIDER_HUBS.map(function(pair){
+      var ext = /^https?:\/\//.test(pair[1]);
+      return '<a href="' + esc(pair[1]) + '"' + (ext ? ' target="_blank" rel="noopener"' : '') + '>' + esc(pair[0]) + '</a>';
+    }).join("");
+    nav.innerHTML =
+      '<div class="rr-spiderweb-head">RR Plays Network Spiderweb · All 19 Connected Hubs</div>' +
+      '<div class="rr-spiderweb-links">' + links + '</div>';
+    container.appendChild(nav);
+  }
+
+  function bootRails(){
+    if (!d.body) return;
+    buildRail("left", "Reseller Shop", "Official Switch 2 Gear", "Shop Switch 2", R + "/shop/reseller/", FALLBACK_RESELLER, R + "/data/shop-reseller.json");
+    buildRail("right", "Retro Shop", "Retro Nintendo Vault", "Shop Retro", R + "/shop/retro/", FALLBACK_RETRO, R + "/data/shop-retro.json");
+    injectMobileStrip();
+    injectSpiderweb();
+  }
+
+  if (d.readyState === "loading") d.addEventListener("DOMContentLoaded", bootRails);
+  else bootRails();
+})();
+

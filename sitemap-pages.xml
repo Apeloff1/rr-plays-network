@@ -23,4 +23,7 @@
 <url><loc>https://apeloff1.github.io/rr-plays-network/coop-multiplayer/</loc><lastmod>2026-12-21</lastmod></url>
 <url><loc>https://apeloff1.github.io/rr-plays-network/collecting/</loc><lastmod>2026-12-21</lastmod></url>
 <url><loc>https://apeloff1.github.io/rr-plays-network/gear/</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://apeloff1.github.io/rr-plays-network/shop/</loc><lastmod>2026-12-21</lastmod><priority>0.8</priority></url>
+  <url><loc>https://apeloff1.github.io/rr-plays-network/shop/reseller/</loc><lastmod>2026-12-21</lastmod><priority>0.8</priority></url>
+  <url><loc>https://apeloff1.github.io/rr-plays-network/shop/retro/</loc><lastmod>2026-12-21</lastmod><priority>0.8</priority></url>
 </urlset>
