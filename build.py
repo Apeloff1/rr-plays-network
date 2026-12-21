@@ -1920,6 +1920,8 @@ def videos_hub_pass():
 def niches_only_pass():
     from tools.niche_and_quiz import run_niche_and_quiz_pass
     niche_urls, quiz_url, quiz_imgs = run_niche_and_quiz_pass(sys.modules[__name__])
+    from tools.carousel_and_embeds import run_carousel_and_embeds_pass
+    run_carousel_and_embeds_pass()
     goatcounter_pass()
     print("built niches+quiz:", len(niche_urls), "hubs +", quiz_url)
 
@@ -1931,4 +1933,6 @@ if __name__ == "__main__":
     systems_pass()
     trending_pass()
     videos_hub_pass()
+    from tools.carousel_and_embeds import run_carousel_and_embeds_pass
+    run_carousel_and_embeds_pass()
     title_pass()
