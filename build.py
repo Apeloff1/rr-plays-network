@@ -254,7 +254,7 @@ NL_UI = {
 NEWSLETTER_ENDPOINT = FIT   # the popup form posts to follow.it (see assets/site.js)
 NEWSLETTER_PAGE = BASE + "/newsletter/#subscribe"
 TODAY = datetime.now(timezone.utc)
-ASSET_V = "2026122103"
+ASSET_V = "2026122105"
 ACCOUNTS = [
  ("X", "https://x.com/RRendalsvik"), ("TikTok", "https://www.tiktok.com/@fenris1332"),
  ("YouTube", "https://www.youtube.com/@battlebrothers9934"), ("YouTube Kids", "https://www.youtube.com/@RRPlaysKids"),
@@ -622,7 +622,7 @@ def page(title, desc, canonical, body, crumbs, og_img=None, kind="website", grap
 <div class="ea-foot-disclaimer"><div class="wrap"><p><strong>Unofficial Nintendo Fan Site:</strong> {E(u["footer_about"]) if lang != "en" else "RR Plays is an independent, all-ages Nintendo Switch 2 news, video, and guide hub run by Ray. Not affiliated with, endorsed by, or sponsored by Nintendo Co., Ltd. or its partners. All game titles, trademarks, and official artwork belong to their respective owners."}</p></div></div>
 <div class="wrap">
 <div class="cols">
-<div><h3>RR Plays Network</h3><p><a href="{gox('gh-footer')}" rel="noopener">{E(u["ray_on_x"])}</a> · <a href="{P}/support/">Support &amp; Policy</a> · <a href="{P}/opml.xml">{E(u["all_feeds"])}</a> · <a href="{P}/sitemap.xml">{E(u["sitemap"])}</a></p><p class="langs">{langlinks}</p></div>
+<div><h3>RR Plays Network</h3><p><a href="{gox('gh-footer')}" rel="noopener">{E(u["ray_on_x"])}</a> · <a href="{P}/toolkit/">Switch 2 Toolkit</a> · <a href="{P}/support/">Support &amp; Disclosures</a> · <a href="{P}/opml.xml">{E(u["all_feeds"])}</a> · <a href="{P}/sitemap.xml">{E(u["sitemap"])}</a></p><p class="langs">{langlinks}</p></div>
 <div><h3>{E(u["footer_series"])}</h3><ul>{series}</ul></div>
 <div><h3>{E(u["footer_find"])}</h3><nav aria-label="Ray on social"><ul>{accounts}</ul></nav></div>
 <div><h3>{E(u["footer_blogs"])}</h3><ul>{blogs}</ul></div>
@@ -1223,6 +1223,27 @@ def build_root(fr_counts, news_counts, groups_by_fr, archive=None):
     body = [
         f"<section class='ea-bento' aria-label='Featured Switch 2 coverage'>{hero_card}{trending_rail}{spotlights}</section>",
         showcase_html,
+        "<section class='ea-section reveal' id='toolkit' aria-labelledby='toolkit-h'>"
+        "<div class='ea-showcase-head'><div><span class='ea-kicker'>Built for Daily Play &amp; Streams · By Ray</span>"
+        "<h2 id='toolkit-h'>Ray&rsquo;s Switch 2 Toolkit</h2></div>"
+        f"<a class='btn ghost' href='{P}/toolkit/'>Open Toolkit &rarr;</a></div>"
+        "<div class='ea-bento' style='margin-top:.85rem'>"
+        f"<a class='ea-card ea-card--spot ea-col-4' href='{P}/toolkit/#lap-splits'>"
+        "<div class='ea-spot-body'><span class='ea-kicker'>Mario Kart World</span>"
+        "<h3>Lap Split Calculator</h3>"
+        "<p>Drop in two 3-lap runs, spot the exact lap that gained or lost time, and copy a clean summary straight into notes or X.</p>"
+        "<span class='ea-meta'>100% Local · One-Click Copy</span></div></a>"
+        f"<a class='ea-card ea-card--spot ea-col-4' href='{P}/toolkit/#check-120hz'>"
+        "<div class='ea-spot-body'><span class='ea-kicker'>Switch 2 Quick-Checks</span>"
+        "<h3>120 Hz TV &amp; eShop Gifting Checks</h3>"
+        "<p>Two fast tickable checklists I use before recording docked 120 fps footage or gifting a digital game inside a family group.</p>"
+        "<span class='ea-meta'>Interactive Checklists · Zero Fluff</span></div></a>"
+        f"<a class='ea-card ea-card--spot ea-col-4' href='{P}/toolkit/#session-deck'>"
+        "<div class='ea-spot-body'><span class='ea-kicker'>Stream &amp; Couch Ideas</span>"
+        "<h3>Tonight&rsquo;s Nintendo Session Deck</h3>"
+        "<p>Pick a game and how much time you have — Mario Kart World, Disgaea, Ocarina, Bananza, Kirby, Jamboree — and grab a clean prompt.</p>"
+        "<span class='ea-meta'>24 Original Prompts · Copy or Save</span></div></a>"
+        "</div></section>",
         "<section class='ea-section reveal' id='series'><h2>Series guide hubs</h2>" + chips + "<div class='grid wide' data-favgrid style='margin-top:1rem'>" + "".join(tiles) + "</div></section>",
         follow_box(follow_lines("Nintendo")),
         "<section class='ea-section reveal' aria-labelledby='news-topics-h'><h2 id='news-topics-h'>News by topic</h2><div class='grid'>" + tile(f"{P}/news/", "RR Plays Newsstand", "All topics", ["Every Nintendo news topic on one friendly front page"], big=True) + news_tiles + "</div></section>",
@@ -1246,6 +1267,156 @@ def build_root(fr_counts, news_counts, groups_by_fr, archive=None):
     ))
     reg("RR Plays Network home", base, "Home", "", 3)
     return imgs
+
+
+def build_toolkit():
+    """Build /toolkit/index.html: Ray's original Switch 2 Toolkit (Lap Split Calculator, 120 Hz & eShop Gifting Quick-Checks, Session Deck)."""
+    base = f"{BASE}/toolkit/"
+    hc = card("media/cards/home.webp", "Ray's Switch 2 Toolkit: Lap Split Calculator, Quick-Checks & Session Deck", "Ray's Switch 2 Toolkit")
+    deck_data = _load_json_safe("data/sessions.json", {"vibes": [], "prompts": []})
+    deck_json = json.dumps(deck_data, ensure_ascii=False, separators=(",", ":"))
+
+    body = [
+        "<section class='ea-card' style='padding:1.4rem 1.5rem;margin-bottom:1.25rem'>"
+        "<span class='ea-kicker'>RR Plays · Player-to-Player Tools by Ray</span>"
+        "<h1>Ray&rsquo;s Switch 2 Toolkit</h1>"
+        "<p class='ea-deck'>The small tools and checklists I actually pull up when I&rsquo;m testing Switch 2 setups, comparing Mario Kart World laps, or picking tonight&rsquo;s game. Everything runs locally in your browser — no accounts, no pop-ups, and nothing sent off your device.</p>"
+        "<div class='ea-hero-actions' style='margin-top:1rem'>"
+        "<a class='btn' href='#lap-splits'>Lap Split Calculator</a>"
+        "<a class='btn ghost' href='#check-120hz'>120 Hz TV Check</a>"
+        "<a class='btn ghost' href='#check-gifting'>eShop Gifting Check</a>"
+        "<a class='btn ghost' href='#session-deck'>Tonight&rsquo;s Session Deck</a>"
+        "</div></section>",
+
+        # Tool 1: Mario Kart World Lap Split Calculator
+        "<section class='ea-tool-card' id='lap-splits' aria-labelledby='kart-h'>"
+        "<span class='ea-badge'>Tool 1 · 100% Local</span>"
+        "<h2 id='kart-h'>Mario Kart World Lap Split Calculator</h2>"
+        "<p>Compare two 3-lap runs on the same course and class. Type <code>40.250</code> or <code>0:40.250</code> — negative means your new run was faster. Hit <strong>Copy summary</strong> to paste the readout straight into stream notes, a YouTube description, or X.</p>"
+        "<form class='ea-tool-form' data-kart-calc novalidate>"
+        "<label class='ea-tool-label'>Track &amp; mode (for your copied summary) <input class='ea-tool-input' name='track' value='Mario Kart World · 150cc' placeholder='e.g. DK Pass · 150cc Time Trial'></label>"
+        "<div class='ea-tool-grid'>"
+        "<fieldset class='ea-tool-fieldset'><legend>Baseline Run</legend>"
+        "<label class='ea-tool-label'>Lap 1 <input class='ea-tool-input' name='a1' required value='40.250' inputmode='decimal'></label>"
+        "<label class='ea-tool-label'>Lap 2 <input class='ea-tool-input' name='a2' required value='39.810' inputmode='decimal'></label>"
+        "<label class='ea-tool-label'>Lap 3 <input class='ea-tool-input' name='a3' required value='39.640' inputmode='decimal'></label>"
+        "</fieldset>"
+        "<fieldset class='ea-tool-fieldset'><legend>New Run</legend>"
+        "<label class='ea-tool-label'>Lap 1 <input class='ea-tool-input' name='b1' required value='40.120' inputmode='decimal'></label>"
+        "<label class='ea-tool-label'>Lap 2 <input class='ea-tool-input' name='b2' required value='39.750' inputmode='decimal'></label>"
+        "<label class='ea-tool-label'>Lap 3 <input class='ea-tool-input' name='b3' required value='39.480' inputmode='decimal'></label>"
+        "</fieldset>"
+        "</div>"
+        "<div class='ea-tool-actions'>"
+        "<button class='btn' type='submit'>Compare Runs</button>"
+        "<button class='btn ghost' type='button' data-kart-copy>Copy Summary</button>"
+        "<button class='btn ghost' type='button' data-kart-reset>Reset</button>"
+        f"<a class='btn ghost' href='{P}/mario/'>Mario Guides &rarr;</a>"
+        "</div>"
+        "</form>"
+        "<p class='ea-tool-status' id='kart-status' aria-live='polite'></p>"
+        "<table class='ea-tool-table' id='kart-result' hidden><caption>New run minus baseline (negative = faster)</caption>"
+        "<thead><tr><th scope='col'>Split</th><th scope='col'>Delta</th><th scope='col'>Readout</th></tr></thead><tbody></tbody></table>"
+        "</section>",
+
+        # Quick-Check 1: 120 Hz Docked TV Check
+        "<section class='ea-tool-card' id='check-120hz' aria-labelledby='hz-h' data-check-group>"
+        "<span class='ea-badge ok'>Quick-Check 1 · Before Recording or Playing</span>"
+        "<h2 id='hz-h'>Switch 2 Docked 120 Hz Check</h2>"
+        "<div class='ea-tldr'><strong>Bottom line:</strong> Turning on 120 Hz in System Settings doesn&rsquo;t prove your TV or capture card is running at 120 Hz. The Switch 2 HOME Menu stays at 60 Hz, so you have to check while a 120 fps game mode is actually running.</div>"
+        "<ul class='ea-check-list'>"
+        "<li class='ea-check-item'><label><input type='checkbox'><span><b>1. Check Display settings, then launch a 120 fps mode:</b> Confirm TV resolution and 120 Hz output in <em>System Settings &gt; Display</em>, then boot a game with a real 120 fps mode (for example, <em>Metroid Prime 4: Beyond — Nintendo Switch 2 Edition</em> lists docked Quality at 4K/60 fps and docked Performance at 1080p/120 fps).</span></label></li>"
+        "<li class='ea-check-item'><label><input type='checkbox'><span><b>2. Read your TV&rsquo;s own HDMI signal info:</b> Pop open the TV&rsquo;s input/signal banner while gameplay is live. Don&rsquo;t judge from the HOME Menu or System Settings, since Nintendo keeps those at 60 Hz.</span></label></li>"
+        "<li class='ea-check-item'><label><input type='checkbox'><span><b>3. Test Dock &rarr; TV directly first:</b> Before blaming a capture card or buying new cables, plug the dock straight into a 120 Hz HDMI port (with HDMI Enhanced/Game Mode on). Once that reads 120 Hz, add your capture chain back in on the same port.</span></label></li>"
+        "<li class='ea-check-item'><label><input type='checkbox'><span><b>4. Keep HDR and VRR steady while testing:</b> Change one thing at a time. Nintendo&rsquo;s UK update log lists TV-mode VRR as added in firmware <code>23.0.0</code>, so note your system version if you&rsquo;re sharing test results.</span></label></li>"
+        "</ul>"
+        "<div class='ea-check-bar'><span data-check-count>0 / 4 checked</span><button class='btn ghost' type='button' data-check-reset>Reset Checklist</button></div>"
+        "</section>",
+
+        # Quick-Check 2: eShop Family Gifting Check
+        "<section class='ea-tool-card' id='check-gifting' aria-labelledby='gift-h' data-check-group>"
+        "<span class='ea-badge amber'>Quick-Check 2 · Before Buying a Digital Gift</span>"
+        "<h2 id='gift-h'>Switch &amp; Switch 2 eShop Gifting Check</h2>"
+        "<div class='ea-tldr'><strong>Bottom line:</strong> Direct console eShop gifting only works inside the <em>same Nintendo Account family group</em> and same account country. For regular friends outside your family group, grab a region-matched eShop Gift Card or a physical copy instead.</div>"
+        "<ul class='ea-check-list'>"
+        "<li class='ea-check-item'><label><input type='checkbox'><span><b>1. Same Nintendo Account family group:</b> Both accounts have to be in the same family group before the console eShop will let you gift directly.</span></label></li>"
+        "<li class='ea-check-item'><label><input type='checkbox'><span><b>2. Same account country + prior eShop login:</b> Both accounts need the same country/region setting, and the person receiving the gift must have opened Nintendo eShop at least once before.</span></label></li>"
+        "<li class='ea-check-item'><label><input type='checkbox'><span><b>3. Account &amp; item limits:</b> Child accounts can&rsquo;t send eShop gifts, and pre-orders plus certain eShop items are excluded from gifting.</span></label></li>"
+        "<li class='ea-check-item'><label><input type='checkbox'><span><b>4. Console compatibility check:</b> Gifting a Switch 2–only game won&rsquo;t make it playable on an original Switch. Double-check which console they actually own before paying.</span></label></li>"
+        "</ul>"
+        "<div class='ea-check-bar'><span data-check-count>0 / 4 checked</span><button class='btn ghost' type='button' data-check-reset>Reset Checklist</button></div>"
+        "</section>",
+
+        # Tool 2: Tonight's Nintendo Session Deck
+        "<section class='ea-tool-card' id='session-deck' aria-labelledby='sd-h'>"
+        "<span class='ea-badge'>Tool 2 · 24 Original Prompts</span>"
+        "<h2 id='sd-h'>Tonight&rsquo;s Nintendo Session Deck</h2>"
+        "<p>Not sure what to boot up for a quick clip, a 30-minute couch run, or tonight&rsquo;s stream? Pick a game and your time slot, or hit <strong>Shuffle</strong> for a fresh idea.</p>"
+        "<form class='ea-tool-form' data-session-deck>"
+        "<div class='ea-tool-grid'>"
+        "<label class='ea-tool-label'>Game / Track <select class='ea-tool-select' id='sd-game'></select></label>"
+        "<label class='ea-tool-label'>Time &amp; vibe <select class='ea-tool-select' id='sd-vibe'></select></label>"
+        "<label class='ea-tool-label'>Session prompt <select class='ea-tool-select' id='sd-pick'></select></label>"
+        "</div>"
+        "<div class='ea-tool-actions'>"
+        "<button class='btn' type='submit'>Load Prompt</button>"
+        "<button class='btn ghost' type='button' id='sd-shuffle'>Shuffle Random</button>"
+        "</div>"
+        "</form>"
+        "<div class='ea-tool-result' id='sd-result' hidden aria-live='polite'>"
+        "<h3 id='sd-res-title'></h3>"
+        "<p class='ea-big' id='sd-res-goal'></p>"
+        "<p id='sd-res-tip'></p>"
+        "<div class='ea-tool-actions' style='margin-top:.85rem'>"
+        "<button class='btn' type='button' id='sd-copy'>Copy Prompt</button>"
+        "<button class='btn ghost' type='button' id='sd-download'>Save .txt</button>"
+        f"<a class='btn ghost' id='sd-res-guide' href='{P}/guides/'>Open Guide Hub &rarr;</a>"
+        "</div>"
+        "</div>"
+        f"<script id='rr-sessions-data' type='application/json'>{deck_json}</script>"
+        "<noscript><p class='ea-fine'>Turn on JavaScript to browse the local session deck. Nothing is tracked or saved online.</p></noscript>"
+        "</section>",
+    ]
+
+    tk_graph = [
+        {
+            "@type": "HowTo",
+            "name": "How to Check Docked 120 Hz Output on Nintendo Switch 2",
+            "description": "Quick 4-step checklist to verify real 120 Hz output on your TV and capture setup while running a compatible Switch 2 game mode.",
+            "step": [
+                {"@type": "HowToStep", "position": 1, "name": "Check Display settings and boot a 120 fps mode", "text": "Confirm TV resolution and 120 Hz output in System Settings > Display, then launch a game with a 120 fps mode such as Metroid Prime 4: Beyond — Nintendo Switch 2 Edition in docked Performance mode."},
+                {"@type": "HowToStep", "position": 2, "name": "Check your TV's native HDMI signal readout", "text": "Read your TV input info screen while gameplay is running, since the HOME Menu and System Settings stay at 60 Hz."},
+                {"@type": "HowToStep", "position": 3, "name": "Test Dock to TV directly first", "text": "Plug the dock straight into a 120 Hz HDMI port before testing through a capture card."},
+                {"@type": "HowToStep", "position": 4, "name": "Keep HDR and VRR steady", "text": "Change one variable at a time and note your firmware version (Nintendo UK lists TV-mode VRR as added in firmware 23.0.0)."},
+            ],
+        },
+        {
+            "@type": "WebApplication",
+            "name": "Ray's Mario Kart World Lap Split Calculator",
+            "url": f"{base}#lap-splits",
+            "applicationCategory": "GameApplication",
+            "operatingSystem": "Any (Web Browser)",
+            "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"},
+        },
+        {
+            "@type": "WebApplication",
+            "name": "Ray's Tonight's Nintendo Session Deck",
+            "url": f"{base}#session-deck",
+            "applicationCategory": "GameApplication",
+            "operatingSystem": "Any (Web Browser)",
+            "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"},
+        },
+    ]
+
+    build_iso = TODAY.astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%S+01:00")
+    write(os.path.join(OUT, "toolkit", "index.html"), page(
+        "Ray's Switch 2 Toolkit: Lap Split Calculator & Quick-Checks | RR Plays",
+        "Free local Switch 2 tools and checklists by Ray: Mario Kart World Lap Split Calculator with one-click copy, docked 120 Hz & eShop gifting quick-checks, and Tonight's Nintendo Session Deck.",
+        base, "\n".join(body), [("Home", f"{P}/"), ("Switch 2 Toolkit", f"{P}/toolkit/")],
+        og_img=hc, graph=tk_graph, section="guides", images=[hc] if hc else [], lastmod=build_iso
+    ))
+    reg("Ray's Switch 2 Toolkit", base, "Tools", "120 Hz eShop gifting Mario Kart lap split calculator session deck", 3)
+    return base, [hc] if hc else []
 
 def build_news_index(news_counts):
     base = f"{BASE}/news/"
@@ -1628,6 +1799,7 @@ def main():
             os.makedirs(os.path.join(OUT, fr, "news"), exist_ok=True)
             shutil.copyfile(os.path.join(OUT, "news", d, "feed.xml"), os.path.join(OUT, fr, "news", "feed.xml"))
     home_imgs = build_root(fr_counts, news_counts, groups_by_fr, archive)
+    ft_url, ft_imgs = build_toolkit()
     json.dump(archive, open(arch_path, "w"), indent=0)
     if only_news:
         goatcounter_pass()
@@ -1636,7 +1808,7 @@ def main():
     build_llms({fr: load(fr) for fr in FR}, fr_counts)
     for fr in FR:
         write(os.path.join(OUT, fr, "sitemap.xml"), sitemap(PAGES.get(fr, [])))
-    write(os.path.join(OUT, "sitemap-pages.xml"), sitemap([(BASE + "/", TODAY.strftime("%Y-%m-%d"), home_imgs)]))
+    write(os.path.join(OUT, "sitemap-pages.xml"), sitemap([(BASE + "/", TODAY.strftime("%Y-%m-%d"), home_imgs), (ft_url, TODAY.strftime("%Y-%m-%d"), ft_imgs), (BASE + "/support/", TODAY.strftime("%Y-%m-%d"), [])]))
     sms = [f"{BASE}/sitemap-pages.xml"] + [f"{BASE}/{fr}/sitemap.xml" for fr in FR] + [f"{BASE}/news/sitemap.xml", f"{BASE}/newsletter/sitemap.xml"] + [f"{BASE}/{l}/sitemap.xml" for l in LANGS] + [f"{BASE}/image-sitemap.xml"]
     write(os.path.join(OUT, "sitemap.xml"), '<?xml version="1.0" encoding="UTF-8"?>\n<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(f"<sitemap><loc>{u}</loc><lastmod>{TODAY.strftime('%Y-%m-%d')}</lastmod></sitemap>\n" for u in sms) + "</sitemapindex>\n")
     write(os.path.join(OUT, "image-sitemap.xml"), sitemap([(u, TODAY.strftime("%Y-%m-%d"), im) for u, im in SEEN_IMG.items() if im]))

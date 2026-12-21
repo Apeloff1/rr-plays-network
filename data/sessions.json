@@ -1,0 +1,189 @@
+{
+  "vibes": [
+    {
+      "id": "clip",
+      "label": "Quick 10-min clip",
+      "note": "One clean attempt, keep the real miss if it happens, wrap with the takeaway."
+    },
+    {
+      "id": "couch",
+      "label": "30-min couch run",
+      "note": "Relaxed pace, try two lines or builds, compare what actually felt better."
+    },
+    {
+      "id": "stream",
+      "label": "Stream / longform session",
+      "note": "Chat picks the tie-breaker, log real numbers as you go, save the best moment for a clip."
+    }
+  ],
+  "prompts": [
+    {
+      "game": "Mario Kart World",
+      "title": "Three-lap consistency check",
+      "goal": "Run three back-to-back laps on one course and log them in the Lap Split Calculator to see which lap actually cost time.",
+      "tip": "Keep the same combo and class so the delta means something.",
+      "href": "/rr-plays-network/mario/"
+    },
+    {
+      "game": "Mario Kart World",
+      "title": "Safe line vs. risky shortcut",
+      "goal": "Run one lap taking the clean inside line, then one going for the risky cut. Compare the split, not the hype.",
+      "tip": "Record both runs back to back so viewers can see the miss too.",
+      "href": "/rr-plays-network/mario/"
+    },
+    {
+      "game": "Mario Kart World",
+      "title": "150cc comeback lap",
+      "goal": "Hold back through lap 1, then see how far a clean item route climbs by the finish line.",
+      "tip": "Great for a 60-second stream clip with a clear scoreboard frame.",
+      "href": "/rr-plays-network/mario/"
+    },
+    {
+      "game": "Mario Kart World",
+      "title": "New combo stress test",
+      "goal": "Pick a character and kart combo you never touch and run one full Grand Prix cup without switching.",
+      "tip": "Note where handling helps more than top speed.",
+      "href": "/rr-plays-network/mario/"
+    },
+    {
+      "game": "Disgaea",
+      "title": "One-turn clear puzzle",
+      "goal": "Pick a grinding map and trim your clear down to a single clean turn with zero wasted unit moves.",
+      "tip": "Show the evility setup on screen for two seconds before hitting execute.",
+      "href": "/rr-plays-network/guides/"
+    },
+    {
+      "game": "Disgaea",
+      "title": "Item World dive (10 floors)",
+      "goal": "Push ten floors deep without healing at base and see if the Mystery Room pays off.",
+      "tip": "Call out the floor level and stats at the start so viewers can follow the jump.",
+      "href": "/rr-plays-network/guides/"
+    },
+    {
+      "game": "Disgaea",
+      "title": "Underleveled boss check",
+      "goal": "Walk into a story or post-game boss under the recommended level and see which combo carries the fight.",
+      "tip": "Keep the first wipe if it teaches the real counter.",
+      "href": "/rr-plays-network/guides/"
+    },
+    {
+      "game": "Disgaea",
+      "title": "Squad & evility tune-up",
+      "goal": "Rebuild one bench unit into a real carry and test the damage jump on the same stage.",
+      "tip": "Before-and-after damage numbers make an instant X card.",
+      "href": "/rr-plays-network/guides/"
+    },
+    {
+      "game": "Ocarina of Time",
+      "title": "One dungeon, zero compass hints",
+      "goal": "Clear a classic temple from memory and count how many wrong turns still catch you out.",
+      "tip": "Keep the map screen quick; viewers love seeing honest muscle memory.",
+      "href": "/rr-plays-network/guides/"
+    },
+    {
+      "game": "Ocarina of Time",
+      "title": "Boss rush with minimal hearts",
+      "goal": "Replay a favorite boss without fairies or Nayru's Love and see how tight the timing holds up.",
+      "tip": "Note whether you're on NSO or original hardware so frame timing is clear.",
+      "href": "/rr-plays-network/guides/"
+    },
+    {
+      "game": "Ocarina of Time",
+      "title": "Side-quest sweep",
+      "goal": "Pick one region and clear every Gold Skulltula and Piece of Heart in a single sitting.",
+      "tip": "Mark which ones need night vs. day right up front.",
+      "href": "/rr-plays-network/guides/"
+    },
+    {
+      "game": "Donkey Kong Bananza",
+      "title": "Cleanup route without spoilers",
+      "goal": "Revisit one cleared layer and track down missed collectibles using only environmental cues.",
+      "tip": "Pause two seconds on the landmark before smashing through.",
+      "href": "/rr-plays-network/donkey-kong/"
+    },
+    {
+      "game": "Donkey Kong Bananza",
+      "title": "Speedy smash run",
+      "goal": "Run a favorite stage trying to keep momentum without stopping for extra gold.",
+      "tip": "Show the stage timer at start and finish.",
+      "href": "/rr-plays-network/donkey-kong/"
+    },
+    {
+      "game": "Donkey Kong Bananza",
+      "title": "Detour worth it or trap?",
+      "goal": "Test one optional side path and time whether the reward actually beats pushing straight ahead.",
+      "tip": "Great binary question for a quick X poll.",
+      "href": "/rr-plays-network/donkey-kong/"
+    },
+    {
+      "game": "Super Mario Party Jamboree",
+      "title": "Ten-turn board swing",
+      "goal": "Play a tight 10-turn board and track which single minigame or item actually decided first place.",
+      "tip": "Keep the final bonus-star screen clean for the recap.",
+      "href": "/rr-plays-network/mario/"
+    },
+    {
+      "game": "Super Mario Party Jamboree",
+      "title": "Minigame practice gauntlet",
+      "goal": "Pick five minigames in a row and aim for a personal best on at least two of them.",
+      "tip": "Works great in handheld or tabletop mode when you only have 15 minutes.",
+      "href": "/rr-plays-network/mario/"
+    },
+    {
+      "game": "Super Mario Party Jamboree",
+      "title": "Pro Rules test",
+      "goal": "Run a Pro Rules board where luck is toned down and see how much earlier you have to plan star routes.",
+      "tip": "Call out the starting item choice on turn 1.",
+      "href": "/rr-plays-network/mario/"
+    },
+    {
+      "game": "Kirby & Star-Crossed World",
+      "title": "No-damage boss rematch",
+      "goal": "Pick one ability and clear a boss stage without taking a single hit.",
+      "tip": "Show which ability level you brought in so nobody guesses.",
+      "href": "/rr-plays-network/kirby/"
+    },
+    {
+      "game": "Kirby & Star-Crossed World",
+      "title": "Hidden Waddle Dee / Starry sweep",
+      "goal": "Replay one stage specifically to spot the sneaky side-room collectible you missed on the first pass.",
+      "tip": "Give a quick visual cue before the hidden door.",
+      "href": "/rr-plays-network/kirby/"
+    },
+    {
+      "game": "Kirby & Star-Crossed World",
+      "title": "Base vs. Switch 2 Edition check",
+      "goal": "Run the same stage docked and handheld and note where the smoother frame rate actually helps platforming.",
+      "tip": "Label the exact edition on screen.",
+      "href": "/rr-plays-network/kirby/"
+    },
+    {
+      "game": "Metroid Prime 4: Beyond",
+      "title": "Quality 4K/60 vs. Performance 1080p/120",
+      "goal": "Play the same combat room in docked Quality mode, then switch to Performance mode and compare aiming feel.",
+      "tip": "Run the 120 Hz Quick-Check above first so you know your TV actually switched.",
+      "href": "/rr-plays-network/metroid/"
+    },
+    {
+      "game": "Metroid Prime 4: Beyond",
+      "title": "Scan-log sweep",
+      "goal": "Clear one zone aiming for 100% lore and enemy scans without rushing past missable entries.",
+      "tip": "Call out any one-time boss scans before the fight starts.",
+      "href": "/rr-plays-network/metroid/"
+    },
+    {
+      "game": "Switch 2 Setup",
+      "title": "Docked vs. handheld evening check",
+      "goal": "Play 15 minutes docked on the TV, then undock mid-session and note which mode actually felt better tonight.",
+      "tip": "Classic Saturday 'Which mode?' topic for X.",
+      "href": "/rr-plays-network/news/switch-2-hardware/"
+    },
+    {
+      "game": "Switch 2 Setup",
+      "title": "Pre-stream capture & audio check",
+      "goal": "Verify HDMI signal, game audio balance, and mic levels in a 30-second test recording before going live.",
+      "tip": "Saves ten minutes of chat telling you the game is too loud.",
+      "href": "/rr-plays-network/news/switch-2-hardware/"
+    }
+  ]
+}

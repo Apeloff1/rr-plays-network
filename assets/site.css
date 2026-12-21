@@ -785,3 +785,41 @@ video{border-radius:var(--ea-radius-md);background:#000;border:1px solid var(--e
   .rv .reveal:not(.in){opacity:1;transform:none}
 }
 @media print{.top,.ea-event-bar,.follow,.share,.totop,footer.foot,.gallery .g-nav{display:none}}
+
+/* Ray's Switch 2 Toolkit (2026-12-21) */
+.ea-tool-card{background:var(--ea-surface);border:1px solid var(--ea-border);border-radius:var(--ea-radius-lg);padding:1.25rem;margin:1.25rem 0}
+.ea-tool-card h2{margin-top:0}
+.ea-tldr{background:var(--ea-panel);border:1px solid var(--ea-border);border-left:4px solid var(--ea-amber);border-radius:12px;padding:.85rem 1rem;margin:.75rem 0 1rem;color:var(--ea-text);line-height:1.5}
+.ea-check-list{list-style:none;padding:0;margin:.75rem 0;display:grid;gap:.55rem}
+.ea-check-item{background:var(--ea-panel);border:1px solid var(--ea-border);border-radius:12px;padding:.75rem .95rem}
+.ea-check-item label{display:flex;align-items:flex-start;gap:.7rem;cursor:pointer;min-height:44px;color:var(--ea-muted);line-height:1.5}
+.ea-check-item input[type="checkbox"]{width:20px;height:20px;min-width:20px;margin-top:.15rem;accent-color:var(--ea-amber);cursor:pointer}
+.ea-check-item b{color:var(--ea-text)}
+.ea-check-item.done{border-color:rgba(16,185,129,.55)}
+.ea-check-bar{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:.5rem;margin:.6rem 0 0;font-family:var(--ea-font-mono);font-size:.82rem;color:var(--ea-lavender)}
+.ea-tool-form{display:grid;gap:.95rem;margin-top:.85rem}
+.ea-tool-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:.85rem}
+.ea-tool-fieldset{border:1px solid var(--ea-border);border-radius:var(--ea-radius-md);padding:.9rem 1rem;margin:0;background:var(--ea-panel)}
+.ea-tool-fieldset legend{font-family:var(--ea-font-mono);font-size:.78rem;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:var(--ea-amber-bright);padding:0 .35rem}
+.ea-tool-label{display:flex;flex-direction:column;gap:.35rem;font-size:.88rem;font-weight:600;color:var(--ea-text);margin-bottom:.55rem}
+.ea-tool-label:last-child{margin-bottom:0}
+.ea-tool-input,.ea-tool-select{
+  min-height:44px;width:100%;box-sizing:border-box;
+  background:var(--ea-bg);color:var(--ea-text);
+  border:1px solid var(--ea-border);border-radius:10px;
+  padding:.55rem .75rem;font:inherit;font-size:.95rem;
+}
+.ea-tool-input:focus-visible,.ea-tool-select:focus-visible{outline:2px solid var(--ea-focus,#FCD34D);outline-offset:2px}
+.ea-tool-actions{display:flex;flex-wrap:wrap;gap:.65rem;align-items:center}
+.ea-tool-status{font-family:var(--ea-font-mono);font-size:.88rem;color:var(--ea-amber-bright);margin:.65rem 0 0;min-height:1.25em}
+.ea-tool-table{width:100%;border-collapse:collapse;margin-top:.85rem;background:var(--ea-panel);border-radius:10px;overflow:hidden;border:1px solid var(--ea-border)}
+.ea-tool-table caption{text-align:left;font-size:.82rem;color:var(--ea-muted);padding:.5rem .75rem;font-family:var(--ea-font-mono)}
+.ea-tool-table th,.ea-tool-table td{text-align:left;padding:.6rem .75rem;border-bottom:1px solid var(--ea-border);font-variant-numeric:tabular-nums}
+.ea-tool-table th{color:var(--ea-lavender);font-size:.82rem;text-transform:uppercase;letter-spacing:.05em;font-family:var(--ea-font-mono)}
+.ea-delta-fast{color:#6EE7B7;font-weight:700}
+.ea-delta-slow{color:#FCA5A5;font-weight:700}
+.ea-tool-result{margin-top:1rem;padding:1.1rem 1.2rem;background:var(--ea-panel);border:1px solid var(--ea-border);border-left:4px solid var(--ea-amber);border-radius:var(--ea-radius-md)}
+.ea-tool-result h3{margin:0 0 .45rem;font-size:1.15rem;color:var(--ea-text)}
+.ea-tool-result p{margin:.4rem 0;color:var(--ea-muted);line-height:1.55}
+.ea-tool-result .ea-big{font-size:1.05rem;font-weight:700;color:var(--ea-text)}
+.ea-fine{font-size:.84rem;color:var(--ea-muted);margin:.5rem 0 0}

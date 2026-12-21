@@ -327,3 +327,215 @@ if (evEl) {
 }
 
 })();
+
+/* Ray's Switch 2 Toolkit JS (2026-12-21) */
+(function(){
+  'use strict';
+
+  function copyText(text, btn, doneLabel){
+    var orig = btn ? btn.textContent : '';
+    function flash(){
+      if(!btn) return;
+      btn.textContent = doneLabel || 'Copied!';
+      setTimeout(function(){ btn.textContent = orig; }, 1600);
+    }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(flash).catch(function(){ fallbackCopy(text); flash(); });
+    } else {
+      fallbackCopy(text);
+      flash();
+    }
+  }
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.setAttribute('readonly', '');
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try { document.execCommand('copy'); } catch(e){}
+    ta.remove();
+  }
+
+  function initQuickChecks(){
+    document.querySelectorAll('[data-check-group]').forEach(function(group){
+      var boxes = Array.from(group.querySelectorAll('input[type="checkbox"]'));
+      var counter = group.querySelector('[data-check-count]');
+      var resetBtn = group.querySelector('[data-check-reset]');
+      function update(){
+        var done = 0;
+        boxes.forEach(function(cb){
+          var li = cb.closest('.ea-check-item');
+          if(cb.checked){ done++; if(li) li.classList.add('done'); }
+          else if(li) li.classList.remove('done');
+        });
+        if(counter) counter.textContent = done + ' / ' + boxes.length + ' checked';
+      }
+      boxes.forEach(function(cb){ cb.addEventListener('change', update); });
+      if(resetBtn) resetBtn.addEventListener('click', function(){
+        boxes.forEach(function(cb){ cb.checked = false; });
+        update();
+      });
+      update();
+    });
+  }
+
+  function initKartCalc(){
+    var form = document.querySelector('[data-kart-calc]');
+    if(!form) return;
+    var status = document.getElementById('kart-status');
+    var table = document.getElementById('kart-result');
+    var tbody = table && table.tBodies && table.tBodies[0];
+    var copyBtn = form.querySelector('[data-kart-copy]');
+    var lastSummary = '';
+
+    function parseMs(val){
+      var m = /^(?:(\d{1,2}):)?(\d{1,3})(?:\.(\d{1,3}))?$/.exec(String(val||'').trim());
+      if(!m || (m[1]!==undefined && Number(m[2])>59)){
+        throw new Error('Use lap times like 40.250 or 0:40.250 (up to 3 decimals).');
+      }
+      var n = (60*Number(m[1]||0)+Number(m[2]))*1000 + Number((m[3]||'').padEnd(3,'0'));
+      if(!n) throw new Error('Every lap time has to be above zero.');
+      return n;
+    }
+    function fmtDelta(n){
+      return (n<0?'\u2212':n>0?'+':'') + (Math.abs(n)/1000).toFixed(3) + 's';
+    }
+    function run(){
+      if(!tbody || !table || !status) return;
+      tbody.replaceChildren();
+      table.hidden = true;
+      try {
+        var fd = new FormData(form);
+        var track = String(fd.get('track') || '').trim() || 'Mario Kart World';
+        var vals = ['a1','a2','a3','b1','b2','b3'].map(function(k){ return parseMs(fd.get(k)); });
+        var deltas = [vals[3]-vals[0], vals[4]-vals[1], vals[5]-vals[2]];
+        var total = deltas[0]+deltas[1]+deltas[2];
+        var bestIdx = 0;
+        for(var i=1;i<3;i++){ if(deltas[i] < deltas[bestIdx]) bestIdx = i; }
+        deltas.concat([total]).forEach(function(d, idx){
+          var tr = tbody.insertRow();
+          var c1 = tr.insertCell();
+          var c2 = tr.insertCell();
+          var c3 = tr.insertCell();
+          c1.textContent = idx===3 ? 'Total (3 laps)' : 'Lap ' + (idx+1);
+          c2.textContent = fmtDelta(d);
+          c2.className = d < 0 ? 'ea-delta-fast' : (d > 0 ? 'ea-delta-slow' : '');
+          c3.textContent = idx===3 ? (d<0?'New run faster':d>0?'Baseline faster':'Dead even') : (idx===bestIdx && d<0 ? 'Biggest gain' : (d<0?'Faster':'Slower / tied'));
+        });
+        status.textContent = track + ' — Total: ' + fmtDelta(total) + ' (Lap ' + (bestIdx+1) + ' swung ' + fmtDelta(deltas[bestIdx]) + ').';
+        lastSummary = track + ' — Lap Splits (New vs. Baseline)\n'
+          + 'Lap 1: ' + fmtDelta(deltas[0]) + ' | Lap 2: ' + fmtDelta(deltas[1]) + ' | Lap 3: ' + fmtDelta(deltas[2]) + '\n'
+          + 'Total: ' + fmtDelta(total) + ' (biggest swing: Lap ' + (bestIdx+1) + ' at ' + fmtDelta(deltas[bestIdx]) + ')\n'
+          + 'Calculator: https://apeloff1.github.io/rr-plays-network/toolkit/#lap-splits';
+        table.hidden = false;
+      } catch(err){
+        status.textContent = err.message || 'Check your lap time format.';
+      }
+    }
+    form.addEventListener('submit', function(e){ e.preventDefault(); run(); });
+    var resetBtn = form.querySelector('[data-kart-reset]');
+    if(resetBtn) resetBtn.addEventListener('click', function(){ form.reset(); run(); });
+    if(copyBtn) copyBtn.addEventListener('click', function(){
+      if(!lastSummary) run();
+      if(lastSummary) copyText(lastSummary, copyBtn, 'Summary copied');
+    });
+    run();
+  }
+
+  function initSessionDeck(){
+    var form = document.querySelector('[data-session-deck]');
+    var dataEl = document.getElementById('rr-sessions-data');
+    if(!form || !dataEl) return;
+    var deck;
+    try { deck = JSON.parse(dataEl.textContent || '{}'); } catch(e){ return; }
+    var prompts = deck.prompts || [];
+    var vibes = deck.vibes || [];
+    if(!prompts.length || !vibes.length) return;
+
+    var gameEl = document.getElementById('sd-game');
+    var vibeEl = document.getElementById('sd-vibe');
+    var pickEl = document.getElementById('sd-pick');
+    var shufBtn = document.getElementById('sd-shuffle');
+    var resBox = document.getElementById('sd-result');
+    var resTitle = document.getElementById('sd-res-title');
+    var resGoal = document.getElementById('sd-res-goal');
+    var resTip = document.getElementById('sd-res-tip');
+    var resGuide = document.getElementById('sd-res-guide');
+    var copyBtn = document.getElementById('sd-copy');
+    var dlBtn = document.getElementById('sd-download');
+
+    var games = [];
+    prompts.forEach(function(p){ if(games.indexOf(p.game)===-1) games.push(p.game); });
+    games.forEach(function(g){ var o=document.createElement('option'); o.value=g; o.textContent=g; gameEl.appendChild(o); });
+    vibes.forEach(function(v){ var o=document.createElement('option'); o.value=v.id; o.textContent=v.label; vibeEl.appendChild(o); });
+
+    function listForGame(){
+      return prompts.filter(function(p){ return p.game === gameEl.value; });
+    }
+    function syncPicks(){
+      var list = listForGame();
+      pickEl.replaceChildren();
+      list.forEach(function(p, idx){
+        var o = document.createElement('option');
+        o.value = String(idx);
+        o.textContent = p.title;
+        pickEl.appendChild(o);
+      });
+    }
+
+    var lastText = '';
+    function render(){
+      var list = listForGame();
+      var item = list[Number(pickEl.value) || 0] || prompts[0];
+      var vibe = vibes.find(function(v){ return v.id === vibeEl.value; }) || vibes[0];
+      resTitle.textContent = item.game + ' — ' + item.title + ' (' + vibe.label + ')';
+      resGoal.textContent = item.goal;
+      resTip.textContent = 'Ray\'s note: ' + item.tip + ' ' + vibe.note;
+      resGuide.href = item.href || '/rr-plays-network/guides/';
+      resBox.hidden = false;
+      lastText = item.game + ' — ' + item.title + ' (' + vibe.label + ')\n'
+        + 'Goal: ' + item.goal + '\n'
+        + 'Note: ' + item.tip + ' ' + vibe.note + '\n'
+        + 'RR Plays Toolkit: https://apeloff1.github.io/rr-plays-network/toolkit/#session-deck\n';
+    }
+
+    gameEl.addEventListener('change', function(){ syncPicks(); render(); });
+    vibeEl.addEventListener('change', render);
+    pickEl.addEventListener('change', render);
+    form.addEventListener('submit', function(e){ e.preventDefault(); render(); });
+    if(shufBtn) shufBtn.addEventListener('click', function(){
+      var r = prompts[Math.floor(Math.random() * prompts.length)];
+      gameEl.value = r.game;
+      syncPicks();
+      var list = listForGame();
+      var idx = list.findIndex(function(x){ return x.title === r.title; });
+      pickEl.value = String(idx >= 0 ? idx : 0);
+      render();
+    });
+    if(copyBtn) copyBtn.addEventListener('click', function(){
+      if(!lastText) render();
+      copyText(lastText, copyBtn, 'Prompt copied');
+    });
+    if(dlBtn) dlBtn.addEventListener('click', function(){
+      if(!lastText) render();
+      var blob = new Blob([lastText], {type:'text/plain;charset=utf-8'});
+      var url = URL.createObjectURL(blob);
+      var a = document.createElement('a');
+      a.href = url;
+      a.download = 'rr-plays-session.txt';
+      document.body.appendChild(a);
+      a.click();
+      a.remove();
+      setTimeout(function(){ URL.revokeObjectURL(url); }, 1000);
+    });
+
+    syncPicks();
+    render();
+  }
+
+  function boot(){ initQuickChecks(); initKartCalc(); initSessionDeck(); }
+  if(document.readyState==='loading') document.addEventListener('DOMContentLoaded', boot);
+  else boot();
+})();

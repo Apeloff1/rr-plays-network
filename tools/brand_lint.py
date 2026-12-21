@@ -15,7 +15,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 NON_EN = {"af", "de", "es", "es-MX", "fr", "it", "ja", "nb", "nl", "pl", "pt-BR", "ru", "zh-Hans"}
 FORBIDDEN_RE = re.compile(
-    r"\b(auto|automated|automatically|auto-updated|auto-refresh|autoblog|scraper|cron|raymond\s+rendalsvik|battle\s+brothers|fan\s+wire)\b|@dagonay|rr-plays\.apps\.grok\.bot",
+    r"\b(auto|automated|automatically|auto-updated|auto-refresh|autoblog|scraper|cron|raymond\s+rendalsvik|battle\s+brothers|fan\s+wire|sunbro|sunbro\s+nation)\b|@dagonay|rr-plays\.apps\.grok\.bot",
     re.I,
 )
 
