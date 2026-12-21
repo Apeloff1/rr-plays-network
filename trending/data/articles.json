@@ -1,5 +1,126 @@
 [
  {
+  "slug": "zelda-ocarina-trailer-dec21",
+  "lane": "zelda",
+  "topic": "zelda",
+  "topic_name": "Zelda",
+  "etype": "trailer",
+  "key": "zelda|trailer|ocarina-trailer",
+  "title": "Zelda: Ocarina of Time Remake Trailer Gives First Look at ‘Dark…",
+  "h1": "Zelda new trailer: what we saw and where to watch",
+  "desc": "Zelda: Ocarina of Time Remake Trailer Gives First Look at ‘Dark Link’: explained kindly, with then and now, practical tips and what it means for players.",
+  "lead": [
+   "Zelda: Ocarina of Time Remake Trailer Gives First Look at ‘Dark Link’ — reported by TechJuice (21 Dec 2026). Reported by TechJuice (5 outlets); awaiting direct confirmation on Nintendo's official page. Below: the concrete takeaway, practical next steps, and what is still unconfirmed.",
+   "TechJuice reports “Zelda: Ocarina of Time Remake Trailer Gives First Look at ‘Dark Link’” (21 Dec 2026). Here is the proof-first breakdown for Zelda players: what is confirmed today, what to check next, and the caveats.",
+   "New Zelda update (21 Dec 2026): “Zelda: Ocarina of Time Remake Trailer Gives First Look at ‘Dark Link’” via TechJuice. Key facts first, followed by what we saw and where to watch and open questions.",
+   "Zelda check-in (21 Dec 2026): TechJuice shares “Zelda: Ocarina of Time Remake Trailer Gives First Look at ‘Dark Link’”. Confirmed details, practical steps for tonight, and what still needs official verification."
+  ],
+  "quick": [
+   "What: Zelda: Ocarina of Time Remake Trailer Gives First Look at ‘Dark Link’ (TechJuice).",
+   "Who is sharing it: 5 outlets.",
+   "First spotted: 19 Dec, 12:47 Oslo time.",
+   "Best next step: what we saw and where to watch, below."
+  ],
+  "limits": [
+   "Reported by TechJuice (5 outlets); awaiting direct confirmation on Nintendo's official page.",
+   "Verified 21 Dec 2026 (Europe/Oslo). Check your regional Nintendo eShop or official Nintendo page for local edition, patch, and release-window details before acting.",
+   "Details not stated in the linked primary source(s) below remain unconfirmed."
+  ],
+  "headlines": [
+   {
+    "title": "Zelda: Ocarina of Time Remake Trailer Gives First Look at ‘Dark Link’",
+    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNUUtQQzZJaFpCNnRybS1YUnZuOEpTaUdlOVlTMFBOMGNRcEFxNXFmcHlwOXdVSnQwLU9ETGV0NnhWMmJaMWE5N19id0dfdkMzbVdlTi1vNUtsUlFYZWJHN3hmNXZFblhBRVA2RXZaZjE2b3MzUEhBRThhM3BaUnhhSU5DdjBFdk5XU1NqQUV0ZE42RXNRaTdV?oc=5",
+    "outlet": "TechJuice",
+    "dt": "2026-12-19T11:47:29+00:00"
+   },
+   {
+    "title": "Zelda: Ocarina of Time Gets First Nintendo Switch 2 Discount Since Release",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPSDU2SVJIalA5YUVCT18wOEgzaXpNcVUxMktOYnBSQk96STRJaEt3T0VzQ2g0THlOLTF4dlprLUdrMXM2ak40d3ZoekJiY20tSXVqN3pkdTdESGJHeFBoX1Q2VWVRemxjbG9XRHd4REFpSlVtMjNGaTNjUk1aWjdOUWE2UVgtbHFucUhjT2t5dEVCUXVtZ2FCTzBR?oc=5",
+    "outlet": "Comic Book Resources",
+    "dt": "2026-12-21T04:59:00+00:00"
+   },
+   {
+    "title": "Zelda: Ocarina of Time Remake Gives ‘Wise Owl’ a Major Glow-Up",
+    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOOEdJaXQxekNoaXI5M1Z6YklyZHFMWFdoSTRiTWczaHRxRzFGZVNPT2lhVDR0c3BGUDU0amZXX2JROUI3cGl2RVY3OEhKR3pUZmJJaG5jdlJ0dFBYZnlpOE93Si1tTzFLYUw4ZjFoLWlZX0ptWnc0d2FUb1FYZFZDYy1JZkt3YXVvb1QzaGhR?oc=5",
+    "outlet": "TechJuice",
+    "dt": "2026-12-20T09:16:04+00:00"
+   },
+   {
+    "title": "The Legend of Zelda: Ocarina of Time Remake for Nintendo Switch 2 Goes on Sale for the First Time",
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNQUxzVVc3Z3I5U1YtVTdFZ0NORXNucUFwYUdObEVKcV9ta1hfTzFZcTUyZElrWnBWT3l3c0ZDekVfd2lFaHV1SHNUSmlWdEl6WGxicUU3Xy1fa2I5Tm1FZGVSZWZZa0NHWXFjZWxWdDdNNmtxNWh2R2E4RFZCaHZpOWQ3dlZLdjlUWVdzZDFsNUNrNzJfc1lGYVh1dw?oc=5",
+    "outlet": "ComicBook.com",
+    "dt": "2026-12-19T18:10:28+00:00"
+   },
+   {
+    "title": "Nintendo blocks Boundary Break's Zelda: Ocarina of Time remake videos",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPSlM0RmN5VWdlRXhQbVNCSmhEVzgtNm1YeFJrRFotaFgwUE55Wl90eC1ZdzNLVnFjUG91bjBoQTRabVhXb0EyaGF6d3p4d1JseC1lajh1MDk2Y3JYandVVnBLU2RaRnlwb01CNHJzdDZPZDgtUVFMOEhtdGIzdFpfVWVzV1gtUEsxN3B0Q0lBMkNxVjV4V0RWU19NSGJaVnlSMGFrRGtuRnNldw?oc=5",
+    "outlet": "GoNintendo",
+    "dt": "2026-12-19T17:48:05+00:00"
+   },
+   {
+    "title": "Zelda: Ocarina of Time Nintendo Switch 2 Remake Gets Its First Major Discount Since Launch, With Physical Edition at $60",
+    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNSGo1Vl9iZTNtQzMyUkxuOEtuU2xhU3Y4UnFxVXZvdUh1QUtZTXBMaXJPQ29EOEdGMkRfMDNmdERxTmQwUkozY2pNNmRINWNHV01lM0ZzTVZyejg5cDBzLU9pdlFvZkdEWDRWU3c4NGswdmNpOHVtM3BLRlBKZjdyUWlXWEd2OUttN1pUNUc1UVJQMHJ6UWlzd250MWJfVEU4M1JSenkxUVZmTGdDekQwVzFwWXlNWjNxcTRkRFhycVRDVEdkWU51RDZUNjdmR3FRR0tza3NnMA?oc=5",
+    "outlet": "OtakuKart",
+    "dt": "2026-12-19T12:11:40+00:00"
+   }
+  ],
+  "then_now": [
+   "In 1986 The Legend of Zelda opened a hand-drawn map of Hyrule on the Famicom Disk System, and the NES release came in that famous gold cartridge; today Breath of the Wild and Tears of the Kingdom have Nintendo Switch 2 Editions, so the same sense of wonder runs on the newest hardware.",
+   "Then, we waited for the next magazine. Now the news reaches every player at once, and 5 outlets are already sharing this one."
+  ],
+  "tips": [
+   {
+    "h": "Watch on the official channel",
+    "p": "The full-quality version lives on Nintendo's official YouTube channel. Full screen and a pause button reveal lovely little details."
+   },
+   {
+    "h": "Look for the date and platform",
+    "p": "The last seconds of a trailer usually show the release window and the systems it is coming to."
+   },
+   {
+    "h": "Wishlist it",
+    "p": "Add the game to your Nintendo eShop wishlist once its page goes up, so it waits for you on launch day."
+   },
+   {
+    "h": "Share the moment",
+    "p": "Trailers are more fun together. Send it to the friend you play co-op with."
+   }
+  ],
+  "meaning": [
+   "A trailer is a promise of what is coming. It is the best time to learn the basics, so you are ready when the game arrives.",
+   "For Zelda fans it is a lovely reason to revisit a favourite, try something new, and share the moment with a friend."
+  ],
+  "play_today": [],
+  "faq": [
+   [
+    "What is trending in Zelda today?",
+    "TechJuice shares “Zelda: Ocarina of Time Remake Trailer Gives First Look at ‘Dark Link’”, and 5 outlets are covering it. Every source is linked on this page."
+   ],
+   [
+    "Where can I play Zelda games today?",
+    "Our series pages list where every game can be played on Nintendo Switch and Switch 2."
+   ],
+   [
+    "How do I follow Zelda news?",
+    "Subscribe to the Zelda trending RSS feed on this site, read Ray's weekly Switch 2 Sunday newsletter, and follow X @RRendalsvik for live reactions."
+   ]
+  ],
+  "video": null,
+  "tags": [
+   "Zelda",
+   "new trailer",
+   "Nintendo",
+   "Switch 2",
+   "trending"
+  ],
+  "created": "2026-12-21T05:04:45.455264+00:00",
+  "updated": "2026-12-21T05:04:45.455264+00:00",
+  "score": 84,
+  "peak_score": 84,
+  "short_url": "https://tinyurl.com/rr-zelda-ocarina-trailer-dec21",
+  "style_tag": "positive-heartfelt-juxtaposition-helpful"
+ },
+ {
   "slug": "zelda-subscribers-rewards-dec21",
   "lane": "zelda",
   "topic": "zelda",
