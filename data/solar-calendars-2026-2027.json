@@ -1,0 +1,1953 @@
+{
+  "schema_version": "2027.1",
+  "generated_utc": "2026-12-21T14:17:29+00:00",
+  "horizon_start": "2026-12-21",
+  "horizon_end": "2027-06-27",
+  "earth_nintendo_events_in_horizon": 31,
+  "worlds": {
+    "venus": {
+      "name": "Venus Cloud-City",
+      "correspondent": "Astrid Solberg, Aerostat Deck 55km",
+      "url": "https://apeloff1.github.io/rr-plays-network/venus-cloud/",
+      "feed_url": "https://apeloff1.github.io/rr-plays-network/venus-cloud/feed.xml",
+      "orbital_year_earth_days": 224.701,
+      "cloud_super_rotation_days": 4.0,
+      "light_time_one_way_min_range": [
+        2.1,
+        14.5
+      ],
+      "light_time_round_trip_min_range": [
+        4.2,
+        29.0
+      ],
+      "milestones": [
+        {
+          "date": "2026-12-26",
+          "title": "Venus Orbital New Year (Perihelion — 0.718 AU from Sun)",
+          "kind": "orbital_new_year",
+          "world": "venus",
+          "source": "NASA JPL J2000 Ephemeris (224.701-day sidereal orbit)",
+          "note": "Venus completes a full 224.70-Earth-day solar lap right as Earth unpacks new Holiday Switch 2 consoles.",
+          "earth_distance_au": 0.6117,
+          "one_way_light_min": 5.09,
+          "round_trip_light_min": 10.18,
+          "earth_nintendo_overlaps": [
+            {
+              "date": "2026-12-22",
+              "title": "The Legend of Zelda (Movie) Nintendo Direct",
+              "day_offset": -4
+            },
+            {
+              "date": "2026-12-22",
+              "title": "Nintendo Classics SNES December Wave & Demon Turf (Switch 2)",
+              "day_offset": -4
+            },
+            {
+              "date": "2026-12-24",
+              "title": "Christmas Eve Switch 2 Wave (Big Hops Together & Vivid World)",
+              "day_offset": -2
+            },
+            {
+              "date": "2026-12-26",
+              "title": "Post-Christmas New Switch 2 Owners Setup & Accessories Wave",
+              "day_offset": 0
+            }
+          ]
+        },
+        {
+          "date": "2027-01-03",
+          "title": "Venus Greatest Western Elongation (47° Morning Star, mag -4.3)",
+          "kind": "elongation",
+          "world": "venus",
+          "source": "EarthSky / USNO Astronomical Almanac 2027",
+          "note": "Peak predawn visibility from Earth (19:00 UTC); Earth-Venus distance 0.684 AU (~5.7 min one-way ping).",
+          "earth_distance_au": 0.6724,
+          "one_way_light_min": 5.59,
+          "round_trip_light_min": 11.18,
+          "earth_nintendo_overlaps": [
+            {
+              "date": "2027-01-01",
+              "title": "New Year 2027 Switch 2 Setup & Q1–Q4 Release Roadmap",
+              "day_offset": -2
+            },
+            {
+              "date": "2027-01-07",
+              "title": "Metroid Ravenous Direct",
+              "day_offset": 4
+            }
+          ]
+        },
+        {
+          "date": "2027-02-20",
+          "title": "Tri-World Alignment Weekend (Venus Morning Cruise + Mars Closest Approach + Penumbral Lunar Eclipse)",
+          "kind": "solar_overlap",
+          "world": "venus",
+          "source": "NASA Eclipse Web Site / SEDS / JPL",
+          "note": "All three outposts celebrate Zelda's 41st Anniversary Eve together across the inner solar system.",
+          "earth_distance_au": 1.0277,
+          "one_way_light_min": 8.55,
+          "round_trip_light_min": 17.09,
+          "earth_nintendo_overlaps": [
+            {
+              "date": "2027-02-21",
+              "title": "The Legend of Zelda 41st Anniversary",
+              "day_offset": 1
+            }
+          ]
+        },
+        {
+          "date": "2027-04-17",
+          "title": "Venus Aphelion (Mid-Venusian Year — 0.728 AU from Sun)",
+          "kind": "orbital_halfyear",
+          "world": "venus",
+          "source": "NASA JPL J2000 Ephemeris",
+          "note": "Halfway through the Venusian orbit, landing 24 hours after Mars Year 39 Summer Solstice.",
+          "earth_distance_au": 1.3848,
+          "one_way_light_min": 11.52,
+          "round_trip_light_min": 23.03,
+          "earth_nintendo_overlaps": [
+            {
+              "date": "2027-04-21",
+              "title": "Game Boy 38th Anniversary",
+              "day_offset": 4
+            }
+          ]
+        },
+        {
+          "date": "2027-06-27",
+          "title": "Venus Cloud-City H1 Horizon Check-In (Final Morning Star Weeks)",
+          "kind": "horizon_milestone",
+          "world": "venus",
+          "source": "EarthSky / NASA JPL",
+          "note": "Venus approaches the far side of its orbit ahead of August's Superior Conjunction; Switch 2 summer backlog synced.",
+          "earth_distance_au": 1.6797,
+          "one_way_light_min": 13.97,
+          "round_trip_light_min": 27.94,
+          "earth_nintendo_overlaps": [
+            {
+              "date": "2027-06-23",
+              "title": "Super Mario 64 & Nintendo 64 31st Anniversary",
+              "day_offset": -4
+            },
+            {
+              "date": "2027-06-30",
+              "title": "Late-June Switch 2 Wave (Ninjala 2, Turok: Origins, Everbloom, Kitsune)",
+              "day_offset": 3
+            }
+          ]
+        }
+      ],
+      "recurring_schedule_to_horizon": [
+        {
+          "cycle_index": 1,
+          "earth_date": "2026-12-21",
+          "utc_time": "12:00 UTC",
+          "theme": "Cloud-Cruise Lap #1 — 4-Day Super-Rotation Sunset Dispatch & Handheld Log"
+        },
+        {
+          "cycle_index": 2,
+          "earth_date": "2026-12-25",
+          "utc_time": "12:00 UTC",
+          "theme": "Cloud-Cruise Lap #2 — 4-Day Super-Rotation Sunset Dispatch & Handheld Log"
+        },
+        {
+          "cycle_index": 3,
+          "earth_date": "2026-12-29",
+          "utc_time": "12:00 UTC",
+          "theme": "Cloud-Cruise Lap #3 — 4-Day Super-Rotation Sunset Dispatch & Handheld Log"
+        },
+        {
+          "cycle_index": 4,
+          "earth_date": "2027-01-02",
+          "utc_time": "12:00 UTC",
+          "theme": "Cloud-Cruise Lap #4 — 4-Day Super-Rotation Sunset Dispatch & Handheld Log"
+        },
+        {
+          "cycle_index": 5,
+          "earth_date": "2027-01-06",
+          "utc_time": "12:00 UTC",
+          "theme": "Cloud-Cruise Lap #5 — 4-Day Super-Rotation Sunset Dispatch & Handheld Log"
+        },
+        {
+          "cycle_index": 6,
+          "earth_date": "2027-01-10",
+          "utc_time": "12:00 UTC",
+          "theme": "Cloud-Cruise Lap #6 — 4-Day Super-Rotation Sunset Dispatch & Handheld Log"
+        },
+        {
+          "cycle_index": 7,
+          "earth_date": "2027-01-14",
+          "utc_time": "12:00 UTC",
+          "theme": "Cloud-Cruise Lap #7 — 4-Day Super-Rotation Sunset Dispatch & Handheld Log"
+        },
+        {
+          "cycle_index": 8,
+          "earth_date": "2027-01-18",
+          "utc_time": "12:00 UTC",
+          "theme": "Cloud-Cruise Lap #8 — 4-Day Super-Rotation Sunset Dispatch & Handheld Log"
+        },
+        {
+          "cycle_index": 9,
+          "earth_date": "2027-01-22",
+          "utc_time": "12:00 UTC",
+          "theme": "Cloud-Cruise Lap #9 — 4-Day Super-Rotation Sunset Dispatch & Handheld Log"
+        },
+        {
+          "cycle_index": 10,
+          "earth_date": "2027-01-26",
+          "utc_time": "12:00 UTC",
+          "theme": "Cloud-Cruise Lap #10 — 4-Day Super-Rotation Sunset Dispatch & Handheld Log"
+        },
+        {
+          "cycle_index": 11,
+          "earth_date": "2027-01-30",
+          "utc_time": "12:00 UTC",
+          "theme": "Cloud-Cruise Lap #11 — 4-Day Super-Rotation Sunset Dispatch & Handheld Log"
+        },
+        {
+          "cycle_index": 12,
+          "earth_date": "2027-02-03",
+          "utc_time": "12:00 UTC",
+          "theme": "Cloud-Cruise Lap #12 — 4-Day Super-Rotation Sunset Dispatch & Handheld Log"
+        },
+        {
+          "cycle_index": 13,
+          "earth_date": "2027-02-07",
+          "utc_time": "12:00 UTC",
+          "theme": "Cloud-Cruise Lap #13 — 4-Day Super-Rotation Sunset Dispatch & Handheld Log"
+        },
+        {
+          "cycle_index": 14,
+          "earth_date": "2027-02-11",
+          "utc_time": "12:00 UTC",
+          "theme": "Cloud-Cruise Lap #14 — 4-Day Super-Rotation Sunset Dispatch & Handheld Log"
+        },
+        {
+          "cycle_index": 15,
+          "earth_date": "2027-02-15",
+          "utc_time": "12:00 UTC",
+          "theme": "Cloud-Cruise Lap #15 — 4-Day Super-Rotation Sunset Dispatch & Handheld Log"
+        },
+        {
+          "cycle_index": 16,
+          "earth_date": "2027-02-19",
+          "utc_time": "12:00 UTC",
+          "theme": "Cloud-Cruise Lap #16 — 4-Day Super-Rotation Sunset Dispatch & Handheld Log"
+        },
+        {
+          "cycle_index": 17,
+          "earth_date": "2027-02-23",
+          "utc_time": "12:00 UTC",
+          "theme": "Cloud-Cruise Lap #17 — 4-Day Super-Rotation Sunset Dispatch & Handheld Log"
+        },
+        {
+          "cycle_index": 18,
+          "earth_date": "2027-02-27",
+          "utc_time": "12:00 UTC",
+          "theme": "Cloud-Cruise Lap #18 — 4-Day Super-Rotation Sunset Dispatch & Handheld Log"
+        },
+        {
+          "cycle_index": 19,
+          "earth_date": "2027-03-03",
+          "utc_time": "12:00 UTC",
+          "theme": "Cloud-Cruise Lap #19 — 4-Day Super-Rotation Sunset Dispatch & Handheld Log"
+        },
+        {
+          "cycle_index": 20,
+          "earth_date": "2027-03-07",
+          "utc_time": "12:00 UTC",
+          "theme": "Cloud-Cruise Lap #20 — 4-Day Super-Rotation Sunset Dispatch & Handheld Log"
+        },
+        {
+          "cycle_index": 21,
+          "earth_date": "2027-03-11",
+          "utc_time": "12:00 UTC",
+          "theme": "Cloud-Cruise Lap #21 — 4-Day Super-Rotation Sunset Dispatch & Handheld Log"
+        },
+        {
+          "cycle_index": 22,
+          "earth_date": "2027-03-15",
+          "utc_time": "12:00 UTC",
+          "theme": "Cloud-Cruise Lap #22 — 4-Day Super-Rotation Sunset Dispatch & Handheld Log"
+        },
+        {
+          "cycle_index": 23,
+          "earth_date": "2027-03-19",
+          "utc_time": "12:00 UTC",
+          "theme": "Cloud-Cruise Lap #23 — 4-Day Super-Rotation Sunset Dispatch & Handheld Log"
+        },
+        {
+          "cycle_index": 24,
+          "earth_date": "2027-03-23",
+          "utc_time": "12:00 UTC",
+          "theme": "Cloud-Cruise Lap #24 — 4-Day Super-Rotation Sunset Dispatch & Handheld Log"
+        },
+        {
+          "cycle_index": 25,
+          "earth_date": "2027-03-27",
+          "utc_time": "12:00 UTC",
+          "theme": "Cloud-Cruise Lap #25 — 4-Day Super-Rotation Sunset Dispatch & Handheld Log"
+        },
+        {
+          "cycle_index": 26,
+          "earth_date": "2027-03-31",
+          "utc_time": "12:00 UTC",
+          "theme": "Cloud-Cruise Lap #26 — 4-Day Super-Rotation Sunset Dispatch & Handheld Log"
+        },
+        {
+          "cycle_index": 27,
+          "earth_date": "2027-04-04",
+          "utc_time": "12:00 UTC",
+          "theme": "Cloud-Cruise Lap #27 — 4-Day Super-Rotation Sunset Dispatch & Handheld Log"
+        },
+        {
+          "cycle_index": 28,
+          "earth_date": "2027-04-08",
+          "utc_time": "12:00 UTC",
+          "theme": "Cloud-Cruise Lap #28 — 4-Day Super-Rotation Sunset Dispatch & Handheld Log"
+        },
+        {
+          "cycle_index": 29,
+          "earth_date": "2027-04-12",
+          "utc_time": "12:00 UTC",
+          "theme": "Cloud-Cruise Lap #29 — 4-Day Super-Rotation Sunset Dispatch & Handheld Log"
+        },
+        {
+          "cycle_index": 30,
+          "earth_date": "2027-04-16",
+          "utc_time": "12:00 UTC",
+          "theme": "Cloud-Cruise Lap #30 — 4-Day Super-Rotation Sunset Dispatch & Handheld Log"
+        },
+        {
+          "cycle_index": 31,
+          "earth_date": "2027-04-20",
+          "utc_time": "12:00 UTC",
+          "theme": "Cloud-Cruise Lap #31 — 4-Day Super-Rotation Sunset Dispatch & Handheld Log"
+        },
+        {
+          "cycle_index": 32,
+          "earth_date": "2027-04-24",
+          "utc_time": "12:00 UTC",
+          "theme": "Cloud-Cruise Lap #32 — 4-Day Super-Rotation Sunset Dispatch & Handheld Log"
+        },
+        {
+          "cycle_index": 33,
+          "earth_date": "2027-04-28",
+          "utc_time": "12:00 UTC",
+          "theme": "Cloud-Cruise Lap #33 — 4-Day Super-Rotation Sunset Dispatch & Handheld Log"
+        },
+        {
+          "cycle_index": 34,
+          "earth_date": "2027-05-02",
+          "utc_time": "12:00 UTC",
+          "theme": "Cloud-Cruise Lap #34 — 4-Day Super-Rotation Sunset Dispatch & Handheld Log"
+        },
+        {
+          "cycle_index": 35,
+          "earth_date": "2027-05-06",
+          "utc_time": "12:00 UTC",
+          "theme": "Cloud-Cruise Lap #35 — 4-Day Super-Rotation Sunset Dispatch & Handheld Log"
+        },
+        {
+          "cycle_index": 36,
+          "earth_date": "2027-05-10",
+          "utc_time": "12:00 UTC",
+          "theme": "Cloud-Cruise Lap #36 — 4-Day Super-Rotation Sunset Dispatch & Handheld Log"
+        },
+        {
+          "cycle_index": 37,
+          "earth_date": "2027-05-14",
+          "utc_time": "12:00 UTC",
+          "theme": "Cloud-Cruise Lap #37 — 4-Day Super-Rotation Sunset Dispatch & Handheld Log"
+        },
+        {
+          "cycle_index": 38,
+          "earth_date": "2027-05-18",
+          "utc_time": "12:00 UTC",
+          "theme": "Cloud-Cruise Lap #38 — 4-Day Super-Rotation Sunset Dispatch & Handheld Log"
+        },
+        {
+          "cycle_index": 39,
+          "earth_date": "2027-05-22",
+          "utc_time": "12:00 UTC",
+          "theme": "Cloud-Cruise Lap #39 — 4-Day Super-Rotation Sunset Dispatch & Handheld Log"
+        },
+        {
+          "cycle_index": 40,
+          "earth_date": "2027-05-26",
+          "utc_time": "12:00 UTC",
+          "theme": "Cloud-Cruise Lap #40 — 4-Day Super-Rotation Sunset Dispatch & Handheld Log"
+        },
+        {
+          "cycle_index": 41,
+          "earth_date": "2027-05-30",
+          "utc_time": "12:00 UTC",
+          "theme": "Cloud-Cruise Lap #41 — 4-Day Super-Rotation Sunset Dispatch & Handheld Log"
+        },
+        {
+          "cycle_index": 42,
+          "earth_date": "2027-06-03",
+          "utc_time": "12:00 UTC",
+          "theme": "Cloud-Cruise Lap #42 — 4-Day Super-Rotation Sunset Dispatch & Handheld Log"
+        },
+        {
+          "cycle_index": 43,
+          "earth_date": "2027-06-07",
+          "utc_time": "12:00 UTC",
+          "theme": "Cloud-Cruise Lap #43 — 4-Day Super-Rotation Sunset Dispatch & Handheld Log"
+        },
+        {
+          "cycle_index": 44,
+          "earth_date": "2027-06-11",
+          "utc_time": "12:00 UTC",
+          "theme": "Cloud-Cruise Lap #44 — 4-Day Super-Rotation Sunset Dispatch & Handheld Log"
+        },
+        {
+          "cycle_index": 45,
+          "earth_date": "2027-06-15",
+          "utc_time": "12:00 UTC",
+          "theme": "Cloud-Cruise Lap #45 — 4-Day Super-Rotation Sunset Dispatch & Handheld Log"
+        },
+        {
+          "cycle_index": 46,
+          "earth_date": "2027-06-19",
+          "utc_time": "12:00 UTC",
+          "theme": "Cloud-Cruise Lap #46 — 4-Day Super-Rotation Sunset Dispatch & Handheld Log"
+        },
+        {
+          "cycle_index": 47,
+          "earth_date": "2027-06-23",
+          "utc_time": "12:00 UTC",
+          "theme": "Cloud-Cruise Lap #47 — 4-Day Super-Rotation Sunset Dispatch & Handheld Log"
+        },
+        {
+          "cycle_index": 48,
+          "earth_date": "2027-06-27",
+          "utc_time": "12:00 UTC",
+          "theme": "Cloud-Cruise Lap #48 — 4-Day Super-Rotation Sunset Dispatch & Handheld Log"
+        }
+      ]
+    },
+    "mars": {
+      "name": "Mars Outpost",
+      "correspondent": "Henrik Lind, Jezero Habitat Dome 4",
+      "url": "https://apeloff1.github.io/rr-plays-network/mars-outpost/",
+      "feed_url": "https://apeloff1.github.io/rr-plays-network/mars-outpost/feed.xml",
+      "orbital_year_earth_days": 686.98,
+      "orbital_year_sols": 668.6,
+      "sol_duration_hours": 24.65979,
+      "sol_bonus_minutes_per_day": 39.587,
+      "mars_year_39_start": "2026-09-30",
+      "hohmann_window_months": 26,
+      "light_time_one_way_min_range": [
+        3.1,
+        22.3
+      ],
+      "light_time_round_trip_min_range": [
+        6.2,
+        44.6
+      ],
+      "milestones": [
+        {
+          "date": "2026-12-22",
+          "title": "Mars Year 39 Sol 81 — Zelda Movie Direct Deep Space Watch Party",
+          "kind": "earth_overlap",
+          "world": "mars",
+          "source": "Planetary Society Mars Calendar (MY 39 began 2026-09-30)",
+          "note": "Dome 4 receives the Nintendo Direct stream 8.3 minutes after Earth and celebrates with zero spoilers.",
+          "earth_distance_au": 0.9913,
+          "one_way_light_min": 8.24,
+          "round_trip_light_min": 16.49,
+          "earth_nintendo_overlaps": [
+            {
+              "date": "2026-12-22",
+              "title": "The Legend of Zelda (Movie) Nintendo Direct",
+              "day_offset": 0
+            },
+            {
+              "date": "2026-12-22",
+              "title": "Nintendo Classics SNES December Wave & Demon Turf (Switch 2)",
+              "day_offset": 0
+            },
+            {
+              "date": "2026-12-24",
+              "title": "Christmas Eve Switch 2 Wave (Big Hops Together & Vivid World)",
+              "day_offset": 2
+            },
+            {
+              "date": "2026-12-26",
+              "title": "Post-Christmas New Switch 2 Owners Setup & Accessories Wave",
+              "day_offset": 4
+            }
+          ]
+        },
+        {
+          "date": "2027-02-19",
+          "title": "Mars Opposition 2027 (Constellation Leo, Peak Brightness -1.21 mag)",
+          "kind": "opposition",
+          "world": "mars",
+          "source": "SEDS Mars 2027 / NASA JPL",
+          "note": "Earth passes directly between the Sun and Mars — the lowest Earth-Mars ping window of the entire 26-month cycle!",
+          "earth_distance_au": 0.6778,
+          "one_way_light_min": 5.64,
+          "round_trip_light_min": 11.27,
+          "earth_nintendo_overlaps": [
+            {
+              "date": "2027-02-21",
+              "title": "The Legend of Zelda 41st Anniversary",
+              "day_offset": 2
+            }
+          ]
+        },
+        {
+          "date": "2027-02-20",
+          "title": "Mars Closest Approach to Earth (0.67792 AU / 101.4M km — 5.64 min one-way ping)",
+          "kind": "closest_approach",
+          "world": "mars",
+          "source": "SEDS Mars 2027 / NASA JPL",
+          "note": "Lowest ping of 2027 (11.28 min round-trip), overlapping the exact day of the Penumbral Lunar Eclipse and Zelda 41st Eve.",
+          "earth_distance_au": 0.6778,
+          "one_way_light_min": 5.64,
+          "round_trip_light_min": 11.27,
+          "earth_nintendo_overlaps": [
+            {
+              "date": "2027-02-21",
+              "title": "The Legend of Zelda 41st Anniversary",
+              "day_offset": 1
+            }
+          ]
+        },
+        {
+          "date": "2027-03-04",
+          "title": "Mars Aphelion (1.666 AU from Sun) & Kirby Switch 2 Launch Day",
+          "kind": "aphelion",
+          "world": "mars",
+          "source": "SEDS Mars 2027",
+          "note": "Mars reaches its farthest point from the Sun on the exact launch day of Kirby and the World Beyond.",
+          "earth_distance_au": 0.6953,
+          "one_way_light_min": 5.78,
+          "round_trip_light_min": 11.56,
+          "earth_nintendo_overlaps": [
+            {
+              "date": "2027-03-03",
+              "title": "Nintendo Switch & Breath of the Wild 10th Anniversary",
+              "day_offset": -1
+            },
+            {
+              "date": "2027-03-04",
+              "title": "Kirby and the World Beyond (Switch 2 Exclusive)",
+              "day_offset": 0
+            }
+          ]
+        },
+        {
+          "date": "2027-04-16",
+          "title": "Mars Year 39 Northern Summer Solstice (Ls = 90°)",
+          "kind": "solstice",
+          "world": "mars",
+          "source": "The Planetary Society Mars Calendar",
+          "note": "Longest northern Martian sols at Jezero Crater — kicking off the mid-year Switch 2 co-op marathon 1 day before Venus Aphelion.",
+          "earth_distance_au": 0.9516,
+          "one_way_light_min": 7.91,
+          "round_trip_light_min": 15.83,
+          "earth_nintendo_overlaps": []
+        },
+        {
+          "date": "2027-06-27",
+          "title": "Mars Year 39 Sol 263 — H1 Horizon Sol-Bonus Milestone",
+          "kind": "horizon_milestone",
+          "world": "mars",
+          "source": "Planetary Society / NASA Mars24",
+          "note": "188 Earth days since Dec 21 = 123+ extra hours of Switch 2 gaming banked purely from the +39m 35s Martian Sol bonus!",
+          "earth_distance_au": 1.5404,
+          "one_way_light_min": 12.81,
+          "round_trip_light_min": 25.62,
+          "earth_nintendo_overlaps": [
+            {
+              "date": "2027-06-23",
+              "title": "Super Mario 64 & Nintendo 64 31st Anniversary",
+              "day_offset": -4
+            },
+            {
+              "date": "2027-06-30",
+              "title": "Late-June Switch 2 Wave (Ninjala 2, Turok: Origins, Everbloom, Kitsune)",
+              "day_offset": 3
+            }
+          ]
+        }
+      ],
+      "recurring_schedule_to_horizon": [
+        {
+          "cycle_index": 1,
+          "earth_date": "2026-12-21",
+          "utc_time": "12:00 UTC",
+          "theme": "Dome 4 Weekly Sol-7 Log #1 — +4h 37m Extra Sol-Bonus Gaming Recap"
+        },
+        {
+          "cycle_index": 2,
+          "earth_date": "2026-12-28",
+          "utc_time": "16:37 UTC",
+          "theme": "Dome 4 Weekly Sol-7 Log #2 — +4h 37m Extra Sol-Bonus Gaming Recap"
+        },
+        {
+          "cycle_index": 3,
+          "earth_date": "2027-01-04",
+          "utc_time": "21:14 UTC",
+          "theme": "Dome 4 Weekly Sol-7 Log #3 — +4h 37m Extra Sol-Bonus Gaming Recap"
+        },
+        {
+          "cycle_index": 4,
+          "earth_date": "2027-01-12",
+          "utc_time": "01:51 UTC",
+          "theme": "Dome 4 Weekly Sol-7 Log #4 — +4h 37m Extra Sol-Bonus Gaming Recap"
+        },
+        {
+          "cycle_index": 5,
+          "earth_date": "2027-01-19",
+          "utc_time": "06:28 UTC",
+          "theme": "Dome 4 Weekly Sol-7 Log #5 — +4h 37m Extra Sol-Bonus Gaming Recap"
+        },
+        {
+          "cycle_index": 6,
+          "earth_date": "2027-01-26",
+          "utc_time": "11:05 UTC",
+          "theme": "Dome 4 Weekly Sol-7 Log #6 — +4h 37m Extra Sol-Bonus Gaming Recap"
+        },
+        {
+          "cycle_index": 7,
+          "earth_date": "2027-02-02",
+          "utc_time": "15:42 UTC",
+          "theme": "Dome 4 Weekly Sol-7 Log #7 — +4h 37m Extra Sol-Bonus Gaming Recap"
+        },
+        {
+          "cycle_index": 8,
+          "earth_date": "2027-02-09",
+          "utc_time": "20:19 UTC",
+          "theme": "Dome 4 Weekly Sol-7 Log #8 — +4h 37m Extra Sol-Bonus Gaming Recap"
+        },
+        {
+          "cycle_index": 9,
+          "earth_date": "2027-02-17",
+          "utc_time": "00:56 UTC",
+          "theme": "Dome 4 Weekly Sol-7 Log #9 — +4h 37m Extra Sol-Bonus Gaming Recap"
+        },
+        {
+          "cycle_index": 10,
+          "earth_date": "2027-02-24",
+          "utc_time": "05:33 UTC",
+          "theme": "Dome 4 Weekly Sol-7 Log #10 — +4h 37m Extra Sol-Bonus Gaming Recap"
+        },
+        {
+          "cycle_index": 11,
+          "earth_date": "2027-03-03",
+          "utc_time": "10:10 UTC",
+          "theme": "Dome 4 Weekly Sol-7 Log #11 — +4h 37m Extra Sol-Bonus Gaming Recap"
+        },
+        {
+          "cycle_index": 12,
+          "earth_date": "2027-03-10",
+          "utc_time": "14:47 UTC",
+          "theme": "Dome 4 Weekly Sol-7 Log #12 — +4h 37m Extra Sol-Bonus Gaming Recap"
+        },
+        {
+          "cycle_index": 13,
+          "earth_date": "2027-03-17",
+          "utc_time": "19:24 UTC",
+          "theme": "Dome 4 Weekly Sol-7 Log #13 — +4h 37m Extra Sol-Bonus Gaming Recap"
+        },
+        {
+          "cycle_index": 14,
+          "earth_date": "2027-03-25",
+          "utc_time": "00:01 UTC",
+          "theme": "Dome 4 Weekly Sol-7 Log #14 — +4h 37m Extra Sol-Bonus Gaming Recap"
+        },
+        {
+          "cycle_index": 15,
+          "earth_date": "2027-04-01",
+          "utc_time": "04:38 UTC",
+          "theme": "Dome 4 Weekly Sol-7 Log #15 — +4h 37m Extra Sol-Bonus Gaming Recap"
+        },
+        {
+          "cycle_index": 16,
+          "earth_date": "2027-04-08",
+          "utc_time": "09:15 UTC",
+          "theme": "Dome 4 Weekly Sol-7 Log #16 — +4h 37m Extra Sol-Bonus Gaming Recap"
+        },
+        {
+          "cycle_index": 17,
+          "earth_date": "2027-04-15",
+          "utc_time": "13:52 UTC",
+          "theme": "Dome 4 Weekly Sol-7 Log #17 — +4h 37m Extra Sol-Bonus Gaming Recap"
+        },
+        {
+          "cycle_index": 18,
+          "earth_date": "2027-04-22",
+          "utc_time": "18:29 UTC",
+          "theme": "Dome 4 Weekly Sol-7 Log #18 — +4h 37m Extra Sol-Bonus Gaming Recap"
+        },
+        {
+          "cycle_index": 19,
+          "earth_date": "2027-04-29",
+          "utc_time": "23:07 UTC",
+          "theme": "Dome 4 Weekly Sol-7 Log #19 — +4h 37m Extra Sol-Bonus Gaming Recap"
+        },
+        {
+          "cycle_index": 20,
+          "earth_date": "2027-05-07",
+          "utc_time": "03:44 UTC",
+          "theme": "Dome 4 Weekly Sol-7 Log #20 — +4h 37m Extra Sol-Bonus Gaming Recap"
+        },
+        {
+          "cycle_index": 21,
+          "earth_date": "2027-05-14",
+          "utc_time": "08:21 UTC",
+          "theme": "Dome 4 Weekly Sol-7 Log #21 — +4h 37m Extra Sol-Bonus Gaming Recap"
+        },
+        {
+          "cycle_index": 22,
+          "earth_date": "2027-05-21",
+          "utc_time": "12:58 UTC",
+          "theme": "Dome 4 Weekly Sol-7 Log #22 — +4h 37m Extra Sol-Bonus Gaming Recap"
+        },
+        {
+          "cycle_index": 23,
+          "earth_date": "2027-05-28",
+          "utc_time": "17:35 UTC",
+          "theme": "Dome 4 Weekly Sol-7 Log #23 — +4h 37m Extra Sol-Bonus Gaming Recap"
+        },
+        {
+          "cycle_index": 24,
+          "earth_date": "2027-06-04",
+          "utc_time": "22:12 UTC",
+          "theme": "Dome 4 Weekly Sol-7 Log #24 — +4h 37m Extra Sol-Bonus Gaming Recap"
+        },
+        {
+          "cycle_index": 25,
+          "earth_date": "2027-06-12",
+          "utc_time": "02:49 UTC",
+          "theme": "Dome 4 Weekly Sol-7 Log #25 — +4h 37m Extra Sol-Bonus Gaming Recap"
+        },
+        {
+          "cycle_index": 26,
+          "earth_date": "2027-06-19",
+          "utc_time": "07:26 UTC",
+          "theme": "Dome 4 Weekly Sol-7 Log #26 — +4h 37m Extra Sol-Bonus Gaming Recap"
+        },
+        {
+          "cycle_index": 27,
+          "earth_date": "2027-06-26",
+          "utc_time": "12:03 UTC",
+          "theme": "Dome 4 Weekly Sol-7 Log #27 — +4h 37m Extra Sol-Bonus Gaming Recap"
+        }
+      ]
+    },
+    "lunar": {
+      "name": "Lunar Base",
+      "correspondent": "Tranquility Switch 2 Outpost",
+      "url": "https://apeloff1.github.io/rr-plays-network/lunar-base/",
+      "feed_url": "https://apeloff1.github.io/rr-plays-network/lunar-base/feed.xml",
+      "synodic_day_night_earth_days": 29.5306,
+      "sunlit_phase_days": 14.77,
+      "lunar_night_phase_days": 14.77,
+      "light_time_one_way_sec": 1.28,
+      "light_time_round_trip_sec": 2.56,
+      "milestones": [
+        {
+          "date": "2026-12-24",
+          "title": "Full Moon (01:28 UTC) — Lunar Midday Peak & Christmas Eve Switch 2 Wave",
+          "kind": "full_moon",
+          "world": "lunar",
+          "source": "USNO Astronomical Applications API",
+          "note": "Full sunlight over Mare Tranquillitatis right as Earth celebrates Christmas Eve Switch 2 releases (1.28s one-way ping!).",
+          "earth_distance_au": 0.00257,
+          "one_way_light_min": 0.02,
+          "round_trip_light_min": 0.04,
+          "one_way_light_sec": 1.28,
+          "earth_nintendo_overlaps": [
+            {
+              "date": "2026-12-22",
+              "title": "The Legend of Zelda (Movie) Nintendo Direct",
+              "day_offset": -2
+            },
+            {
+              "date": "2026-12-22",
+              "title": "Nintendo Classics SNES December Wave & Demon Turf (Switch 2)",
+              "day_offset": -2
+            },
+            {
+              "date": "2026-12-24",
+              "title": "Christmas Eve Switch 2 Wave (Big Hops Together & Vivid World)",
+              "day_offset": 0
+            },
+            {
+              "date": "2026-12-26",
+              "title": "Post-Christmas New Switch 2 Owners Setup & Accessories Wave",
+              "day_offset": 2
+            }
+          ]
+        },
+        {
+          "date": "2027-01-07",
+          "title": "New Moon (20:24 UTC) — Lunar Night Cozy Mode & Metroid Ravenous Direct",
+          "kind": "new_moon",
+          "world": "lunar",
+          "source": "USNO Astronomical Applications API",
+          "note": "Earthshine lights the lunar horizon on the exact day of the Metroid Ravenous Direct.",
+          "earth_distance_au": 0.00257,
+          "one_way_light_min": 0.02,
+          "round_trip_light_min": 0.04,
+          "one_way_light_sec": 1.28,
+          "earth_nintendo_overlaps": [
+            {
+              "date": "2027-01-07",
+              "title": "Metroid Ravenous Direct",
+              "day_offset": 0
+            }
+          ]
+        },
+        {
+          "date": "2027-01-22",
+          "title": "Full Moon (12:17 UTC) — January Solar Panel Peak",
+          "kind": "full_moon",
+          "world": "lunar",
+          "source": "USNO Astronomical Applications API",
+          "note": "100% solar array charge for docked 4K60 Switch 2 sessions ahead of Metroid Ravenous launch week.",
+          "earth_distance_au": 0.00257,
+          "one_way_light_min": 0.02,
+          "round_trip_light_min": 0.04,
+          "one_way_light_sec": 1.28,
+          "earth_nintendo_overlaps": []
+        },
+        {
+          "date": "2027-02-06",
+          "title": "New Moon (15:56 UTC) — February Lunar Night Handheld Sprint",
+          "kind": "new_moon",
+          "world": "lunar",
+          "source": "USNO Astronomical Applications API",
+          "note": "Low-glare stars overhead for Tomb Raider: Legacy of Atlantis countdown week.",
+          "earth_distance_au": 0.00257,
+          "one_way_light_min": 0.02,
+          "round_trip_light_min": 0.04,
+          "one_way_light_sec": 1.28,
+          "earth_nintendo_overlaps": [
+            {
+              "date": "2027-02-04",
+              "title": "Nintendo FY2027 Q3 (9-Month) Earnings & Muramasa: Revenant Blades",
+              "day_offset": -2
+            }
+          ]
+        },
+        {
+          "date": "2027-02-20",
+          "title": "Penumbral Lunar Eclipse (23:14 UTC) & Full Moon (23:23 UTC)",
+          "kind": "lunar_eclipse",
+          "world": "lunar",
+          "source": "NASA GSFC Eclipse Web Site / USNO",
+          "note": "Earth casts a soft penumbral glow across the Moon on the exact day of Mars Closest Approach and eve of Zelda's 41st Anniversary!",
+          "earth_distance_au": 0.00257,
+          "one_way_light_min": 0.02,
+          "round_trip_light_min": 0.04,
+          "one_way_light_sec": 1.28,
+          "earth_nintendo_overlaps": [
+            {
+              "date": "2027-02-21",
+              "title": "The Legend of Zelda 41st Anniversary",
+              "day_offset": 1
+            }
+          ]
+        },
+        {
+          "date": "2027-03-08",
+          "title": "New Moon (09:29 UTC) — MAR10 Day Eve Lunar Night",
+          "kind": "new_moon",
+          "world": "lunar",
+          "source": "USNO Astronomical Applications API",
+          "note": "Two days before MAR10 Day 2027; Mario Kart World online lobbies stay snappy at 2.56s round-trip.",
+          "earth_distance_au": 0.00257,
+          "one_way_light_min": 0.02,
+          "round_trip_light_min": 0.04,
+          "one_way_light_sec": 1.28,
+          "earth_nintendo_overlaps": [
+            {
+              "date": "2027-03-04",
+              "title": "Kirby and the World Beyond (Switch 2 Exclusive)",
+              "day_offset": -4
+            },
+            {
+              "date": "2027-03-10",
+              "title": "MAR10 Day 2027",
+              "day_offset": 2
+            }
+          ]
+        },
+        {
+          "date": "2027-03-22",
+          "title": "Full Moon (10:44 UTC) — The Duskbloods Post-Launch Weekend",
+          "kind": "full_moon",
+          "world": "lunar",
+          "source": "USNO Astronomical Applications API",
+          "note": "Bright lunar noon for co-op sessions right after FromSoftware's Switch 2 exclusive launches.",
+          "earth_distance_au": 0.00257,
+          "one_way_light_min": 0.02,
+          "round_trip_light_min": 0.04,
+          "one_way_light_sec": 1.28,
+          "earth_nintendo_overlaps": [
+            {
+              "date": "2027-03-18",
+              "title": "The Duskbloods (FromSoftware Switch 2 Exclusive) & Limited Console",
+              "day_offset": -4
+            }
+          ]
+        },
+        {
+          "date": "2027-04-06",
+          "title": "New Moon (23:51 UTC) — Final Fantasy VII Revelation Eve",
+          "kind": "new_moon",
+          "world": "lunar",
+          "source": "USNO Astronomical Applications API",
+          "note": "Cozy lunar-night RPG kickoff two days before Final Fantasy VII Revelation arrives on Switch 2.",
+          "earth_distance_au": 0.00257,
+          "one_way_light_min": 0.02,
+          "round_trip_light_min": 0.04,
+          "one_way_light_sec": 1.28,
+          "earth_nintendo_overlaps": [
+            {
+              "date": "2027-04-02",
+              "title": "Spyro: A Realm Beyond (Switch 2)",
+              "day_offset": -4
+            },
+            {
+              "date": "2027-04-08",
+              "title": "Final Fantasy VII Revelation (Switch 2)",
+              "day_offset": 2
+            }
+          ]
+        },
+        {
+          "date": "2027-04-20",
+          "title": "Full Moon (22:27 UTC) — Game Boy 38th Anniversary Eve",
+          "kind": "full_moon",
+          "world": "lunar",
+          "source": "USNO Astronomical Applications API",
+          "note": "Full lunar sunlight celebrating 38 years of Nintendo handheld heritage and Mega Man: Dual Override week.",
+          "earth_distance_au": 0.00257,
+          "one_way_light_min": 0.02,
+          "round_trip_light_min": 0.04,
+          "one_way_light_sec": 1.28,
+          "earth_nintendo_overlaps": [
+            {
+              "date": "2027-04-21",
+              "title": "Game Boy 38th Anniversary",
+              "day_offset": 1
+            },
+            {
+              "date": "2027-04-23",
+              "title": "Mega Man: Dual Override (Capcom, Switch 2)",
+              "day_offset": 3
+            }
+          ]
+        },
+        {
+          "date": "2027-05-06",
+          "title": "New Moon (10:58 UTC) — Nintendo FY2027 Full-Year Earnings Eve",
+          "kind": "new_moon",
+          "world": "lunar",
+          "source": "USNO Astronomical Applications API",
+          "note": "Calm Earthshine night before Nintendo's annual financial and release roadmap briefing.",
+          "earth_distance_au": 0.00257,
+          "one_way_light_min": 0.02,
+          "round_trip_light_min": 0.04,
+          "one_way_light_sec": 1.28,
+          "earth_nintendo_overlaps": [
+            {
+              "date": "2027-05-07",
+              "title": "Nintendo FY2027 Full-Year Earnings & FY2028 Forecast Window",
+              "day_offset": 1
+            }
+          ]
+        },
+        {
+          "date": "2027-05-20",
+          "title": "Full Moon (10:59 UTC) — Persona 4 Revival Launch Day",
+          "kind": "full_moon",
+          "world": "lunar",
+          "source": "USNO Astronomical Applications API",
+          "note": "Full lunar noon right on Persona 4 Revival's Switch 2 launch day.",
+          "earth_distance_au": 0.00257,
+          "one_way_light_min": 0.02,
+          "round_trip_light_min": 0.04,
+          "one_way_light_sec": 1.28,
+          "earth_nintendo_overlaps": [
+            {
+              "date": "2027-05-20",
+              "title": "Persona 4 Revival (Switch 2)",
+              "day_offset": 0
+            }
+          ]
+        },
+        {
+          "date": "2027-06-04",
+          "title": "New Moon (19:40 UTC) — Switch 2 2nd Anniversary & Summer Game Fest Eve",
+          "kind": "new_moon",
+          "world": "lunar",
+          "source": "USNO Astronomical Applications API",
+          "note": "One day before Switch 2 turns two (June 5) and two days before Summer Game Fest & June Direct.",
+          "earth_distance_au": 0.00257,
+          "one_way_light_min": 0.02,
+          "round_trip_light_min": 0.04,
+          "one_way_light_sec": 1.28,
+          "earth_nintendo_overlaps": [
+            {
+              "date": "2027-05-31",
+              "title": "Haunted Paws (Switch 2 Co-op Indie)",
+              "day_offset": -4
+            },
+            {
+              "date": "2027-06-05",
+              "title": "Nintendo Switch 2 — 2nd Anniversary",
+              "day_offset": 1
+            },
+            {
+              "date": "2027-06-06",
+              "title": "Summer Game Fest 2027 & June Nintendo Direct Window",
+              "day_offset": 2
+            }
+          ]
+        },
+        {
+          "date": "2027-06-19",
+          "title": "Full Moon (00:44 UTC) — Super Mario 64 & N64 31st Anniversary Week",
+          "kind": "full_moon",
+          "world": "lunar",
+          "source": "USNO Astronomical Applications API",
+          "note": "Lunar midday retro celebration ahead of N64's 31st birthday (June 23).",
+          "earth_distance_au": 0.00257,
+          "one_way_light_min": 0.02,
+          "round_trip_light_min": 0.04,
+          "one_way_light_sec": 1.28,
+          "earth_nintendo_overlaps": [
+            {
+              "date": "2027-06-23",
+              "title": "Super Mario 64 & Nintendo 64 31st Anniversary",
+              "day_offset": 4
+            }
+          ]
+        },
+        {
+          "date": "2027-06-27",
+          "title": "Last Quarter Moon (04:54 UTC) — H1 Horizon Sunset on Tranquility Base",
+          "kind": "last_quarter",
+          "world": "lunar",
+          "source": "USNO Astronomical Applications API",
+          "note": "Exact June 27, 2027 horizon milestone — golden lunar sunset shadows across the crater rim.",
+          "earth_distance_au": 0.00257,
+          "one_way_light_min": 0.02,
+          "round_trip_light_min": 0.04,
+          "one_way_light_sec": 1.28,
+          "earth_nintendo_overlaps": [
+            {
+              "date": "2027-06-23",
+              "title": "Super Mario 64 & Nintendo 64 31st Anniversary",
+              "day_offset": -4
+            },
+            {
+              "date": "2027-06-30",
+              "title": "Late-June Switch 2 Wave (Ninjala 2, Turok: Origins, Everbloom, Kitsune)",
+              "day_offset": 3
+            }
+          ]
+        }
+      ],
+      "recurring_schedule_to_horizon": [
+        {
+          "cycle_index": 1,
+          "earth_date": "2026-12-21",
+          "utc_time": "12:00 UTC",
+          "theme": "Lunar Quarter Dispatch #1 — Solar Noon Docked Briefing"
+        },
+        {
+          "cycle_index": 2,
+          "earth_date": "2026-12-28",
+          "utc_time": "21:10 UTC",
+          "theme": "Lunar Quarter Dispatch #2 — Earthshine Handheld Briefing"
+        },
+        {
+          "cycle_index": 3,
+          "earth_date": "2027-01-05",
+          "utc_time": "06:21 UTC",
+          "theme": "Lunar Quarter Dispatch #3 — Solar Noon Docked Briefing"
+        },
+        {
+          "cycle_index": 4,
+          "earth_date": "2027-01-12",
+          "utc_time": "15:32 UTC",
+          "theme": "Lunar Quarter Dispatch #4 — Earthshine Handheld Briefing"
+        },
+        {
+          "cycle_index": 5,
+          "earth_date": "2027-01-20",
+          "utc_time": "00:43 UTC",
+          "theme": "Lunar Quarter Dispatch #5 — Solar Noon Docked Briefing"
+        },
+        {
+          "cycle_index": 6,
+          "earth_date": "2027-01-27",
+          "utc_time": "09:54 UTC",
+          "theme": "Lunar Quarter Dispatch #6 — Earthshine Handheld Briefing"
+        },
+        {
+          "cycle_index": 7,
+          "earth_date": "2027-02-03",
+          "utc_time": "19:05 UTC",
+          "theme": "Lunar Quarter Dispatch #7 — Solar Noon Docked Briefing"
+        },
+        {
+          "cycle_index": 8,
+          "earth_date": "2027-02-11",
+          "utc_time": "04:16 UTC",
+          "theme": "Lunar Quarter Dispatch #8 — Earthshine Handheld Briefing"
+        },
+        {
+          "cycle_index": 9,
+          "earth_date": "2027-02-18",
+          "utc_time": "13:27 UTC",
+          "theme": "Lunar Quarter Dispatch #9 — Solar Noon Docked Briefing"
+        },
+        {
+          "cycle_index": 10,
+          "earth_date": "2027-02-25",
+          "utc_time": "22:38 UTC",
+          "theme": "Lunar Quarter Dispatch #10 — Earthshine Handheld Briefing"
+        },
+        {
+          "cycle_index": 11,
+          "earth_date": "2027-03-05",
+          "utc_time": "07:49 UTC",
+          "theme": "Lunar Quarter Dispatch #11 — Solar Noon Docked Briefing"
+        },
+        {
+          "cycle_index": 12,
+          "earth_date": "2027-03-12",
+          "utc_time": "17:00 UTC",
+          "theme": "Lunar Quarter Dispatch #12 — Earthshine Handheld Briefing"
+        },
+        {
+          "cycle_index": 13,
+          "earth_date": "2027-03-20",
+          "utc_time": "02:11 UTC",
+          "theme": "Lunar Quarter Dispatch #13 — Solar Noon Docked Briefing"
+        },
+        {
+          "cycle_index": 14,
+          "earth_date": "2027-03-27",
+          "utc_time": "11:22 UTC",
+          "theme": "Lunar Quarter Dispatch #14 — Earthshine Handheld Briefing"
+        },
+        {
+          "cycle_index": 15,
+          "earth_date": "2027-04-03",
+          "utc_time": "20:33 UTC",
+          "theme": "Lunar Quarter Dispatch #15 — Solar Noon Docked Briefing"
+        },
+        {
+          "cycle_index": 16,
+          "earth_date": "2027-04-11",
+          "utc_time": "05:44 UTC",
+          "theme": "Lunar Quarter Dispatch #16 — Earthshine Handheld Briefing"
+        },
+        {
+          "cycle_index": 17,
+          "earth_date": "2027-04-18",
+          "utc_time": "14:55 UTC",
+          "theme": "Lunar Quarter Dispatch #17 — Solar Noon Docked Briefing"
+        },
+        {
+          "cycle_index": 18,
+          "earth_date": "2027-04-26",
+          "utc_time": "00:06 UTC",
+          "theme": "Lunar Quarter Dispatch #18 — Earthshine Handheld Briefing"
+        },
+        {
+          "cycle_index": 19,
+          "earth_date": "2027-05-03",
+          "utc_time": "09:16 UTC",
+          "theme": "Lunar Quarter Dispatch #19 — Solar Noon Docked Briefing"
+        },
+        {
+          "cycle_index": 20,
+          "earth_date": "2027-05-10",
+          "utc_time": "18:27 UTC",
+          "theme": "Lunar Quarter Dispatch #20 — Earthshine Handheld Briefing"
+        },
+        {
+          "cycle_index": 21,
+          "earth_date": "2027-05-18",
+          "utc_time": "03:38 UTC",
+          "theme": "Lunar Quarter Dispatch #21 — Solar Noon Docked Briefing"
+        },
+        {
+          "cycle_index": 22,
+          "earth_date": "2027-05-25",
+          "utc_time": "12:49 UTC",
+          "theme": "Lunar Quarter Dispatch #22 — Earthshine Handheld Briefing"
+        },
+        {
+          "cycle_index": 23,
+          "earth_date": "2027-06-01",
+          "utc_time": "22:00 UTC",
+          "theme": "Lunar Quarter Dispatch #23 — Solar Noon Docked Briefing"
+        },
+        {
+          "cycle_index": 24,
+          "earth_date": "2027-06-09",
+          "utc_time": "07:11 UTC",
+          "theme": "Lunar Quarter Dispatch #24 — Earthshine Handheld Briefing"
+        },
+        {
+          "cycle_index": 25,
+          "earth_date": "2027-06-16",
+          "utc_time": "16:22 UTC",
+          "theme": "Lunar Quarter Dispatch #25 — Solar Noon Docked Briefing"
+        },
+        {
+          "cycle_index": 26,
+          "earth_date": "2027-06-24",
+          "utc_time": "01:33 UTC",
+          "theme": "Lunar Quarter Dispatch #26 — Earthshine Handheld Briefing"
+        }
+      ]
+    }
+  },
+  "overlap_timeline": [
+    {
+      "date": "2026-12-22",
+      "title": "Mars Year 39 Sol 81 — Zelda Movie Direct Deep Space Watch Party",
+      "kind": "earth_overlap",
+      "world": "mars",
+      "source": "Planetary Society Mars Calendar (MY 39 began 2026-09-30)",
+      "note": "Dome 4 receives the Nintendo Direct stream 8.3 minutes after Earth and celebrates with zero spoilers.",
+      "earth_distance_au": 0.9913,
+      "one_way_light_min": 8.24,
+      "round_trip_light_min": 16.49,
+      "earth_nintendo_overlaps": [
+        {
+          "date": "2026-12-22",
+          "title": "The Legend of Zelda (Movie) Nintendo Direct",
+          "day_offset": 0
+        },
+        {
+          "date": "2026-12-22",
+          "title": "Nintendo Classics SNES December Wave & Demon Turf (Switch 2)",
+          "day_offset": 0
+        },
+        {
+          "date": "2026-12-24",
+          "title": "Christmas Eve Switch 2 Wave (Big Hops Together & Vivid World)",
+          "day_offset": 2
+        },
+        {
+          "date": "2026-12-26",
+          "title": "Post-Christmas New Switch 2 Owners Setup & Accessories Wave",
+          "day_offset": 4
+        }
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "title": "Full Moon (01:28 UTC) — Lunar Midday Peak & Christmas Eve Switch 2 Wave",
+      "kind": "full_moon",
+      "world": "lunar",
+      "source": "USNO Astronomical Applications API",
+      "note": "Full sunlight over Mare Tranquillitatis right as Earth celebrates Christmas Eve Switch 2 releases (1.28s one-way ping!).",
+      "earth_distance_au": 0.00257,
+      "one_way_light_min": 0.02,
+      "round_trip_light_min": 0.04,
+      "one_way_light_sec": 1.28,
+      "earth_nintendo_overlaps": [
+        {
+          "date": "2026-12-22",
+          "title": "The Legend of Zelda (Movie) Nintendo Direct",
+          "day_offset": -2
+        },
+        {
+          "date": "2026-12-22",
+          "title": "Nintendo Classics SNES December Wave & Demon Turf (Switch 2)",
+          "day_offset": -2
+        },
+        {
+          "date": "2026-12-24",
+          "title": "Christmas Eve Switch 2 Wave (Big Hops Together & Vivid World)",
+          "day_offset": 0
+        },
+        {
+          "date": "2026-12-26",
+          "title": "Post-Christmas New Switch 2 Owners Setup & Accessories Wave",
+          "day_offset": 2
+        }
+      ]
+    },
+    {
+      "date": "2026-12-26",
+      "title": "Venus Orbital New Year (Perihelion — 0.718 AU from Sun)",
+      "kind": "orbital_new_year",
+      "world": "venus",
+      "source": "NASA JPL J2000 Ephemeris (224.701-day sidereal orbit)",
+      "note": "Venus completes a full 224.70-Earth-day solar lap right as Earth unpacks new Holiday Switch 2 consoles.",
+      "earth_distance_au": 0.6117,
+      "one_way_light_min": 5.09,
+      "round_trip_light_min": 10.18,
+      "earth_nintendo_overlaps": [
+        {
+          "date": "2026-12-22",
+          "title": "The Legend of Zelda (Movie) Nintendo Direct",
+          "day_offset": -4
+        },
+        {
+          "date": "2026-12-22",
+          "title": "Nintendo Classics SNES December Wave & Demon Turf (Switch 2)",
+          "day_offset": -4
+        },
+        {
+          "date": "2026-12-24",
+          "title": "Christmas Eve Switch 2 Wave (Big Hops Together & Vivid World)",
+          "day_offset": -2
+        },
+        {
+          "date": "2026-12-26",
+          "title": "Post-Christmas New Switch 2 Owners Setup & Accessories Wave",
+          "day_offset": 0
+        }
+      ]
+    },
+    {
+      "date": "2027-01-03",
+      "title": "Venus Greatest Western Elongation (47° Morning Star, mag -4.3)",
+      "kind": "elongation",
+      "world": "venus",
+      "source": "EarthSky / USNO Astronomical Almanac 2027",
+      "note": "Peak predawn visibility from Earth (19:00 UTC); Earth-Venus distance 0.684 AU (~5.7 min one-way ping).",
+      "earth_distance_au": 0.6724,
+      "one_way_light_min": 5.59,
+      "round_trip_light_min": 11.18,
+      "earth_nintendo_overlaps": [
+        {
+          "date": "2027-01-01",
+          "title": "New Year 2027 Switch 2 Setup & Q1–Q4 Release Roadmap",
+          "day_offset": -2
+        },
+        {
+          "date": "2027-01-07",
+          "title": "Metroid Ravenous Direct",
+          "day_offset": 4
+        }
+      ]
+    },
+    {
+      "date": "2027-01-07",
+      "title": "New Moon (20:24 UTC) — Lunar Night Cozy Mode & Metroid Ravenous Direct",
+      "kind": "new_moon",
+      "world": "lunar",
+      "source": "USNO Astronomical Applications API",
+      "note": "Earthshine lights the lunar horizon on the exact day of the Metroid Ravenous Direct.",
+      "earth_distance_au": 0.00257,
+      "one_way_light_min": 0.02,
+      "round_trip_light_min": 0.04,
+      "one_way_light_sec": 1.28,
+      "earth_nintendo_overlaps": [
+        {
+          "date": "2027-01-07",
+          "title": "Metroid Ravenous Direct",
+          "day_offset": 0
+        }
+      ]
+    },
+    {
+      "date": "2027-01-22",
+      "title": "Full Moon (12:17 UTC) — January Solar Panel Peak",
+      "kind": "full_moon",
+      "world": "lunar",
+      "source": "USNO Astronomical Applications API",
+      "note": "100% solar array charge for docked 4K60 Switch 2 sessions ahead of Metroid Ravenous launch week.",
+      "earth_distance_au": 0.00257,
+      "one_way_light_min": 0.02,
+      "round_trip_light_min": 0.04,
+      "one_way_light_sec": 1.28,
+      "earth_nintendo_overlaps": []
+    },
+    {
+      "date": "2027-02-06",
+      "title": "New Moon (15:56 UTC) — February Lunar Night Handheld Sprint",
+      "kind": "new_moon",
+      "world": "lunar",
+      "source": "USNO Astronomical Applications API",
+      "note": "Low-glare stars overhead for Tomb Raider: Legacy of Atlantis countdown week.",
+      "earth_distance_au": 0.00257,
+      "one_way_light_min": 0.02,
+      "round_trip_light_min": 0.04,
+      "one_way_light_sec": 1.28,
+      "earth_nintendo_overlaps": [
+        {
+          "date": "2027-02-04",
+          "title": "Nintendo FY2027 Q3 (9-Month) Earnings & Muramasa: Revenant Blades",
+          "day_offset": -2
+        }
+      ]
+    },
+    {
+      "date": "2027-02-19",
+      "title": "Mars Opposition 2027 (Constellation Leo, Peak Brightness -1.21 mag)",
+      "kind": "opposition",
+      "world": "mars",
+      "source": "SEDS Mars 2027 / NASA JPL",
+      "note": "Earth passes directly between the Sun and Mars — the lowest Earth-Mars ping window of the entire 26-month cycle!",
+      "earth_distance_au": 0.6778,
+      "one_way_light_min": 5.64,
+      "round_trip_light_min": 11.27,
+      "earth_nintendo_overlaps": [
+        {
+          "date": "2027-02-21",
+          "title": "The Legend of Zelda 41st Anniversary",
+          "day_offset": 2
+        }
+      ]
+    },
+    {
+      "date": "2027-02-20",
+      "title": "Penumbral Lunar Eclipse (23:14 UTC) & Full Moon (23:23 UTC)",
+      "kind": "lunar_eclipse",
+      "world": "lunar",
+      "source": "NASA GSFC Eclipse Web Site / USNO",
+      "note": "Earth casts a soft penumbral glow across the Moon on the exact day of Mars Closest Approach and eve of Zelda's 41st Anniversary!",
+      "earth_distance_au": 0.00257,
+      "one_way_light_min": 0.02,
+      "round_trip_light_min": 0.04,
+      "one_way_light_sec": 1.28,
+      "earth_nintendo_overlaps": [
+        {
+          "date": "2027-02-21",
+          "title": "The Legend of Zelda 41st Anniversary",
+          "day_offset": 1
+        }
+      ]
+    },
+    {
+      "date": "2027-02-20",
+      "title": "Mars Closest Approach to Earth (0.67792 AU / 101.4M km — 5.64 min one-way ping)",
+      "kind": "closest_approach",
+      "world": "mars",
+      "source": "SEDS Mars 2027 / NASA JPL",
+      "note": "Lowest ping of 2027 (11.28 min round-trip), overlapping the exact day of the Penumbral Lunar Eclipse and Zelda 41st Eve.",
+      "earth_distance_au": 0.6778,
+      "one_way_light_min": 5.64,
+      "round_trip_light_min": 11.27,
+      "earth_nintendo_overlaps": [
+        {
+          "date": "2027-02-21",
+          "title": "The Legend of Zelda 41st Anniversary",
+          "day_offset": 1
+        }
+      ]
+    },
+    {
+      "date": "2027-02-20",
+      "title": "Tri-World Alignment Weekend (Venus Morning Cruise + Mars Closest Approach + Penumbral Lunar Eclipse)",
+      "kind": "solar_overlap",
+      "world": "venus",
+      "source": "NASA Eclipse Web Site / SEDS / JPL",
+      "note": "All three outposts celebrate Zelda's 41st Anniversary Eve together across the inner solar system.",
+      "earth_distance_au": 1.0277,
+      "one_way_light_min": 8.55,
+      "round_trip_light_min": 17.09,
+      "earth_nintendo_overlaps": [
+        {
+          "date": "2027-02-21",
+          "title": "The Legend of Zelda 41st Anniversary",
+          "day_offset": 1
+        }
+      ]
+    },
+    {
+      "date": "2027-03-04",
+      "title": "Mars Aphelion (1.666 AU from Sun) & Kirby Switch 2 Launch Day",
+      "kind": "aphelion",
+      "world": "mars",
+      "source": "SEDS Mars 2027",
+      "note": "Mars reaches its farthest point from the Sun on the exact launch day of Kirby and the World Beyond.",
+      "earth_distance_au": 0.6953,
+      "one_way_light_min": 5.78,
+      "round_trip_light_min": 11.56,
+      "earth_nintendo_overlaps": [
+        {
+          "date": "2027-03-03",
+          "title": "Nintendo Switch & Breath of the Wild 10th Anniversary",
+          "day_offset": -1
+        },
+        {
+          "date": "2027-03-04",
+          "title": "Kirby and the World Beyond (Switch 2 Exclusive)",
+          "day_offset": 0
+        }
+      ]
+    },
+    {
+      "date": "2027-03-08",
+      "title": "New Moon (09:29 UTC) — MAR10 Day Eve Lunar Night",
+      "kind": "new_moon",
+      "world": "lunar",
+      "source": "USNO Astronomical Applications API",
+      "note": "Two days before MAR10 Day 2027; Mario Kart World online lobbies stay snappy at 2.56s round-trip.",
+      "earth_distance_au": 0.00257,
+      "one_way_light_min": 0.02,
+      "round_trip_light_min": 0.04,
+      "one_way_light_sec": 1.28,
+      "earth_nintendo_overlaps": [
+        {
+          "date": "2027-03-04",
+          "title": "Kirby and the World Beyond (Switch 2 Exclusive)",
+          "day_offset": -4
+        },
+        {
+          "date": "2027-03-10",
+          "title": "MAR10 Day 2027",
+          "day_offset": 2
+        }
+      ]
+    },
+    {
+      "date": "2027-03-22",
+      "title": "Full Moon (10:44 UTC) — The Duskbloods Post-Launch Weekend",
+      "kind": "full_moon",
+      "world": "lunar",
+      "source": "USNO Astronomical Applications API",
+      "note": "Bright lunar noon for co-op sessions right after FromSoftware's Switch 2 exclusive launches.",
+      "earth_distance_au": 0.00257,
+      "one_way_light_min": 0.02,
+      "round_trip_light_min": 0.04,
+      "one_way_light_sec": 1.28,
+      "earth_nintendo_overlaps": [
+        {
+          "date": "2027-03-18",
+          "title": "The Duskbloods (FromSoftware Switch 2 Exclusive) & Limited Console",
+          "day_offset": -4
+        }
+      ]
+    },
+    {
+      "date": "2027-04-06",
+      "title": "New Moon (23:51 UTC) — Final Fantasy VII Revelation Eve",
+      "kind": "new_moon",
+      "world": "lunar",
+      "source": "USNO Astronomical Applications API",
+      "note": "Cozy lunar-night RPG kickoff two days before Final Fantasy VII Revelation arrives on Switch 2.",
+      "earth_distance_au": 0.00257,
+      "one_way_light_min": 0.02,
+      "round_trip_light_min": 0.04,
+      "one_way_light_sec": 1.28,
+      "earth_nintendo_overlaps": [
+        {
+          "date": "2027-04-02",
+          "title": "Spyro: A Realm Beyond (Switch 2)",
+          "day_offset": -4
+        },
+        {
+          "date": "2027-04-08",
+          "title": "Final Fantasy VII Revelation (Switch 2)",
+          "day_offset": 2
+        }
+      ]
+    },
+    {
+      "date": "2027-04-16",
+      "title": "Mars Year 39 Northern Summer Solstice (Ls = 90°)",
+      "kind": "solstice",
+      "world": "mars",
+      "source": "The Planetary Society Mars Calendar",
+      "note": "Longest northern Martian sols at Jezero Crater — kicking off the mid-year Switch 2 co-op marathon 1 day before Venus Aphelion.",
+      "earth_distance_au": 0.9516,
+      "one_way_light_min": 7.91,
+      "round_trip_light_min": 15.83,
+      "earth_nintendo_overlaps": []
+    },
+    {
+      "date": "2027-04-17",
+      "title": "Venus Aphelion (Mid-Venusian Year — 0.728 AU from Sun)",
+      "kind": "orbital_halfyear",
+      "world": "venus",
+      "source": "NASA JPL J2000 Ephemeris",
+      "note": "Halfway through the Venusian orbit, landing 24 hours after Mars Year 39 Summer Solstice.",
+      "earth_distance_au": 1.3848,
+      "one_way_light_min": 11.52,
+      "round_trip_light_min": 23.03,
+      "earth_nintendo_overlaps": [
+        {
+          "date": "2027-04-21",
+          "title": "Game Boy 38th Anniversary",
+          "day_offset": 4
+        }
+      ]
+    },
+    {
+      "date": "2027-04-20",
+      "title": "Full Moon (22:27 UTC) — Game Boy 38th Anniversary Eve",
+      "kind": "full_moon",
+      "world": "lunar",
+      "source": "USNO Astronomical Applications API",
+      "note": "Full lunar sunlight celebrating 38 years of Nintendo handheld heritage and Mega Man: Dual Override week.",
+      "earth_distance_au": 0.00257,
+      "one_way_light_min": 0.02,
+      "round_trip_light_min": 0.04,
+      "one_way_light_sec": 1.28,
+      "earth_nintendo_overlaps": [
+        {
+          "date": "2027-04-21",
+          "title": "Game Boy 38th Anniversary",
+          "day_offset": 1
+        },
+        {
+          "date": "2027-04-23",
+          "title": "Mega Man: Dual Override (Capcom, Switch 2)",
+          "day_offset": 3
+        }
+      ]
+    },
+    {
+      "date": "2027-05-06",
+      "title": "New Moon (10:58 UTC) — Nintendo FY2027 Full-Year Earnings Eve",
+      "kind": "new_moon",
+      "world": "lunar",
+      "source": "USNO Astronomical Applications API",
+      "note": "Calm Earthshine night before Nintendo's annual financial and release roadmap briefing.",
+      "earth_distance_au": 0.00257,
+      "one_way_light_min": 0.02,
+      "round_trip_light_min": 0.04,
+      "one_way_light_sec": 1.28,
+      "earth_nintendo_overlaps": [
+        {
+          "date": "2027-05-07",
+          "title": "Nintendo FY2027 Full-Year Earnings & FY2028 Forecast Window",
+          "day_offset": 1
+        }
+      ]
+    },
+    {
+      "date": "2027-05-20",
+      "title": "Full Moon (10:59 UTC) — Persona 4 Revival Launch Day",
+      "kind": "full_moon",
+      "world": "lunar",
+      "source": "USNO Astronomical Applications API",
+      "note": "Full lunar noon right on Persona 4 Revival's Switch 2 launch day.",
+      "earth_distance_au": 0.00257,
+      "one_way_light_min": 0.02,
+      "round_trip_light_min": 0.04,
+      "one_way_light_sec": 1.28,
+      "earth_nintendo_overlaps": [
+        {
+          "date": "2027-05-20",
+          "title": "Persona 4 Revival (Switch 2)",
+          "day_offset": 0
+        }
+      ]
+    },
+    {
+      "date": "2027-06-04",
+      "title": "New Moon (19:40 UTC) — Switch 2 2nd Anniversary & Summer Game Fest Eve",
+      "kind": "new_moon",
+      "world": "lunar",
+      "source": "USNO Astronomical Applications API",
+      "note": "One day before Switch 2 turns two (June 5) and two days before Summer Game Fest & June Direct.",
+      "earth_distance_au": 0.00257,
+      "one_way_light_min": 0.02,
+      "round_trip_light_min": 0.04,
+      "one_way_light_sec": 1.28,
+      "earth_nintendo_overlaps": [
+        {
+          "date": "2027-05-31",
+          "title": "Haunted Paws (Switch 2 Co-op Indie)",
+          "day_offset": -4
+        },
+        {
+          "date": "2027-06-05",
+          "title": "Nintendo Switch 2 — 2nd Anniversary",
+          "day_offset": 1
+        },
+        {
+          "date": "2027-06-06",
+          "title": "Summer Game Fest 2027 & June Nintendo Direct Window",
+          "day_offset": 2
+        }
+      ]
+    },
+    {
+      "date": "2027-06-19",
+      "title": "Full Moon (00:44 UTC) — Super Mario 64 & N64 31st Anniversary Week",
+      "kind": "full_moon",
+      "world": "lunar",
+      "source": "USNO Astronomical Applications API",
+      "note": "Lunar midday retro celebration ahead of N64's 31st birthday (June 23).",
+      "earth_distance_au": 0.00257,
+      "one_way_light_min": 0.02,
+      "round_trip_light_min": 0.04,
+      "one_way_light_sec": 1.28,
+      "earth_nintendo_overlaps": [
+        {
+          "date": "2027-06-23",
+          "title": "Super Mario 64 & Nintendo 64 31st Anniversary",
+          "day_offset": 4
+        }
+      ]
+    },
+    {
+      "date": "2027-06-27",
+      "title": "Last Quarter Moon (04:54 UTC) — H1 Horizon Sunset on Tranquility Base",
+      "kind": "last_quarter",
+      "world": "lunar",
+      "source": "USNO Astronomical Applications API",
+      "note": "Exact June 27, 2027 horizon milestone — golden lunar sunset shadows across the crater rim.",
+      "earth_distance_au": 0.00257,
+      "one_way_light_min": 0.02,
+      "round_trip_light_min": 0.04,
+      "one_way_light_sec": 1.28,
+      "earth_nintendo_overlaps": [
+        {
+          "date": "2027-06-23",
+          "title": "Super Mario 64 & Nintendo 64 31st Anniversary",
+          "day_offset": -4
+        },
+        {
+          "date": "2027-06-30",
+          "title": "Late-June Switch 2 Wave (Ninjala 2, Turok: Origins, Everbloom, Kitsune)",
+          "day_offset": 3
+        }
+      ]
+    },
+    {
+      "date": "2027-06-27",
+      "title": "Mars Year 39 Sol 263 — H1 Horizon Sol-Bonus Milestone",
+      "kind": "horizon_milestone",
+      "world": "mars",
+      "source": "Planetary Society / NASA Mars24",
+      "note": "188 Earth days since Dec 21 = 123+ extra hours of Switch 2 gaming banked purely from the +39m 35s Martian Sol bonus!",
+      "earth_distance_au": 1.5404,
+      "one_way_light_min": 12.81,
+      "round_trip_light_min": 25.62,
+      "earth_nintendo_overlaps": [
+        {
+          "date": "2027-06-23",
+          "title": "Super Mario 64 & Nintendo 64 31st Anniversary",
+          "day_offset": -4
+        },
+        {
+          "date": "2027-06-30",
+          "title": "Late-June Switch 2 Wave (Ninjala 2, Turok: Origins, Everbloom, Kitsune)",
+          "day_offset": 3
+        }
+      ]
+    },
+    {
+      "date": "2027-06-27",
+      "title": "Venus Cloud-City H1 Horizon Check-In (Final Morning Star Weeks)",
+      "kind": "horizon_milestone",
+      "world": "venus",
+      "source": "EarthSky / NASA JPL",
+      "note": "Venus approaches the far side of its orbit ahead of August's Superior Conjunction; Switch 2 summer backlog synced.",
+      "earth_distance_au": 1.6797,
+      "one_way_light_min": 13.97,
+      "round_trip_light_min": 27.94,
+      "earth_nintendo_overlaps": [
+        {
+          "date": "2027-06-23",
+          "title": "Super Mario 64 & Nintendo 64 31st Anniversary",
+          "day_offset": -4
+        },
+        {
+          "date": "2027-06-30",
+          "title": "Late-June Switch 2 Wave (Ninjala 2, Turok: Origins, Everbloom, Kitsune)",
+          "day_offset": 3
+        }
+      ]
+    }
+  ],
+  "earth_nintendo_horizon_events": [
+    {
+      "date": "2026-12-22",
+      "title": "The Legend of Zelda (Movie) Nintendo Direct",
+      "category": "broadcast"
+    },
+    {
+      "date": "2026-12-22",
+      "title": "Nintendo Classics SNES December Wave & Demon Turf (Switch 2)",
+      "category": "release"
+    },
+    {
+      "date": "2026-12-24",
+      "title": "Christmas Eve Switch 2 Wave (Big Hops Together & Vivid World)",
+      "category": "release"
+    },
+    {
+      "date": "2026-12-26",
+      "title": "Post-Christmas New Switch 2 Owners Setup & Accessories Wave",
+      "category": "seasonal_anchor"
+    },
+    {
+      "date": "2027-01-01",
+      "title": "New Year 2027 Switch 2 Setup & Q1–Q4 Release Roadmap",
+      "category": "seasonal_anchor"
+    },
+    {
+      "date": "2027-01-07",
+      "title": "Metroid Ravenous Direct",
+      "category": "broadcast"
+    },
+    {
+      "date": "2027-01-14",
+      "title": "Danganronpa 2x2 & Terranigma (Switch 2)",
+      "category": "release"
+    },
+    {
+      "date": "2027-01-28",
+      "title": "Metroid Ravenous (Switch 2 Exclusive) + Witchbrook & EDF 6",
+      "category": "major_launch"
+    },
+    {
+      "date": "2027-02-04",
+      "title": "Nintendo FY2027 Q3 (9-Month) Earnings & Muramasa: Revenant Blades",
+      "category": "corporate_and_release"
+    },
+    {
+      "date": "2027-02-12",
+      "title": "Tomb Raider: Legacy of Atlantis (Switch 2)",
+      "category": "release"
+    },
+    {
+      "date": "2027-02-21",
+      "title": "The Legend of Zelda 41st Anniversary",
+      "category": "anniversary"
+    },
+    {
+      "date": "2027-02-25",
+      "title": "Hyrule Warriors: Age of Calamity – Definitive Edition (Switch 2)",
+      "category": "major_launch"
+    },
+    {
+      "date": "2027-02-27",
+      "title": "Pokémon Day 2027 (31st Anniversary) & Pokémon Presents Window",
+      "category": "franchise_event"
+    },
+    {
+      "date": "2027-03-03",
+      "title": "Nintendo Switch & Breath of the Wild 10th Anniversary",
+      "category": "major_anniversary"
+    },
+    {
+      "date": "2027-03-04",
+      "title": "Kirby and the World Beyond (Switch 2 Exclusive)",
+      "category": "major_launch"
+    },
+    {
+      "date": "2027-03-10",
+      "title": "MAR10 Day 2027",
+      "category": "franchise_event"
+    },
+    {
+      "date": "2027-03-18",
+      "title": "The Duskbloods (FromSoftware Switch 2 Exclusive) & Limited Console",
+      "category": "major_launch"
+    },
+    {
+      "date": "2027-04-02",
+      "title": "Spyro: A Realm Beyond (Switch 2)",
+      "category": "release"
+    },
+    {
+      "date": "2027-04-08",
+      "title": "Final Fantasy VII Revelation (Switch 2)",
+      "category": "major_launch"
+    },
+    {
+      "date": "2027-04-21",
+      "title": "Game Boy 38th Anniversary",
+      "category": "anniversary"
+    },
+    {
+      "date": "2027-04-23",
+      "title": "Mega Man: Dual Override (Capcom, Switch 2)",
+      "category": "major_launch"
+    },
+    {
+      "date": "2027-04-27",
+      "title": "Injustice 3 (Switch 2) & Kirby 35th Anniversary",
+      "category": "release"
+    },
+    {
+      "date": "2027-04-28",
+      "title": "Mario Kart 8 Deluxe 10th Anniversary",
+      "category": "anniversary"
+    },
+    {
+      "date": "2027-04-30",
+      "title": "The Legend of Zelda Live-Action Film Worldwide Release",
+      "category": "major_event"
+    },
+    {
+      "date": "2027-05-07",
+      "title": "Nintendo FY2027 Full-Year Earnings & FY2028 Forecast Window",
+      "category": "corporate_anchor"
+    },
+    {
+      "date": "2027-05-13",
+      "title": "The Eminence in Shadow: Phantom Echoes (Switch 2)",
+      "category": "release"
+    },
+    {
+      "date": "2027-05-20",
+      "title": "Persona 4 Revival (Switch 2)",
+      "category": "major_launch"
+    },
+    {
+      "date": "2027-05-31",
+      "title": "Haunted Paws (Switch 2 Co-op Indie)",
+      "category": "release"
+    },
+    {
+      "date": "2027-06-05",
+      "title": "Nintendo Switch 2 — 2nd Anniversary",
+      "category": "major_anniversary"
+    },
+    {
+      "date": "2027-06-06",
+      "title": "Summer Game Fest 2027 & June Nintendo Direct Window",
+      "category": "industry_event"
+    },
+    {
+      "date": "2027-06-23",
+      "title": "Super Mario 64 & Nintendo 64 31st Anniversary",
+      "category": "anniversary"
+    }
+  ],
+  "beyond_horizon_outlook": [
+    {
+      "date": "2027-08-08",
+      "world": "venus",
+      "title": "Venus Orbital New Year #2 of 2027 (Perihelion — 224.70 Earth days after Dec 26, 2026)",
+      "source": "NASA JPL J2000 Ephemeris"
+    },
+    {
+      "date": "2027-08-09",
+      "world": "venus",
+      "title": "Venus Superior Conjunction (Farthest Point from Earth — ~1.73 AU / ~14.4 min one-way)",
+      "source": "NASA JPL J2000 Ephemeris"
+    },
+    {
+      "date": "2027-10-17",
+      "world": "mars",
+      "title": "Mars Year 39 Northern Autumn Equinox (Ls = 180°)",
+      "source": "The Planetary Society Mars Calendar"
+    },
+    {
+      "date": "2028-08-17",
+      "world": "mars",
+      "title": "Mars Year 40 New Year (Ls = 0° — Next Full Martian New Year)",
+      "source": "The Planetary Society Mars Calendar"
+    }
+  ]
+}

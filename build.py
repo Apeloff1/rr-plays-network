@@ -1804,6 +1804,8 @@ def main():
     niche_urls, quiz_url, quiz_imgs = run_niche_and_quiz_pass(sys.modules[__name__])
     from tools.gear_hub import run_gear_hub_pass
     run_gear_hub_pass(sys.modules[__name__])
+    from tools.solar_comedy_blogs import main as run_solar_comedy_pass
+    run_solar_comedy_pass()
     json.dump(archive, open(arch_path, "w"), indent=0)
     if only_news:
         goatcounter_pass()
