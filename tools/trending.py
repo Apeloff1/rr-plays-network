@@ -690,17 +690,6 @@ def build_expanded_sections(a, m, lp, ep, official):
         "</div></section>"
     )
 
-    try:
-        from tools.article_templates import render_inline_video_module, render_quiz_community_module
-        lane_tag = a.get("lane", "all")
-        methodology = (
-            methodology
-            + render_inline_video_module(topic_tag=lane_tag, heading=f"Watch Ray's {m['name']} & Switch 2 Clips")
-            + render_quiz_community_module()
-        )
-    except Exception:
-        pass
-
     return dict(
         stamps=stamps,
         metrics=metrics,
@@ -1008,7 +997,7 @@ def build_videos_hub(arts):
             vmeta = v.get("published_at") or TODAY_LABEL
             vcards.append(
                 f"<a class='ea-vcard sel' href='{E(vurl)}' rel='noopener' target='_blank'>"
-                f"<div class='vthumb'><img src='{E(vthumb)}' alt='{E(vtitle)}' width='480' height='360' loading='lazy' decoding='async'><span class='vtag'>{E(str(vtag))}</span></div>"
+                f"<div class='vthumb'><img src='{E(vthumb)}' alt='{E(vtitle)}' loading='lazy' decoding='async'><span class='vtag'>{E(str(vtag))}</span></div>"
                 f"<div class='vbody'><h3>{E(vtitle)}</h3><p>{E(vdesc[:180])}</p><span class='vmeta'>{E(str(vmeta))}</span></div></a>"
             )
         studio_html = "<section class='reveal'><h2>Latest RR Plays studio videos</h2><div class='ea-video-grid'>" + "".join(vcards) + "</div></section>"
@@ -1021,7 +1010,7 @@ def build_videos_hub(arts):
             vid = E(y["id"])
             avcards.append(
                 f"<a class='ea-vcard sel' href='https://www.youtube.com/watch?v={vid}' rel='noopener' target='_blank'>"
-                f"<div class='vthumb'><img src='https://i.ytimg.com/vi/{vid}/hqdefault.jpg' alt='{E(y.get('title', a['title']))}' width='480' height='360' loading='lazy' decoding='async'><span class='vtag'>OFFICIAL VIDEO</span></div>"
+                f"<div class='vthumb'><img src='https://i.ytimg.com/vi/{vid}/hqdefault.jpg' alt='{E(y.get('title', a['title']))}' loading='lazy' decoding='async'><span class='vtag'>OFFICIAL VIDEO</span></div>"
                 f"<div class='vbody'><h3>{E(y.get('title', a['title']))}</h3><p>{E(a.get('desc', '')[:160])}</p>"
                 f"<span class='vmeta'>{E(y.get('channel', 'Official Channel'))} · Related guide on RR Plays</span></div></a>"
             )
@@ -1029,7 +1018,7 @@ def build_videos_hub(arts):
 
     ch_cards = "".join(
         f"<a class='ea-vcard sel' href='{E(c['url'])}' rel='noopener' target='_blank'>"
-        f"<div class='vthumb'><img src='{E(c['img'])}' alt='{E(c['title'])}' width='480' height='360' loading='lazy' decoding='async'><span class='vtag'>{E(c['tag'])}</span></div>"
+        f"<div class='vthumb'><img src='{E(c['img'])}' alt='{E(c['title'])}' loading='lazy' decoding='async'><span class='vtag'>{E(c['tag'])}</span></div>"
         f"<div class='vbody'><h3>{E(c['title'])}</h3><p>{E(c['desc'])}</p><span class='vmeta'>{E(c['meta'])}</span></div></a>"
         for c in official_channels
     )
