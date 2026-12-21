@@ -1322,6 +1322,11 @@ def main():
     apij = os.path.join(OUT, "api", "trending.json")
     if os.path.isdir(os.path.dirname(apij)):
         json.dump(dj, open(apij, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    try:
+        from tools.gear_hub import run_gear_hub_pass
+        run_gear_hub_pass(B)
+    except Exception as _ge:
+        print('gear_hub refresh warning:', _ge)
     B.goatcounter_pass()
     print("trending: articles", len(arts), "lanes", len({a['lane'] for a in arts}), "+ /videos/ + /sources/")
 

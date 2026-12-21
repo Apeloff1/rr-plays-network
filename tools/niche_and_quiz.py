@@ -111,6 +111,7 @@ NICHE_HUBS = [
         "toolkit_hash": "#check-120hz",
         "toolkit_label": "120 Hz TV & Setup Check",
         "related_existing": [
+            ("Switch 2 Gear & Pro Hub", "/gear/", "Official Switch 2 gear, GameChat Camera review, special editions & 2026 capture setup."),
             ("Switch 2 Setup Guide", "/guides/nintendo-switch-2-setup/", "Day-one Switch 2 settings, display calibration, and transfers."),
             ("Hotel Wi-Fi Guide", "/guides/nintendo-switch-2-hotel-wifi/", "Connect Switch 2 cleanly on captive-portal hotel networks."),
             ("Switch 2 Hardware News", "/news/switch-2-hardware/", "Official hardware announcements, firmware notes, and peripherals."),

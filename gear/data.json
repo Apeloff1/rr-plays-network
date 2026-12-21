@@ -1,0 +1,84 @@
+{
+  "updated": "2026-12-21T13:59:19+01:00",
+  "hub_url": "https://apeloff1.github.io/rr-plays-network/gear/",
+  "feed_url": "https://apeloff1.github.io/rr-plays-network/gear/feed.xml",
+  "items": [
+    {
+      "slug": "switch-2-gear-pro-hub-guide",
+      "lane": "gear",
+      "title": "Official Switch 2 Gear, GameChat Camera, Special Editions & Pro Equipment Guide",
+      "url": "https://apeloff1.github.io/rr-plays-network/gear/",
+      "summary": "Verified 2025–2026 Switch 2 hardware MSRP, GameChat Camera 1080p/30fps vs ~10–15fps screen-share breakdown, Zelda 40th Anniversary & Duskbloods special editions, plus 4K60 HDR capture cards and desk-riser fixes.",
+      "then_now": "Then: hunting scattered accessory specs across forums. Now: one verified Switch 2 gear hub pairing official retail pricing, firmware notes, and field-tested creator desk fixes.",
+      "tip": {
+        "title": "Desk-Riser Fix for the Switch 2 GameChat Camera",
+        "body": "Place the 170 mm GameChat Camera on a 10–15 cm monitor riser with a non-slip silicone pad so you stay centered inside its +25° up / -10° down tilt range without USB-C cable drag."
+      },
+      "updated": "2026-12-21"
+    },
+    {
+      "slug": "switch-2-gamechat-camera-review",
+      "lane": "gear",
+      "title": "Nintendo Switch 2 GameChat Camera Review: Real-World Use, FPS Lock & Adjustable-Angle Fixes",
+      "url": "https://apeloff1.github.io/rr-plays-network/accessories/switch-2-gamechat-camera-review/",
+      "summary": "25,199-character hands-on review covering the 1080p/30fps camera vs ~10–15fps GameChat screen-share split, System Updates 22.0.0 & 23.0.0, and practical desk-riser framing fixes.",
+      "updated": "2026-12-21"
+    },
+    {
+      "slug": "switch-2-check-demos-dec21",
+      "lane": "gear",
+      "title": "Check out these free demos and free-to-play games on Nintendo…",
+      "url": "https://apeloff1.github.io/rr-plays-network/trending/switch-2/switch-2-check-demos-dec21/",
+      "summary": "",
+      "updated": "2026-12-21"
+    },
+    {
+      "slug": "switch-2-getting-started-dec21",
+      "lane": "gear",
+      "title": "Getting started with your Nintendo Switch 2 or Nintendo Switch",
+      "url": "https://apeloff1.github.io/rr-plays-network/trending/switch-2/switch-2-getting-started-dec21/",
+      "summary": "",
+      "updated": "2026-12-21"
+    },
+    {
+      "slug": "switch-2-dragonwilds-performance-dec20",
+      "lane": "gear",
+      "title": "Runescape: Dragonwilds performance update coming to Switch 2 in…",
+      "url": "https://apeloff1.github.io/rr-plays-network/trending/switch-2/switch-2-dragonwilds-performance-dec20/",
+      "summary": "",
+      "updated": "2026-12-20"
+    },
+    {
+      "slug": "zelda-ocarina-remake-dec20",
+      "lane": "gear",
+      "title": "The Legend of Zelda: Ocarina of Time remake on Switch 2 is $5…",
+      "url": "https://apeloff1.github.io/rr-plays-network/trending/zelda/zelda-ocarina-remake-dec20/",
+      "summary": "",
+      "updated": "2026-12-20"
+    },
+    {
+      "slug": "switch-2-uncensored-dispatch-dec18",
+      "lane": "gear",
+      "title": "Switch 2 release news today (18 Dec 2026): where to get it and how to prepare",
+      "url": "https://apeloff1.github.io/rr-plays-network/trending/switch-2/switch-2-uncensored-dispatch-dec18/",
+      "summary": "",
+      "updated": "2026-12-18"
+    },
+    {
+      "slug": "mega-man-override-clarify-dec18",
+      "lane": "gear",
+      "title": "Capcom Updates Mega Man: Dual Override Switch 2 Box Art to…",
+      "url": "https://apeloff1.github.io/rr-plays-network/trending/mega-man/mega-man-override-clarify-dec18/",
+      "summary": "",
+      "updated": "2026-12-18"
+    },
+    {
+      "slug": "eshop-deals-spotlights-phoenixx-dec18",
+      "lane": "gear",
+      "title": "Nintendo Holiday Sale is Live: $50 Off Switch 2 Consoles and…",
+      "url": "https://apeloff1.github.io/rr-plays-network/trending/eshop-deals/eshop-deals-spotlights-phoenixx-dec18/",
+      "summary": "",
+      "updated": "2026-12-18"
+    }
+  ]
+}
