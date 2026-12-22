@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T14:07:41+01:00",
+  "updated": "2026-12-22T23:10:51+01:00",
   "hub_url": "https://apeloff1.github.io/rr-plays-network/gear/",
   "feed_url": "https://apeloff1.github.io/rr-plays-network/gear/feed.xml",
   "items": [
@@ -22,6 +22,22 @@
       "title": "Nintendo Switch 2 GameChat Camera Review: Real-World Use, FPS Lock & Adjustable-Angle Fixes",
       "url": "https://apeloff1.github.io/rr-plays-network/accessories/switch-2-gamechat-camera-review/",
       "summary": "25,199-character hands-on review covering the 1080p/30fps camera vs ~10–15fps GameChat screen-share split, System Updates 22.0.0 & 23.0.0, and practical desk-riser framing fixes.",
+      "updated": "2026-12-22"
+    },
+    {
+      "slug": "switch-2-reanimal-trailer-dec22",
+      "lane": "gear",
+      "title": "REANIMAL: Red Flags – Launch Trailer – Nintendo Switch 2",
+      "url": "https://apeloff1.github.io/rr-plays-network/trending/switch-2/switch-2-reanimal-trailer-dec22/",
+      "summary": "",
+      "updated": "2026-12-22"
+    },
+    {
+      "slug": "switch-2-character-crossplay-dec22",
+      "lane": "gear",
+      "title": "Avatar Legends: The Fighting Game Gets Switch 2 Crossplay, New…",
+      "url": "https://apeloff1.github.io/rr-plays-network/trending/switch-2/switch-2-character-crossplay-dec22/",
+      "summary": "",
       "updated": "2026-12-22"
     },
     {
@@ -63,22 +79,6 @@
       "url": "https://apeloff1.github.io/rr-plays-network/trending/zelda/zelda-ocarina-remake-dec20/",
       "summary": "",
       "updated": "2026-12-20"
-    },
-    {
-      "slug": "switch-2-uncensored-dispatch-dec18",
-      "lane": "gear",
-      "title": "Switch 2 release news today (18 Dec 2026): where to get it and how to prepare",
-      "url": "https://apeloff1.github.io/rr-plays-network/trending/switch-2/switch-2-uncensored-dispatch-dec18/",
-      "summary": "",
-      "updated": "2026-12-18"
-    },
-    {
-      "slug": "mega-man-override-clarify-dec18",
-      "lane": "gear",
-      "title": "Capcom Updates Mega Man: Dual Override Switch 2 Box Art to…",
-      "url": "https://apeloff1.github.io/rr-plays-network/trending/mega-man/mega-man-override-clarify-dec18/",
-      "summary": "",
-      "updated": "2026-12-18"
     }
   ]
 }
