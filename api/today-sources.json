@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-21",
-  "checked_at_cet": "2026-12-21 07:55 CET",
-  "sources_live": 13,
+  "date": "2026-12-22",
+  "checked_at_cet": "2026-12-22 07:03 CET",
+  "sources_live": 12,
   "sources_total": 15,
   "sources": [
     {
@@ -11,13 +11,13 @@
       "region": "US",
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCGIY_O-8vW4rfX98KlMkvRg",
       "site_url": "https://www.youtube.com/@NintendoAmerica",
-      "http_status": 200,
-      "elapsed_s": 0.08,
-      "bytes": 27384,
-      "raw_items": 15,
-      "kept_items": 15,
-      "checked_at_cet": "2026-12-21 07:55 CET",
-      "note": "ok"
+      "http_status": 503,
+      "elapsed_s": 0.11,
+      "bytes": 0,
+      "raw_items": 0,
+      "kept_items": 0,
+      "checked_at_cet": "2026-12-22 07:03 CET",
+      "note": "HTTP Error 503: Service Unavailable"
     },
     {
       "id": "nintendo-jp-yt",
@@ -27,11 +27,11 @@
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCkH3CcMfqww9RsZvPRPkAJA",
       "site_url": "https://www.youtube.com/@NintendoJP",
       "http_status": 503,
-      "elapsed_s": 0.1,
+      "elapsed_s": 0.13,
       "bytes": 0,
       "raw_items": 0,
       "kept_items": 0,
-      "checked_at_cet": "2026-12-21 07:55 CET",
+      "checked_at_cet": "2026-12-22 07:03 CET",
       "note": "HTTP Error 503: Service Unavailable"
     },
     {
@@ -46,7 +46,7 @@
       "bytes": 0,
       "raw_items": 0,
       "kept_items": 0,
-      "checked_at_cet": "2026-12-21 07:55 CET",
+      "checked_at_cet": "2026-12-22 07:03 CET",
       "note": "HTTP Error 503: Service Unavailable"
     },
     {
@@ -57,11 +57,11 @@
       "url": "https://www.nintendo.com/us/whatsnew/",
       "site_url": "https://www.nintendo.com/us/whatsnew/",
       "http_status": 200,
-      "elapsed_s": 0.1,
-      "bytes": 364091,
+      "elapsed_s": 0.08,
+      "bytes": 363451,
       "raw_items": 8,
       "kept_items": 8,
-      "checked_at_cet": "2026-12-21 07:55 CET",
+      "checked_at_cet": "2026-12-22 07:03 CET",
       "note": "ok"
     },
     {
@@ -72,11 +72,11 @@
       "url": "https://www.nintendo.com/us/nintendo-direct/",
       "site_url": "https://www.nintendo.com/us/nintendo-direct/",
       "http_status": 200,
-      "elapsed_s": 0.7,
-      "bytes": 229045,
+      "elapsed_s": 0.42,
+      "bytes": 228376,
       "raw_items": 1,
       "kept_items": 1,
-      "checked_at_cet": "2026-12-21 07:55 CET",
+      "checked_at_cet": "2026-12-22 07:03 CET",
       "note": "ok"
     },
     {
@@ -87,11 +87,11 @@
       "url": "https://www.nintendo.com/en-gb/News/",
       "site_url": "https://www.nintendo.com/en-gb/News/",
       "http_status": 200,
-      "elapsed_s": 0.4,
-      "bytes": 205749,
+      "elapsed_s": 0.39,
+      "bytes": 205826,
       "raw_items": 8,
       "kept_items": 8,
-      "checked_at_cet": "2026-12-21 07:55 CET",
+      "checked_at_cet": "2026-12-22 07:03 CET",
       "note": "ok"
     },
     {
@@ -102,11 +102,11 @@
       "url": "https://www.nintendo.com/jp/topics/",
       "site_url": "https://www.nintendo.com/jp/topics/",
       "http_status": 200,
-      "elapsed_s": 0.8,
+      "elapsed_s": 0.81,
       "bytes": 44920,
       "raw_items": 1,
       "kept_items": 1,
-      "checked_at_cet": "2026-12-21 07:55 CET",
+      "checked_at_cet": "2026-12-22 07:03 CET",
       "note": "ok"
     },
     {
@@ -117,11 +117,11 @@
       "url": "https://www.nintendolife.com/feeds/latest",
       "site_url": "https://www.nintendolife.com/",
       "http_status": 200,
-      "elapsed_s": 0.34,
-      "bytes": 36271,
+      "elapsed_s": 0.25,
+      "bytes": 35973,
       "raw_items": 25,
-      "kept_items": 23,
-      "checked_at_cet": "2026-12-21 07:55 CET",
+      "kept_items": 25,
+      "checked_at_cet": "2026-12-22 07:03 CET",
       "note": "ok"
     },
     {
@@ -136,7 +136,7 @@
       "bytes": 32063,
       "raw_items": 20,
       "kept_items": 20,
-      "checked_at_cet": "2026-12-21 07:55 CET",
+      "checked_at_cet": "2026-12-22 07:03 CET",
       "note": "ok"
     },
     {
@@ -147,11 +147,11 @@
       "url": "https://nintendoeverything.com/feed/",
       "site_url": "https://nintendoeverything.com/",
       "http_status": 200,
-      "elapsed_s": 0.08,
-      "bytes": 21091,
+      "elapsed_s": 0.09,
+      "bytes": 20995,
       "raw_items": 10,
       "kept_items": 10,
-      "checked_at_cet": "2026-12-21 07:55 CET",
+      "checked_at_cet": "2026-12-22 07:03 CET",
       "note": "ok"
     },
     {
@@ -162,11 +162,11 @@
       "url": "https://mynintendonews.com/feed/",
       "site_url": "https://mynintendonews.com/",
       "http_status": 200,
-      "elapsed_s": 0.37,
-      "bytes": 30717,
+      "elapsed_s": 0.22,
+      "bytes": 31107,
       "raw_items": 15,
-      "kept_items": 14,
-      "checked_at_cet": "2026-12-21 07:55 CET",
+      "kept_items": 15,
+      "checked_at_cet": "2026-12-22 07:03 CET",
       "note": "ok"
     },
     {
@@ -177,11 +177,11 @@
       "url": "https://nintendosoup.com/feed/",
       "site_url": "https://nintendosoup.com/",
       "http_status": 200,
-      "elapsed_s": 0.8,
+      "elapsed_s": 2.45,
       "bytes": 13291,
       "raw_items": 10,
       "kept_items": 10,
-      "checked_at_cet": "2026-12-21 07:55 CET",
+      "checked_at_cet": "2026-12-22 07:03 CET",
       "note": "ok"
     },
     {
@@ -193,10 +193,10 @@
       "site_url": "https://www.videogameschronicle.com/",
       "http_status": 200,
       "elapsed_s": 0.17,
-      "bytes": 14580,
+      "bytes": 14721,
       "raw_items": 10,
       "kept_items": 1,
-      "checked_at_cet": "2026-12-21 07:55 CET",
+      "checked_at_cet": "2026-12-22 07:03 CET",
       "note": "ok"
     },
     {
@@ -208,10 +208,10 @@
       "site_url": "https://www.eurogamer.net/",
       "http_status": 200,
       "elapsed_s": 0.09,
-      "bytes": 163757,
+      "bytes": 164183,
       "raw_items": 100,
       "kept_items": 1,
-      "checked_at_cet": "2026-12-21 07:55 CET",
+      "checked_at_cet": "2026-12-22 07:03 CET",
       "note": "ok"
     },
     {
@@ -222,11 +222,11 @@
       "url": "https://www.siliconera.com/feed/",
       "site_url": "https://www.siliconera.com/",
       "http_status": 200,
-      "elapsed_s": 0.1,
-      "bytes": 103885,
+      "elapsed_s": 0.09,
+      "bytes": 96563,
       "raw_items": 15,
-      "kept_items": 1,
-      "checked_at_cet": "2026-12-21 07:55 CET",
+      "kept_items": 2,
+      "checked_at_cet": "2026-12-22 07:03 CET",
       "note": "ok"
     }
   ]
