@@ -221,10 +221,10 @@
       cart.push({
         id: item.id,
         name: item.name,
-        shop: item.shop || "reseller",
+        shop: item.shop || "switch-2",
         base_price_usd: Number(item.base_price_usd) || 19.99,
         weight_kg: Number(item.weight_kg) || 0.35,
-        vendor_mor: item.vendor_mor || item.merchant || "Verified Partner (MoR)",
+        vendor_mor: item.vendor_mor || item.merchant || "RR Plays Store",
         dispatch_days_min: Number(item.dispatch_days_min) || 2,
         dispatch_days_max: Number(item.dispatch_days_max) || 4,
         image: item.image || (ROOT + "/media/cards/home.jpg"),
@@ -412,10 +412,10 @@
       itemsHtml =
         '<div class="rr-cart-empty">' +
           '<p><strong>Your cart is empty.</strong></p>' +
-          '<p>Add items from the Official Switch 2 Reseller Shop or Retro Nintendo Shop to calculate live Mail, Parcel, and Express shipping, VAT, and delivery windows.</p>' +
+          '<p>Add items from the RR Plays Switch 2 Store or RR Plays Retro Store to calculate live Mail, Parcel, and Express shipping, VAT, and delivery windows.</p>' +
           '<div class="rr-cart-empty-links">' +
-            '<a class="btn" href="' + esc(ROOT + "/shop/reseller/") + '">Switch 2 Reseller Shop &rarr;</a>' +
-            '<a class="btn ghost" href="' + esc(ROOT + "/shop/retro/") + '">Retro Nintendo Shop &rarr;</a>' +
+            '<a class="btn" href="' + esc(ROOT + "/shop/switch-2/") + '">Switch 2 Store &rarr;</a>' +
+            '<a class="btn ghost" href="' + esc(ROOT + "/shop/retro/") + '">Retro Store &rarr;</a>' +
           '</div>' +
         '</div>';
     } else {
@@ -453,7 +453,7 @@
 
     dr.innerHTML =
       '<div class="rr-cart-head">' +
-        '<div><h2>Your Cart (' + calc.itemCount + ')</h2><span class="rr-cart-sub">Direct Merchant-of-Record Fulfillment</span></div>' +
+        '<div><h2>Your Cart (' + calc.itemCount + ')</h2><span class="rr-cart-sub">RR Plays 2027 Store</span></div>' +
         '<button type="button" class="rr-cart-close" data-rr-cart-close aria-label="Close cart">&times;</button>' +
       '</div>' +
       '<div class="rr-cart-curbar">' +
@@ -483,7 +483,7 @@
           '</dl>' +
           '<div class="rr-eta-box">' +
             '<strong>Est. Delivery: ' + calc.etaMin + '–' + calc.etaMax + ' business days</strong>' +
-            '<span>Dispatches in ' + calc.dispatchMin + '–' + calc.dispatchMax + ' business days from licensed MoR warehouse · ' + esc(calc.tier.courier) + (calc.totalKg > 0 ? ' · ' + calc.totalKg.toFixed(2) + ' kg' : '') + '</span>' +
+            '<span>Dispatches in ' + calc.dispatchMin + '–' + calc.dispatchMax + ' business days from fulfillment warehouse · ' + esc(calc.tier.courier) + (calc.totalKg > 0 ? ' · ' + calc.totalKg.toFixed(2) + ' kg' : '') + '</span>' +
           '</div>' +
           checkoutGateHtml +
         '</div>' +
@@ -547,10 +547,10 @@
         item = {
           id: id,
           name: addBtn.getAttribute("data-rr-name") || "Nintendo Item",
-          shop: addBtn.getAttribute("data-rr-shop") || "reseller",
+          shop: addBtn.getAttribute("data-rr-shop") || "switch-2",
           base_price_usd: Number(addBtn.getAttribute("data-rr-base")) || 29.99,
           weight_kg: Number(addBtn.getAttribute("data-rr-weight")) || 0.35,
-          vendor_mor: addBtn.getAttribute("data-rr-vendor") || "Official Partner (MoR)",
+          vendor_mor: addBtn.getAttribute("data-rr-vendor") || "RR Plays Store",
           dispatch_days_min: Number(addBtn.getAttribute("data-rr-dmin")) || 2,
           dispatch_days_max: Number(addBtn.getAttribute("data-rr-dmax")) || 4,
           image: addBtn.getAttribute("data-rr-img") || (ROOT + "/media/cards/home.jpg"),
@@ -638,7 +638,7 @@
         .catch(function(){});
       fetch(ROOT + "/data/shop-reseller.json", { credentials: "same-origin" })
         .then(function(r){ return r.ok ? r.json() : null; })
-        .then(function(d){ indexCatalog(d, "reseller"); })
+        .then(function(d){ indexCatalog(d, "switch-2" ); })
         .catch(function(){});
       fetch(ROOT + "/data/shop-retro.json", { credentials: "same-origin" })
         .then(function(r){ return r.ok ? r.json() : null; })

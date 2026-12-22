@@ -1085,7 +1085,7 @@ video{border-radius:var(--ea-radius-md);background:#000;border:1px solid var(--e
 @media (min-width:1660px){.rr-ad-mobile-strip{display:none}}
 .rr-ad-mobile-card{display:flex;flex-direction:column;gap:.4rem;padding:1.1rem 1.2rem;border-radius:14px;background:var(--surface,#211418);border:1px solid var(--line,#3b232a);text-decoration:none;color:var(--text,#f7eef0);transition:transform .18s ease,border-color .18s ease}
 .rr-ad-mobile-card:hover{transform:translateY(-2px)}
-.rr-ad-mobile-card.reseller{border-color:rgba(200,16,46,.55)}
+.rr-ad-mobile-card.switch2{border-color:rgba(200,16,46,.55)}
 .rr-ad-mobile-card.retro{border-color:rgba(167,139,250,.55)}
 .rr-ad-mobile-card strong{font-size:1rem}
 .rr-ad-mobile-card span{font-size:.82rem;color:var(--muted,#d0bcc1)}

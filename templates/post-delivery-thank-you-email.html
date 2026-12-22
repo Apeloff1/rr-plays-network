@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Thank you for your RR Plays Store order!</title>
+</head>
+<body style="margin:0;padding:0;background:#120a0c;color:#f7eef0;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif">
+  <table role="presentation" width="100%" cellspacing="0" cellpadding="0" style="background:#120a0c;padding:28px 16px">
+    <tr>
+      <td align="center">
+        <table role="presentation" width="100%" cellspacing="0" cellpadding="0" style="max-width:600px;background:#1d1115;border:1px solid #3b232a;border-radius:16px;overflow:hidden">
+          <tr>
+            <td style="padding:24px 28px;background:linear-gradient(120deg,#c8102e,#7c3aed);color:#ffffff">
+              <div style="font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;opacity:.9">RR Plays Store · Delivery Confirmed</div>
+              <h1 style="margin:8px 0 0;font-size:24px;line-height:1.25">Thank you for your order, {{customer_name}}!</h1>
+            </td>
+          </tr>
+          <tr>
+            <td style="padding:24px 28px;font-size:15px;line-height:1.6;color:#f1e4e7">
+              <p style="margin:0 0 14px">Your RR Plays Store package (Order <strong>#{{order_id}}</strong>) has been marked delivered. Thank you so much for supporting the stream and being part of the RR Plays community — I hope you love everything inside!</p>
+              <table role="presentation" width="100%" cellspacing="0" cellpadding="0" style="margin:18px 0;background:#150c0f;border:1px solid #3b232a;border-radius:12px">
+                <tr>
+                  <td style="padding:14px 16px;font-size:13px;line-height:1.55;color:#d0bcc1">
+                    <strong style="color:#fcd34d;display:block;margin-bottom:4px">Order Summary</strong>
+                    Order ID: {{order_id}}<br>
+                    Delivered On: {{delivered_date}}<br>
+                    Carrier &amp; Tracking: {{carrier_name}} ({{tracking_number}})<br>
+                    Fulfillment Partner: {{fulfillment_partner_name}}
+                  </td>
+                </tr>
+              </table>
+              <p style="margin:0 0 14px">If you have any questions about your shipment, warranty, or return eligibility, please contact the fulfillment partner listed on your packing slip and order confirmation directly using your Order ID above so they can resolve it quickly for you.</p>
+              <p style="margin:18px 0 0">Enjoy your new gear &amp; see you on the next stream!<br><strong>— Ray, RR Plays Store</strong></p>
+            </td>
+          </tr>
+          <tr>
+            <td style="padding:18px 28px;background:#140b0e;border-top:1px solid #3b232a;font-size:12px;line-height:1.55;color:#b8a3a8">
+              <strong style="color:#f7eef0;display:block;margin-bottom:4px">Fulfillment &amp; Non-Liability Notice</strong>
+              All items ordered through RR Plays Store are fulfilled, invoiced, and shipped directly by the independent third-party fulfillment partner and Merchant of Record ({{fulfillment_partner_name}}). RR Plays / Ray does not physically handle, inspect, store, or ship inventory and assumes no liability for carrier delays, transit damage, customs duties, product defects, returns, refunds, or warranty claims; all post-delivery obligations, statutory consumer rights, VAT/tax compliance, and return remedies are handled exclusively by the fulfilling partner under their terms of sale.
+            </td>
+          </tr>
+        </table>
+      </td>
+    </tr>
+  </table>
+<script data-goatcounter="https://rrplays.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>

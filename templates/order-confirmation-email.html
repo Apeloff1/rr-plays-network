@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Order Confirmed — RR Plays Store (#{{order_id}})</title>
+</head>
+<body style="margin:0;padding:0;background:#120a0c;color:#f7eef0;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif">
+  <table role="presentation" width="100%" cellspacing="0" cellpadding="0" style="background:#120a0c;padding:28px 16px">
+    <tr>
+      <td align="center">
+        <table role="presentation" width="100%" cellspacing="0" cellpadding="0" style="max-width:600px;background:#1d1115;border:1px solid #3b232a;border-radius:16px;overflow:hidden">
+          <tr>
+            <td style="padding:24px 28px;background:linear-gradient(120deg,#c8102e,#f59e0b,#7c3aed);color:#ffffff">
+              <div style="font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;opacity:.95">RR Plays Store · Order Confirmed</div>
+              <h1 style="margin:8px 0 0;font-size:24px;line-height:1.25">We&rsquo;ve got your order, {{customer_name}}!</h1>
+            </td>
+          </tr>
+          <tr>
+            <td style="padding:24px 28px;font-size:15px;line-height:1.6;color:#f1e4e7">
+              <p style="margin:0 0 14px">Thanks for shopping at <strong>RR Plays Store</strong>! Your order <strong>#{{order_id}}</strong> is confirmed and has been queued for warehouse dispatch.</p>
+              <table role="presentation" width="100%" cellspacing="0" cellpadding="0" style="margin:18px 0;background:#150c0f;border:1px solid #3b232a;border-radius:12px">
+                <tr>
+                  <td style="padding:16px 18px;font-size:13px;line-height:1.6;color:#d0bcc1">
+                    <strong style="color:#fcd34d;display:block;margin-bottom:6px">Order &amp; Shipping Details</strong>
+                    Order ID: <strong>#{{order_id}}</strong><br>
+                    Order Date: {{order_date}}<br>
+                    Items: {{items_summary}}<br>
+                    Shipping Method: {{shipping_tier}} ({{carrier_name}})<br>
+                    Destination: {{shipping_address}}{{#co_recipient}} (c/o {{co_recipient}}){{/co_recipient}}<br>
+                    Estimated Dispatch: {{dispatch_window_days}} business days<br>
+                    Estimated Delivery Window: <strong>{{eta_window_days}} business days</strong>
+                  </td>
+                </tr>
+              </table>
+              <table role="presentation" width="100%" cellspacing="0" cellpadding="0" style="margin:16px 0;background:#150c0f;border:1px solid #3b232a;border-radius:12px">
+                <tr>
+                  <td style="padding:14px 18px;font-size:13px;line-height:1.65;color:#f1e4e7">
+                    <strong style="color:#fcd34d;display:block;margin-bottom:6px">Payment Summary ({{currency}})</strong>
+                    Items Subtotal: {{subtotal_formatted}}<br>
+                    Shipping ({{shipping_tier}}): {{shipping_formatted}}<br>
+                    Handling Fee: {{handling_formatted}}<br>
+                    {{vat_label}}: {{vat_formatted}}<br>
+                    <strong style="color:#fcd34d;font-size:15px">Total Paid: {{grand_total_formatted}}</strong>
+                  </td>
+                </tr>
+              </table>
+              <p style="margin:0 0 14px">You&rsquo;ll receive your live tracking number as soon as your package leaves the warehouse.</p>
+              <p style="margin:18px 0 0">See you on the next stream!<br><strong>— Ray, RR Plays Store</strong></p>
+            </td>
+          </tr>
+          <tr>
+            <td style="padding:16px 28px;background:#140b0e;border-top:1px solid #3b232a;font-size:12px;line-height:1.5;color:#b8a3a8">
+              RR Plays Store · <a href="https://apeloff1.github.io/rr-plays-network/shop/" style="color:#fcd34d;text-decoration:none">apeloff1.github.io/rr-plays-network/shop/</a>
+            </td>
+          </tr>
+        </table>
+      </td>
+    </tr>
+  </table>
+<script data-goatcounter="https://rrplays.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>

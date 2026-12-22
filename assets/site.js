@@ -691,8 +691,8 @@ if (evEl) {
   var SPIDER_HUBS = [
     ["Home", R + "/"],
     ["Gear Hub", R + "/gear/"],
-    ["Reseller Shop", R + "/shop/reseller/"],
-    ["Retro Shop", R + "/shop/retro/"],
+    ["Switch 2 Store", R + "/shop/switch-2/"],
+    ["Retro Store", R + "/shop/retro/"],
     ["Global (45k Cities)", R + "/global/cities/"],
     ["NZ Release Cascade", R + "/global/release-cascade/"],
     ["Retro + Forum", R + "/retro/"],
@@ -769,13 +769,13 @@ if (evEl) {
     wrap.className = "rr-ad-mobile-strip";
     wrap.setAttribute("aria-label", "Featured RR Plays Shops");
     wrap.innerHTML =
-      '<a class="rr-ad-mobile-card reseller" href="' + esc(R + "/shop/reseller/") + '">' +
-        '<span class="rr-ad-kicker" style="color:#ff8a7e">OFFICIAL RESELLER SHOP · IN WAREHOUSE</span>' +
+      '<a class="rr-ad-mobile-card switch2" href="' + esc(R + "/shop/switch-2/") + '">' +
+        '<span class="rr-ad-kicker" style="color:#ff8a7e">SWITCH 2 STORE · IN WAREHOUSE</span>' +
         '<strong>Switch 2 Gear, Nintendo Plushies, TCG Cards &amp; Stationery &rarr;</strong>' +
-        '<span>Direct Merchant-of-Record fulfillment, live Mail/Parcel/Express calculator &amp; Support the Stream merch.</span>' +
+        '<span>In-warehouse Switch 2 gear, official plushies, TCG, stationery, live Mail/Parcel/Express calculator &amp; Support the Stream merch.</span>' +
       '</a>' +
       '<a class="rr-ad-mobile-card retro" href="' + esc(R + "/shop/retro/") + '">' +
-        '<span class="rr-ad-kicker" style="color:#C4B5FD">RETRO NINTENDO SHOP · IN WAREHOUSE</span>' +
+        '<span class="rr-ad-kicker" style="color:#C4B5FD">RETRO STORE · IN WAREHOUSE</span>' +
         '<strong>NSO Classic Pads, 4K Scalers, Rare Merch &amp; Collector Cases &rarr;</strong>' +
         '<span>Strictly verified in-warehouse stock, realistic dispatch ETAs, c/o addressing &amp; Support the Stream merch.</span>' +
       '</a>';
@@ -802,8 +802,8 @@ if (evEl) {
 
   function bootRails(){
     if (!d.body) return;
-    buildRail("left", "Reseller Shop", "Official Switch 2 Gear", "Shop Switch 2", R + "/shop/reseller/", FALLBACK_RESELLER, R + "/data/shop-reseller.json");
-    buildRail("right", "Retro Shop", "Retro Nintendo Vault", "Shop Retro", R + "/shop/retro/", FALLBACK_RETRO, R + "/data/shop-retro.json");
+    buildRail("left", "Switch 2 Store", "Switch 2 &amp; Official Merch", "Shop Switch 2", R + "/shop/switch-2/", FALLBACK_RESELLER, R + "/data/shop-reseller.json");
+    buildRail("right", "Retro Store", "Retro Nintendo Vault", "Shop Retro", R + "/shop/retro/", FALLBACK_RETRO, R + "/data/shop-retro.json");
     injectMobileStrip();
     injectSpiderweb();
   }
