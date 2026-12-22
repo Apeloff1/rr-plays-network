@@ -676,16 +676,16 @@ if (evEl) {
   var esc = function(s){ return String(s).replace(/[&<>"']/g, function(c){ return ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"})[c]; }); };
 
   var FALLBACK_RESELLER = [
-    { name: "Switch 2 GameChat Camera", price_display: "$54.99 MSRP", merchant: "Official Nintendo", fulfillment_tier: "Local Fast-Ship" },
-    { name: "Switch 2 Pro Controller", price_display: "$84.99 MSRP", merchant: "Official Nintendo", fulfillment_tier: "Local Fast-Ship" },
-    { name: "Elgato Game Capture 4K S", price_display: "$159.99", merchant: "Elgato Official", fulfillment_tier: "Global" },
-    { name: "SanDisk microSD Express", price_display: "$59.99+", merchant: "SanDisk Official", fulfillment_tier: "Global" }
+    { name: "Switch 2 GameChat Camera", price_display: "$63.24", merchant: "Official Nintendo Store", fulfillment_tier: "Local Fast-Ship" },
+    { name: "Switch 2 Pro Controller", price_display: "$97.74", merchant: "Official Nintendo Store", fulfillment_tier: "Local Fast-Ship" },
+    { name: "Pokémon Center Pikachu Plush", price_display: "$34.49", merchant: "Pokémon Center Official", fulfillment_tier: "Continental" },
+    { name: "Pokémon TCG Elite Trainer Box", price_display: "$57.49", merchant: "Pokémon Center Official", fulfillment_tier: "Continental" }
   ];
   var FALLBACK_RETRO = [
-    { name: "NSO Classic Wireless Pads", price_display: "$49.99 – $64.99", merchant: "Official Nintendo", fulfillment_tier: "Local Fast-Ship" },
-    { name: "Analogue FPGA Consoles", price_display: "$219.99+", merchant: "Analogue Official", fulfillment_tier: "Global" },
-    { name: "RetroTINK 4K & 5X-Pro", price_display: "$325.00+", merchant: "RetroTINK Official", fulfillment_tier: "Global" },
-    { name: "RetroProtection PET Cases", price_display: "$12.99+", merchant: "RetroProtection", fulfillment_tier: "Continental" }
+    { name: "NSO Classic Wireless Pads", price_display: "$63.24", merchant: "Official Nintendo Store", fulfillment_tier: "Local Fast-Ship" },
+    { name: "RetroTINK 4K & 5X-Pro", price_display: "$373.75", merchant: "RetroTINK Official", fulfillment_tier: "Global" },
+    { name: "Sitting Cuties Classic Plush", price_display: "$19.54", merchant: "Pokémon Center Official", fulfillment_tier: "Continental" },
+    { name: "RetroProtection PET Cases", price_display: "$22.99", merchant: "RetroProtection Official", fulfillment_tier: "Continental" }
   ];
 
   var SPIDER_HUBS = [
@@ -719,7 +719,7 @@ if (evEl) {
       '<div class="rr-ad-kicker"><span>' + esc(kicker) + '</span><span>LIVE</span></div>' +
       '<p class="rr-ad-title">' + esc(title) + '</p>' +
       '<div class="rr-ad-item" data-rr-rail-slot></div>' +
-      '<a class="rr-ad-cta" href="' + esc(href) + '">' + esc(ctaText) + ' &rarr;</a>';
+      '<a class="rr-ad-cta rr-shop-btn-glow" href="' + esc(href) + '">' + esc(ctaText) + ' &rarr;</a>';
     d.body.appendChild(aside);
 
     var slot = aside.querySelector("[data-rr-rail-slot]");
@@ -770,14 +770,14 @@ if (evEl) {
     wrap.setAttribute("aria-label", "Featured RR Plays Shops");
     wrap.innerHTML =
       '<a class="rr-ad-mobile-card reseller" href="' + esc(R + "/shop/reseller/") + '">' +
-        '<span class="rr-ad-kicker" style="color:#ff8a7e">OFFICIAL RESELLER SHOP · IN STOCK</span>' +
-        '<strong>Switch 2 Consoles, GameChat Camera &amp; 4K60 Capture &rarr;</strong>' +
-        '<span>Weekly verified stock across official Nintendo &amp; Pro creator gear.</span>' +
+        '<span class="rr-ad-kicker" style="color:#ff8a7e">OFFICIAL RESELLER SHOP · IN WAREHOUSE</span>' +
+        '<strong>Switch 2 Gear, Nintendo Plushies, TCG Cards &amp; Stationery &rarr;</strong>' +
+        '<span>Direct Merchant-of-Record fulfillment, live Mail/Parcel/Express calculator &amp; Support the Stream merch.</span>' +
       '</a>' +
       '<a class="rr-ad-mobile-card retro" href="' + esc(R + "/shop/retro/") + '">' +
-        '<span class="rr-ad-kicker" style="color:#C4B5FD">RETRO NINTENDO SHOP · IN STOCK</span>' +
-        '<strong>NSO Classic Pads, FPGA Consoles &amp; Collector Vault &rarr;</strong>' +
-        '<span>Archival cartridge cases, 4K scalers, and official Nintendo lore books.</span>' +
+        '<span class="rr-ad-kicker" style="color:#C4B5FD">RETRO NINTENDO SHOP · IN WAREHOUSE</span>' +
+        '<strong>NSO Classic Pads, 4K Scalers, Rare Merch &amp; Collector Cases &rarr;</strong>' +
+        '<span>Strictly verified in-warehouse stock, realistic dispatch ETAs, c/o addressing &amp; Support the Stream merch.</span>' +
       '</a>';
     foot.parentNode.insertBefore(wrap, foot);
   }
@@ -811,4 +811,3 @@ if (evEl) {
   if (d.readyState === "loading") d.addEventListener("DOMContentLoaded", bootRails);
   else bootRails();
 })();
-

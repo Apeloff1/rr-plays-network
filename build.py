@@ -254,7 +254,7 @@ NL_UI = {
 NEWSLETTER_ENDPOINT = FIT   # the popup form posts to follow.it (see assets/site.js)
 NEWSLETTER_PAGE = BASE + "/newsletter/#subscribe"
 TODAY = datetime.now(timezone.utc)
-ASSET_V = "2026122105"
+ASSET_V = "2026122201"
 ACCOUNTS = [
  ("X", "https://x.com/RRendalsvik"), ("TikTok", "https://www.tiktok.com/@fenris1332"),
  ("YouTube", "https://www.youtube.com/@battlebrothers9934"), ("YouTube Kids", "https://www.youtube.com/@RRPlaysKids"),
@@ -533,10 +533,10 @@ def page(title, desc, canonical, body, crumbs, og_img=None, kind="website", grap
     graph = ld_base(crumbs) + [webpage] + (graph or [])
     root = f"{P}/" if lang == "en" else f"{P}/{lang}/"
     if lang == "en":
-        nav_items = [(u["home"], root, "home"), (u["news"], root + "news/", "news"), ("Videos", f"{P}/videos/", "videos"), ("Guides", f"{P}/guides/", "guides"), ("Releases", f"{P}/releases/", "releases"), ("Deals", f"{P}/deals/", "deals"), ("Gear", f"{P}/gear/", "gear"), ("Quiz", f"{P}/quiz/", "quiz")]
+        nav_items = [(u["home"], root, "home"), (u["news"], root + "news/", "news"), ("Videos", f"{P}/videos/", "videos"), ("Guides", f"{P}/guides/", "guides"), ("Releases", f"{P}/releases/", "releases"), ("Deals", f"{P}/deals/", "deals"), ("Gear", f"{P}/gear/", "gear"), ("Shop", f"{P}/shop/", "shop"), ("Quiz", f"{P}/quiz/", "quiz")]
     else:
         nav_items = [(u["home"], root, "home"), (u["series"], root + "#series", "series"), (u["news"], root + "news/", "news"), (u["newsletter"], root + "newsletter/", "newsletter")]
-    nav = "".join(f'<a href="{u2}"' + (' aria-current="page"' if section == k else "") + f">{E(n)}</a>" for n, u2, k in nav_items)
+    nav = "".join(f'<a href="{u2}"' + (' class="rr-shop-btn-glow"' if k == "shop" else "") + (' aria-current="page"' if section == k else "") + f">{E(n)}</a>" for n, u2, k in nav_items)
     feedlink = f'<link rel="alternate" type="application/rss+xml" title="{E(feed_title or title)}" href="{feed}">' if feed else ""
     robots = "index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1" if index else "noindex,follow"
     og_abs = og["abs"]
@@ -597,6 +597,7 @@ def page(title, desc, canonical, body, crumbs, og_img=None, kind="website", grap
 {feedlink}
 <script>window.RR={cfg}</script>
 <script src="{P}/assets/site.js?v={ASSET_V}" defer></script>
+<script src="{P}/assets/shop-2027.js?v={ASSET_V}" defer></script>
 {ld_script(graph)}
 </head>
 <body>
@@ -1220,8 +1221,47 @@ def build_root(fr_counts, news_counts, groups_by_fr, archive=None):
         ],
     }
 
+    home_sales_spot = (
+        "<section class='rr-home-sales-spot reveal' id='shop-spotlight' aria-labelledby='shop-spot-h'>"
+        "<div class='rr-sales-spot-head'>"
+        "<div><span class='ea-kicker'>2027 Dual-Storefront Showcase · Verified In-Warehouse Stock</span>"
+        "<h2 id='shop-spot-h'>RR Plays Official Switch 2 &amp; Retro Nintendo Shops</h2></div>"
+        "<div class='rr-sales-spot-ctas'>"
+        f"<a class='btn rr-shop-btn-glow' href='{P}/shop/reseller/'>Shop Switch 2 &amp; Merch &rarr;</a>"
+        f"<a class='btn rr-shop-btn-glow' href='{P}/shop/retro/'>Shop Retro Vault &rarr;</a>"
+        "<button type='button' class='btn ghost' data-rr-cart-open>Cart &amp; Calculator (<span data-rr-cart-count>0</span>)</button>"
+        "</div></div>"
+        "<div class='rr-spot-grid'>"
+        "<article class='rr-spot-card'>"
+        "<div class='rr-spot-card-top'><span class='ea-kicker'>Switch 2 Reseller</span><span class='shop-highlight'>In Warehouse</span></div>"
+        "<h3>Nintendo Switch 2 GameChat Camera (USB-C)</h3>"
+        "<p>Dispatches in 1–3 business days via Official Nintendo Store (MoR) · c/o addressing supported.</p>"
+        "<div class='rr-spot-card-foot'><strong data-rr-base-usd='54.99'>$63.24</strong>"
+        "<button type='button' class='btn' data-rr-add-cart='switch2-gamechat-camera' data-rr-name='Nintendo Switch 2 GameChat Camera (USB-C)' data-rr-shop='reseller' data-rr-base='54.99' data-rr-weight='0.32' data-rr-vendor='Official Nintendo Store (MoR)' data-rr-dmin='1' data-rr-dmax='3' data-rr-img='/rr-plays-network/assets/media/switch2-gamechat-camera/nintendo-switch-2-camera-box-official.jpg'>Add to Cart +</button></div></article>"
+        "<article class='rr-spot-card'>"
+        "<div class='rr-spot-card-top'><span class='ea-kicker'>Official Nintendo Merch</span><span class='shop-highlight'>Official Plush</span></div>"
+        "<h3>Pokémon Center Official Pikachu Deluxe Plush</h3>"
+        "<p>Dispatches in 2–5 business days via Pokémon Center Official (MoR) · Mail, Parcel &amp; Express rates live.</p>"
+        "<div class='rr-spot-card-foot'><strong data-rr-base-usd='29.99'>$34.49</strong>"
+        "<button type='button' class='btn' data-rr-add-cart='pokemon-center-pikachu-plush' data-rr-name='Pokémon Center Official Pikachu Deluxe Plush (12 in)' data-rr-shop='reseller' data-rr-base='29.99' data-rr-weight='0.34' data-rr-vendor='Pokémon Center Official (MoR)' data-rr-dmin='2' data-rr-dmax='5' data-rr-img='/rr-plays-network/media/cards/pokemon/index.webp'>Add to Cart +</button></div></article>"
+        "<article class='rr-spot-card'>"
+        "<div class='rr-spot-card-top'><span class='ea-kicker'>Retro Nintendo Shop</span><span class='shop-highlight'>Official NSO</span></div>"
+        "<h3>Official NSO Classic Wireless Controllers</h3>"
+        "<p>Dispatches in 1–3 business days via Official Nintendo Store (MoR) · zero discontinued memorabilia.</p>"
+        "<div class='rr-spot-card-foot'><strong data-rr-base-usd='54.99'>$63.24</strong>"
+        "<button type='button' class='btn' data-rr-add-cart='nso-classic-controllers' data-rr-name='Official NSO Classic Wireless Controllers (NES / SNES / N64 / GameCube)' data-rr-shop='retro' data-rr-base='54.99' data-rr-weight='0.34' data-rr-vendor='Official Nintendo Store (MoR)' data-rr-dmin='1' data-rr-dmax='3' data-rr-img='/rr-plays-network/media/cards/mario/index.webp'>Add to Cart +</button></div></article>"
+        "<article class='rr-spot-card'>"
+        "<div class='rr-spot-card-top'><span class='ea-kicker'>Support the Stream</span><span class='shop-highlight'>Original Merch</span></div>"
+        "<h3>RR Plays Studio Heavyweight Hoodie</h3>"
+        "<p>Dispatches in 3–6 business days via Fourthwall (MoR) · direct print-on-demand fulfillment.</p>"
+        "<div class='rr-spot-card-foot'><strong data-rr-base-usd='58.00'>$66.70</strong>"
+        "<button type='button' class='btn' data-rr-add-cart='rrplays-studio-hoodie' data-rr-name='RR Plays Studio Heavyweight Hoodie (Ember Archive Edition)' data-rr-shop='reseller' data-rr-base='58.00' data-rr-weight='0.65' data-rr-vendor='Fourthwall (Merchant of Record)' data-rr-dmin='3' data-rr-dmax='6' data-rr-img='/rr-plays-network/media/cards/home.jpg'>Add to Cart +</button></div></article>"
+        "</div></section>"
+    )
+
     body = [
         f"<section class='ea-bento' aria-label='Featured Switch 2 coverage'>{hero_card}{trending_rail}{spotlights}</section>",
+        home_sales_spot,
         showcase_html,
         "<section class='ea-section reveal' id='toolkit' aria-labelledby='toolkit-h'>"
         "<div class='ea-showcase-head'><div><span class='ea-kicker'>Built for Daily Play &amp; Streams · By Ray</span>"

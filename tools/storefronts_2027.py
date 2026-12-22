@@ -1,14 +1,10 @@
 #!/usr/bin/env python3
 """RR Plays Network — 2027 Storefronts Generator (/shop/, /shop/reseller/, /shop/retro/).
 
-Reads verified live catalogs:
+Reads verified live in-warehouse catalogs:
   - data/shop-reseller.json -> shop/reseller/index.html
   - data/shop-retro.json    -> shop/retro/index.html
   - dual landing hub        -> shop/index.html
-
-Strictly renders ONLY items with stock_status == "in_stock" (zero out-of-stock or
-discontinued listings shown). Uniform Ember Archive 2027 design, valid Store + ItemList
-+ BreadcrumbList JSON-LD, explicit image width/height, zero forbidden prose.
 """
 
 from __future__ import annotations
@@ -24,6 +20,7 @@ REPO = Path(__file__).resolve().parent.parent
 BASE_URL = "https://apeloff1.github.io/rr-plays-network"
 ROOT_PATH = "/rr-plays-network"
 E = html.escape
+ITEM_FACTOR = 1.15
 
 NL_CFG = json.dumps({
     "nlEndpoint": "https://api.follow.it/subscription-form/T3d1ZW5GQkh6WEUzLzlkRGNPTnFDY0xEdGhwOTRFa09NZFl4dytFYk42bm1VOEZNeTh6VWxRSVFPVWRpZjc4a0RQOU1BaVRCL2RrSzg2NjQ0Y0E1dnZ2NzIyQitTQXMzeVd3VWk4NEZ4dXhDdjZvY0VKTmpSMjRyWlYxejRnT3p8SDludW4rR0U4Sm11T1B0bTcweExzOXVOb0Jqdm5iZ1czZXJGNU5YOTNRaz0=/8",
@@ -52,7 +49,7 @@ def detect_asset_version() -> str:
         m = re.search(r"assets/site\.css\?v=([0-9A-Za-z_-]+)", idx.read_text(encoding="utf-8", errors="replace"))
         if m:
             return m.group(1)
-    return "2026122105"
+    return "2026122201"
 
 
 def load_json(path: Path) -> dict[str, Any]:
@@ -70,6 +67,11 @@ def tier_badge_class(tier: str) -> str:
     return "tier-global"
 
 
+def display_usd(it: dict[str, Any]) -> float:
+    base = float(it.get("base_price_usd") or 0)
+    return round(base * ITEM_FACTOR, 2)
+
+
 def render_shell(
     *,
     title: str,
@@ -83,19 +85,21 @@ def render_shell(
     canon = f"{BASE_URL}{canonical_path}"
     ld_str = json.dumps(json_ld, ensure_ascii=False, separators=(",", ":"))
     nav_links = [
-        ("Home", f"{ROOT_PATH}/"),
-        ("Gear", f"{ROOT_PATH}/gear/"),
-        ("Reseller Shop", f"{ROOT_PATH}/shop/reseller/"),
-        ("Retro Shop", f"{ROOT_PATH}/shop/retro/"),
-        ("Global", f"{ROOT_PATH}/global/"),
-        ("Retro Hub", f"{ROOT_PATH}/retro/"),
-        ("News", f"{ROOT_PATH}/news/"),
-        ("Network", f"{ROOT_PATH}/network/"),
+        ("Home", f"{ROOT_PATH}/", False),
+        ("Shop Hub", f"{ROOT_PATH}/shop/", True),
+        ("Reseller Shop", f"{ROOT_PATH}/shop/reseller/", False),
+        ("Retro Shop", f"{ROOT_PATH}/shop/retro/", False),
+        ("Gear", f"{ROOT_PATH}/gear/", False),
+        ("Retro Hub", f"{ROOT_PATH}/retro/", False),
+        ("News", f"{ROOT_PATH}/news/", False),
+        ("Network", f"{ROOT_PATH}/network/", False),
     ]
-    nav_html = "".join(
-        f'<a href="{href}"{" aria-current=\"page\"" if active_nav == label else ""}>{E(label)}</a>'
-        for label, href in nav_links
-    )
+    nav_parts = []
+    for label, href, is_glow in nav_links:
+        cls = ' class="rr-shop-btn-glow"' if is_glow else ""
+        cur = ' aria-current="page"' if active_nav == label else ""
+        nav_parts.append(f'<a{cls} href="{href}"{cur}>{E(label)}</a>')
+    nav_html = "".join(nav_parts)
     return f"""<!doctype html>
 <html lang="en" data-root="{ROOT_PATH}" data-theme="dark">
 <head>
@@ -122,16 +126,18 @@ def render_shell(
 <link rel="me" href="https://x.com/RRendalsvik">
 <script>window.RR={NL_CFG}</script>
 <script src="{ROOT_PATH}/assets/site.js?v={asset_v}" defer></script>
+<script src="{ROOT_PATH}/assets/shop-2027.js?v={asset_v}" defer></script>
 <script type="application/ld+json">{ld_str}</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="top">
   <div class="wrap top-in">
-    <a class="brand" href="{ROOT_PATH}/">RR Plays</a>
-    <nav class="nav" aria-label="Primary">{nav_html}</nav>
-    <div class="top-actions">
-      <button class="icon-btn" type="button" data-theme-toggle aria-label="Switch theme" title="Switch theme">◐</button>
+    <a class="brand" href="{ROOT_PATH}/"><span class="brand-mark" aria-hidden="true">RR</span><span class="bt">RR Plays</span></a>
+    <nav class="mainnav" aria-label="Primary">{nav_html}</nav>
+    <div class="tools top-actions">
+      <button class="ibtn rr-cart-trigger" type="button" data-rr-cart-open aria-label="Open shopping cart"><span aria-hidden="true">🛒</span><span class="rr-cart-badge" data-rr-cart-count>0</span></button>
+      <button class="ibtn" type="button" data-theme-toggle aria-label="Switch theme" title="Switch theme">◐</button>
     </div>
   </div>
 </header>
@@ -139,10 +145,11 @@ def render_shell(
 {body_html}
 </main>
 <footer class="foot">
+  <div class="ea-foot-disclaimer"><div class="wrap"><p><strong>Unofficial Nintendo Fan Site &amp; Fulfillment Notice:</strong> RR Plays is an independent, all-ages Nintendo Switch 2 news, video, and storefront hub run by Ray — not affiliated with, endorsed by, or sponsored by Nintendo Co., Ltd. Official Nintendo items ship directly from licensed Merchant-of-Record retail warehouses; original RR Plays Support the Stream merch ships directly from print-on-demand Merchant-of-Record partners (Fourthwall, Spreadshop, Spring). Partners handle fulfillment, VAT, and returns.</p></div></div>
   <div class="wrap">
-    <p class="sources"><strong>Disclosure &amp; Fulfillment:</strong> All storefront listings link directly to verified official manufacturers and authorized partner merchants. Every listing is checked weekly so out-of-stock or discontinued hardware is removed promptly from the active catalog. RR Plays is an independent, unofficial Nintendo fan site by Ray — not affiliated with, sponsored by, or endorsed by Nintendo Co., Ltd.</p>
-    <p class="sources" style="margin-top:.6rem">
+    <p class="sources" style="margin-top:.8rem">
       <a href="{ROOT_PATH}/">Home</a> ·
+      <a href="{ROOT_PATH}/shop/">Shop Hub</a> ·
       <a href="{ROOT_PATH}/shop/reseller/">Reseller Shop</a> ·
       <a href="{ROOT_PATH}/shop/retro/">Retro Shop</a> ·
       <a href="{ROOT_PATH}/gear/">Gear Hub</a> ·
@@ -157,6 +164,7 @@ def render_shell(
   var chips = document.querySelectorAll('[data-shop-filter]');
   var cards = document.querySelectorAll('[data-shop-card]');
   var status = document.querySelector('[data-shop-status]');
+  var streamSec = document.querySelector('[data-stream-section]');
   if(!chips.length || !cards.length) return;
   function apply(cat){{
     var shown = 0;
@@ -164,11 +172,15 @@ def render_shell(
       c.setAttribute('aria-pressed', String(c.getAttribute('data-shop-filter') === cat));
     }});
     cards.forEach(function(card){{
-      var ok = cat === 'all' || card.getAttribute('data-shop-cat') === cat;
+      var cCat = card.getAttribute('data-shop-cat');
+      var ok = cat === 'all' || cCat === cat;
       card.hidden = !ok;
       if(ok) shown++;
     }});
-    if(status) status.textContent = 'Showing ' + shown + ' verified in-stock items';
+    if(streamSec){{
+      streamSec.hidden = (cat !== 'all' && cat !== 'support-stream');
+    }}
+    if(status) status.textContent = 'Showing ' + shown + ' verified in-warehouse items';
   }}
   chips.forEach(function(c){{
     c.addEventListener('click', function(){{ apply(c.getAttribute('data-shop-filter')); }});
@@ -178,6 +190,70 @@ def render_shell(
 </body>
 </html>
 """
+
+
+def render_card(it: dict[str, Any], shop_slug: str, pos: int) -> tuple[str, dict[str, Any]]:
+    img = it.get("image") or f"{ROOT_PATH}/media/cards/home.jpg"
+    iw = int(it.get("image_w") or 1200)
+    ih = int(it.get("image_h") or 630)
+    tier = it.get("fulfillment_tier") or "Global"
+    tcls = tier_badge_class(tier)
+    base_usd = float(it.get("base_price_usd") or 19.99)
+    shown_usd = display_usd(it)
+    weight_kg = float(it.get("weight_kg") or 0.35)
+    dmin = int(it.get("dispatch_days_min") or 2)
+    dmax = int(it.get("dispatch_days_max") or 4)
+    vendor_mor = it.get("vendor_mor") or it.get("merchant") or "Verified Partner (MoR)"
+    review_btn = ""
+    if it.get("review_url"):
+        rlbl = it.get("review_label") or "Read Review"
+        review_btn = f'<a class="btn ghost" href="{E(it["review_url"])}">{E(rlbl)} &rarr;</a>'
+    price_str = "$" + f"{shown_usd:.2f}"
+    card_html = (
+        f'<article class="ea-card shop-card" data-shop-card data-shop-cat="{E(it.get("category", "all"))}">'
+        f'<div class="shop-card-media">'
+        f'<img src="{E(img)}" alt="{E(it["name"])}" width="{iw}" height="{ih}" loading="{"eager" if pos <= 3 else "lazy"}" decoding="async">'
+        f'<div class="shop-card-pills">'
+        f'<span class="shop-stock-pill">● In Warehouse</span>'
+        f'<span class="shop-tier-pill {tcls}">{E(tier)}</span>'
+        f'</div></div>'
+        f'<div class="shop-card-body">'
+        f'<div class="shop-card-meta"><span class="ea-kicker">{E(it.get("category_label", ""))}</span>'
+        f'<span class="shop-highlight">{E(it.get("highlight_tag", "Verified"))}</span></div>'
+        f'<h3>{E(it["name"])}</h3>'
+        f'<p class="shop-summary">{E(it.get("summary", ""))}</p>'
+        f'<div class="shop-dispatch-line"><strong>Dispatches in {dmin}–{dmax} business days</strong> · Direct via {E(vendor_mor)} · c/o supported</div>'
+        f'<div class="shop-price-row">'
+        f'<strong data-rr-base-usd="{base_usd:.2f}">{price_str}</strong>'
+        f'<span class="sources">{E(it.get("merchant", ""))}</span></div>'
+        f'<div class="shop-card-actions">'
+        f'<button type="button" class="btn" data-rr-add-cart="{E(it["id"])}" '
+        f'data-rr-name="{E(it["name"])}" data-rr-shop="{E(shop_slug)}" '
+        f'data-rr-base="{base_usd:.2f}" data-rr-weight="{weight_kg:.2f}" '
+        f'data-rr-vendor="{E(vendor_mor)}" data-rr-dmin="{dmin}" data-rr-dmax="{dmax}" '
+        f'data-rr-img="{E(img)}">Add to Cart +</button>'
+        f'<a class="btn ghost" href="{E(it["merchant_url"])}" target="_blank" rel="noopener sponsored">Partner &rarr;</a>'
+        f'{review_btn}</div></div></article>'
+    )
+    ld_item = {
+        "@type": "ListItem",
+        "position": pos,
+        "item": {
+            "@type": "Product",
+            "name": it["name"],
+            "description": it.get("summary", ""),
+            "image": f"{BASE_URL}{img.replace(ROOT_PATH, '')}" if img.startswith(ROOT_PATH) else img,
+            "brand": {"@type": "Brand", "name": it.get("merchant", "Official Partner")},
+            "offers": {
+                "@type": "Offer",
+                "url": it["merchant_url"],
+                "availability": "https://schema.org/InStock",
+                "priceCurrency": "USD",
+                "price": f"{shown_usd:.2f}",
+            },
+        },
+    }
+    return card_html, ld_item
 
 
 def render_storefront_page(
@@ -196,6 +272,8 @@ def render_storefront_page(
     asset_v: str,
 ) -> str:
     items = [it for it in data.get("items", []) if it.get("stock_status") == "in_stock"]
+    catalog_items = [it for it in items if not it.get("is_stream_merch")]
+    stream_items = [it for it in items if it.get("is_stream_merch")]
     categories = data.get("categories", [{"id": "all", "label": "All In-Stock"}])
     updated_raw = data.get("updated_utc") or dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds")
     updated_date = updated_raw[:10]
@@ -205,56 +283,20 @@ def render_storefront_page(
         for idx, c in enumerate(categories)
     )
 
-    cards_html = []
-    ld_items = []
-    for pos, it in enumerate(items, start=1):
-        img = it.get("image") or f"{ROOT_PATH}/media/cards/home.jpg"
-        iw = int(it.get("image_w") or 1200)
-        ih = int(it.get("image_h") or 630)
-        tier = it.get("fulfillment_tier") or "Global"
-        tcls = tier_badge_class(tier)
-        review_btn = ""
-        if it.get("review_url"):
-            rlbl = it.get("review_label") or "Read Hands-On Review"
-            review_btn = f'<a class="btn ghost" href="{E(it["review_url"])}">{E(rlbl)} &rarr;</a>'
-
-        cards_html.append(
-            f'<article class="ea-card shop-card" data-shop-card data-shop-cat="{E(it.get("category", "all"))}">'
-            f'<div class="shop-card-media">'
-            f'<img src="{E(img)}" alt="{E(it["name"])}" width="{iw}" height="{ih}" loading="{"eager" if pos <= 3 else "lazy"}" decoding="async">'
-            f'<span class="shop-stock-pill">● In Stock</span>'
-            f'<span class="shop-tier-pill {tcls}">{E(tier)}</span>'
-            f'</div>'
-            f'<div class="shop-card-body">'
-            f'<div class="shop-card-meta"><span class="ea-kicker">{E(it.get("category_label", ""))}</span>'
-            f'<span class="shop-highlight">{E(it.get("highlight_tag", "Verified"))}</span></div>'
-            f'<h3>{E(it["name"])}</h3>'
-            f'<p class="shop-summary">{E(it.get("summary", ""))}</p>'
-            f'<div class="shop-price-row"><strong>{E(it.get("price_display", "Check Price"))}</strong>'
-            f'<span class="sources">{E(it.get("merchant", ""))}</span></div>'
-            f'<div class="shop-card-actions">'
-            f'<a class="btn" href="{E(it["merchant_url"])}" target="_blank" rel="noopener sponsored">Check Live Stock &rarr;</a>'
-            f'{review_btn}'
-            f'</div>'
-            f'</div></article>'
-        )
-        ld_items.append({
-            "@type": "ListItem",
-            "position": pos,
-            "item": {
-                "@type": "Product",
-                "name": it["name"],
-                "description": it.get("summary", ""),
-                "image": f"{BASE_URL}{img.replace(ROOT_PATH, '')}" if img.startswith(ROOT_PATH) else img,
-                "brand": {"@type": "Brand", "name": it.get("merchant", "Official Partner")},
-                "offers": {
-                    "@type": "Offer",
-                    "url": it["merchant_url"],
-                    "availability": "https://schema.org/InStock",
-                    "priceCurrency": "USD",
-                },
-            },
-        })
+    catalog_cards: list[str] = []
+    stream_cards: list[str] = []
+    ld_items: list[dict[str, Any]] = []
+    pos = 0
+    for it in catalog_items:
+        pos += 1
+        ch, ldi = render_card(it, shop_slug, pos)
+        catalog_cards.append(ch)
+        ld_items.append(ldi)
+    for it in stream_items:
+        pos += 1
+        ch, ldi = render_card(it, shop_slug, pos)
+        stream_cards.append(ch)
+        ld_items.append(ldi)
 
     body_html = f"""
 <section class="hero shop-hero">
@@ -262,32 +304,57 @@ def render_storefront_page(
   <h1>{E(heading_main)} <span class="accent">{E(heading_accent)}</span></h1>
   <p class="lead">{E(lead)}</p>
   <div class="shop-kpi-bar" role="region" aria-label="Storefront verification status">
-    <div class="shop-kpi"><strong>{len(items)}</strong><span>Verified In-Stock Listings</span></div>
-    <div class="shop-kpi"><strong>0</strong><span>Out-of-Stock Shown</span></div>
-    <div class="shop-kpi"><strong>{archived_count}</strong><span>Archived / Resting SKUs</span></div>
-    <div class="shop-kpi"><strong>{E(updated_date)}</strong><span>Latest Stock Audit</span></div>
+    <div class="shop-kpi"><strong>{len(items)}</strong><span>In-Warehouse SKUs</span></div>
+    <div class="shop-kpi"><strong>0</strong><span>Discontinued Shown</span></div>
+    <div class="shop-kpi"><strong>Direct MoR</strong><span>Zero Repackaging</span></div>
+    <div class="shop-kpi"><strong>{E(updated_date)}</strong><span>Warehouse Audit</span></div>
   </div>
-  <div style="display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.1rem">
-    <a class="btn" href="{companion_href}">{E(companion_label)} &rarr;</a>
-    <a class="btn ghost" href="{ROOT_PATH}/gear/">Official Switch 2 Gear Hub &rarr;</a>
-    <a class="btn ghost" href="{ROOT_PATH}/accessories/switch-2-gamechat-camera-review/">GameChat Camera 25k Review &rarr;</a>
+  <div style="display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.15rem;align-items:center">
+    <a class="btn rr-shop-btn-glow" href="{companion_href}">{E(companion_label)} &rarr;</a>
+    <button type="button" class="btn ghost" data-rr-cart-open>Open Cart &amp; Shipping Calculator &rarr;</button>
+    <a class="btn ghost" href="#support-the-stream">Support the Stream Merch &darr;</a>
   </div>
 </section>
+
+<section class="rr-inline-calc" data-rr-inline-calc aria-label="Live order and shipping calculator"></section>
 
 <section class="ea-section" aria-label="Filter catalog">
   <div class="shop-filter-bar">
     {chips_html}
-    <span class="sources" data-shop-status style="margin-left:auto;align-self:center">Showing {len(items)} verified in-stock items</span>
+    <span class="sources" data-shop-status style="margin-left:auto;align-self:center">Showing {len(items)} verified in-warehouse items</span>
   </div>
   <div class="shop-grid">
-    {"".join(cards_html)}
+    {"".join(catalog_cards)}
   </div>
 </section>
 
-<section class="ea-card" style="padding:1.35rem;margin-top:2rem">
-  <span class="ea-kicker">2027 Storefront Standard · Zero Manual Handling</span>
-  <h2 style="margin-top:.35rem">How Our Catalog Stays Current</h2>
-  <p style="margin-top:.5rem;color:var(--muted)">Every item in this storefront links directly to verified official manufacturers or authorized fulfillment partners across Local Fast-Ship, Continental, and Global tiers. Weekly stock checks remove any discontinued or sold-out hardware cleanly from the public shelf, and weekly catalog sweeps bring newly released Switch 2 gear, special editions, and retro hardware right into view.</p>
+<section class="shop-stream-section" id="support-the-stream" data-stream-section aria-labelledby="stream-merch-h">
+  <div class="shop-stream-head">
+    <div>
+      <span class="ea-kicker">Original RR Plays Designs · Print-on-Demand Merchant of Record</span>
+      <h2 id="stream-merch-h" style="margin:.25rem 0 0">Support the Stream</h2>
+      <p style="margin:.35rem 0 0;color:var(--muted);max-width:68ch">Ray&rsquo;s own original RR Plays studio gear — hoodies, tees, mugs, desk mats, stickers, and notebooks. Fulfilled directly by Fourthwall, Spreadshop, and Spring (Merchant of Record) under the exact same shipping, VAT, and handling terms.</p>
+    </div>
+    <button type="button" class="btn rr-shop-btn-glow" data-rr-cart-open>View Cart (<span data-rr-cart-count>0</span>)</button>
+  </div>
+  <div class="shop-grid">
+    {"".join(stream_cards)}
+  </div>
+</section>
+
+<section class="shop-trust-banner" aria-label="Fulfillment, shipping and checkout notice">
+  <div class="shop-trust-item">
+    <strong>Direct Merchant-of-Record Fulfillment</strong>
+    <span>Every order ships directly from licensed official retail or print-on-demand Merchant-of-Record warehouses. Partners handle fulfillment, destination VAT, and returns with zero third-party repackaging.</span>
+  </div>
+  <div class="shop-trust-item">
+    <strong>Realistic Send Times &amp; c/o Addressing</strong>
+    <span>Each card lists vendor warehouse dispatch times (1–6 business days) combined with live Mail, Parcel, or Express transit windows. Optional c/o recipient lines are supported where destination carriers permit.</span>
+  </div>
+  <div class="shop-trust-item">
+    <strong>Checkout Payment Gate Active</strong>
+    <span>Build your cart and calculate your complete estimated total (items, shipping, flat €5.00 handling fee, and destination VAT) now. Orders are held until payment processing goes live.</span>
+  </div>
 </section>
 """
 
@@ -306,7 +373,7 @@ def render_storefront_page(
             {
                 "@type": "ItemList",
                 "@id": f"{BASE_URL}/shop/{shop_slug}/#catalog",
-                "name": f"{data.get('shop_name', title)} Active In-Stock Catalog",
+                "name": f"{data.get('shop_name', title)} Active In-Warehouse Catalog",
                 "numberOfItems": len(ld_items),
                 "itemListElement": ld_items,
             },
@@ -335,23 +402,31 @@ def render_storefront_page(
 def render_shop_hub(reseller_count: int, retro_count: int, asset_v: str) -> str:
     body_html = f"""
 <section class="hero shop-hero">
-  <span class="ea-kicker">RR Plays 2027 Verified Storefronts · Zero Out-of-Stock Listings</span>
-  <h1>Official Reseller <span class="accent">&amp; Retro Nintendo Shops</span></h1>
-  <p class="lead">Two curated, partner-fulfilled storefronts checked weekly for live availability and refreshed weekly with new Nintendo Switch 2 releases, special editions, capture gear, and classic retro hardware.</p>
+  <span class="ea-kicker">RR Plays 2027 Verified Dual Storefronts · Strictly In-Warehouse Stock</span>
+  <h1>Official Switch 2 Reseller <span class="accent">&amp; Retro Nintendo Shops</span></h1>
+  <p class="lead">Two curated, Merchant-of-Record storefronts stocked with verified in-warehouse Switch 2 hardware, official &amp; rare Nintendo plushies, trading cards, notebooks, coloring books, diaries, and original Support the Stream merch — zero discontinued memorabilia.</p>
+  <div style="display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.15rem">
+    <a class="btn rr-shop-btn-glow" href="{ROOT_PATH}/shop/reseller/">Enter Switch 2 Reseller Shop ({reseller_count}) &rarr;</a>
+    <a class="btn rr-shop-btn-glow" href="{ROOT_PATH}/shop/retro/">Enter Retro Nintendo Shop ({retro_count}) &rarr;</a>
+    <button type="button" class="btn ghost" data-rr-cart-open>Open Cart &amp; Calculator</button>
+  </div>
 </section>
+
+<section class="rr-inline-calc" data-rr-inline-calc aria-label="Live order and shipping calculator"></section>
+
 <section class="ea-section">
-  <div class="shop-grid" style="grid-template-columns:repeat(auto-fit,minmax(300px,1fr))">
+  <div class="shop-grid" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,310px),1fr))">
     <article class="ea-card shop-card" style="padding:1.5rem">
-      <span class="ea-kicker">Left Rail Spotlight · Switch 2 &amp; Pro Gear</span>
+      <span class="ea-kicker">Switch 2 Hardware · Official Merch · TCG · Support the Stream</span>
       <h2 style="margin-top:.35rem">Official Switch 2 Reseller Shop</h2>
-      <p style="margin-top:.5rem;color:var(--muted)">{reseller_count} live in-stock Switch 2 systems, GameChat Camera, Pro Controller 2, Joy-Con 2 pairs, microSD Express storage, amiibo waves, and 4K60 capture cards.</p>
-      <div style="margin-top:1.1rem"><a class="btn" href="{ROOT_PATH}/shop/reseller/">Enter Reseller Shop &rarr;</a></div>
+      <p style="margin-top:.5rem;color:var(--muted)">{reseller_count} live in-warehouse Switch 2 consoles, GameChat Camera, Pro Controller 2, microSD Express, 4K60 capture gear, Pokémon/Kirby/Mario/Zelda plushies, TCG boxes, amiibo cards, official notebooks, coloring books, diaries, and Support the Stream merch.</p>
+      <div style="margin-top:1.1rem"><a class="btn rr-shop-btn-glow" href="{ROOT_PATH}/shop/reseller/">Shop Switch 2 &amp; Merch &rarr;</a></div>
     </article>
     <article class="ea-card shop-card" style="padding:1.5rem">
-      <span class="ea-kicker">Right Rail Spotlight · Classics &amp; Collector Vault</span>
+      <span class="ea-kicker">NSO Classics · 4K Scalers · Rare Merch · Support the Stream</span>
       <h2 style="margin-top:.35rem">Retro Nintendo Shop</h2>
-      <p style="margin-top:.5rem;color:var(--muted)">{retro_count} live in-stock NSO classic wireless controllers, FPGA consoles, 4K retro upscalers, archival PET cartridge protectors, and official Nintendo lore hardcovers.</p>
-      <div style="margin-top:1.1rem"><a class="btn" href="{ROOT_PATH}/shop/retro/">Enter Retro Shop &rarr;</a></div>
+      <p style="margin-top:.5rem;color:var(--muted)">{retro_count} live in-warehouse NSO wireless controllers, RetroTINK 4K scalers, archival PET cartridge cases, Sitting Cuties &amp; classic plushies, TCG tins, enamel pins, official lore hardcovers, coloring books, diaries, and Support the Stream merch.</p>
+      <div style="margin-top:1.1rem"><a class="btn rr-shop-btn-glow" href="{ROOT_PATH}/shop/retro/">Shop Retro &amp; Merch &rarr;</a></div>
     </article>
   </div>
 </section>
@@ -361,9 +436,9 @@ def render_shop_hub(reseller_count: int, retro_count: int, asset_v: str) -> str:
         "@graph": [
             {
                 "@type": "CollectionPage",
-                "name": "RR Plays Verified Shops",
+                "name": "RR Plays 2027 Verified Shops",
                 "url": f"{BASE_URL}/shop/",
-                "description": "Official Switch 2 Reseller Shop and Retro Nintendo Shop with live weekly stock verification.",
+                "description": "Official Switch 2 Reseller Shop and Retro Nintendo Shop with verified in-warehouse stock, persistent cart, and live shipping calculator.",
             },
             {
                 "@type": "BreadcrumbList",
@@ -375,10 +450,10 @@ def render_shop_hub(reseller_count: int, retro_count: int, asset_v: str) -> str:
         ],
     }
     return render_shell(
-        title="Official Switch 2 Reseller Shop & Retro Nintendo Shop | RR Plays",
-        description="Browse verified in-stock Switch 2 consoles, GameChat Camera, Pro gear, NSO wireless controllers, and retro Nintendo collector essentials.",
+        title="Official Switch 2 Reseller Shop & Retro Nintendo Shop (2027) | RR Plays",
+        description="Browse verified in-warehouse Switch 2 gear, official Nintendo plushies, trading cards, notebooks, coloring books, diaries, retro classics, and Support the Stream merch.",
         canonical_path="/shop/",
-        active_nav="Reseller Shop",
+        active_nav="Shop Hub",
         body_html=body_html,
         json_ld=json_ld,
         asset_v=asset_v,
@@ -418,11 +493,11 @@ def main() -> dict[str, int]:
         data=reseller_data,
         archived_count=reseller_archived,
         shop_slug="reseller",
-        title="Official Switch 2 Reseller Shop — Verified In-Stock Gear | RR Plays",
-        kicker="2027 Verified Switch 2 Storefront · Weekly Stock Check",
+        title="Official Switch 2 Reseller Shop — 2027 In-Warehouse Catalog | RR Plays",
+        kicker="2027 Verified Switch 2 Storefront · Direct Merchant-of-Record Fulfillment",
         heading_main="Official Switch 2",
         heading_accent="Reseller Shop",
-        lead="Verified in-stock Nintendo Switch 2 consoles, GameChat Camera, Pro Controller 2, Joy-Con 2 pairs, microSD Express storage, special editions, and 4K60 capture cards—zero sold-out clutter.",
+        lead="Verified in-warehouse Nintendo Switch 2 consoles, GameChat Camera, Pro Controller 2, official & rare Nintendo plushies, trading cards, notebooks, coloring books, diaries, and original Support the Stream merch.",
         active_nav="Reseller Shop",
         companion_label="Visit Retro Nintendo Shop",
         companion_href=f"{ROOT_PATH}/shop/retro/",
@@ -433,11 +508,11 @@ def main() -> dict[str, int]:
         data=retro_data,
         archived_count=retro_archived,
         shop_slug="retro",
-        title="Retro Nintendo Shop — NSO Controllers, FPGA & Collector Gear | RR Plays",
-        kicker="2027 Verified Retro Storefront · Weekly Stock Check",
+        title="Retro Nintendo Shop — 2027 In-Warehouse Classics & Merch | RR Plays",
+        kicker="2027 Verified Retro Storefront · Direct Merchant-of-Record Fulfillment",
         heading_main="Retro Nintendo",
         heading_accent="Collector Shop",
-        lead="Verified in-stock Nintendo Switch Online classic wireless controllers, FPGA retro hardware, 4K scalers, archival cartridge protection, and official Nintendo lore volumes.",
+        lead="Verified in-warehouse NSO classic wireless controllers, RetroTINK 4K scalers, archival cartridge protection, official Nintendo plushies, trading cards, lore books, coloring books, diaries, and Support the Stream merch.",
         active_nav="Retro Shop",
         companion_label="Visit Official Switch 2 Reseller Shop",
         companion_href=f"{ROOT_PATH}/shop/reseller/",

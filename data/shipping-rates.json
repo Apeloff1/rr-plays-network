@@ -1,0 +1,175 @@
+{
+  "schema_version": "2027.2",
+  "updated_utc": "2026-12-22T00:30:00Z",
+  "standard_parcel_kg": 0.35,
+  "payment_system_live": false,
+  "handling_fee_eur": 5,
+  "fx_from_usd": {
+    "USD": 1,
+    "EUR": 0.9259,
+    "NOK": 10.6
+  },
+  "fx_from_eur": {
+    "EUR": 1,
+    "USD": 1.08,
+    "NOK": 11.45
+  },
+  "destinations": {
+    "NO": {
+      "code": "NO",
+      "label": "Norway & Nordics",
+      "vat_rate": 0.25,
+      "vat_label": "MVA (25%)",
+      "co_note": "c/o addressing supported by Bring/Posten & DHL Express where recipient name is included.",
+      "tiers": {
+        "mail": {
+          "id": "mail",
+          "label": "Mail",
+          "courier": "Flat Export Tracked Mail",
+          "base_rate_usd": 17.66,
+          "transit_days_min": 6,
+          "transit_days_max": 15,
+          "eta_days_min": 8,
+          "eta_days_max": 20
+        },
+        "parcel": {
+          "id": "parcel",
+          "label": "Parcel",
+          "courier": "DHL eCommerce Parcel Standard",
+          "base_rate_usd": 25.7,
+          "transit_days_min": 10,
+          "transit_days_max": 13,
+          "eta_days_min": 12,
+          "eta_days_max": 18
+        },
+        "express": {
+          "id": "express",
+          "label": "Express",
+          "courier": "DHL Express Worldwide",
+          "base_rate_usd": 39.35,
+          "transit_days_min": 2,
+          "transit_days_max": 2,
+          "eta_days_min": 4,
+          "eta_days_max": 6
+        }
+      }
+    },
+    "EU": {
+      "code": "EU",
+      "label": "UK & Europe",
+      "vat_rate": 0.2,
+      "vat_label": "VAT (20%)",
+      "co_note": "c/o addressing supported across EU/UK postal & DHL networks when household name is listed.",
+      "tiers": {
+        "mail": {
+          "id": "mail",
+          "label": "Mail",
+          "courier": "ePost Global Priority Packet Tracked",
+          "base_rate_usd": 5.89,
+          "transit_days_min": 10,
+          "transit_days_max": 13,
+          "eta_days_min": 12,
+          "eta_days_max": 18
+        },
+        "parcel": {
+          "id": "parcel",
+          "label": "Parcel",
+          "courier": "DHL eCommerce Parcel Standard",
+          "base_rate_usd": 18.11,
+          "transit_days_min": 10,
+          "transit_days_max": 13,
+          "eta_days_min": 12,
+          "eta_days_max": 17
+        },
+        "express": {
+          "id": "express",
+          "label": "Express",
+          "courier": "DHL Express Worldwide",
+          "base_rate_usd": 33.31,
+          "transit_days_min": 2,
+          "transit_days_max": 2,
+          "eta_days_min": 4,
+          "eta_days_max": 6
+        }
+      }
+    },
+    "US": {
+      "code": "US",
+      "label": "United States",
+      "vat_rate": 0.08,
+      "vat_label": "Est. Sales Tax (8%)",
+      "co_note": "c/o addressing supported on USPS & FedEx residential/commercial deliveries.",
+      "tiers": {
+        "mail": {
+          "id": "mail",
+          "label": "Mail",
+          "courier": "USPS Ground Advantage",
+          "base_rate_usd": 8.68,
+          "transit_days_min": 2,
+          "transit_days_max": 5,
+          "eta_days_min": 4,
+          "eta_days_max": 9
+        },
+        "parcel": {
+          "id": "parcel",
+          "label": "Parcel",
+          "courier": "USPS Priority Mail",
+          "base_rate_usd": 14.33,
+          "transit_days_min": 1,
+          "transit_days_max": 3,
+          "eta_days_min": 3,
+          "eta_days_max": 7
+        },
+        "express": {
+          "id": "express",
+          "label": "Express",
+          "courier": "FedEx 2Day",
+          "base_rate_usd": 30.47,
+          "transit_days_min": 2,
+          "transit_days_max": 2,
+          "eta_days_min": 3,
+          "eta_days_max": 5
+        }
+      }
+    },
+    "INTL": {
+      "code": "INTL",
+      "label": "International",
+      "vat_rate": 0.15,
+      "vat_label": "Est. Import VAT (15%)",
+      "co_note": "c/o addressing supported where destination postal or DHL courier regulations permit.",
+      "tiers": {
+        "mail": {
+          "id": "mail",
+          "label": "Mail",
+          "courier": "Flat Export Tracked Mail",
+          "base_rate_usd": 17.66,
+          "transit_days_min": 8,
+          "transit_days_max": 18,
+          "eta_days_min": 10,
+          "eta_days_max": 22
+        },
+        "parcel": {
+          "id": "parcel",
+          "label": "Parcel",
+          "courier": "DHL eCommerce Parcel Standard",
+          "base_rate_usd": 25.7,
+          "transit_days_min": 10,
+          "transit_days_max": 15,
+          "eta_days_min": 12,
+          "eta_days_max": 20
+        },
+        "express": {
+          "id": "express",
+          "label": "Express",
+          "courier": "DHL Express Worldwide",
+          "base_rate_usd": 39.35,
+          "transit_days_min": 2,
+          "transit_days_max": 4,
+          "eta_days_min": 4,
+          "eta_days_max": 7
+        }
+      }
+    }
+  }
+}
