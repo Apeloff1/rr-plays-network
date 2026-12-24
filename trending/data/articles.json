@@ -1,5 +1,126 @@
 [
  {
+  "slug": "retro-bringing-online-dec24",
+  "lane": "retro",
+  "topic": "retro",
+  "topic_name": "Nintendo Classics",
+  "etype": "news",
+  "key": "retro|news|bringing-online",
+  "title": "Nintendo bringing back 2026 Switch Online icons",
+  "h1": "Nintendo Classics news: what it means and how to jump in",
+  "desc": "Nintendo bringing back 2026 Switch Online icons: explained kindly, with then and now, practical tips and what it means for players.",
+  "lead": [
+   "Nintendo bringing back 2026 Switch Online icons — reported by Nintendo Everything (24 Dec 2026). Reported by Nintendo Everything (6 outlets); awaiting direct confirmation on Nintendo's official page. Below: the concrete takeaway, practical next steps, and what is still unconfirmed.",
+   "Nintendo Everything reports “Nintendo bringing back 2026 Switch Online icons” (24 Dec 2026). Here is the proof-first breakdown for Nintendo Classics players: what is confirmed today, what to check next, and the caveats.",
+   "New Nintendo Classics update (24 Dec 2026): “Nintendo bringing back 2026 Switch Online icons” via Nintendo Everything. Key facts first, followed by what it means and how to jump in and open questions.",
+   "Nintendo Classics check-in (24 Dec 2026): Nintendo Everything shares “Nintendo bringing back 2026 Switch Online icons”. Confirmed details, practical steps for tonight, and what still needs official verification."
+  ],
+  "quick": [
+   "What: Nintendo bringing back 2026 Switch Online icons (Nintendo Everything).",
+   "Who is sharing it: 6 outlets.",
+   "First spotted: 24 Dec, 02:15 Oslo time.",
+   "Best next step: what it means and how to jump in, below."
+  ],
+  "limits": [
+   "Reported by Nintendo Everything (6 outlets); awaiting direct confirmation on Nintendo's official page.",
+   "Verified 24 Dec 2026 (Europe/Oslo). Check your regional Nintendo eShop or official Nintendo page for local edition, patch, and release-window details before acting.",
+   "Details not stated in the linked primary source(s) below remain unconfirmed."
+  ],
+  "headlines": [
+   {
+    "title": "Nintendo bringing back 2026 Switch Online icons",
+    "link": "https://nintendoeverything.com/nintendo-bringing-back-2026-switch-online-icons/",
+    "outlet": "Nintendo Everything",
+    "dt": "2026-12-24T01:15:08+00:00"
+   },
+   {
+    "title": "Nintendo Switch Online to Bring Back 2026 Game Icons for Members Through January",
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPaVR4RTJtOFF6TVZSWDY0WkM5bkdjVjlJMml0OER1RWlQb2pLLXdVY1N2Ulhqbm1pSm5JYTFQLUprcll6U2YtOVBpVV9raG1ZVEZvbUxOdkIzTi1DbVRpM2hPenZ5NFVSenFUb2w3bGJDSTZibmJIY0RDcm5ha3R1SjdFY0JfVUZNYmZqODJFb3NQeGV3U0g2aGg3NWFaTllja1ZGZlp3?oc=5",
+    "outlet": "OtakuKart",
+    "dt": "2026-12-24T12:51:14+00:00"
+   },
+   {
+    "title": "Nintendo Switch Online Subscribers Can Get Missed Icons for a Limited Time",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE83Z01SMXFrYVdCQVVqMV9YUlFZbVVlNTZjVnh6TmhRNVdwUUxyYWtkeTk2ZU8yLXg1aWlPMDRjcVo2WFlvc3NCQUs1WDdJeTZvUWxoY1FHc0ptQ1VqaEZXMjJSekIyTUlv?oc=5",
+    "outlet": "GameRant",
+    "dt": "2026-12-24T12:31:09+00:00"
+   },
+   {
+    "title": "Various icons returning for Switch Online members from Dec. 25th, 2026 to Jan. 11th, 2027",
+    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQVUQ1cGg2UVJhdk5pMWxFVk9qVTBobUJTVjVpb0ZXV3NuaEhkWmtiUG5fVndOa1ZXOTN2NXNTM0tuN01EU0M3SE1HRGZ0Z0lOUlpYODQ5UFd6T190bkcxR05FenkxRjJqdk9aQVpmZWlDaHlRYWx1SzltN0t6YW1KcDQxQjlGUEV0Z25xOGhoYVRxZXFRM0J4NTdnYUQ3dWFWaFlrU2VEcmJxbE9iWXVxcWQ3enFjRmJfVDhkRVFCWQ?oc=5",
+    "outlet": "GoNintendo",
+    "dt": "2026-12-24T08:18:58+00:00"
+   },
+   {
+    "title": "Nintendo Switch Online to Bring Back 2026 Game Icons Starting This Week",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOYUZOUnNJRWpwU05qMU5QbEZ1YmlVOENjSTdURFBKUExxTGhtcjlaQmx6TDJoV1VHdWFYSWdDaTFZSl9aNUVLbHpWcFZZZUtHQkxueWVsTHU2X2d2M0lYdkhlajNITWJTOFdRZlJHNURkdTVHbXY5azZTNEx4UWFqd1Y0VjBISlFkTWtSMk9qMGVPbDluMVhpYm1yM3N2dm8?oc=5",
+    "outlet": "SSBCrack",
+    "dt": "2026-12-24T06:25:13+00:00"
+   },
+   {
+    "title": "Nintendo's Switch Online 2026 Icons Return For A Limited Time",
+    "link": "https://www.nintendolife.com/news/2026/12/nintendos-switch-online-2026-icons-return-for-a-limited-time",
+    "outlet": "Nintendo Life",
+    "dt": "2026-12-24T02:55:00+00:00"
+   }
+  ],
+  "then_now": [
+   "In 2018 Nintendo Switch Online opened with a shelf of NES favourites; today the Nintendo Classics library reaches all the way to GameCube games on Nintendo Switch 2 with the Expansion Pack.",
+   "Then, we waited for the next magazine. Now the news reaches every player at once, and 6 outlets are already sharing this one."
+  ],
+  "tips": [
+   {
+    "h": "Read the original story",
+    "p": "Each headline on this page links straight to its source, so you get the details first-hand."
+   },
+   {
+    "h": "Follow the topic",
+    "p": "Subscribe to this lane's RSS feed and new stories land in your reader the moment they are explained here."
+   },
+   {
+    "h": "See where to play",
+    "p": "Our series pages show where each game can be played today on Nintendo Switch and Switch 2."
+   },
+   {
+    "h": "Talk about it live",
+    "p": "Ray reacts to Nintendo news live on X @RRendalsvik, and friendly questions are always welcome."
+   }
+  ],
+  "meaning": [
+   "Fresh news means more to look forward to. The headlines below link to every original source.",
+   "For Nintendo Classics fans it is a lovely reason to revisit a favourite, try something new, and share the moment with a friend."
+  ],
+  "play_today": [],
+  "faq": [
+   [
+    "What is trending in Nintendo Classics today?",
+    "Nintendo Everything shares “Nintendo bringing back 2026 Switch Online icons”, and 6 outlets are covering it. Every source is linked on this page."
+   ],
+   [
+    "Where can I play Nintendo Classics games today?",
+    "Our series pages list where every game can be played on Nintendo Switch and Switch 2."
+   ],
+   [
+    "How do I follow Nintendo Classics news?",
+    "Subscribe to the Nintendo Classics trending RSS feed on this site, read Ray's weekly Switch 2 Sunday newsletter, and follow X @RRendalsvik for live reactions."
+   ]
+  ],
+  "video": null,
+  "tags": [
+   "Nintendo Classics",
+   "news",
+   "Nintendo",
+   "Switch 2",
+   "trending"
+  ],
+  "created": "2026-12-24T07:02:21.941726+00:00",
+  "updated": "2026-12-24T13:22:01.070079+00:00",
+  "score": 65,
+  "peak_score": 65,
+  "short_url": "https://tinyurl.com/rr-retro-bringing-online-dec24",
+  "style_tag": "positive-heartfelt-juxtaposition-helpful"
+ },
+ {
   "slug": "zelda-anniversary-australia-dec24",
   "lane": "zelda",
   "topic": "zelda",
@@ -1149,115 +1270,6 @@
   "score": 63,
   "peak_score": 63,
   "short_url": "https://tinyurl.com/rr-switch-2-archives-december",
-  "style_tag": "positive-heartfelt-juxtaposition-helpful"
- },
- {
-  "slug": "retro-bringing-online-dec24",
-  "lane": "retro",
-  "topic": "retro",
-  "topic_name": "Nintendo Classics",
-  "etype": "news",
-  "key": "retro|news|bringing-online",
-  "title": "Nintendo bringing back 2026 Switch Online icons",
-  "h1": "Nintendo Classics news: what it means and how to jump in",
-  "desc": "Nintendo bringing back 2026 Switch Online icons: explained kindly, with then and now, practical tips and what it means for players.",
-  "lead": [
-   "Nintendo bringing back 2026 Switch Online icons — reported by Nintendo Everything (24 Dec 2026). Reported by Nintendo Everything (4 outlets); awaiting direct confirmation on Nintendo's official page. Below: the concrete takeaway, practical next steps, and what is still unconfirmed.",
-   "Nintendo Everything reports “Nintendo bringing back 2026 Switch Online icons” (24 Dec 2026). Here is the proof-first breakdown for Nintendo Classics players: what is confirmed today, what to check next, and the caveats.",
-   "New Nintendo Classics update (24 Dec 2026): “Nintendo bringing back 2026 Switch Online icons” via Nintendo Everything. Key facts first, followed by what it means and how to jump in and open questions.",
-   "Nintendo Classics check-in (24 Dec 2026): Nintendo Everything shares “Nintendo bringing back 2026 Switch Online icons”. Confirmed details, practical steps for tonight, and what still needs official verification."
-  ],
-  "quick": [
-   "What: Nintendo bringing back 2026 Switch Online icons (Nintendo Everything).",
-   "Who is sharing it: 4 outlets.",
-   "First spotted: 24 Dec, 02:15 Oslo time.",
-   "Best next step: what it means and how to jump in, below."
-  ],
-  "limits": [
-   "Reported by Nintendo Everything (4 outlets); awaiting direct confirmation on Nintendo's official page.",
-   "Verified 24 Dec 2026 (Europe/Oslo). Check your regional Nintendo eShop or official Nintendo page for local edition, patch, and release-window details before acting.",
-   "Details not stated in the linked primary source(s) below remain unconfirmed."
-  ],
-  "headlines": [
-   {
-    "title": "Nintendo bringing back 2026 Switch Online icons",
-    "link": "https://nintendoeverything.com/nintendo-bringing-back-2026-switch-online-icons/",
-    "outlet": "Nintendo Everything",
-    "dt": "2026-12-24T01:15:08+00:00"
-   },
-   {
-    "title": "Nintendo Switch Online to Bring Back 2026 Game Icons Starting This Week",
-    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOYUZOUnNJRWpwU05qMU5QbEZ1YmlVOENjSTdURFBKUExxTGhtcjlaQmx6TDJoV1VHdWFYSWdDaTFZSl9aNUVLbHpWcFZZZUtHQkxueWVsTHU2X2d2M0lYdkhlajNITWJTOFdRZlJHNURkdTVHbXY5azZTNEx4UWFqd1Y0VjBISlFkTWtSMk9qMGVPbDluMVhpYm1yM3N2dm8?oc=5",
-    "outlet": "SSBCrack",
-    "dt": "2026-12-24T06:25:13+00:00"
-   },
-   {
-    "title": "Nintendo's Switch Online 2026 Icons Return For A Limited Time",
-    "link": "https://www.nintendolife.com/news/2026/12/nintendos-switch-online-2026-icons-return-for-a-limited-time",
-    "outlet": "Nintendo Life",
-    "dt": "2026-12-24T02:55:00+00:00"
-   },
-   {
-    "title": "Various icons returning for Switch Online members from Dec. 25th, 2026 to Jan. 11th, 2027",
-    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQOEx2T3VEMm9TaDhqcFpHMXJDVlJZM3ZRSi1iNFlIZS1kSEt1UC00N053amhNWTBrb1JOVER4S1lVUE1wQUVMdW5BVnJjeEtLNWJrVGNPMUdsNDdmd0FDci1Ka0M1dDd2SjJ3OW01VE95XzBCN2xVdVZXN1dac1d5YVgxc2M0cmpIbDRLaDZEdXdoZ3Fha2JkWFRqdWFMUHRRbVptNUUyR1VrYmJ3cWdiZ195YnZYNTVjSnc?oc=5",
-    "outlet": "GoNintendo",
-    "dt": "2026-12-24T02:29:05+00:00"
-   }
-  ],
-  "then_now": [
-   "In 2018 Nintendo Switch Online opened with a shelf of NES favourites; today the Nintendo Classics library reaches all the way to GameCube games on Nintendo Switch 2 with the Expansion Pack.",
-   "Then, we waited for the next magazine. Now the news reaches every player at once, and 4 outlets are already sharing this one."
-  ],
-  "tips": [
-   {
-    "h": "Read the original story",
-    "p": "Each headline on this page links straight to its source, so you get the details first-hand."
-   },
-   {
-    "h": "Follow the topic",
-    "p": "Subscribe to this lane's RSS feed and new stories land in your reader the moment they are explained here."
-   },
-   {
-    "h": "See where to play",
-    "p": "Our series pages show where each game can be played today on Nintendo Switch and Switch 2."
-   },
-   {
-    "h": "Talk about it live",
-    "p": "Ray reacts to Nintendo news live on X @RRendalsvik, and friendly questions are always welcome."
-   }
-  ],
-  "meaning": [
-   "Fresh news means more to look forward to. The headlines below link to every original source.",
-   "For Nintendo Classics fans it is a lovely reason to revisit a favourite, try something new, and share the moment with a friend."
-  ],
-  "play_today": [],
-  "faq": [
-   [
-    "What is trending in Nintendo Classics today?",
-    "Nintendo Everything shares “Nintendo bringing back 2026 Switch Online icons”, and 4 outlets are covering it. Every source is linked on this page."
-   ],
-   [
-    "Where can I play Nintendo Classics games today?",
-    "Our series pages list where every game can be played on Nintendo Switch and Switch 2."
-   ],
-   [
-    "How do I follow Nintendo Classics news?",
-    "Subscribe to the Nintendo Classics trending RSS feed on this site, read Ray's weekly Switch 2 Sunday newsletter, and follow X @RRendalsvik for live reactions."
-   ]
-  ],
-  "video": null,
-  "tags": [
-   "Nintendo Classics",
-   "news",
-   "Nintendo",
-   "Switch 2",
-   "trending"
-  ],
-  "created": "2026-12-24T07:02:21.941726+00:00",
-  "updated": "2026-12-24T07:02:21.941726+00:00",
-  "score": 60,
-  "peak_score": 60,
-  "short_url": "https://tinyurl.com/rr-retro-bringing-online-dec24",
   "style_tag": "positive-heartfelt-juxtaposition-helpful"
  },
  {
