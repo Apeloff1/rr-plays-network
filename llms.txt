@@ -182,16 +182,6 @@ Updated 2026-12-22. Each game page lists its sources at the bottom. Guides are a
 - [Fortnite Reload – Doomsday Trailer – Nintendo Switch 2](https://apeloff1.github.io/rr-plays-network/trending/switch-2/switch-2-doomsday-fortnite-dec21/): Switch 2 (2026-12-21) — Fortnite Reload – Doomsday Trailer – Nintendo Switch 2: explained kindly, with then and now, practical tips and what it means for players.
 <!-- RR-LLMS-FLAGSHIP-END -->
 
-## Helpful hubs
-- [Nintendo questions answered](https://apeloff1.github.io/rr-plays-network/answers/)
-- [Nintendo release calendar](https://apeloff1.github.io/rr-plays-network/releases/)
-- [Nintendo eShop deals](https://apeloff1.github.io/rr-plays-network/deals/)
-- [Nintendo anniversaries](https://apeloff1.github.io/rr-plays-network/anniversaries/)
-- [Follow Ray on X](https://apeloff1.github.io/rr-plays-network/follow/)
-- [Open data API (JSON)](https://apeloff1.github.io/rr-plays-network/api/index.json)
-- [Every headline feed](https://apeloff1.github.io/rr-plays-network/feeds/all.xml)
-
-<!-- RR-LLMS-FLAGSHIP-START -->
 ## Flagship 20,000-Character Proof-First Nintendo Briefings
 - [Nintendo News Videos Hub](https://apeloff1.github.io/rr-plays-network/videos/): Official Nintendo Direct broadcasts, trailers, and Ray's proof-first video briefings.
 - [Today's Official Nintendo Sources](https://apeloff1.github.io/rr-plays-network/sources/): Direct verification ledger for Nintendo.com, Nintendo Direct, Pokemon.com, and Tier-1 official portals.
@@ -231,3 +221,12 @@ Updated 2026-12-22. Each game page lists its sources at the bottom. Guides are a
 - [STAR WARS: Knights of the Old Republic Remake – Announcement…](https://apeloff1.github.io/rr-plays-network/trending/switch-2/switch-2-announcement-republic-dec23/): Switch 2 (2026-12-23) — STAR WARS: Knights of the Old Republic Remake – Announcement Trailer – Nintendo Switch 2: explained kindly, with then and now, practical tip
 - [Metroid Ravenous Gets Its Own Nintendo Direct on January 7](https://apeloff1.github.io/rr-plays-network/trending/metroid/metroid-duration-ravenous-dec21/): Metroid (2026-12-23) — Metroid Ravenous Gets Its Own Nintendo Direct on January 7: explained kindly, with then and now, practical tips and what it means for player
 <!-- RR-LLMS-FLAGSHIP-END -->
+
+## Helpful hubs
+- [Nintendo questions answered](https://apeloff1.github.io/rr-plays-network/answers/)
+- [Nintendo release calendar](https://apeloff1.github.io/rr-plays-network/releases/)
+- [Nintendo eShop deals](https://apeloff1.github.io/rr-plays-network/deals/)
+- [Nintendo anniversaries](https://apeloff1.github.io/rr-plays-network/anniversaries/)
+- [Follow Ray on X](https://apeloff1.github.io/rr-plays-network/follow/)
+- [Open data API (JSON)](https://apeloff1.github.io/rr-plays-network/api/index.json)
+- [Every headline feed](https://apeloff1.github.io/rr-plays-network/feeds/all.xml)
