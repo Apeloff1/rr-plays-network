@@ -1,5 +1,773 @@
 [
  {
+  "slug": "retro-bringing-online-dec24",
+  "lane": "retro",
+  "topic": "retro",
+  "topic_name": "Nintendo Classics",
+  "etype": "news",
+  "key": "retro|news|bringing-online",
+  "title": "Nintendo bringing back 2026 Switch Online icons",
+  "h1": "Nintendo Classics news: what it means and how to jump in",
+  "desc": "Nintendo bringing back 2026 Switch Online icons: explained kindly, with then and now, practical tips and what it means for players.",
+  "lead": [
+   "Nintendo bringing back 2026 Switch Online icons — reported by Nintendo Everything (25 Dec 2026). Reported by Nintendo Everything (8 outlets); awaiting direct confirmation on Nintendo's official page. Below: the concrete takeaway, practical next steps, and what is still unconfirmed.",
+   "Nintendo Everything reports “Nintendo bringing back 2026 Switch Online icons” (25 Dec 2026). Here is the proof-first breakdown for Nintendo Classics players: what is confirmed today, what to check next, and the caveats.",
+   "New Nintendo Classics update (25 Dec 2026): “Nintendo bringing back 2026 Switch Online icons” via Nintendo Everything. Key facts first, followed by what it means and how to jump in and open questions.",
+   "Nintendo Classics check-in (25 Dec 2026): Nintendo Everything shares “Nintendo bringing back 2026 Switch Online icons”. Confirmed details, practical steps for tonight, and what still needs official verification."
+  ],
+  "quick": [
+   "What: Nintendo bringing back 2026 Switch Online icons (Nintendo Everything).",
+   "Who is sharing it: 8 outlets.",
+   "First spotted: 24 Dec, 02:17 Oslo time.",
+   "Best next step: what it means and how to jump in, below."
+  ],
+  "limits": [
+   "Reported by Nintendo Everything (8 outlets); awaiting direct confirmation on Nintendo's official page.",
+   "Verified 25 Dec 2026 (Europe/Oslo). Check your regional Nintendo eShop or official Nintendo page for local edition, patch, and release-window details before acting.",
+   "Details not stated in the linked primary source(s) below remain unconfirmed."
+  ],
+  "headlines": [
+   {
+    "title": "Nintendo bringing back 2026 Switch Online icons",
+    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQQkJLb2o2VXhhaWt2Q1B4aTI1T0M5RWpfNmcyZVd6bF9yVkxlSW51b19tdlNNYmJxVGZKb2x3QkRBTFdPamVrZFJhOE1LSFA5QlVJSzU2amtxN0M4SlVfNnB5aWRkQUdMS3Fob2xDVDAyb1VVQTUtdjI4UjdZMGR1NXlWQXVtUQ?oc=5",
+    "outlet": "Nintendo Everything",
+    "dt": "2026-12-24T01:17:15+00:00"
+   },
+   {
+    "title": "Nintendo Reruns Classic Switch Online Profile Icons Across Two-Week Window",
+    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1taGJJcDNJUW8xTThRRVB6b2ZMRDJwVDhscXRvMkJTcm9ZazlORTU0aUhwV1M1R1pXbTBHbnc1a3ZQNi1lN0ZOVV9EbFFFQWU3WnhqYkJVd1g4ZWRiMlBxWHVR?oc=5",
+    "outlet": "재경일보",
+    "dt": "2026-12-24T13:26:31+00:00"
+   },
+   {
+    "title": "Nintendo Switch Online to Bring Back 2026 Game Icons for Members Through January",
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPaVR4RTJtOFF6TVZSWDY0WkM5bkdjVjlJMml0OER1RWlQb2pLLXdVY1N2Ulhqbm1pSm5JYTFQLUprcll6U2YtOVBpVV9raG1ZVEZvbUxOdkIzTi1DbVRpM2hPenZ5NFVSenFUb2w3bGJDSTZibmJIY0RDcm5ha3R1SjdFY0JfVUZNYmZqODJFb3NQeGV3U0g2aGg3NWFaTllja1ZGZlp3?oc=5",
+    "outlet": "OtakuKart",
+    "dt": "2026-12-24T12:51:14+00:00"
+   },
+   {
+    "title": "Nintendo Switch Online’s missed icons are back, but blink and they’re gone",
+    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9sVmJmRUhET3lwQXVjTG9tWVY3S0VFaTdMNDZlOUZsdTN2X3VNT2Z2czNicEpncnk5aGZFcjhqa0l2SEJaNU5kWHJMb2lkdzY5VDZHVk53?oc=5",
+    "outlet": "Absolute Geeks",
+    "dt": "2026-12-24T12:50:42+00:00"
+   },
+   {
+    "title": "Nintendo Switch Online Subscribers Can Get Missed Icons for a Limited Time",
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNRUdKd091N1NwNHdwZGZFN2Z6NzF1dzA5bjdnMEh2MDZ5bjhxdHhyOHlRWHFiSVpLazI1aEhEeXdsdHNUVVMybnZ0d0lHbjUwWXVZaXdTYUg5NlRzcXplWnlROGZzbzBQV3RRbkY3Ykg1MmRUOEp3c010azMyOGViUlNQZUdlbXhKRnFvdnRaSDdXOUNVSzVmMVBNaw?oc=5",
+    "outlet": "Yahoo Tech",
+    "dt": "2026-12-24T12:31:09+00:00"
+   },
+   {
+    "title": "Various icons returning for Switch Online members from Dec. 25th, 2026 to Jan. 11th, 2027",
+    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQVUQ1cGg2UVJhdk5pMWxFVk9qVTBobUJTVjVpb0ZXV3NuaEhkWmtiUG5fVndOa1ZXOTN2NXNTM0tuN01EU0M3SE1HRGZ0Z0lOUlpYODQ5UFd6T190bkcxR05FenkxRjJqdk9aQVpmZWlDaHlRYWx1SzltN0t6YW1KcDQxQjlGUEV0Z25xOGhoYVRxZXFRM0J4NTdnYUQ3dWFWaFlrU2VEcmJxbE9iWXVxcWQ3enFjRmJfVDhkRVFCWQ?oc=5",
+    "outlet": "GoNintendo",
+    "dt": "2026-12-24T08:18:58+00:00"
+   },
+   {
+    "title": "Nintendo Switch Online to Bring Back 2026 Game Icons Starting This Week",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOYUZOUnNJRWpwU05qMU5QbEZ1YmlVOENjSTdURFBKUExxTGhtcjlaQmx6TDJoV1VHdWFYSWdDaTFZSl9aNUVLbHpWcFZZZUtHQkxueWVsTHU2X2d2M0lYdkhlajNITWJTOFdRZlJHNURkdTVHbXY5azZTNEx4UWFqd1Y0VjBISlFkTWtSMk9qMGVPbDluMVhpYm1yM3N2dm8?oc=5",
+    "outlet": "SSBCrack",
+    "dt": "2026-12-24T06:25:13+00:00"
+   },
+   {
+    "title": "Nintendo's Switch Online 2026 Icons Return For A Limited Time",
+    "link": "https://www.nintendolife.com/news/2026/12/nintendos-switch-online-2026-icons-return-for-a-limited-time",
+    "outlet": "Nintendo Life",
+    "dt": "2026-12-24T02:55:00+00:00"
+   }
+  ],
+  "then_now": [
+   "In 2018 Nintendo Switch Online opened with a shelf of NES favourites; today the Nintendo Classics library reaches all the way to GameCube games on Nintendo Switch 2 with the Expansion Pack.",
+   "Then, we waited for the next magazine. Now the news reaches every player at once, and 8 outlets are already sharing this one."
+  ],
+  "tips": [
+   {
+    "h": "Read the original story",
+    "p": "Each headline on this page links straight to its source, so you get the details first-hand."
+   },
+   {
+    "h": "Follow the topic",
+    "p": "Subscribe to this lane's RSS feed and new stories land in your reader the moment they are explained here."
+   },
+   {
+    "h": "See where to play",
+    "p": "Our series pages show where each game can be played today on Nintendo Switch and Switch 2."
+   },
+   {
+    "h": "Talk about it live",
+    "p": "Ray reacts to Nintendo news live on X @RRendalsvik, and friendly questions are always welcome."
+   }
+  ],
+  "meaning": [
+   "Fresh news means more to look forward to. The headlines below link to every original source.",
+   "For Nintendo Classics fans it is a lovely reason to revisit a favourite, try something new, and share the moment with a friend."
+  ],
+  "play_today": [],
+  "faq": [
+   [
+    "What is trending in Nintendo Classics today?",
+    "Nintendo Everything shares “Nintendo bringing back 2026 Switch Online icons”, and 8 outlets are covering it. Every source is linked on this page."
+   ],
+   [
+    "Where can I play Nintendo Classics games today?",
+    "Our series pages list where every game can be played on Nintendo Switch and Switch 2."
+   ],
+   [
+    "How do I follow Nintendo Classics news?",
+    "Subscribe to the Nintendo Classics trending RSS feed on this site, read Ray's weekly Switch 2 Sunday newsletter, and follow X @RRendalsvik for live reactions."
+   ]
+  ],
+  "video": null,
+  "tags": [
+   "Nintendo Classics",
+   "news",
+   "Nintendo",
+   "Switch 2",
+   "trending"
+  ],
+  "created": "2026-12-24T07:02:21.941726+00:00",
+  "updated": "2026-12-25T06:13:44.484795+00:00",
+  "score": 57,
+  "peak_score": 65,
+  "short_url": "https://tinyurl.com/rr-retro-bringing-online-dec24",
+  "style_tag": "positive-heartfelt-juxtaposition-helpful"
+ },
+ {
+  "slug": "mario-kart-tournament-world-dec25",
+  "lane": "mario",
+  "topic": "mario-kart",
+  "topic_name": "Mario Kart",
+  "etype": "news",
+  "key": "mario-kart|news|tournament-world",
+  "title": "Race to the end of the year in the Mario Kart World Open Dec…",
+  "h1": "Mario Kart news: what it means and how to jump in",
+  "desc": "Race to the end of the year in the Mario Kart World Open Dec 2026 tournament!: explained kindly, with then and now, practical tips and what it means for players.",
+  "lead": [
+   "Race to the end of the year in the Mario Kart World Open Dec 2026 tournament! — reported by Nintendo (25 Dec 2026). Confirmed on an official Nintendo source. Below: the concrete takeaway, practical next steps, and what is still unconfirmed.",
+   "Nintendo reports “Race to the end of the year in the Mario Kart World Open Dec 2026 tournament!” (25 Dec 2026). Here is the proof-first breakdown for Mario Kart players: what is confirmed today, what to check next, and the caveats.",
+   "New Mario Kart update (25 Dec 2026): “Race to the end of the year in the Mario Kart World Open Dec 2026 tournament!” via Nintendo. Key facts first, followed by what it means and how to jump in and open questions.",
+   "Mario Kart check-in (25 Dec 2026): Nintendo shares “Race to the end of the year in the Mario Kart World Open Dec 2026 tournament!”. Confirmed details, practical steps for tonight, and what still needs official verification."
+  ],
+  "quick": [
+   "What: Race to the end of the year in the Mario Kart World Open Dec 2026 tournament! (Nintendo).",
+   "Who is sharing it: 3 outlets, including an official Nintendo source.",
+   "First spotted: 23 Dec, 23:10 Oslo time.",
+   "Best next step: what it means and how to jump in, below."
+  ],
+  "limits": [
+   "Confirmed on an official Nintendo source.",
+   "Verified 25 Dec 2026 (Europe/Oslo). Check your regional Nintendo eShop or official Nintendo page for local edition, patch, and release-window details before acting.",
+   "Details not stated in the linked primary source(s) below remain unconfirmed."
+  ],
+  "headlines": [
+   {
+    "title": "Race to the end of the year in the Mario Kart World Open Dec 2026 tournament!",
+    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPcHZFdmJYMGxrbzdFdTJkMHNGczVxS1hqNWFjN2p0Umt4YkNoMDdfcWxzd3lPWW4wR1lmZVEzMEdwX1F6RW1pRS1JVndoSThCS2xjc25GX0NPMVVDcy1Ra1ZBU1AyUU0zcFNpRHBOQ2RTcDdrbkJKeWk4aTFfaUtIaHpGRkd1Nmh0b2ozSGdDczFYZzZNeXUxUEw2dmZMYVJhV19iaXRWLV80VmJXSk95aW1OU3RmQVZO?oc=5",
+    "outlet": "Nintendo",
+    "dt": "2026-12-23T22:10:06+00:00"
+   },
+   {
+    "title": "Mario Kart World Open Dec 2026 tournament runs Dec. 26th and 27th, 2026",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQODVtQVpVRUxudkN2NVF4QS1TN1YzSjRrc2dQYmNRZHZHdFk0R2txZmJyWnQtSEtYSFRiLXJLU3V6amp4VEdXYkx3WE5FcGtYLXJWeGhtSGRPQTJfaXA4Z3llQzN5SU5pbV9TQkY5RFptamxZMnpLRlJFekNXcTJxQUFZQmpJdHg0UXVLRUJpb3RGaVh5UHJGSDA5SU4wRjZJaWs3bTNNcllJTkk?oc=5",
+    "outlet": "GoNintendo",
+    "dt": "2026-12-24T19:09:02+00:00"
+   },
+   {
+    "title": "Mario Kart World Open: 28 Hours, 32 Races, 50 Points",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPczR6MjM5cVpVWUV6NE1nZVBfaEFpaGFOSFhsSFZVcXVEdWF6Smc4VnN3eFVQRnc0ZGtFOFY2eHNYbGtjdmJpTjdGck45c1NIMUlvSjFRcmdad05iUzFaM1hSeGVtUk1FcEptenFxQmxRaFRfRGVlYWs0Qkl4dExybnd6ZHU1bjVmYlZ5Zm1OaVA3WXRQUzVHdU5n?oc=5",
+    "outlet": "shattered.io",
+    "dt": "2026-12-24T13:08:30+00:00"
+   }
+  ],
+  "then_now": [
+   "In 1992 Super Mario Kart raced onto the Super NES with eight drivers and a feather jump; today Mario Kart World, a Nintendo Switch 2 launch game from 5 June 2025, turns the whole map into one big road trip.",
+   "Then, we waited for the next magazine. Now the news reaches every player at once, and 3 outlets are already sharing this one.",
+   "Want to feel the then and the now yourself? Mario Kart World (2025) is playable today: Native Nintendo Switch 2 release."
+  ],
+  "tips": [
+   {
+    "h": "Read the original story",
+    "p": "Each headline on this page links straight to its source, so you get the details first-hand."
+   },
+   {
+    "h": "Follow the topic",
+    "p": "Subscribe to this lane's RSS feed and new stories land in your reader the moment they are explained here."
+   },
+   {
+    "h": "See where to play",
+    "p": "Our series pages show where each game can be played today on Nintendo Switch and Switch 2."
+   },
+   {
+    "h": "Talk about it live",
+    "p": "Ray reacts to Nintendo news live on X @RRendalsvik, and friendly questions are always welcome."
+   }
+  ],
+  "meaning": [
+   "Fresh news means more to look forward to. The headlines below link to every original source.",
+   "For Mario Kart fans it is a lovely reason to revisit a favourite, try something new, and share the moment with a friend."
+  ],
+  "play_today": [
+   {
+    "fr": "mario",
+    "slug": "super-mario-kart",
+    "title": "Super Mario Kart",
+    "year": 1992,
+    "why": "Step into Super Mario Kart, a kart racing game from Nintendo EAD first released in 1992 on Super Nintendo…"
+   },
+   {
+    "fr": "mario",
+    "slug": "mario-kart-8-deluxe",
+    "title": "Mario Kart 8 Deluxe",
+    "year": 2017,
+    "why": "Mario Kart 8 Deluxe is a kart racing game from Nintendo EAD, first released in 2017 on Nintendo Switch. It is a…"
+   },
+   {
+    "fr": "mario",
+    "slug": "mario-kart-live-home-circuit",
+    "title": "Mario Kart Live: Home Circuit",
+    "year": 2020,
+    "why": "Mario Kart Live: Home Circuit, developed by Velan Studios, is a kart racing game that first arrived in 2020 on…"
+   },
+   {
+    "fr": "mario",
+    "slug": "mario-kart-world",
+    "title": "Mario Kart World",
+    "year": 2025,
+    "why": "Step into Mario Kart World, a kart racing game from Nintendo EPD first released in 2025 on Nintendo Switch 2, and…"
+   }
+  ],
+  "faq": [
+   [
+    "What is trending in Mario Kart today?",
+    "Nintendo shares “Race to the end of the year in the Mario Kart World Open Dec 2026 tournament!”, and 3 outlets are covering it. Every source is linked on this page."
+   ],
+   [
+    "Where can I play Mario Kart games today?",
+    "Mario Kart World is a lovely pick: Native Nintendo Switch 2 release. Our series pages list where every game can be played on Nintendo Switch and Switch 2."
+   ],
+   [
+    "How do I follow Mario Kart news?",
+    "Subscribe to the Mario Kart trending RSS feed on this site, read Ray's weekly Switch 2 Sunday newsletter, and follow X @RRendalsvik for live reactions."
+   ]
+  ],
+  "video": null,
+  "tags": [
+   "Mario Kart",
+   "news",
+   "Nintendo",
+   "Switch 2",
+   "trending"
+  ],
+  "created": "2026-12-25T06:13:44.484795+00:00",
+  "updated": "2026-12-25T06:13:44.484795+00:00",
+  "score": 58,
+  "peak_score": 58,
+  "short_url": "https://tinyurl.com/rr-mario-kart-tournament-world",
+  "style_tag": "positive-heartfelt-juxtaposition-helpful"
+ },
+ {
+  "slug": "pokemon-sentences-suspended-dec25",
+  "lane": "pokemon",
+  "topic": "pokemon",
+  "topic_name": "Pokémon",
+  "etype": "milestone",
+  "key": "pokemon|milestone|sentences-suspended",
+  "title": "Two Part-Time Workers in Their 20s Get Suspended Sentences for…",
+  "h1": "Pokémon big milestone: what it means for players",
+  "desc": "Two Part-Time Workers in Their 20s Get Suspended Sentences for Stealing Pokémon Cards Worth 40 Million Won: explained kindly, with then and now, practical tips and what it means for players.",
+  "lead": [
+   "Two Part-Time Workers in Their 20s Get Suspended Sentences for Stealing Pokémon Cards Worth 40 Million Won — reported by 아시아경제 (25 Dec 2026). Reported by 아시아경제 (4 outlets); awaiting direct confirmation on Nintendo's official page. Below: the concrete takeaway, practical next steps, and what is still unconfirmed.",
+   "아시아경제 reports “Two Part-Time Workers in Their 20s Get Suspended Sentences for Stealing Pokémon Cards Worth 40 Million Won” (25 Dec 2026). Here is the proof-first breakdown for Pokémon players: what is confirmed today, what to check next, and the caveats.",
+   "New Pokémon update (25 Dec 2026): “Two Part-Time Workers in Their 20s Get Suspended Sentences for Stealing Pokémon Cards Worth 40 Million Won” via 아시아경제. Key facts first, followed by what it means for players and open questions.",
+   "Pokémon check-in (25 Dec 2026): 아시아경제 shares “Two Part-Time Workers in Their 20s Get Suspended Sentences for Stealing Pokémon Cards Worth 40 Million Won”. Confirmed details, practical steps for tonight, and what still needs official verification."
+  ],
+  "quick": [
+   "What: Two Part-Time Workers in Their 20s Get Suspended Sentences for Stealing Pokémon Cards Worth 40 Million Won (아시아경제).",
+   "Who is sharing it: 4 outlets.",
+   "First spotted: 25 Dec, 01:34 Oslo time.",
+   "Best next step: what it means for players, below."
+  ],
+  "limits": [
+   "Reported by 아시아경제 (4 outlets); awaiting direct confirmation on Nintendo's official page.",
+   "Verified 25 Dec 2026 (Europe/Oslo). Check your regional Nintendo eShop or official Nintendo page for local edition, patch, and release-window details before acting.",
+   "Details not stated in the linked primary source(s) below remain unconfirmed."
+  ],
+  "headlines": [
+   {
+    "title": "Two Part-Time Workers in Their 20s Get Suspended Sentences for Stealing Pokémon Cards Worth 40 Million Won",
+    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4teXotalJiZlp1blo3X2JtdmpvY194WVZhOFFxQl96bl9OTWZ0TFB6NmM1R1lZRGZoWG85Wk42bEVydVNZZVF2UlY5MjVJWXBqRTdtbGpEbjBDQjdYWFFRUlUwOXk?oc=5",
+    "outlet": "아시아경제",
+    "dt": "2026-12-25T00:34:09+00:00"
+   },
+   {
+    "title": "Two men receive suspended sentences for stealing 840 Pokemon cards worth nearly US$40,000 in South Korea",
+    "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNWERRSWk5TVJSeWVxaW5fOHliZ0Z6NVQxdV9yY0ZJb1ZiNlUtUV9iY2l5SjBVcHJCUjRfdXl1dVlYbEJPakdoOTJpZ3BYUzk2NUdpaVgwTXYxcGdIWGs3YnJGTkxJMDdHVXNCTGN1STdyOUZmYlJUZmhTUE5tWHRKS3g5LVA2VC1PLVdMZjBWc1l6b191a1R5RjRkc1hlQUQ1cFBGNXJXYjdXMVdsRW03SVpkWTJyZm8xdlp6NkRvNjZsNmhLRW5hcGx2S0JJMXdvcGRmTWF2dTVlb25TYXNJS1BqSlRQeWhDZ0lKWEFsRE5YOW1QcWtoUA?oc=5",
+    "outlet": "The Star",
+    "dt": "2026-12-25T05:40:00+00:00"
+   },
+   {
+    "title": "Two men get suspended sentences in South Korea for stealing 840 Pokemon cards worth $40,000",
+    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOSEt3Rnh0RF9TcGhUTTdZTUlPWlYwYnM1d2U2NWd4Q2ZqSXAyYk5IQV9mQTFMMmV4bHBKVFFiR3daQlJOMkVsdVBDOGJXc3lCS1BtQTlTV2hBNU1lU1plQU9XdWUyNVB5dFdkSlBhVjRBTUpCR0ZUZE04dnJiR3FwYVdHSkdKYlVqR1ZqUXB1UXlqMGx0cDlWS29BYUZlREtPNUw1SnZtNGJjemVaaHNkZDJDNFhNWDNBUGxaWi1LdUVUaXNRalJYdGRpN0s3UQ?oc=5",
+    "outlet": "The Straits Times",
+    "dt": "2026-12-25T03:45:00+00:00"
+   },
+   {
+    "title": "Stole 40 Million Won Worth of Pokémon Cards from Popup Store... The Target? Pokémon Cards",
+    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0yaWRTd3dRNTFKSFpQTlVEZF92SjlLdnZwU3JyMVl1bmY5ang3MGNGenJFQXFUcDRHMzZJVDhJdTZpR2h5b2hOU2E3MS1XdFNrcHRuZnFXZFg5VGlBRXJjNWFsTWF4eFZyR3VzWFBR?oc=5",
+    "outlet": "news.sbs.co.kr",
+    "dt": "2026-12-25T02:15:00+00:00"
+   }
+  ],
+  "then_now": [
+   "In 1996, Pokémon Red and Blue arrived on Game Boy. Today, Two Part-Time Workers in Their 20s Get Suspended Sentences for Stealing Pokémon Cards Worth 40 Million Won carries the same spark. A small start and a big family, and both are loved.",
+   "Then, we waited for the next magazine. Now the news reaches every player at once, and 4 outlets are already sharing this one.",
+   "Want to feel the then and the now yourself? Pokémon Quest (2018) is playable today: Native Nintendo Switch release."
+  ],
+  "tips": [
+   {
+    "h": "Join the celebration",
+    "p": "Big milestones mean lots of new players. It is a lovely time to share a favourite tip with someone just starting."
+   },
+   {
+    "h": "Find the hidden gems",
+    "p": "Popular series often have smaller entries that are just as charming. Our series pages list every one."
+   },
+   {
+    "h": "Play together",
+    "p": "Many of these games shine in local co-op, so hand a friend the second controller."
+   },
+   {
+    "h": "Keep up with what is next",
+    "p": "Milestones are often followed by new updates and events. Follow the news desk for the next step."
+   }
+  ],
+  "meaning": [
+   "A milestone means many more players are joining in, so there are more friends to play and swap tips with.",
+   "For Pokémon fans it is a lovely reason to revisit a favourite, try something new, and share the moment with a friend."
+  ],
+  "play_today": [
+   {
+    "fr": "pokemon",
+    "slug": "pokemon-yellow",
+    "title": "Pokémon Yellow",
+    "year": 1998,
+    "why": "First released in 1998 on Game Boy, Pokémon Yellow brings a role-playing adventure full of Pokémon charm. Developed…"
+   },
+   {
+    "fr": "pokemon",
+    "slug": "pokemon-legends-z-a",
+    "title": "Pokémon Legends: Z-A",
+    "year": 2025,
+    "why": "Step into Pokémon Legends: Z-A, a role-playing adventure from Game Freak first released in 2025 on Nintendo Switch…"
+   },
+   {
+    "fr": "pokemon",
+    "slug": "pokemon-champions",
+    "title": "Pokémon Champions",
+    "year": 2026,
+    "why": "Pokémon Champions is a strategy game from The Pokémon Works, first released in 2026 on Nintendo Switch. It is a…"
+   },
+   {
+    "fr": "pokemon",
+    "slug": "pokemon-pokopia",
+    "title": "Pokémon Pokopia",
+    "year": 2026,
+    "why": "Pokémon Pokopia is a simulation game developed by Game Freak and first released in 2026 on Nintendo Switch 2. It…"
+   }
+  ],
+  "faq": [
+   [
+    "What is trending in Pokémon today?",
+    "아시아경제 shares “Two Part-Time Workers in Their 20s Get Suspended Sentences for Stealing Pokémon Cards Worth 40 Million Won”, and 4 outlets are covering it. Every source is linked on this page."
+   ],
+   [
+    "Where can I play Pokémon games today?",
+    "Pokémon Pokopia is a lovely pick: Native Nintendo Switch 2 release. Our series pages list where every game can be played on Nintendo Switch and Switch 2."
+   ],
+   [
+    "How do I follow Pokémon news?",
+    "Subscribe to the Pokémon trending RSS feed on this site, read Ray's weekly Switch 2 Sunday newsletter, and follow X @RRendalsvik for live reactions."
+   ]
+  ],
+  "video": null,
+  "tags": [
+   "Pokémon",
+   "big milestone",
+   "Nintendo",
+   "Switch 2",
+   "trending"
+  ],
+  "created": "2026-12-25T06:13:44.484795+00:00",
+  "updated": "2026-12-25T06:13:44.484795+00:00",
+  "score": 66,
+  "peak_score": 66,
+  "short_url": "https://tinyurl.com/rr-pokemon-sentences-suspended",
+  "style_tag": "positive-heartfelt-juxtaposition-helpful"
+ },
+ {
+  "slug": "eshop-deals-december-begins-dec25",
+  "lane": "eshop-deals",
+  "topic": "eshop-deals",
+  "topic_name": "eShop deals",
+  "etype": "sale",
+  "key": "eshop-deals|sale|december-begins",
+  "title": "The Nintendo eShop New Year Sale begins on 28 December 2026.",
+  "h1": "eShop deals eShop sale: how to make the most of it",
+  "desc": "The Nintendo eShop New Year Sale begins on 28 December 2026.: explained kindly, with then and now, practical tips and what it means for players.",
+  "lead": [
+   "The Nintendo eShop New Year Sale begins on 28 December 2026. — reported by Nintendo (25 Dec 2026). Confirmed on an official Nintendo source. Below: the concrete takeaway, practical next steps, and what is still unconfirmed.",
+   "Nintendo reports “The Nintendo eShop New Year Sale begins on 28 December 2026.” (25 Dec 2026). Here is the proof-first breakdown for eShop deals players: what is confirmed today, what to check next, and the caveats.",
+   "New eShop deals update (25 Dec 2026): “The Nintendo eShop New Year Sale begins on 28 December 2026.” via Nintendo. Key facts first, followed by how to make the most of it and open questions.",
+   "eShop deals check-in (25 Dec 2026): Nintendo shares “The Nintendo eShop New Year Sale begins on 28 December 2026.”. Confirmed details, practical steps for tonight, and what still needs official verification."
+  ],
+  "quick": [
+   "What: The Nintendo eShop New Year Sale begins on 28 December 2026. (Nintendo).",
+   "Who is sharing it: 2 outlets, including an official Nintendo source.",
+   "First spotted: 23 Dec, 17:13 Oslo time.",
+   "Best next step: how to make the most of it, below."
+  ],
+  "limits": [
+   "Confirmed on an official Nintendo source.",
+   "Verified 25 Dec 2026 (Europe/Oslo). Check your regional Nintendo eShop or official Nintendo page for local edition, patch, and release-window details before acting.",
+   "Details not stated in the linked primary source(s) below remain unconfirmed."
+  ],
+  "headlines": [
+   {
+    "title": "The Nintendo eShop New Year Sale begins on 28 December 2026.",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5ZQmZJc1dsOFhoc1JvSzR2VHNYMzh2T3lKdzFpUDdaVTV4UWY3ZTJCUjJoRFlQaE4tV3lVTXAwZHFWYjdLWTIwUUhocUpOVUk5ZTRZTjJJUFdDRmNHMUxlSFRUN1VBR1piSXJkRFBBYmI?oc=5",
+    "outlet": "Nintendo",
+    "dt": "2026-12-25T01:36:16+00:00"
+   },
+   {
+    "title": "2K Holiday Sale 2026 is live now on PlayStation, Xbox, Nintendo, and Steam",
+    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPUVVxVlN5YnBhTEhEeWhfRVQ4RmhSYkwzLWdPX3IzaGtSOUdzc0xSTnY4YWRncDUtNnlGX2dNRERDemVjQS05VFNteGs1SlJqenBvRlQ3MXlubmtDWW9SV2hHV2tJd1dBTW9nZ1RrVDdwUU1yYURsZ0tJWnlDZUpsTWozNkxGdERzRHRmMUU4SnBsT2VrSzdZMVBsT2FPM0c0T3RKcA?oc=5",
+    "outlet": "UnGeek",
+    "dt": "2026-12-23T16:13:07+00:00"
+   }
+  ],
+  "then_now": [
+   "In 2011 the Nintendo eShop opened its doors on the 3DS; today eShop sales on Switch and Switch 2 let one small budget stretch into several adventures.",
+   "Then, a single screenshot could keep a whole school talking for a week. Now the whole community is sharing this story together, across 2 outlets."
+  ],
+  "tips": [
+   {
+    "h": "Check the end date",
+    "p": "Every Nintendo eShop sale page shows when the price ends, so you can plan without rushing."
+   },
+   {
+    "h": "Use your wishlist",
+    "p": "Games on your eShop wishlist are the easiest to spot when they drop in price."
+   },
+   {
+    "h": "Try before you buy",
+    "p": "Many games have free demos in the eShop, which is a lovely way to be sure."
+   },
+   {
+    "h": "Prices differ by region",
+    "p": "Sale prices and dates can be different in each country's eShop, so check the store for your own region."
+   }
+  ],
+  "meaning": [
+   "A sale means a smaller price for a big adventure, a gentle way to try something new.",
+   "For eShop deals fans it is a lovely reason to revisit a favourite, try something new, and share the moment with a friend."
+  ],
+  "play_today": [],
+  "faq": [
+   [
+    "What is trending in eShop deals today?",
+    "Nintendo shares “The Nintendo eShop New Year Sale begins on 28 December 2026.”, and 2 outlets are covering it. Every source is linked on this page."
+   ],
+   [
+    "Where can I play eShop deals games today?",
+    "Our series pages list where every game can be played on Nintendo Switch and Switch 2."
+   ],
+   [
+    "How do I follow eShop deals news?",
+    "Subscribe to the eShop deals trending RSS feed on this site, read Ray's weekly Switch 2 Sunday newsletter, and follow X @RRendalsvik for live reactions."
+   ]
+  ],
+  "video": null,
+  "tags": [
+   "eShop deals",
+   "eShop sale",
+   "Nintendo",
+   "Switch 2",
+   "trending"
+  ],
+  "created": "2026-12-25T06:13:44.484795+00:00",
+  "updated": "2026-12-25T06:13:44.484795+00:00",
+  "score": 69,
+  "peak_score": 69,
+  "short_url": "https://tinyurl.com/rr-eshop-deals-december-begins",
+  "style_tag": "positive-heartfelt-juxtaposition-helpful"
+ },
+ {
+  "slug": "zelda-official-trailer-dec23",
+  "lane": "zelda",
+  "topic": "zelda",
+  "topic_name": "Zelda",
+  "etype": "trailer",
+  "key": "zelda|trailer|official-trailer",
+  "title": "The Legend of Zelda Trailer Reveals Link, Zelda and Ganondorf",
+  "h1": "Zelda new trailer: what we saw and where to watch",
+  "desc": "The Legend of Zelda Trailer Reveals Link, Zelda and Ganondorf: explained kindly, with then and now, practical tips and what it means for players.",
+  "lead": [
+   "The Legend of Zelda Trailer Reveals Link, Zelda and Ganondorf — reported by NewsBricks (25 Dec 2026). Reported by NewsBricks (23 outlets); awaiting direct confirmation on Nintendo's official page. Below: the concrete takeaway, practical next steps, and what is still unconfirmed.",
+   "NewsBricks reports “The Legend of Zelda Trailer Reveals Link, Zelda and Ganondorf” (25 Dec 2026). Here is the proof-first breakdown for Zelda players: what is confirmed today, what to check next, and the caveats.",
+   "New Zelda update (25 Dec 2026): “The Legend of Zelda Trailer Reveals Link, Zelda and Ganondorf” via NewsBricks. Key facts first, followed by what we saw and where to watch and open questions.",
+   "Zelda check-in (25 Dec 2026): NewsBricks shares “The Legend of Zelda Trailer Reveals Link, Zelda and Ganondorf”. Confirmed details, practical steps for tonight, and what still needs official verification."
+  ],
+  "quick": [
+   "What: The Legend of Zelda Trailer Reveals Link, Zelda and Ganondorf (NewsBricks).",
+   "Who is sharing it: 23 outlets.",
+   "First spotted: 23 Dec, 08:30 Oslo time.",
+   "Best next step: what we saw and where to watch, below."
+  ],
+  "limits": [
+   "Reported by NewsBricks (23 outlets); awaiting direct confirmation on Nintendo's official page.",
+   "Verified 25 Dec 2026 (Europe/Oslo). Check your regional Nintendo eShop or official Nintendo page for local edition, patch, and release-window details before acting.",
+   "Details not stated in the linked primary source(s) below remain unconfirmed."
+  ],
+  "headlines": [
+   {
+    "title": "The Legend of Zelda Trailer Reveals Link, Zelda and Ganondorf",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNbEZKTmZBeFVsM1NXUnZ1bGh3NDdpQTAtZV8yektjV3ZzT1hTeU9pc2tlY2JBNDN6bXk1NmRNSGdWeGMydnlaVy1NdGlRQzVRMzlVZ3diOENnQURNTWEyS0M0Ri1kcVdna2tuSkFIMU1DVmRNbkgtYWMzamZqVzBuZ1FLX0FFZndmOUhTTDQxSXB1SDA?oc=5",
+    "outlet": "NewsBricks",
+    "dt": "2026-12-23T07:30:21+00:00"
+   },
+   {
+    "title": "Zelda's Next Game Starring Ganondorf Makes Perfect Sense After the Movie Trailer",
+    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBvTnVlYXBOSV9GcnpBUlJWMW1Cem03ZDh1Vy0yU2lSSVNsMkR0bnR2ODl0Y3FIeDBlckR3aFpkMVdHQnJBekJoc2VzMFFpT3N3ZWltZzNQNzBib1U2amVfZ2kxM2h2aHlwV1ZaMVg5UlhNekVT?oc=5",
+    "outlet": "Comic Book Resources",
+    "dt": "2026-12-25T03:35:11+00:00"
+   },
+   {
+    "title": "The Legend of Zelda: A Link to the Past PC HD Fan Remaster Released",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOV1otTHpUYVpKZm5GOXNqRzlqTUszY3BnNVBzcWE0Q2EwWllvak9zd0k3ZVROWmllSFp4OTNlTVhyazF5U09zUm1ldlFIWDJjeUtCTjg1eEN5MmNkd2QxcnVnTmVLWDRmZlBNXzI2cXQta0s5blZVX1dTVHduZVlfeGd0ZlhLdWxjWHN6Z1g5RC1rZHg0Smk5X0tGODFaRkk?oc=5",
+    "outlet": "DSOGaming",
+    "dt": "2026-12-24T23:13:53+00:00"
+   },
+   {
+    "title": "The Legend of Zelda: Link and Zelda revealed in the first trailer",
+    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNMTUyZEMwcDFDUk5PbnNZWm5kZkpnaW1uM2FuemhYVkp5aVpFbEUxb3VKa01uYmIwb1hsdXNYU1NxVFFiM2JFc0c0b3F6OXFvN1ZuWWJlaUVUWmVUaVd2akFEamFGc0p5VlFGWTBPMXpjd0kzTVBSckRYSEhLa2xKWk5SbTFQcEg1LXlPQ2I2MXExb1d2eHJYSmJnUEZabzRoRzlXSTNGVVFJVW9PRDNxYzFkV0MwWkZvTnZDYVVPclV0T1pvb0p3?oc=5",
+    "outlet": "Roster Con",
+    "dt": "2026-12-24T22:40:00+00:00"
+   },
+   {
+    "title": "13 Details You Probably Missed In The Legend of Zelda Live-Action Trailer",
+    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVDVhOTZWbnFTTXBmV2NPM1ZOV3YwVWxhQVoxejYtUFlrZUdMUDBEX2gyZkRxUkZ1bHZHUnlCNVk5QmlnN2ZmeGk4SmhWdDA4d3J5WUV5Si02b1hyS3o3Q1RseWVjVmxOSUJXSF83SmRmWEpwSE5VeE9XZ1NCSEJzVFVPTmNuVnpVTzB0eE1od0ZCSGxoalNfU2lwWXh2dGJGNlE?oc=5",
+    "outlet": "DualShockers",
+    "dt": "2026-12-24T15:30:00+00:00"
+   },
+   {
+    "title": "First Glance: “The Legend of Zelda” First Trailer",
+    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNa3B0OHZhaTJueWJxZ2dHd2I5ek51b3VYQXBrVzFDZFlkT2ZSaWZfQWVQUy1ha3Y3SjMxcW14UkZDTFB3QzhqTmRVdk5MRkZkNWRiQmx1NmZMYmtuOW5JU3dmbGpZOUtYdVlWcVIyWU9INnhScWpSdTcxZ0R1VFZYX1BuZTVhNkUxU0dLV184ZDg1dw?oc=5",
+    "outlet": "Keith & the Movies",
+    "dt": "2026-12-24T15:15:00+00:00"
+   },
+   {
+    "title": "The Legend of Zelda Film Trailer Officially Released, Check the Cast and Release Schedule",
+    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQQzVTTGZraDNnSHVuT3BGY0xGLUY2c05XQ21iU19UYld6X1BnbFNfSEZFTnlnTUxQc1Q1Y094cGZzNmhOaTFGU3Ffb09zeVdZczhaRXdWelNiZkZJSS1mWmQ0NVVwWGs4U2lzS0lvclM3WGlCal85bVN0Tk9TZ0cwbUlmZ1F1UQ?oc=5",
+    "outlet": "Aktualita.co",
+    "dt": "2026-12-24T09:53:12+00:00"
+   },
+   {
+    "title": "Sony, Nintendo release first trailer for 'The Legend of Zelda'",
+    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPalNFc3dlVlRsbEM0UHFHdGNaNVluNWFtbjVZSHVvV0ViUzZ0LTEwMDhTU0F6Z3I5ZXVRa1JYbldETGh6ck5OU29kOGN4MG12b3pZcEgxcG1ZQWVBTjdXY2xsNzUtc19ZN0poc2RZVm5xZlBoTV9nMFNuQUx1OHBDVGl3?oc=5",
+    "outlet": "WRAL",
+    "dt": "2026-12-23T21:45:14+00:00"
+   }
+  ],
+  "then_now": [
+   "In 1986 The Legend of Zelda opened a hand-drawn map of Hyrule on the Famicom Disk System, and the NES release came in that famous gold cartridge; today Breath of the Wild and Tears of the Kingdom have Nintendo Switch 2 Editions, so the same sense of wonder runs on the newest hardware.",
+   "Then, a single screenshot could keep a whole school talking for a week. Now the whole community is sharing this story together, across 23 outlets."
+  ],
+  "tips": [
+   {
+    "h": "Watch on the official channel",
+    "p": "The full-quality version lives on Nintendo's official YouTube channel. Full screen and a pause button reveal lovely little details."
+   },
+   {
+    "h": "Look for the date and platform",
+    "p": "The last seconds of a trailer usually show the release window and the systems it is coming to."
+   },
+   {
+    "h": "Wishlist it",
+    "p": "Add the game to your Nintendo eShop wishlist once its page goes up, so it waits for you on launch day."
+   },
+   {
+    "h": "Share the moment",
+    "p": "Trailers are more fun together. Send it to the friend you play co-op with."
+   }
+  ],
+  "meaning": [
+   "A trailer is a promise of what is coming. It is the best time to learn the basics, so you are ready when the game arrives.",
+   "For Zelda fans it is a lovely reason to revisit a favourite, try something new, and share the moment with a friend."
+  ],
+  "play_today": [],
+  "faq": [
+   [
+    "What is trending in Zelda today?",
+    "NewsBricks shares “The Legend of Zelda Trailer Reveals Link, Zelda and Ganondorf”, and 23 outlets are covering it. Every source is linked on this page."
+   ],
+   [
+    "Where can I play Zelda games today?",
+    "Our series pages list where every game can be played on Nintendo Switch and Switch 2."
+   ],
+   [
+    "How do I follow Zelda news?",
+    "Subscribe to the Zelda trending RSS feed on this site, read Ray's weekly Switch 2 Sunday newsletter, and follow X @RRendalsvik for live reactions."
+   ]
+  ],
+  "video": null,
+  "tags": [
+   "Zelda",
+   "new trailer",
+   "Nintendo",
+   "Switch 2",
+   "trending"
+  ],
+  "created": "2026-12-23T18:57:02.983206+00:00",
+  "updated": "2026-12-25T06:13:44.484795+00:00",
+  "score": 77,
+  "peak_score": 100,
+  "short_url": "https://tinyurl.com/rr-zelda-official-trailer",
+  "style_tag": "positive-heartfelt-juxtaposition-helpful"
+ },
+ {
+  "slug": "zelda-details-feature-dec22",
+  "lane": "zelda",
+  "topic": "zelda",
+  "topic_name": "Zelda",
+  "etype": "trailer",
+  "key": "zelda|trailer|details-feature",
+  "title": "The Legend of Zelda movie, in theatres April 28, 2027",
+  "h1": "Zelda new trailer: what we saw and where to watch",
+  "desc": "The Legend of Zelda movie, in theatres April 28, 2027: explained kindly, with then and now, practical tips and what it means for players.",
+  "lead": [
+   "The Legend of Zelda movie, in theatres April 28, 2027 — reported by Nintendo (25 Dec 2026). Confirmed on an official Nintendo source. Below: the concrete takeaway, practical next steps, and what is still unconfirmed.",
+   "Nintendo reports “The Legend of Zelda movie, in theatres April 28, 2027” (25 Dec 2026). Here is the proof-first breakdown for Zelda players: what is confirmed today, what to check next, and the caveats.",
+   "New Zelda update (25 Dec 2026): “The Legend of Zelda movie, in theatres April 28, 2027” via Nintendo. Key facts first, followed by what we saw and where to watch and open questions.",
+   "Zelda check-in (25 Dec 2026): Nintendo shares “The Legend of Zelda movie, in theatres April 28, 2027”. Confirmed details, practical steps for tonight, and what still needs official verification."
+  ],
+  "quick": [
+   "What: The Legend of Zelda movie, in theatres April 28, 2027 (Nintendo).",
+   "Who is sharing it: 30 outlets, including an official Nintendo source.",
+   "First spotted: 23 Dec, 09:30 Oslo time.",
+   "Best next step: what we saw and where to watch, below."
+  ],
+  "limits": [
+   "Confirmed on an official Nintendo source.",
+   "Verified 25 Dec 2026 (Europe/Oslo). Check your regional Nintendo eShop or official Nintendo page for local edition, patch, and release-window details before acting.",
+   "Details not stated in the linked primary source(s) below remain unconfirmed."
+  ],
+  "headlines": [
+   {
+    "title": "The Legend of Zelda movie, in theatres April 28, 2027",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5oQ3h3bmRhVk43S2hIcWRwQWJCT2VCMzNseUthbXdyNklNeVFlazRocjZiczAtZjk4QjNZMkY2aS1nTF9CVW1mM3A5T2tsbXR2dEdJV3pnbTZ3S3NIejVSWmtVbk9uZXJiaHlrN0VDcTA?oc=5",
+    "outlet": "Nintendo",
+    "dt": "2026-12-23T08:30:41+00:00"
+   },
+   {
+    "title": "One Legend Of Zelda Game In 2027 Is Confirmed To Release Before The Movie",
+    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFB3MmFPLXQyRF9hM3dDM3NzbVZycWt6SU5hdXFMYnAwUTQzTFlhQ3FtXzNpQjZoNnJoYnhDS285MzRMd2VMQy1qdFZOZkNjUm0yN2p2a2VKejdZSG1ST3c4blRFTkZmVXFtMHpNTUh4QjJlZw?oc=5",
+    "outlet": "ScreenRant",
+    "dt": "2026-12-25T04:00:00+00:00"
+   },
+   {
+    "title": "The Legend of Zelda Movie Impresses With Its First Trailer",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYWZKenN5U2s2ZTJfM21GTVFtb1FqRjg3NXBNd1YtU004blZ1cnpNZTBnR1ZQY0FPUWxPVEc0R0oxY2hLVHZFOWc2TGFsdXhMWUsxMF9CYlpEeWNDajZ0UTBtMzFhLXBTUkVrYmVsUzEwRlh1ZVNIS2xKcEVxTDVNTU5LdXZrcmtSSFFHWjJCbGRwTDliZmtKUXNBN0ZsNFIwQ2hYSzQ5Z1c?oc=5",
+    "outlet": "Nintendojo",
+    "dt": "2026-12-24T23:36:16+00:00"
+   },
+   {
+    "title": "The Legend of Zelda Movie Confirms It Is Scrapping the Games' Timeline",
+    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBMcGlFUFVLZXlWUzFHU3hWQjBLWVJ1Qk1tOU1nb1VodEtjU2tXNElfall3Rjg5UWZhdXdFR1lQeDByWXBic0tYS3pMNlAxZUwtWTh6am5YMURZRWlPQkpQZHUtOFVJZVh4ZEFWcjVuWDlWdw?oc=5",
+    "outlet": "Comic Book Resources",
+    "dt": "2026-12-24T22:00:12+00:00"
+   },
+   {
+    "title": "The Legend of Zelda movie trailer now showing in theaters",
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQV3o0SmVreTdkdFFCWk1XR2VRbENWSmJlTkN2RUJGNlVhQTFEMUQzNGprck5BakN3bzlnYkg3el91MkFqckM2Z2FkWVFJUE5NVy04R2k5TGhWbk5wM0hKRWxhOUxVeGhnM2JodlViVDZtN3Bhcmo3ZDBFLXhzNlEyWEJuXzY2US1TZTQzYy04c2N3V21NZ1FGMnNXTQ?oc=5",
+    "outlet": "GoNintendo",
+    "dt": "2026-12-24T19:04:39+00:00"
+   },
+   {
+    "title": "All Legend of Zelda movie cast revealed so far (Sam Neill, Bo Bragason, and others)",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVDYxRWdqdi1MbjNncGxGc1MwS2JyLU81eWZ5ZFMyMGdEcmpYSEpydDF3LTZfd1VVN0h5aTFHZ1pzUms2Mzdpb0Z2d25URlN5MktDd2hoTXFNa19FREM1dUFTbDJEWmx5MDJ6WHpIUXJsc3dOejlzZXNXai0wd2ZlUi1zaElHQ2YxS3ZSME1WUWl2TTh4c0paVnpsdmtsY1R0dlhsb3JXOVQ?oc=5",
+    "outlet": "Sportskeeda",
+    "dt": "2026-12-24T13:38:00+00:00"
+   },
+   {
+    "title": "Nintendo drops first ‘The Legend of Zelda’ movie trailer, confirms April 29 release in Malaysia (VIDEO)",
+    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQR0xJYW16eWYyOGlJVVdvUnVLVTBQUzR1VlVWRVpOdVI3R0FsYkYzTFJodGZOX19tbTFlWXhSVDlYXzdiVEJERmwzT0ZRNmE2RXd0ZEM3M25QTG9abXZlRmNObTB2bDh6bkxNWGxTaGJJbGJoVmNSM2Zoem1rUTh0QXdCLWUzVkE?oc=5",
+    "outlet": "Yahoo",
+    "dt": "2026-12-24T08:31:00+00:00"
+   },
+   {
+    "title": "First Legend of Zelda Movie Trailer Unveils Cast and 2027 Release",
+    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9yRFo4RHh6b21rd3hheWUyby0xd0ZRX0prc3VJb19LclJsMXRBbUcxeDNucXZ0bmlMamJnZmxtSzJZVmpVOVVzdmpQNHB4NE9FZEtKOHNpOA?oc=5",
+    "outlet": "X",
+    "dt": "2026-12-24T05:24:14+00:00"
+   }
+  ],
+  "then_now": [
+   "In 1986 The Legend of Zelda opened a hand-drawn map of Hyrule on the Famicom Disk System, and the NES release came in that famous gold cartridge; today Breath of the Wild and Tears of the Kingdom have Nintendo Switch 2 Editions, so the same sense of wonder runs on the newest hardware.",
+   "Then, a single screenshot could keep a whole school talking for a week. Now the whole community is sharing this story together, across 30 outlets."
+  ],
+  "tips": [
+   {
+    "h": "Watch on the official channel",
+    "p": "The full-quality version lives on Nintendo's official YouTube channel. Full screen and a pause button reveal lovely little details."
+   },
+   {
+    "h": "Look for the date and platform",
+    "p": "The last seconds of a trailer usually show the release window and the systems it is coming to."
+   },
+   {
+    "h": "Wishlist it",
+    "p": "Add the game to your Nintendo eShop wishlist once its page goes up, so it waits for you on launch day."
+   },
+   {
+    "h": "Share the moment",
+    "p": "Trailers are more fun together. Send it to the friend you play co-op with."
+   }
+  ],
+  "meaning": [
+   "A trailer is a promise of what is coming. It is the best time to learn the basics, so you are ready when the game arrives.",
+   "For Zelda fans it is a lovely reason to revisit a favourite, try something new, and share the moment with a friend."
+  ],
+  "play_today": [],
+  "faq": [
+   [
+    "What is trending in Zelda today?",
+    "Nintendo shares “The Legend of Zelda movie, in theatres April 28, 2027”, and 30 outlets are covering it. Every source is linked on this page."
+   ],
+   [
+    "Where can I play Zelda games today?",
+    "Our series pages list where every game can be played on Nintendo Switch and Switch 2."
+   ],
+   [
+    "How do I follow Zelda news?",
+    "Subscribe to the Zelda trending RSS feed on this site, read Ray's weekly Switch 2 Sunday newsletter, and follow X @RRendalsvik for live reactions."
+   ]
+  ],
+  "video": null,
+  "tags": [
+   "Zelda",
+   "new trailer",
+   "Nintendo",
+   "Switch 2",
+   "trending"
+  ],
+  "created": "2026-12-22T16:59:41.162161+00:00",
+  "updated": "2026-12-25T06:13:44.484795+00:00",
+  "score": 92,
+  "peak_score": 92,
+  "short_url": "https://tinyurl.com/rr-zelda-details-feature-dec22",
+  "style_tag": "positive-heartfelt-juxtaposition-helpful"
+ },
+ {
   "slug": "zelda-playing-trailer-dec24",
   "lane": "zelda",
   "topic": "zelda",
@@ -100,139 +868,6 @@
   "score": 57,
   "peak_score": 90,
   "short_url": "https://tinyurl.com/rr-zelda-playing-trailer-dec24",
-  "style_tag": "positive-heartfelt-juxtaposition-helpful"
- },
- {
-  "slug": "retro-bringing-online-dec24",
-  "lane": "retro",
-  "topic": "retro",
-  "topic_name": "Nintendo Classics",
-  "etype": "news",
-  "key": "retro|news|bringing-online",
-  "title": "Nintendo bringing back 2026 Switch Online icons",
-  "h1": "Nintendo Classics news: what it means and how to jump in",
-  "desc": "Nintendo bringing back 2026 Switch Online icons: explained kindly, with then and now, practical tips and what it means for players.",
-  "lead": [
-   "Nintendo bringing back 2026 Switch Online icons — reported by Nintendo Everything (24 Dec 2026). Reported by Nintendo Everything (8 outlets); awaiting direct confirmation on Nintendo's official page. Below: the concrete takeaway, practical next steps, and what is still unconfirmed.",
-   "Nintendo Everything reports “Nintendo bringing back 2026 Switch Online icons” (24 Dec 2026). Here is the proof-first breakdown for Nintendo Classics players: what is confirmed today, what to check next, and the caveats.",
-   "New Nintendo Classics update (24 Dec 2026): “Nintendo bringing back 2026 Switch Online icons” via Nintendo Everything. Key facts first, followed by what it means and how to jump in and open questions.",
-   "Nintendo Classics check-in (24 Dec 2026): Nintendo Everything shares “Nintendo bringing back 2026 Switch Online icons”. Confirmed details, practical steps for tonight, and what still needs official verification."
-  ],
-  "quick": [
-   "What: Nintendo bringing back 2026 Switch Online icons (Nintendo Everything).",
-   "Who is sharing it: 8 outlets.",
-   "First spotted: 24 Dec, 02:15 Oslo time.",
-   "Best next step: what it means and how to jump in, below."
-  ],
-  "limits": [
-   "Reported by Nintendo Everything (8 outlets); awaiting direct confirmation on Nintendo's official page.",
-   "Verified 24 Dec 2026 (Europe/Oslo). Check your regional Nintendo eShop or official Nintendo page for local edition, patch, and release-window details before acting.",
-   "Details not stated in the linked primary source(s) below remain unconfirmed."
-  ],
-  "headlines": [
-   {
-    "title": "Nintendo bringing back 2026 Switch Online icons",
-    "link": "https://nintendoeverything.com/nintendo-bringing-back-2026-switch-online-icons/",
-    "outlet": "Nintendo Everything",
-    "dt": "2026-12-24T01:15:08+00:00"
-   },
-   {
-    "title": "Nintendo Reruns Classic Switch Online Profile Icons Across Two-Week Window",
-    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1taGJJcDNJUW8xTThRRVB6b2ZMRDJwVDhscXRvMkJTcm9ZazlORTU0aUhwV1M1R1pXbTBHbnc1a3ZQNi1lN0ZOVV9EbFFFQWU3WnhqYkJVd1g4ZWRiMlBxWHVR?oc=5",
-    "outlet": "재경일보",
-    "dt": "2026-12-24T13:26:31+00:00"
-   },
-   {
-    "title": "Nintendo Switch Online to Bring Back 2026 Game Icons for Members Through January",
-    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPaVR4RTJtOFF6TVZSWDY0WkM5bkdjVjlJMml0OER1RWlQb2pLLXdVY1N2Ulhqbm1pSm5JYTFQLUprcll6U2YtOVBpVV9raG1ZVEZvbUxOdkIzTi1DbVRpM2hPenZ5NFVSenFUb2w3bGJDSTZibmJIY0RDcm5ha3R1SjdFY0JfVUZNYmZqODJFb3NQeGV3U0g2aGg3NWFaTllja1ZGZlp3?oc=5",
-    "outlet": "OtakuKart",
-    "dt": "2026-12-24T12:51:14+00:00"
-   },
-   {
-    "title": "Nintendo Switch Online’s missed icons are back, but blink and they’re gone",
-    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9sVmJmRUhET3lwQXVjTG9tWVY3S0VFaTdMNDZlOUZsdTN2X3VNT2Z2czNicEpncnk5aGZFcjhqa0l2SEJaNU5kWHJMb2lkdzY5VDZHVk53?oc=5",
-    "outlet": "Absolute Geeks",
-    "dt": "2026-12-24T12:50:42+00:00"
-   },
-   {
-    "title": "Nintendo Switch Online Subscribers Can Get Missed Icons for a Limited Time",
-    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE83Z01SMXFrYVdCQVVqMV9YUlFZbVVlNTZjVnh6TmhRNVdwUUxyYWtkeTk2ZU8yLXg1aWlPMDRjcVo2WFlvc3NCQUs1WDdJeTZvUWxoY1FHc0ptQ1VqaEZXMjJSekIyTUlv?oc=5",
-    "outlet": "GameRant",
-    "dt": "2026-12-24T12:31:09+00:00"
-   },
-   {
-    "title": "Various icons returning for Switch Online members from Dec. 25th, 2026 to Jan. 11th, 2027",
-    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQVUQ1cGg2UVJhdk5pMWxFVk9qVTBobUJTVjVpb0ZXV3NuaEhkWmtiUG5fVndOa1ZXOTN2NXNTM0tuN01EU0M3SE1HRGZ0Z0lOUlpYODQ5UFd6T190bkcxR05FenkxRjJqdk9aQVpmZWlDaHlRYWx1SzltN0t6YW1KcDQxQjlGUEV0Z25xOGhoYVRxZXFRM0J4NTdnYUQ3dWFWaFlrU2VEcmJxbE9iWXVxcWQ3enFjRmJfVDhkRVFCWQ?oc=5",
-    "outlet": "GoNintendo",
-    "dt": "2026-12-24T08:18:58+00:00"
-   },
-   {
-    "title": "Nintendo Switch Online to Bring Back 2026 Game Icons Starting This Week",
-    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOYUZOUnNJRWpwU05qMU5QbEZ1YmlVOENjSTdURFBKUExxTGhtcjlaQmx6TDJoV1VHdWFYSWdDaTFZSl9aNUVLbHpWcFZZZUtHQkxueWVsTHU2X2d2M0lYdkhlajNITWJTOFdRZlJHNURkdTVHbXY5azZTNEx4UWFqd1Y0VjBISlFkTWtSMk9qMGVPbDluMVhpYm1yM3N2dm8?oc=5",
-    "outlet": "SSBCrack",
-    "dt": "2026-12-24T06:25:13+00:00"
-   },
-   {
-    "title": "Nintendo's Switch Online 2026 Icons Return For A Limited Time",
-    "link": "https://www.nintendolife.com/news/2026/12/nintendos-switch-online-2026-icons-return-for-a-limited-time",
-    "outlet": "Nintendo Life",
-    "dt": "2026-12-24T02:55:00+00:00"
-   }
-  ],
-  "then_now": [
-   "In 2018 Nintendo Switch Online opened with a shelf of NES favourites; today the Nintendo Classics library reaches all the way to GameCube games on Nintendo Switch 2 with the Expansion Pack.",
-   "Then, we waited for the next magazine. Now the news reaches every player at once, and 8 outlets are already sharing this one."
-  ],
-  "tips": [
-   {
-    "h": "Read the original story",
-    "p": "Each headline on this page links straight to its source, so you get the details first-hand."
-   },
-   {
-    "h": "Follow the topic",
-    "p": "Subscribe to this lane's RSS feed and new stories land in your reader the moment they are explained here."
-   },
-   {
-    "h": "See where to play",
-    "p": "Our series pages show where each game can be played today on Nintendo Switch and Switch 2."
-   },
-   {
-    "h": "Talk about it live",
-    "p": "Ray reacts to Nintendo news live on X @RRendalsvik, and friendly questions are always welcome."
-   }
-  ],
-  "meaning": [
-   "Fresh news means more to look forward to. The headlines below link to every original source.",
-   "For Nintendo Classics fans it is a lovely reason to revisit a favourite, try something new, and share the moment with a friend."
-  ],
-  "play_today": [],
-  "faq": [
-   [
-    "What is trending in Nintendo Classics today?",
-    "Nintendo Everything shares “Nintendo bringing back 2026 Switch Online icons”, and 8 outlets are covering it. Every source is linked on this page."
-   ],
-   [
-    "Where can I play Nintendo Classics games today?",
-    "Our series pages list where every game can be played on Nintendo Switch and Switch 2."
-   ],
-   [
-    "How do I follow Nintendo Classics news?",
-    "Subscribe to the Nintendo Classics trending RSS feed on this site, read Ray's weekly Switch 2 Sunday newsletter, and follow X @RRendalsvik for live reactions."
-   ]
-  ],
-  "video": null,
-  "tags": [
-   "Nintendo Classics",
-   "news",
-   "Nintendo",
-   "Switch 2",
-   "trending"
-  ],
-  "created": "2026-12-24T07:02:21.941726+00:00",
-  "updated": "2026-12-24T18:23:32.371795+00:00",
-  "score": 61,
-  "peak_score": 65,
-  "short_url": "https://tinyurl.com/rr-retro-bringing-online-dec24",
   "style_tag": "positive-heartfelt-juxtaposition-helpful"
  },
  {
@@ -463,224 +1098,6 @@
   "score": 86,
   "peak_score": 100,
   "short_url": "https://tinyurl.com/rr-zelda-trailer-hyrule-dec23",
-  "style_tag": "positive-heartfelt-juxtaposition-helpful"
- },
- {
-  "slug": "zelda-official-trailer-dec23",
-  "lane": "zelda",
-  "topic": "zelda",
-  "topic_name": "Zelda",
-  "etype": "trailer",
-  "key": "zelda|trailer|official-trailer",
-  "title": "Zelda movie trailer reveals the cast and release date",
-  "h1": "Zelda new trailer: what we saw and where to watch",
-  "desc": "Zelda movie trailer reveals the cast and release date: explained kindly, with then and now, practical tips and what it means for players.",
-  "lead": [
-   "Zelda movie trailer reveals the cast and release date — reported by Pasquale Pillitteri (24 Dec 2026). Reported by Pasquale Pillitteri (4 outlets); awaiting direct confirmation on Nintendo's official page. Below: the concrete takeaway, practical next steps, and what is still unconfirmed.",
-   "Pasquale Pillitteri reports “Zelda movie trailer reveals the cast and release date” (24 Dec 2026). Here is the proof-first breakdown for Zelda players: what is confirmed today, what to check next, and the caveats.",
-   "New Zelda update (24 Dec 2026): “Zelda movie trailer reveals the cast and release date” via Pasquale Pillitteri. Key facts first, followed by what we saw and where to watch and open questions.",
-   "Zelda check-in (24 Dec 2026): Pasquale Pillitteri shares “Zelda movie trailer reveals the cast and release date”. Confirmed details, practical steps for tonight, and what still needs official verification."
-  ],
-  "quick": [
-   "What: Zelda movie trailer reveals the cast and release date (Pasquale Pillitteri).",
-   "Who is sharing it: 4 outlets.",
-   "First spotted: 22 Dec, 20:05 Oslo time.",
-   "Best next step: what we saw and where to watch, below."
-  ],
-  "limits": [
-   "Reported by Pasquale Pillitteri (4 outlets); awaiting direct confirmation on Nintendo's official page.",
-   "Verified 24 Dec 2026 (Europe/Oslo). Check your regional Nintendo eShop or official Nintendo page for local edition, patch, and release-window details before acting.",
-   "Details not stated in the linked primary source(s) below remain unconfirmed."
-  ],
-  "headlines": [
-   {
-    "title": "Zelda movie trailer reveals the cast and release date",
-    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNN2FORWZEOFA1RXBVeTZCMl9NV1k3eVM2SWJUeHQwT2lLSVZsX0F2OXlfbFZGX1lHam1CeUNMRFFoZ1BLT1B0bkktaVMxRFdjUUQ3QUt0bDNiaDVmNzhuQVNwX0dpREgySTR3UG91MVMtemNyVEdJMjVrYkotZzVRUU5telZtSEJW?oc=5",
-    "outlet": "Pasquale Pillitteri",
-    "dt": "2026-12-22T19:05:57+00:00"
-   },
-   {
-    "title": "Zelda Movie Release Date: Link Lands Apr. 28-30",
-    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPN2QxVXp5cHJza185WG53RTkzaDVrS2RRb3FYLXVxbHhGQk93U3owaVl6SnRxZzA1bU9Odm5BTENIMXN1ZEZ6VEpjMkRubUJqMnZqOEYtd1E5bTFsOUtBeEg0cHRZRGlFWXl4UmN3OVFwMmJ0QWstTXNDMFdPQ2JBd0ZBXzZ4RmlhTHFYbXBWQTF6eXdTUmRjRmVpN2JJVGZWV3RJ?oc=5",
-    "outlet": "shattered.io",
-    "dt": "2026-12-23T10:33:26+00:00"
-   },
-   {
-    "title": "Zelda movie trailer: full cast revealed, Link stays silent",
-    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPRG5QdE00a0F2U29SMk9PcVlmUTZqdEhWWE9DWkZjdE5kT0E5d1d3aWJyalREY2hvSkE0N1RPU0poSlNRbE55b1M3Y3NJb2ZDNXJaTjk4VGZXWTZPZ3YxQ0lVNEZqUy1xeE8xSjJBMm13eVdPdkRGUk1HWU5tSllMR1VubkdsdFMtM2FleDFxVk9qSUE0eTRycUNZMVc?oc=5",
-    "outlet": "GamesHub",
-    "dt": "2026-12-23T08:27:38+00:00"
-   },
-   {
-    "title": "Zelda movie trailer is out: cinema date is 30 April 2027, and Nigerian listings are not up yet",
-    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxON0lGN1ZmVHROX0I2Smp4WDJTY0lVSVVJUG50WjVsYUQ5S0MxNzEwWENLTkVzbVJUdzNHdWMzSnFnOGFldXZVTGtWdHBrYWxScFdmUEJWREhHRUVZQUJJcEpkbllQNkQxSUVraWoyT01jRjktc1VwRzNJcDA3OU1JS1R0c2RvQ1Rqc2ZXVk5IRWhkVUhJOHpfN1NITXNYanc4dUdIeXFGZ3hUcHh5bjlNSFlUV3F6eWRLbF9ReGhoZTI2TF9L?oc=5",
-    "outlet": "TheRadar",
-    "dt": "2026-12-23T03:50:01+00:00"
-   },
-   {
-    "title": "Zelda Movie Trailer: Cast, April 30, 2027 Date, Facts",
-    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPR3VBa0Q3ZGVqYkhXYm5TQmV2SVpVR1gzek55QU9lUTFkWng5ZFlRRTJILXQydWpVS3lfNUZmZkVjS1c3Y1hWNTR4OTZHNklQamRwSlFTVUswNVlBNmFEc1RJZWR5SlJoNEhnRzZVV0FnbXB3RmNac3EzdXlxMmVhMXJKd3drbUVULWVuZENhRkpmRW5xUlJtM2pVclg?oc=5",
-    "outlet": "shattered.io",
-    "dt": "2026-12-23T02:53:26+00:00"
-   }
-  ],
-  "then_now": [
-   "In 1986 The Legend of Zelda opened a hand-drawn map of Hyrule on the Famicom Disk System, and the NES release came in that famous gold cartridge; today Breath of the Wild and Tears of the Kingdom have Nintendo Switch 2 Editions, so the same sense of wonder runs on the newest hardware.",
-   "Then, a single screenshot could keep a whole school talking for a week. Now the whole community is sharing this story together, across 4 outlets."
-  ],
-  "tips": [
-   {
-    "h": "Watch on the official channel",
-    "p": "The full-quality version lives on Nintendo's official YouTube channel. Full screen and a pause button reveal lovely little details."
-   },
-   {
-    "h": "Look for the date and platform",
-    "p": "The last seconds of a trailer usually show the release window and the systems it is coming to."
-   },
-   {
-    "h": "Wishlist it",
-    "p": "Add the game to your Nintendo eShop wishlist once its page goes up, so it waits for you on launch day."
-   },
-   {
-    "h": "Share the moment",
-    "p": "Trailers are more fun together. Send it to the friend you play co-op with."
-   }
-  ],
-  "meaning": [
-   "A trailer is a promise of what is coming. It is the best time to learn the basics, so you are ready when the game arrives.",
-   "For Zelda fans it is a lovely reason to revisit a favourite, try something new, and share the moment with a friend."
-  ],
-  "play_today": [],
-  "faq": [
-   [
-    "What is trending in Zelda today?",
-    "Pasquale Pillitteri shares “Zelda movie trailer reveals the cast and release date”, and 4 outlets are covering it. Every source is linked on this page."
-   ],
-   [
-    "Where can I play Zelda games today?",
-    "Our series pages list where every game can be played on Nintendo Switch and Switch 2."
-   ],
-   [
-    "How do I follow Zelda news?",
-    "Subscribe to the Zelda trending RSS feed on this site, read Ray's weekly Switch 2 Sunday newsletter, and follow X @RRendalsvik for live reactions."
-   ]
-  ],
-  "video": null,
-  "tags": [
-   "Zelda",
-   "new trailer",
-   "Nintendo",
-   "Switch 2",
-   "trending"
-  ],
-  "created": "2026-12-23T18:57:02.983206+00:00",
-  "updated": "2026-12-24T17:22:58.636744+00:00",
-  "score": 71,
-  "peak_score": 100,
-  "short_url": "https://tinyurl.com/rr-zelda-official-trailer",
-  "style_tag": "positive-heartfelt-juxtaposition-helpful"
- },
- {
-  "slug": "zelda-details-feature-dec22",
-  "lane": "zelda",
-  "topic": "zelda",
-  "topic_name": "Zelda",
-  "etype": "trailer",
-  "key": "zelda|trailer|details-feature",
-  "title": "Nintendo Just Dropped The First Live-Action Legend Of Zelda…",
-  "h1": "Zelda new trailer: what we saw and where to watch",
-  "desc": "Nintendo Just Dropped The First Live-Action Legend Of Zelda Trailer, And Miyamoto Ended The Broadcast With A Heartbreaking Tribute To One Of Its Stars: explained kindly, with then and now, practical tips and what it means for players.",
-  "lead": [
-   "Nintendo Just Dropped The First Live-Action Legend Of Zelda Trailer, And Miyamoto Ended The Broadcast With A Heartbreaking Tribute To One Of Its Stars — reported by Yahoo (24 Dec 2026). Reported by Yahoo (3 outlets); awaiting direct confirmation on Nintendo's official page. Below: the concrete takeaway, practical next steps, and what is still unconfirmed.",
-   "Yahoo reports “Nintendo Just Dropped The First Live-Action Legend Of Zelda Trailer, And Miyamoto Ended The Broadcast With A Heartbreaking Tribute To One Of Its Stars” (24 Dec 2026). Here is the proof-first breakdown for Zelda players: what is confirmed today, what to check next, and the caveats.",
-   "New Zelda update (24 Dec 2026): “Nintendo Just Dropped The First Live-Action Legend Of Zelda Trailer, And Miyamoto Ended The Broadcast With A Heartbreaking Tribute To One Of Its Stars” via Yahoo. Key facts first, followed by what we saw and where to watch and open questions.",
-   "Zelda check-in (24 Dec 2026): Yahoo shares “Nintendo Just Dropped The First Live-Action Legend Of Zelda Trailer, And Miyamoto Ended The Broadcast With A Heartbreaking Tribute To One Of Its Stars”. Confirmed details, practical steps for tonight, and what still needs official verification."
-  ],
-  "quick": [
-   "What: Nintendo Just Dropped The First Live-Action Legend Of Zelda Trailer, And Miyamoto Ended The Broadcast With A Heartbreaking Tribute To One Of Its Stars (Yahoo).",
-   "Who is sharing it: 3 outlets.",
-   "First spotted: 22 Dec, 22:31 Oslo time.",
-   "Best next step: what we saw and where to watch, below."
-  ],
-  "limits": [
-   "Reported by Yahoo (3 outlets); awaiting direct confirmation on Nintendo's official page.",
-   "Verified 24 Dec 2026 (Europe/Oslo). Check your regional Nintendo eShop or official Nintendo page for local edition, patch, and release-window details before acting.",
-   "Details not stated in the linked primary source(s) below remain unconfirmed."
-  ],
-  "headlines": [
-   {
-    "title": "Nintendo Just Dropped The First Live-Action Legend Of Zelda Trailer, And Miyamoto Ended The Broadcast With A Heartbreaking Tribute To One Of Its Stars",
-    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNYjBlVFh2QTJkS0RjeVhvRTdiMVhxMHl0Q2IwN2J0TmlfM2FKWGU2T2lyN1hwcmlDemtuaG9zbTFseVBiUzhTQXdqOHNONnJJWkFROElhLVpmVUlXY095a3pmOFpMaC1XdFZsaVRrQndhQ3ZCV1hEUU4tZmQwQThHaXJ2azJwSV9jTW14ODZTZG5kamprT1hnQ0ZqZUVmWjBIblRSUDcxY2VyNndK?oc=5",
-    "outlet": "Yahoo",
-    "dt": "2026-12-22T21:31:47+00:00"
-   },
-   {
-    "title": "13 Details You Probably Missed In The Legend of Zelda Live-Action Trailer",
-    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVDVhOTZWbnFTTXBmV2NPM1ZOV3YwVWxhQVoxejYtUFlrZUdMUDBEX2gyZkRxUkZ1bHZHUnlCNVk5QmlnN2ZmeGk4SmhWdDA4d3J5WUV5Si02b1hyS3o3Q1RseWVjVmxOSUJXSF83SmRmWEpwSE5VeE9XZ1NCSEJzVFVPTmNuVnpVTzB0eE1od0ZCSGxoalNfU2lwWXh2dGJGNlE?oc=5",
-    "outlet": "DualShockers",
-    "dt": "2026-12-24T15:30:00+00:00"
-   },
-   {
-    "title": "10 Legend of Zelda secrets and Easter Eggs spotted in new live-action trailer",
-    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPY0g4QzlNMXFIYm83U0dDbm9jMzFibTVldHcxU2tUUWptTTRaS1JaOVVGbUs2ZS01UTVMeFNTME1ENHUzZ0R3cFdPQUpHTzgtcVNMSU1zY0tadXNPYU9wOTB6Z1NPOXR1RzJCSUhLa3hsS24wSVlvc3U1NWZCQ3BRTXhUaUdKRjhmOTF0RXBDNXJ0US0zd0QxQTlZOFZKSWc?oc=5",
-    "outlet": "GAMINGbible",
-    "dt": "2026-12-23T17:00:02+00:00"
-   }
-  ],
-  "then_now": [
-   "In 1986 The Legend of Zelda opened a hand-drawn map of Hyrule on the Famicom Disk System, and the NES release came in that famous gold cartridge; today Breath of the Wild and Tears of the Kingdom have Nintendo Switch 2 Editions, so the same sense of wonder runs on the newest hardware.",
-   "Then, a single screenshot could keep a whole school talking for a week. Now the whole community is sharing this story together, across 3 outlets."
-  ],
-  "tips": [
-   {
-    "h": "Watch on the official channel",
-    "p": "The full-quality version lives on Nintendo's official YouTube channel. Full screen and a pause button reveal lovely little details."
-   },
-   {
-    "h": "Look for the date and platform",
-    "p": "The last seconds of a trailer usually show the release window and the systems it is coming to."
-   },
-   {
-    "h": "Wishlist it",
-    "p": "Add the game to your Nintendo eShop wishlist once its page goes up, so it waits for you on launch day."
-   },
-   {
-    "h": "Share the moment",
-    "p": "Trailers are more fun together. Send it to the friend you play co-op with."
-   }
-  ],
-  "meaning": [
-   "A trailer is a promise of what is coming. It is the best time to learn the basics, so you are ready when the game arrives.",
-   "For Zelda fans it is a lovely reason to revisit a favourite, try something new, and share the moment with a friend."
-  ],
-  "play_today": [],
-  "faq": [
-   [
-    "What is trending in Zelda today?",
-    "Yahoo shares “Nintendo Just Dropped The First Live-Action Legend Of Zelda Trailer, And Miyamoto Ended The Broadcast With A Heartbreaking Tribute To One Of Its Stars”, and 3 outlets are covering it. Every source is linked on this page."
-   ],
-   [
-    "Where can I play Zelda games today?",
-    "Our series pages list where every game can be played on Nintendo Switch and Switch 2."
-   ],
-   [
-    "How do I follow Zelda news?",
-    "Subscribe to the Zelda trending RSS feed on this site, read Ray's weekly Switch 2 Sunday newsletter, and follow X @RRendalsvik for live reactions."
-   ]
-  ],
-  "video": null,
-  "tags": [
-   "Zelda",
-   "new trailer",
-   "Nintendo",
-   "Switch 2",
-   "trending"
-  ],
-  "created": "2026-12-22T16:59:41.162161+00:00",
-  "updated": "2026-12-24T17:22:58.636744+00:00",
-  "score": 78,
-  "peak_score": 78,
-  "short_url": "https://tinyurl.com/rr-zelda-details-feature-dec22",
   "style_tag": "positive-heartfelt-juxtaposition-helpful"
  },
  {
