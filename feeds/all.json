@@ -11,10 +11,91 @@
  ],
  "items": [
   {
+   "id": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQMlF6d3R0YURZWkZSM1d3SUJoQlF4UGVGa1p0dHVzamxnNzEteko4MDBOcmlhWUVJU3hqUm8zMWo5X1JaTnhybXI2bE82YUJOZ1g2RlBCZkVIdGtYNDJtOElBN0dBQ1NTN3R5ZEdTT1BPckJjY3hvdVhTQkNhZ0JEMkJvTXpjdnVQM2V6aVE1X1hPb1FJNmFRTjdmRXl6VHB2SGZxag?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQMlF6d3R0YURZWkZSM1d3SUJoQlF4UGVGa1p0dHVzamxnNzEteko4MDBOcmlhWUVJU3hqUm8zMWo5X1JaTnhybXI2bE82YUJOZ1g2RlBCZkVIdGtYNDJtOElBN0dBQ1NTN3R5ZEdTT1BPckJjY3hvdVhTQkNhZ0JEMkJvTXpjdnVQM2V6aVE1X1hPb1FJNmFRTjdmRXl6VHB2SGZxag?oc=5",
+   "title": "Fan-made Super Mario Kart Deluxe & Donkey Kong DX romhacks out now",
+   "date_published": "2026-12-26T18:19:05+00:00",
+   "tags": [
+    "donkey-kong"
+   ]
+  },
+  {
+   "id": "https://www.nintendolife.com/features/four-swords-four-nights-for-glory-finally-tackling-nintendos-wildest-zelda-adventure-as-intended",
+   "url": "https://www.nintendolife.com/features/four-swords-four-nights-for-glory-finally-tackling-nintendos-wildest-zelda-adventure-as-intended",
+   "title": "Feature: Four Swords, Four Nights, For Glory - Finally Tackling Nintendo's Wildest Zelda Adventure As Intended",
+   "date_published": "2026-12-26T18:00:00+00:00",
+   "tags": [
+    "zelda-series"
+   ]
+  },
+  {
+   "id": "https://nintendoeverything.com/list-of-all-prices-for-nintendo-switch-2-upgrade-packs/",
+   "url": "https://nintendoeverything.com/list-of-all-prices-for-nintendo-switch-2-upgrade-packs/",
+   "title": "List of all prices for Nintendo Switch 2 Upgrade Packs",
+   "date_published": "2026-12-26T17:01:40+00:00",
+   "tags": [
+    "switch-2-hardware"
+   ]
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9vdGVZZlFTRzNMaWlOY25CVnBleVgtTXU5Y3NELW40U19jN3pJenVlODFjM3dNQk1SZjFLMGVHMkdhbGMteHpCcG85N0Y3UmdlbkF6WERrSnlIdmV4ZW1UZFFtekozQ1NMWHNvQy1McUZRTWs?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9vdGVZZlFTRzNMaWlOY25CVnBleVgtTXU5Y3NELW40U19jN3pJenVlODFjM3dNQk1SZjFLMGVHMkdhbGMteHpCcG85N0Y3UmdlbkF6WERrSnlIdmV4ZW1UZFFtekozQ1NMWHNvQy1McUZRTWs?oc=5",
+   "title": "What to Expect From Nintendo in 2027",
+   "date_published": "2026-12-26T17:00:00+00:00",
+   "tags": [
+    "switch-2-hardware"
+   ]
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMkFwNkduQVZHSWhSX0RHZHQ0RkR3R3kzTUZ1Ul9hNFZPMmdEdkhkdEJCNVpHOU56T0lXbzkxNzZfcTZsQ25NMnRXOF9HRXItU2tCOHlfbG1TQTkxTWFxQjM1UVRJalpsTlB5dnJ5OGtlTmtNQ3BfcmZxcE9qYzhNUEstcnp2eHcyNnVWZm5kSWQwLUlwSzBsTGFVclRUU2pUcHRrWlhTOFBJVms?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMkFwNkduQVZHSWhSX0RHZHQ0RkR3R3kzTUZ1Ul9hNFZPMmdEdkhkdEJCNVpHOU56T0lXbzkxNzZfcTZsQ25NMnRXOF9HRXItU2tCOHlfbG1TQTkxTWFxQjM1UVRJalpsTlB5dnJ5OGtlTmtNQ3BfcmZxcE9qYzhNUEstcnp2eHcyNnVWZm5kSWQwLUlwSzBsTGFVclRUU2pUcHRrWlhTOFBJVms?oc=5",
+   "title": "4 Nintendo Franchises That Need Live-Action Movies After Legend of Zelda",
+   "date_published": "2026-12-26T16:47:00+00:00",
+   "tags": [
+    "zelda-series"
+   ]
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTzVoSEhoenFYbVlGQVVzQmFVMFpRSTZqcHd4MFhDbzFUMWFXMDZpdDJmQmZYZ0xQMlBDMkdlYV9tWjU5WEZsa1JUTE5RMXJ1dWJJLW8tM3FFeVdXTXRScGw4SnNKRGptN3NSU2ZYQTlmVDZmQ3FXLVpMYXp2T3Z4eDJNUkI3VE92NW1VWURSY3dDRm5LcXlkdk8telVGY1RFZUYwazRFbHB4OTRLYlE?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTzVoSEhoenFYbVlGQVVzQmFVMFpRSTZqcHd4MFhDbzFUMWFXMDZpdDJmQmZYZ0xQMlBDMkdlYV9tWjU5WEZsa1JUTE5RMXJ1dWJJLW8tM3FFeVdXTXRScGw4SnNKRGptN3NSU2ZYQTlmVDZmQ3FXLVpMYXp2T3Z4eDJNUkI3VE92NW1VWURSY3dDRm5LcXlkdk8telVGY1RFZUYwazRFbHB4OTRLYlE?oc=5",
+   "title": "If I made one upgrade to my Switch 2 travel bag in 2027 it would be this",
+   "date_published": "2026-12-26T15:00:00+00:00",
+   "tags": [
+    "switch-2-hardware"
+   ]
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVExUQm5jdmg2YnQwdmV0cHd1NHRLVnJQM3c2Q3hVcFdTZzlmcTBfMVBTb1U3WW5xbFBranA5X0tMRUZpMEZIcnNELWprNWR4LTNBRWVNelZhMnZiZXFNSUJsWkJCOUlUdTJjaHdyaWE1NlVEeUNKbThGTFlERHpWN2RqUTR4UXE1?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVExUQm5jdmg2YnQwdmV0cHd1NHRLVnJQM3c2Q3hVcFdTZzlmcTBfMVBTb1U3WW5xbFBranA5X0tMRUZpMEZIcnNELWprNWR4LTNBRWVNelZhMnZiZXFNSUJsWkJCOUlUdTJjaHdyaWE1NlVEeUNKbThGTFlERHpWN2RqUTR4UXE1?oc=5",
+   "title": "Feature: Nintendo Life's Alternative Game Awards 2026",
+   "date_published": "2026-12-26T15:00:00+00:00",
+   "tags": [
+    "switch-2-hardware"
+   ]
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOTDN0YTlySldRczQwR3F5dm9DQlhOSGlSZ2NlZm1XLVY1SThJdm0xSG52RW82X25GYXc2WEVtVnBmMzFnOWtZVURkbGo5LWlWYU5uVUdWYmF2dWRhQ3RoNjY5bDVEQVIwN3ZOYzM2amZzSVRnS2NYTmxyUXE2Z3lodFZLNFZYUUFP?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOTDN0YTlySldRczQwR3F5dm9DQlhOSGlSZ2NlZm1XLVY1SThJdm0xSG52RW82X25GYXc2WEVtVnBmMzFnOWtZVURkbGo5LWlWYU5uVUdWYmF2dWRhQ3RoNjY5bDVEQVIwN3ZOYzM2amZzSVRnS2NYTmxyUXE2Z3lodFZLNFZYUUFP?oc=5",
+   "title": "$50 Nintendo Switch Game Now Available on eShop for $5",
+   "date_published": "2026-12-26T14:49:39+00:00",
+   "tags": [
+    "switch-2-hardware"
+   ]
+  },
+  {
+   "id": "https://nintendoeverything.com/time-to-wake-up-announced-for-nintendo-switch/",
+   "url": "https://nintendoeverything.com/time-to-wake-up-announced-for-nintendo-switch/",
+   "title": "Time To Wake Up announced for Nintendo Switch [update: release date]",
+   "date_published": "2026-12-26T13:00:07+00:00",
+   "tags": [
+    "release-calendar"
+   ]
+  },
+  {
    "id": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQeld4c0lrVlpDRjBRR2gxb01vN09TUXFWVE03d29NN25WR3Rub1dlb3FMRFZMcW01ZUF4eW1TOFhYdG1KVm15dVlnenFrVW9oSEwwM1gxVGpOZW9kNzh3Z1VKRWNIcmxfWVBJOHFTbGZVSVZCa3hDeUhKYURwNHRJR09BY1dnbl90MmNlaG9WOWhZWVRHOEtfUEZkcWV6WU4wbkVEaUlrVE5Lc3RZMjRxekhZdG05RWdiWEpwaERMbzI?oc=5",
    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQeld4c0lrVlpDRjBRR2gxb01vN09TUXFWVE03d29NN25WR3Rub1dlb3FMRFZMcW01ZUF4eW1TOFhYdG1KVm15dVlnenFrVW9oSEwwM1gxVGpOZW9kNzh3Z1VKRWNIcmxfWVBJOHFTbGZVSVZCa3hDeUhKYURwNHRJR09BY1dnbl90MmNlaG9WOWhZWVRHOEtfUEZkcWV6WU4wbkVEaUlrVE5Lc3RZMjRxekhZdG05RWdiWEpwaERMbzI?oc=5",
    "title": "Nintendo says Nintendo Switch Online profile icons returning daily over next 2 weeks",
-   "date_published": "2026-12-26T12:49:39+00:00",
+   "date_published": "2026-12-26T12:52:20+00:00",
    "tags": [
     "switch-2-hardware"
    ]
@@ -119,6 +200,15 @@
    ]
   },
   {
+   "id": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBuZHF1ZWUxY0dvbVFjV1BpcWQ1M1JZSGFiVHNJeFBubkxadVBhOThWZXZiQ2VwWk5tTWM5Y3llU2M0MkN0Sjl6NDZTSVh6VVV1WTE4enh1OFh6WThXNEtLT0FhdEZfekFRVU1PcQ?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBuZHF1ZWUxY0dvbVFjV1BpcWQ1M1JZSGFiVHNJeFBubkxadVBhOThWZXZiQ2VwWk5tTWM5Y3llU2M0MkN0Sjl6NDZTSVh6VVV1WTE4enh1OFh6WThXNEtLT0FhdEZfekFRVU1PcQ?oc=5",
+   "title": "Pokémon Pokopia Bulldoze Specialty explained",
+   "date_published": "2026-12-25T20:15:40+00:00",
+   "tags": [
+    "pokemon"
+   ]
+  },
+  {
    "id": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOenVud1dfRTNZUWpkb296MWVVcVRoWktMRTVTRHdzQ1dFREpNc0F1ajdGdm1ubUlmU1NyRmlYbU1pNHBULVJQRExEVWROb3BhZkF2WUtEWl9DM2Flc0ZObGxYXzBmeDlUNGxGOUVZQTViNVNNd3BVYkFZVTJEbHZuaGk3M3FLUjc5SEFfZjBwRGk5dFl2Wm9WUlhuR2U3a3duUmZmUVlmRDl2WWt2dWo5eQ?oc=5",
    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOenVud1dfRTNZUWpkb296MWVVcVRoWktMRTVTRHdzQ1dFREpNc0F1ajdGdm1ubUlmU1NyRmlYbU1pNHBULVJQRExEVWROb3BhZkF2WUtEWl9DM2Flc0ZObGxYXzBmeDlUNGxGOUVZQTViNVNNd3BVYkFZVTJEbHZuaGk3M3FLUjc5SEFfZjBwRGk5dFl2Wm9WUlhuR2U3a3duUmZmUVlmRDl2WWt2dWo5eQ?oc=5",
    "title": "33-Year-Old Arcade Classic Returns With New PlayStation, Xbox & Nintendo Releases December 24",
@@ -152,6 +242,15 @@
    "date_published": "2026-12-25T16:01:14+00:00",
    "tags": [
     "zelda-series"
+   ]
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQODA2NTk2Y1o4clVTN3NmbzQ3Sjk4NnU2WWZKMW4wTTMzRGhmamE5YmVFNUU2VVJ6ZUZnS3gzbmR1RDl4UlZGNTQxWGo5Ny1OUHJYcllCTHBGVFdKd0RLSUZsTjVvdGZ3UG5JWktmMVY4M0sxbTU0WEtSVFoxT1JzYw?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQODA2NTk2Y1o4clVTN3NmbzQ3Sjk4NnU2WWZKMW4wTTMzRGhmamE5YmVFNUU2VVJ6ZUZnS3gzbmR1RDl4UlZGNTQxWGo5Ny1OUHJYcllCTHBGVFdKd0RLSUZsTjVvdGZ3UG5JWktmMVY4M0sxbTU0WEtSVFoxT1JzYw?oc=5",
+   "title": "Pokémon Heart Gold & SoulSilver Return In February 2027 Merch Line",
+   "date_published": "2026-12-25T16:00:18+00:00",
+   "tags": [
+    "pokemon"
    ]
   },
   {
@@ -357,105 +456,6 @@
    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOUU9rOVBKSi0yTXBDcldPWkVZeGYyRFVVYjJDMHh0UTJGMFlPaFNDYmt4SVJIdEUxdXVqMnBQMWhCTXFTRUYzQXlNYmxLRi0zbW0tNFl3RUdOVm9MOHRsSjhBTXI4X3dvaUJCOHgteHJGNlM5MmQwWlV0ZjRRNHlVWEVOZG1yQQ?oc=5",
    "title": "PS1 Game From 1995 Gets Surprise PS5 and Switch 2 Release After 31 Years",
    "date_published": "2026-12-24T18:49:32+00:00",
-   "tags": [
-    "switch-2-hardware"
-   ]
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOSERoVFhudVhRNzItbW5Ja3VOV1FUYXBrWmx1YjRlM0NqS0lqMUNXYzk1ZVRYRDZMWXBvWWZxNFRIWm1rTUJ3VlhNZldZenRmaTlxVHJiMGxIak5pUm56SURWSUlxamdiUW52T1hPNm1rdDF5YkhqQVE4eWpxNXFmSTYtV0JKT2RDV0xqNVo3RQ?oc=5",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOSERoVFhudVhRNzItbW5Ja3VOV1FUYXBrWmx1YjRlM0NqS0lqMUNXYzk1ZVRYRDZMWXBvWWZxNFRIWm1rTUJ3VlhNZldZenRmaTlxVHJiMGxIak5pUm56SURWSUlxamdiUW52T1hPNm1rdDF5YkhqQVE4eWpxNXFmSTYtV0JKT2RDV0xqNVo3RQ?oc=5",
-   "title": "Nintendo eShop Update: Switch 2 And Switch Games Out This Week (North America)",
-   "date_published": "2026-12-24T18:15:22+00:00",
-   "tags": [
-    "switch-2-hardware"
-   ]
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOblVHcVN3N05fSkxGd1FGWFNoMFR6a25GLTNPckZid0lXaXY2U1J3bXVsMmhMQUVCTWxxSUR4bHNVeFF1Y1lsUjBhOG93eDJnT1FHUjZDRTNyeEF1dmNSQ09ocEVtQ3ZJWDVNQlFtbUIyR0ZqSExvUWhHVmRtd3JOSFRmY1B2ZWN5QVJ2RWVvQ3BhM3JZLWFrMld1OA?oc=5",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOblVHcVN3N05fSkxGd1FGWFNoMFR6a25GLTNPckZid0lXaXY2U1J3bXVsMmhMQUVCTWxxSUR4bHNVeFF1Y1lsUjBhOG93eDJnT1FHUjZDRTNyeEF1dmNSQ09ocEVtQ3ZJWDVNQlFtbUIyR0ZqSExvUWhHVmRtd3JOSFRmY1B2ZWN5QVJ2RWVvQ3BhM3JZLWFrMld1OA?oc=5",
-   "title": "Earth Defense Force 6 digital pre-orders live on Switch 2",
-   "date_published": "2026-12-24T17:59:05+00:00",
-   "tags": [
-    "switch-2-hardware"
-   ]
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9Yd1BaeXl6VW1FS2tIYko0SnkxSW1JOGtZODhsdHVaUkRXeGlnamJGNGlvc1F5dngzYmFIcHRJdDhpZENUdmctNlJaUC1SRC1KdjBRdDhxclZJLU5QekZVcmdveTV2TUI3Zmw1ZGVNd0hlMXZxQTU2b1h5SQ?oc=5",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9Yd1BaeXl6VW1FS2tIYko0SnkxSW1JOGtZODhsdHVaUkRXeGlnamJGNGlvc1F5dngzYmFIcHRJdDhpZENUdmctNlJaUC1SRC1KdjBRdDhxclZJLU5QekZVcmdveTV2TUI3Zmw1ZGVNd0hlMXZxQTU2b1h5SQ?oc=5",
-   "title": "My Nintendo December Wrap-Up - News - Nintendo Official Site",
-   "date_published": "2026-12-24T17:58:33+00:00",
-   "tags": [
-    "switch-2-hardware"
-   ]
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPME5vb3pDOEZGX2Z3Rno2X0FzN0k3SW1ZVDJhNnhxYVRUb2lqbF93QXFmTWRnWE55SXQ0SncxOURTUWlvWmxrUEtDX0dfMUVMdkxpX2lwNXFOcVo1UkxHZ2lVSUdURlpyVDFyOHVYSG9XSnlVSUEwZTU3LXg4eUFHSzYwYUMyMm5QSUQ4OWJ5Q2VqVk5oSl9GY1dJSjh1RXpJbVZ6UUZ4d1N4OF90MnRqLVNqZEpJcHhmNXNSakVkcWVPNVM3bk03eA?oc=5",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPME5vb3pDOEZGX2Z3Rno2X0FzN0k3SW1ZVDJhNnhxYVRUb2lqbF93QXFmTWRnWE55SXQ0SncxOURTUWlvWmxrUEtDX0dfMUVMdkxpX2lwNXFOcVo1UkxHZ2lVSUdURlpyVDFyOHVYSG9XSnlVSUEwZTU3LXg4eUFHSzYwYUMyMm5QSUQ4OWJ5Q2VqVk5oSl9GY1dJSjh1RXpJbVZ6UUZ4d1N4OF90MnRqLVNqZEpJcHhmNXNSakVkcWVPNVM3bk03eA?oc=5",
-   "title": "Mega Man: Dual Override Launches April 23, 2027 on Switch and Switch 2 | Nintendo Switch 2 News",
-   "date_published": "2026-12-24T17:22:47+00:00",
-   "tags": [
-    "release-calendar"
-   ]
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNR2dVMGNhcldlRHIwQ0lMZ1FtY29lcXJybEtlSEw2LTg0QkFtbUIwSzBTT1pKcGRNTGh3T2Jnd3ZKbjhYY0kyelBPUXZkenZEdXRRbmdab2xrM2RTTkhtVnJFZHhWN2RBUWdJN3NwRHo3cGtDNXFabDNrZC1PeWpIeXFkN3RYYVBYaUE?oc=5",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNR2dVMGNhcldlRHIwQ0lMZ1FtY29lcXJybEtlSEw2LTg0QkFtbUIwSzBTT1pKcGRNTGh3T2Jnd3ZKbjhYY0kyelBPUXZkenZEdXRRbmdab2xrM2RTTkhtVnJFZHhWN2RBUWdJN3NwRHo3cGtDNXFabDNrZC1PeWpIeXFkN3RYYVBYaUE?oc=5",
-   "title": "US: Nintendo Download for 24th December, 2026",
-   "date_published": "2026-12-24T16:35:57+00:00",
-   "tags": [
-    "switch-2-hardware"
-   ]
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQelA3UnZGWXp6SlNJNDBVMy1KUGY3RnNjYXVxZUdTVm1VR2dhdGlRaHNwU3FpTWc2elhmQVpGUHc5ZGEyeXAwUzZoR2ttMUFQa1VFcjJLalJVb3BHNjFtX2RsQkVFYklJRWJqbVFZSGdYdF9sbFl6YUhYdjQyaVY1Zno2dmpUMm1DTUJUNHN2MEVnTWs5Q2FKaHZfVzgxU3ZJRlpZbg?oc=5",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQelA3UnZGWXp6SlNJNDBVMy1KUGY3RnNjYXVxZUdTVm1VR2dhdGlRaHNwU3FpTWc2elhmQVpGUHc5ZGEyeXAwUzZoR2ttMUFQa1VFcjJLalJVb3BHNjFtX2RsQkVFYklJRWJqbVFZSGdYdF9sbFl6YUhYdjQyaVY1Zno2dmpUMm1DTUJUNHN2MEVnTWs5Q2FKaHZfVzgxU3ZJRlpZbg?oc=5",
-   "title": "Pokémon Winds and Waves Could Be the Start of a Very Special Generation… if They Work Properly",
-   "date_published": "2026-12-24T16:00:00+00:00",
-   "tags": [
-    "pokemon"
-   ]
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNRUlSUjRsV2d3ZzZabkNpVW5ZNVFCQTQtNERJWTdrZjlyV3hzV1psdy1FNVJtcUlOdUhnYlRzREpNYnpucnlXOERtUVJKTGEtazd2VzBVUjV6WWtHX281RXJxbFBOWWFyenhnRldWQlRweWpvTlNvdVBjODJXVmNXSmVPYnV3RnFZVGpKcGpqb015TFNoeUhxc3hVamJDbVJ4LUNaRm5vNEdVZ1pvS24w?oc=5",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNRUlSUjRsV2d3ZzZabkNpVW5ZNVFCQTQtNERJWTdrZjlyV3hzV1psdy1FNVJtcUlOdUhnYlRzREpNYnpucnlXOERtUVJKTGEtazd2VzBVUjV6WWtHX281RXJxbFBOWWFyenhnRldWQlRweWpvTlNvdVBjODJXVmNXSmVPYnV3RnFZVGpKcGpqb015TFNoeUhxc3hVamJDbVJ4LUNaRm5vNEdVZ1pvS24w?oc=5",
-   "title": "Japanese Charts: Nintendo's Dominance Holds As The Year End Approaches",
-   "date_published": "2026-12-24T15:00:00+00:00",
-   "tags": [
-    "switch-2-hardware"
-   ]
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPWndFd0t2a19zY0F1QXVNWGZHVXFDaElnMkJpRTJGYm1TNVgyOHo1SjQ5OENRSTlsY3BqY2V2eHFXTXZkZ0VjOUNERzBUbW9sWkFBX2VZRFJ3RnotYVN2QmlqQ3VuWENoUHA4azZGU2xLTkZqVVpFWkZhSFR5UW1xcndZRFBWSlNTYWp6cQ?oc=5",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPWndFd0t2a19zY0F1QXVNWGZHVXFDaElnMkJpRTJGYm1TNVgyOHo1SjQ5OENRSTlsY3BqY2V2eHFXTXZkZ0VjOUNERzBUbW9sWkFBX2VZRFJ3RnotYVN2QmlqQ3VuWENoUHA4azZGU2xLTkZqVVpFWkZhSFR5UW1xcndZRFBWSlNTYWp6cQ?oc=5",
-   "title": "Nintendo Switch Online Finishes 2026 With Free Pokemon Download",
-   "date_published": "2026-12-24T14:11:05+00:00",
-   "tags": [
-    "pokemon"
-   ]
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPV2VsVFRXWUJUOHhrSDVIQUt4dF9xeWx4MUotMjAwNE9DVXhHNWxhVWxWTzg2YkJrMGR0R3pIT3dnMkEzQTNBemlicG9ZZlRxTF9nLW5ObERDRkJUUVdEYk9ESEYtbkVUZzBjdVRmZ0FkM1dUVnV0U1RhNFVhNzkwZ3FtQ0pDTFRNSjFUM21VVTZKTVNJcG1YRVNkcTh1MV84S3NHN2Z3?oc=5",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPV2VsVFRXWUJUOHhrSDVIQUt4dF9xeWx4MUotMjAwNE9DVXhHNWxhVWxWTzg2YkJrMGR0R3pIT3dnMkEzQTNBemlicG9ZZlRxTF9nLW5ObERDRkJUUVdEYk9ESEYtbkVUZzBjdVRmZ0FkM1dUVnV0U1RhNFVhNzkwZ3FtQ0pDTFRNSjFUM21VVTZKTVNJcG1YRVNkcTh1MV84S3NHN2Z3?oc=5",
-   "title": "Nintendo Download – December 24, 2026 (North America) – Big Hops Together, more",
-   "date_published": "2026-12-24T14:05:45+00:00",
-   "tags": [
-    "switch-2-hardware"
-   ]
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTVgwOE9MYmpUVFBwelFIMjZCbFV1WTYwX0JCVkxuOW15WTlmS1FNcHVnT191Q29DLWgxT1Q0ZHRrc0pMUktNOTR3RHZPWk5GY0hwN3c5eDI0S3h2ZU9sSjk4aHlRZmJKcHlPY2pud3BFMHdlazhHMElMYVI2WURfbWNVMnl6S1FxdVdTREZVUHRDWmFYcnNhekdfMk10SDRscGFJdWc4OVJFNVhPWjY2ODQ3NUtUbVBLNlpuN2NkT1JYdFU?oc=5",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTVgwOE9MYmpUVFBwelFIMjZCbFV1WTYwX0JCVkxuOW15WTlmS1FNcHVnT191Q29DLWgxT1Q0ZHRrc0pMUktNOTR3RHZPWk5GY0hwN3c5eDI0S3h2ZU9sSjk4aHlRZmJKcHlPY2pud3BFMHdlazhHMElMYVI2WURfbWNVMnl6S1FxdVdTREZVUHRDWmFYcnNhekdfMk10SDRscGFJdWc4OVJFNVhPWjY2ODQ3NUtUbVBLNlpuN2NkT1JYdFU?oc=5",
-   "title": "Capcom Announces Ace Attorney: Next Chapter for Nintendo Switch 2 | Nintendo Switch 2 News",
-   "date_published": "2026-12-24T13:22:06+00:00",
-   "tags": [
-    "release-calendar"
-   ]
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNMktEa2ZpTnRGbGgyTGJzd28zRHBoUXd0VmNwY0wwOG9aY1VGVHFyT2ZTdmt6c3RYd1JnSUtNdnNEUkFXTU5GaHlvcy15NmJjWHlycHhFWVhrWVkzUFVfWVlneHJIVDBCTHhIVlEzWUFNbkw3R3NQb3lCTHZScnRXTWNJUXBCUVUwZFZnaTFmazZuWENVOTJCR2RSTQ?oc=5",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNMktEa2ZpTnRGbGgyTGJzd28zRHBoUXd0VmNwY0wwOG9aY1VGVHFyT2ZTdmt6c3RYd1JnSUtNdnNEUkFXTU5GaHlvcy15NmJjWHlycHhFWVhrWVkzUFVfWVlneHJIVDBCTHhIVlEzWUFNbkw3R3NQb3lCTHZScnRXTWNJUXBCUVUwZFZnaTFmazZuWENVOTJCR2RSTQ?oc=5",
-   "title": "Famitsu sales (12/14/26 – 12/20/26) – big sales for Nintendo Switch 2",
-   "date_published": "2026-12-24T13:07:16+00:00",
    "tags": [
     "switch-2-hardware"
    ]
