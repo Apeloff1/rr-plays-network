@@ -1,0 +1,60 @@
+{
+  "schema_version": "2027.2",
+  "store_name": "RR Plays Store",
+  "active": false,
+  "activates_when": "PAYMENT_SYSTEM_LIVE === true",
+  "policy": {
+    "non_liability_allowed_before_delivery": false,
+    "non_liability_only_in_flow": "post_delivery_thank_you_auto"
+  },
+  "flows": [
+    {
+      "id": "order_confirmation_auto",
+      "name": "Automated Order Confirmation Email",
+      "trigger_event": "payment.succeeded",
+      "secondary_trigger": "order.confirmed",
+      "send_delay_minutes": 0,
+      "subject": "Order Confirmed — RR Plays Store (#{{order_id}})",
+      "template_html": "templates/order-confirmation-email.html",
+      "template_txt": "templates/order-confirmation-email.txt",
+      "contains_non_liability_notice": false,
+      "required_variables": [
+        "customer_name",
+        "order_id",
+        "order_date",
+        "items_summary",
+        "shipping_tier",
+        "carrier_name",
+        "shipping_address",
+        "dispatch_window_days",
+        "eta_window_days",
+        "currency",
+        "subtotal_formatted",
+        "shipping_formatted",
+        "handling_formatted",
+        "vat_label",
+        "vat_formatted",
+        "grand_total_formatted"
+      ]
+    },
+    {
+      "id": "post_delivery_thank_you_auto",
+      "name": "Automated Post-Delivery Thank-You Email",
+      "trigger_event": "shipment.delivered",
+      "carrier_webhook_source": "easyship.shipment.delivered",
+      "send_delay_minutes": 60,
+      "subject": "Thank you for your RR Plays Store order (#{{order_id}})!",
+      "template_html": "templates/post-delivery-thank-you-email.html",
+      "template_txt": "templates/post-delivery-thank-you-email.txt",
+      "contains_non_liability_notice": true,
+      "required_variables": [
+        "customer_name",
+        "order_id",
+        "delivered_date",
+        "carrier_name",
+        "tracking_number",
+        "fulfillment_partner_name"
+      ]
+    }
+  ]
+}

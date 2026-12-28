@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="Tranquility Gaming Outpost on the Moon with Earthrise">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0A0710"/>
+      <stop offset="65%" stop-color="#170F24"/>
+      <stop offset="100%" stop-color="#27193D"/>
+    </linearGradient>
+    <radialGradient id="earthGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.95"/>
+      <stop offset="60%" stop-color="#2563EB" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#1E3A8A" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="regolith" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2D2242"/>
+      <stop offset="100%" stop-color="#120A1C"/>
+    </linearGradient>
+    <linearGradient id="amber" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FCD34D"/>
+      <stop offset="100%" stop-color="#F59E0B"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#sky)"/>
+  <!-- Stars -->
+  <g fill="#F8FAFC" opacity="0.85">
+    <circle cx="95" cy="82" r="2"/><circle cx="180" cy="145" r="1.5"/><circle cx="265" cy="60" r="2.2"/>
+    <circle cx="390" cy="110" r="1.4"/><circle cx="515" cy="70" r="2"/><circle cx="640" cy="128" r="1.6"/>
+    <circle cx="770" cy="64" r="2.4"/><circle cx="910" cy="95" r="1.5"/><circle cx="1075" cy="78" r="2"/>
+    <circle cx="1135" cy="155" r="1.5"/><circle cx="145" cy="240" r="1.4"/><circle cx="450" cy="210" r="1.8"/>
+  </g>
+  <!-- Earthrise -->
+  <circle cx="930" cy="220" r="135" fill="url(#earthGlow)" opacity="0.45"/>
+  <circle cx="930" cy="220" r="88" fill="#1D4ED8"/>
+  <path d="M870,195 C895,175 935,178 960,195 C980,208 992,225 975,248 C950,260 912,250 885,232 Z" fill="#34D399" opacity="0.8"/>
+  <path d="M852,225 C885,212 945,210 1005,230" stroke="#F8FAFC" stroke-width="8" stroke-linecap="round" fill="none" opacity="0.55"/>
+  <!-- Signal arc Earth to Outpost -->
+  <path d="M845,245 Q610,165 415,375" stroke="#FCD34D" stroke-width="2.5" stroke-dasharray="8 8" fill="none" opacity="0.85"/>
+  <rect x="548" y="196" width="210" height="34" rx="17" fill="#130D1F" stroke="#F59E0B" stroke-width="1.5"/>
+  <text x="653" y="218" fill="#FCD34D" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="700" text-anchor="middle">1.28s LIGHT-SPEED LINK</text>
+  <!-- Lunar horizon -->
+  <path d="M0,455 Q300,390 620,440 T1200,425 L1200,630 L0,630 Z" fill="url(#regolith)"/>
+  <ellipse cx="210" cy="525" rx="75" ry="20" fill="#1A1229" opacity="0.7"/>
+  <ellipse cx="860" cy="530" rx="110" ry="24" fill="#1A1229" opacity="0.7"/>
+  <!-- Tranquility Gaming Outpost Dome -->
+  <path d="M270,445 A145,118 0 0,1 560,445 Z" fill="#1C132E" stroke="#A78BFA" stroke-width="3"/>
+  <path d="M312,445 A103,84 0 0,1 518,445 Z" fill="#2A1C45" opacity="0.85"/>
+  <!-- Warm glowing cupola windows -->
+  <rect x="348" y="388" width="44" height="30" rx="8" fill="url(#amber)"/>
+  <rect x="404" y="388" width="44" height="30" rx="8" fill="url(#amber)"/>
+  <rect x="460" y="388" width="44" height="30" rx="8" fill="url(#amber)"/>
+  <!-- Comms dish -->
+  <line x1="415" y1="327" x2="415" y2="295" stroke="#C4B5FD" stroke-width="3"/>
+  <path d="M398,295 Q415,310 432,295" stroke="#FCD34D" stroke-width="3" fill="none"/>
+  <!-- Title badge -->
+  <text x="72" y="138" fill="#FCD34D" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="700" letter-spacing="2">LUNAR BASE ONE · SEA OF TRANQUILITY</text>
+  <text x="72" y="198" fill="#F8FAFC" font-family="Inter, Arial, sans-serif" font-size="44" font-weight="800">Tranquility Gaming Outpost</text>
+  <text x="72" y="242" fill="#C4B5FD" font-family="Inter, Arial, sans-serif" font-size="22" font-weight="500">Cozy Switch 2 dispatches from 384,400 km off-world</text>
+</svg>

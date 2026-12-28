@@ -1,0 +1,27 @@
+Subject: Order Confirmed — RR Plays Store (#{{order_id}})
+
+Hi {{customer_name}},
+
+Thanks for shopping at RR Plays Store! Your order #{{order_id}} is confirmed and has been queued for warehouse dispatch.
+
+Order & Shipping Details:
+- Order ID: #{{order_id}}
+- Order Date: {{order_date}}
+- Items: {{items_summary}}
+- Shipping Method: {{shipping_tier}} ({{carrier_name}})
+- Destination: {{shipping_address}} {{co_recipient_line}}
+- Estimated Dispatch: {{dispatch_window_days}} business days
+- Estimated Delivery Window: {{eta_window_days}} business days
+
+Payment Summary ({{currency}}):
+- Items Subtotal: {{subtotal_formatted}}
+- Shipping ({{shipping_tier}}): {{shipping_formatted}}
+- Handling Fee: {{handling_formatted}}
+- {{vat_label}}: {{vat_formatted}}
+- Total Paid: {{grand_total_formatted}}
+
+You'll receive your live tracking number as soon as your package leaves the warehouse.
+
+See you on the next stream!
+— Ray, RR Plays Store
+https://apeloff1.github.io/rr-plays-network/shop/

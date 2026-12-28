@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 620" width="1200" height="620" role="img" aria-labelledby="t2 d2">
+  <title id="t2">Adjustable Angle &amp; Mounting Ergonomics Comparison</title>
+  <desc id="d2">Comparison of tilt range, horizontal pan, height adjustment, TV-top clip support, and tripod mount across Switch 2 Camera, Hori Piranha Plant, and standard USB-C webcams.</desc>
+  <rect width="1200" height="620" rx="18" fill="#150c0f" stroke="#3b252b" stroke-width="2"/>
+  <text x="44" y="52" fill="#f4a261" font-family="system-ui,-apple-system,sans-serif" font-size="15" font-weight="700" letter-spacing="2">EMBER ARCHIVE · ERGONOMICS SCORECARD</text>
+  <text x="44" y="90" fill="#f6f1ee" font-family="system-ui,-apple-system,sans-serif" font-size="30" font-weight="800">Mounting &amp; Adjustable-Angle Comparison</text>
+  <text x="44" y="118" fill="#b7a8a3" font-family="system-ui,-apple-system,sans-serif" font-size="16">Evaluating mechanical articulation across Nintendo's first-party stand, Hori's flexible neck, and standard clip/tripod USB-C webcams.</text>
+
+  <!-- Header row -->
+  <rect x="44" y="146" width="1112" height="48" rx="10" fill="#27161c"/>
+  <text x="68" y="176" fill="#f4a261" font-family="system-ui,-apple-system,sans-serif" font-size="15" font-weight="700">ERGONOMIC AXIS</text>
+  <text x="360" y="176" fill="#ff7b82" font-family="system-ui,-apple-system,sans-serif" font-size="15" font-weight="700">SWITCH 2 CAMERA ($54.99)</text>
+  <text x="650" y="176" fill="#6ee7b7" font-family="system-ui,-apple-system,sans-serif" font-size="15" font-weight="700">HORI PIRANHA PLANT ($59.99)</text>
+  <text x="930" y="176" fill="#7be0ff" font-family="system-ui,-apple-system,sans-serif" font-size="15" font-weight="700">CLIP/TRIPOD USB-C WEBCAM</text>
+
+  <!-- Rows -->
+  <g font-family="system-ui,-apple-system,sans-serif" font-size="14">
+    <rect x="44" y="204" width="1112" height="68" rx="8" fill="#1b1014" stroke="#311f25"/>
+    <text x="68" y="234" fill="#f6f1ee" font-weight="700">Vertical Tilt Range</text>
+    <text x="68" y="254" fill="#9c8984" font-size="12">Upward &amp; downward pitch</text>
+    <text x="360" y="234" fill="#f4a261" font-weight="700">+25° Up / −10° Down (~35° arc)</text>
+    <text x="360" y="254" fill="#b7a8a3" font-size="12">Smooth friction hinge, holds firmly</text>
+    <text x="650" y="234" fill="#6ee7b7" font-weight="700">Flexible bendable neck</text>
+    <text x="650" y="254" fill="#b7a8a3" font-size="12">Wide bend, but lower 480p sensor</text>
+    <text x="930" y="234" fill="#7be0ff" font-weight="700">Typically ±30° to ±90°</text>
+    <text x="930" y="254" fill="#b7a8a3" font-size="12">Ball-joint or hinge mount</text>
+
+    <rect x="44" y="282" width="1112" height="68" rx="8" fill="#180e11" stroke="#311f25"/>
+    <text x="68" y="312" fill="#f6f1ee" font-weight="700">Horizontal Pan / Swivel</text>
+    <text x="68" y="332" fill="#9c8984" font-size="12">Left-right yaw on stem</text>
+    <text x="360" y="312" fill="#ff7b82" font-weight="700">0° Fixed (None)</text>
+    <text x="360" y="332" fill="#b7a8a3" font-size="12">Must twist entire weighted base</text>
+    <text x="650" y="312" fill="#6ee7b7" font-weight="700">Flexible bendable neck</text>
+    <text x="650" y="332" fill="#b7a8a3" font-size="12">Aimable left/right in place</text>
+    <text x="930" y="312" fill="#7be0ff" font-weight="700">Up to 360° swivel common</text>
+    <text x="930" y="332" fill="#b7a8a3" font-size="12">Easy multi-seat re-centering</text>
+
+    <rect x="44" y="360" width="1112" height="68" rx="8" fill="#1b1014" stroke="#311f25"/>
+    <text x="68" y="390" fill="#f6f1ee" font-weight="700">Height / Elevation</text>
+    <text x="68" y="410" fill="#9c8984" font-size="12">Eye-level alignment</text>
+    <text x="360" y="390" fill="#f4a261" font-weight="700">Fixed 170 mm total height</text>
+    <text x="360" y="410" fill="#b7a8a3" font-size="12">Clears docked Switch 2, no telescoping</text>
+    <text x="650" y="390" fill="#6ee7b7" font-weight="700">Detachable pipe base + clip</text>
+    <text x="650" y="410" fill="#b7a8a3" font-size="12">Clips directly to TV or Switch 2</text>
+    <text x="930" y="390" fill="#7be0ff" font-weight="700">Monitor/TV top-edge clamp</text>
+    <text x="930" y="410" fill="#b7a8a3" font-size="12">Natural eye-level framing</text>
+
+    <rect x="44" y="438" width="1112" height="68" rx="8" fill="#180e11" stroke="#311f25"/>
+    <text x="68" y="468" fill="#f6f1ee" font-weight="700">TV-Top &amp; 1/4" Tripod Mount</text>
+    <text x="68" y="488" fill="#9c8984" font-size="12">Desk-free or handheld use</text>
+    <text x="360" y="468" fill="#ff7b82" font-weight="700">No clip · No 1/4"-20 thread</text>
+    <text x="360" y="488" fill="#b7a8a3" font-size="12">Requires flat surface (not handheld-friendly)</text>
+    <text x="650" y="468" fill="#6ee7b7" font-weight="700">TV clip + portable console clip</text>
+    <text x="650" y="488" fill="#b7a8a3" font-size="12">Best portability, weakest optics</text>
+    <text x="930" y="468" fill="#7be0ff" font-weight="700">Both clip &amp; 1/4"-20 standard</text>
+    <text x="930" y="488" fill="#b7a8a3" font-size="12">Fits GorillaPods, boom arms, TV bezels</text>
+  </g>
+
+  <rect x="44" y="524" width="1112" height="64" rx="10" fill="#231419" stroke="#4b2c35"/>
+  <text x="68" y="551" fill="#f4a261" font-family="system-ui,-apple-system,sans-serif" font-size="14" font-weight="700">Bottom Line for Builders:</text>
+  <text x="252" y="551" fill="#f6f1ee" font-family="system-ui,-apple-system,sans-serif" font-size="14">Nintendo nailed living-room aesthetics and weighted desk stability, but omitted pan, telescoping height, and a 1/4"-20 tripod socket.</text>
+  <text x="68" y="573" fill="#b7a8a3" font-family="system-ui,-apple-system,sans-serif" font-size="13">A $10 tabletop riser or angled wedge under the rubberized base immediately fixes downward-angle and desk-level framing constraints.</text>
+</svg>

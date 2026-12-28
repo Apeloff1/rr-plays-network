@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 680" width="1200" height="680" role="img" aria-labelledby="t1 d1">
+  <title id="t1">Nintendo Switch 2 Camera — 110° FOV &amp; Vertical Tilt Geometry</title>
+  <desc id="d1">Side-view and top-down comparison of the +25° up and -10° down vertical tilt cone and 110° diagonal FOV at desk vs living room distances.</desc>
+  <defs>
+    <linearGradient id="bg1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#140b0e"/><stop offset="100%" stop-color="#1c1115"/>
+    </linearGradient>
+    <linearGradient id="coneUp" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#e63946" stop-opacity="0.34"/><stop offset="100%" stop-color="#e63946" stop-opacity="0.04"/>
+    </linearGradient>
+    <linearGradient id="cone82" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#4cc9f0" stop-opacity="0.28"/><stop offset="100%" stop-color="#4cc9f0" stop-opacity="0.03"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="680" rx="18" fill="url(#bg1)" stroke="#3b252b" stroke-width="2"/>
+  <text x="44" y="54" fill="#f4a261" font-family="system-ui,-apple-system,sans-serif" font-size="15" font-weight="700" letter-spacing="2">EMBER ARCHIVE · HARDWARE GEOMETRY</text>
+  <text x="44" y="92" fill="#f6f1ee" font-family="system-ui,-apple-system,sans-serif" font-size="30" font-weight="800">Vertical Tilt Asymmetry (+25° Up / −10° Down) &amp; 110° FOV Framing</text>
+  <text x="44" y="120" fill="#b7a8a3" font-family="system-ui,-apple-system,sans-serif" font-size="16">Why the fixed 170 mm tabletop stand excels on low TV consoles yet struggles on tall monitors or high shelves.</text>
+
+  <!-- Left panel: Side View Tilt -->
+  <rect x="44" y="148" width="540" height="486" rx="14" fill="#170e11" stroke="#362228" stroke-width="1.5"/>
+  <text x="68" y="182" fill="#f6f1ee" font-family="system-ui,-apple-system,sans-serif" font-size="18" font-weight="700">1. Side Elevation — Vertical Pitch Limits</text>
+
+  <!-- Desk surface -->
+  <line x1="72" y1="490" x2="556" y2="490" stroke="#5a3c44" stroke-width="3"/>
+  <text x="76" y="512" fill="#9c8984" font-family="system-ui,-apple-system,sans-serif" font-size="13">Desk / TV Media Console Surface (0 mm height adjust)</text>
+
+  <!-- Camera stand -->
+  <rect x="118" y="478" width="52" height="12" rx="4" fill="#4b3a3f"/>
+  <rect x="140" y="346" width="8" height="132" fill="#6b555c"/>
+  <circle cx="144" cy="336" r="18" fill="#2c2024" stroke="#e63946" stroke-width="3"/>
+  <circle cx="151" cy="336" r="5" fill="#e63946"/>
+  <text x="82" y="430" fill="#d9c8c3" font-family="system-ui,-apple-system,sans-serif" font-size="13" font-weight="600">170 mm</text>
+  <text x="82" y="446" fill="#9c8984" font-family="system-ui,-apple-system,sans-serif" font-size="12">fixed stem</text>
+
+  <!-- Horizontal center line -->
+  <line x1="162" y1="336" x2="538" y2="336" stroke="#6c535a" stroke-dasharray="6 6" stroke-width="1.5"/>
+  <text x="486" y="328" fill="#9c8984" font-family="system-ui,-apple-system,sans-serif" font-size="12">0° level</text>
+
+  <!-- +25 deg upward cone -->
+  <polygon points="162,336 530,190 530,336" fill="url(#coneUp)"/>
+  <line x1="162" y1="336" x2="530" y2="190" stroke="#e63946" stroke-width="2.5"/>
+  <text x="358" y="232" fill="#ff7b82" font-family="system-ui,-apple-system,sans-serif" font-size="15" font-weight="700">+25° Upward Tilt</text>
+  <text x="358" y="252" fill="#d9c8c3" font-family="system-ui,-apple-system,sans-serif" font-size="13">Good for low TV cabinets</text>
+
+  <!-- -10 deg downward cone -->
+  <polygon points="162,336 530,336 530,402" fill="url(#cone82)"/>
+  <line x1="162" y1="336" x2="530" y2="402" stroke="#4cc9f0" stroke-width="2.5"/>
+  <text x="342" y="378" fill="#7be0ff" font-family="system-ui,-apple-system,sans-serif" font-size="15" font-weight="700">−10° Downward Limit</text>
+  <text x="342" y="424" fill="#f4a261" font-family="system-ui,-apple-system,sans-serif" font-size="13">Too shallow if mounted high</text>
+
+  <!-- Callout box -->
+  <rect x="68" y="534" width="492" height="80" rx="10" fill="#231419" stroke="#4b2c35"/>
+  <text x="86" y="560" fill="#f4a261" font-family="system-ui,-apple-system,sans-serif" font-size="14" font-weight="700">Design Bottleneck:</text>
+  <text x="86" y="582" fill="#e6dbd7" font-family="system-ui,-apple-system,sans-serif" font-size="13">Zero horizontal swivel (must rotate entire weighted base) and only ~10° downward pitch.</text>
+  <text x="86" y="600" fill="#b7a8a3" font-family="system-ui,-apple-system,sans-serif" font-size="13">Placing the unit on a high shelf clips seated players' chests and desks out of frame.</text>
+
+  <!-- Right panel: Top-down FOV -->
+  <rect x="616" y="148" width="540" height="486" rx="14" fill="#170e11" stroke="#362228" stroke-width="1.5"/>
+  <text x="640" y="182" fill="#f6f1ee" font-family="system-ui,-apple-system,sans-serif" font-size="18" font-weight="700">2. Top-Down Coverage — 110° vs. Standard 82° Webcam</text>
+
+  <!-- Camera origin -->
+  <circle cx="886" cy="236" r="10" fill="#e63946"/>
+  <text x="904" y="241" fill="#f6f1ee" font-family="system-ui,-apple-system,sans-serif" font-size="13" font-weight="700">Switch 2 Camera Lens</text>
+
+  <!-- 110 deg cone -->
+  <polygon points="886,236 654,486 1118,486" fill="#e63946" fill-opacity="0.16" stroke="#e63946" stroke-width="2"/>
+  <!-- 82 deg cone -->
+  <polygon points="886,236 742,486 1030,486" fill="#4cc9f0" fill-opacity="0.18" stroke="#4cc9f0" stroke-width="2" stroke-dasharray="6 4"/>
+
+  <!-- Distance rings -->
+  <line x1="654" y1="336" x2="1118" y2="336" stroke="#5a3c44" stroke-dasharray="4 4"/>
+  <text x="642" y="330" fill="#f4a261" font-family="system-ui,-apple-system,sans-serif" font-size="13" font-weight="700">0.6 m (Desk): Close-up edge stretch</text>
+
+  <line x1="654" y1="436" x2="1118" y2="436" stroke="#52b788" stroke-dasharray="4 4"/>
+  <text x="642" y="428" fill="#6ee7b7" font-family="system-ui,-apple-system,sans-serif" font-size="13" font-weight="700">1.5 m (5 ft Living Room): Sweet spot (up to 6 players)</text>
+
+  <line x1="654" y1="486" x2="1118" y2="486" stroke="#8d7873"/>
+  <text x="642" y="508" fill="#b7a8a3" font-family="system-ui,-apple-system,sans-serif" font-size="13">2.1 m+ (7 ft+): Face crop still tracks, but digital zoom softens detail</text>
+
+  <!-- Legend -->
+  <rect x="640" y="534" width="492" height="80" rx="10" fill="#231419" stroke="#4b2c35"/>
+  <rect x="660" y="553" width="16" height="16" rx="3" fill="#e63946" fill-opacity="0.5" stroke="#e63946"/>
+  <text x="686" y="566" fill="#f6f1ee" font-family="system-ui,-apple-system,sans-serif" font-size="13" font-weight="600">Switch 2 Camera (~110° diagonal FOV): fits 4–6 sofa players at 1.5 m</text>
+  <rect x="660" y="582" width="16" height="16" rx="3" fill="#4cc9f0" fill-opacity="0.4" stroke="#4cc9f0"/>
+  <text x="686" y="595" fill="#d9c8c3" font-family="system-ui,-apple-system,sans-serif" font-size="13">Typical 82° USB webcam (e.g. Razer Kiyo): fits ~4 players, less edge distortion</text>
+</svg>

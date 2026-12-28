@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 580" width="1200" height="580" role="img" aria-labelledby="t3 d3">
+  <title id="t3">Verified Switch 2 Camera Hardware Specifications &amp; Ecosystem Matrix</title>
+  <desc id="d3">Key verified technical specs of the official Nintendo Switch 2 Camera compared against competing options.</desc>
+  <rect width="1200" height="580" rx="18" fill="#140b0e" stroke="#3b252b" stroke-width="2"/>
+  <text x="44" y="52" fill="#f4a261" font-family="system-ui,-apple-system,sans-serif" font-size="15" font-weight="700" letter-spacing="2">EMBER ARCHIVE · VERIFIED SPEC SHEET</text>
+  <text x="44" y="90" fill="#f6f1ee" font-family="system-ui,-apple-system,sans-serif" font-size="30" font-weight="800">Nintendo Switch 2 Camera — Official Hardware Breakdown</text>
+  <text x="44" y="118" fill="#b7a8a3" font-family="system-ui,-apple-system,sans-serif" font-size="16">Cross-checked against Nintendo Singapore/US specifications, GIGAZINE USB diagnostics, and retail box contents (Launch: June 5, 2025).</text>
+
+  <!-- 6 KPI cards -->
+  <g font-family="system-ui,-apple-system,sans-serif">
+    <rect x="44" y="148" width="356" height="122" rx="12" fill="#1d1115" stroke="#452931"/>
+    <text x="68" y="178" fill="#9c8984" font-size="13" font-weight="700">MAX VIDEO OUTPUT</text>
+    <text x="68" y="218" fill="#f6f1ee" font-size="34" font-weight="800">1080p · 30 fps</text>
+    <text x="68" y="248" fill="#b7a8a3" font-size="13">UVC compliant · Default browser stream 640×480</text>
+
+    <rect x="422" y="148" width="356" height="122" rx="12" fill="#1d1115" stroke="#452931"/>
+    <text x="446" y="178" fill="#9c8984" font-size="13" font-weight="700">DIAGONAL FIELD OF VIEW</text>
+    <text x="446" y="218" fill="#ff7b82" font-size="34" font-weight="800">~110° Wide</text>
+    <text x="446" y="248" fill="#b7a8a3" font-size="13">High-sensitivity sensor · Built for group rooms</text>
+
+    <rect x="800" y="148" width="356" height="122" rx="12" fill="#1d1115" stroke="#452931"/>
+    <text x="824" y="178" fill="#9c8984" font-size="13" font-weight="700">DIMENSIONS &amp; MASS</text>
+    <text x="824" y="218" fill="#f4a261" font-size="32" font-weight="800">170 × 65.4 mm</text>
+    <text x="824" y="248" fill="#b7a8a3" font-size="13">Approx. 111 g · Weighted cushioned metal base</text>
+
+    <rect x="44" y="292" width="356" height="122" rx="12" fill="#1d1115" stroke="#452931"/>
+    <text x="68" y="322" fill="#9c8984" font-size="13" font-weight="700">CONNECTIVITY &amp; CABLE</text>
+    <text x="68" y="362" fill="#7be0ff" font-size="32" font-weight="800">USB-C to USB-C</text>
+    <text x="68" y="392" fill="#b7a8a3" font-size="13">~1.5 m (5 ft) cable · Plugs into top console port</text>
+
+    <rect x="422" y="292" width="356" height="122" rx="12" fill="#1d1115" stroke="#452931"/>
+    <text x="446" y="322" fill="#9c8984" font-size="13" font-weight="700">PRIVACY &amp; STATUS</text>
+    <text x="446" y="362" fill="#6ee7b7" font-size="30" font-weight="800">Twist Shutter + LED</text>
+    <text x="446" y="392" fill="#b7a8a3" font-size="13">White physical curtain + green active indicator</text>
+
+    <rect x="800" y="292" width="356" height="122" rx="12" fill="#1d1115" stroke="#452931"/>
+    <text x="824" y="322" fill="#9c8984" font-size="13" font-weight="700">OFFICIAL LAUNCH MSRP</text>
+    <text x="824" y="362" fill="#f6f1ee" font-size="30" font-weight="800">$54.99 / £49.99</text>
+    <text x="824" y="392" fill="#b7a8a3" font-size="13">AU$69.95 · ¥5,980 · Also works on Windows/Mac</text>
+  </g>
+
+  <!-- GameChat limits bar -->
+  <rect x="44" y="438" width="1112" height="106" rx="12" fill="#231419" stroke="#53303a"/>
+  <text x="68" y="470" fill="#f4a261" font-family="system-ui,-apple-system,sans-serif" font-size="15" font-weight="700">GAMECHAT &amp; CAMERAPLAY ECOSYSTEM LIMITS</text>
+  <text x="68" y="498" fill="#f6f1ee" font-family="system-ui,-apple-system,sans-serif" font-size="14">• Up to 12 players in voice chat, up to 4 live video feeds on screen simultaneously (Nintendo Switch Online membership required after promo window).</text>
+  <text x="68" y="524" fill="#d9c8c3" font-family="system-ui,-apple-system,sans-serif" font-size="14">• No optical zoom (digital crop only — image softens beyond ~2.1 m / 7 ft). Works across TV, tabletop, and handheld modes via top USB-C port.</text>
+</svg>

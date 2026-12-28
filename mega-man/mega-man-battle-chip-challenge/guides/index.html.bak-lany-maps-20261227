@@ -1,0 +1,325 @@
+<!doctype html>
+<html lang="en" data-root="/rr-plays-network">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mega Man Battle Chip Challenge — Official Completion, Collector, Unlock Guides &amp; Tiered Map Atlas | RR Plays</title>
+<meta name="description" content="Official glitch-free completion, collector, unlock guides, menus, and tiered map atlas for Mega Man Battle Chip Challenge on RR Plays.">
+
+<link rel="canonical" href="https://apeloff1.github.io/rr-plays-network/mega-man/mega-man-battle-chip-challenge/guides/">
+<link rel="stylesheet" href="/rr-plays-network/assets/site.css">
+<link rel="stylesheet" href="/rr-plays-network/assets/rr-ornate.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap">
+  <a class="brand" href="/rr-plays-network/" aria-label="RR Plays Network"><span class="brand-mark" aria-hidden="true"></span><span>RR Plays</span></a>
+  <nav class="mainnav" aria-label="Main">
+    <a href="/rr-plays-network/">Home</a>
+    <a href="/rr-plays-network/top-stories/">Top Stories</a>
+    <a href="/rr-plays-network/news/">News</a>
+    <a href="/rr-plays-network/news-wire/">News Vault</a>
+    <a href="/rr-plays-network/blog/">Blog</a>
+    <a href="/rr-plays-network/guides/" aria-current="page">Guides</a>
+    <a href="/rr-plays-network/wiki/">Wiki</a>
+    <a href="/rr-plays-network/videos/">Videos</a>
+    <a href="/rr-plays-network/releases/">Releases</a>
+    <a href="/rr-plays-network/deals/">Deals</a>
+    <a href="/rr-plays-network/gear/">Gear</a>
+    <a href="/rr-plays-network/shop/" class="rr-shop-btn-glow">Shop</a>
+    <a href="/rr-plays-network/quiz/">Quiz</a>
+    <a href="/rr-plays-network/forum-signup/">Forum</a>
+  </nav>
+</div></header>
+<main id="main" class="wrap" style="padding-top:1.35rem;padding-bottom:2.5rem">
+
+  <nav class="crumbs" aria-label="Breadcrumb"><ol>
+    <li><a href="/rr-plays-network/">Home</a></li>
+    <li><a href="/rr-plays-network/guides/">Guides</a></li>
+    <li><a href="/rr-plays-network/mega-man/">Mega Man</a></li>
+    <li><a href="/rr-plays-network/mega-man/mega-man-battle-chip-challenge/">Mega Man Battle Chip Challenge</a></li>
+    <li aria-current="page">Official Guide Suite &amp; Maps</li>
+  </ol></nav>
+
+  <section class="rr-ornate-box" style="padding:1.5rem 1.7rem;border-radius:16px;margin:1rem 0 1.5rem;background:linear-gradient(155deg,#0f2d1f,#040b08)">
+    <div style="font-size:.76rem;letter-spacing:.15em;text-transform:uppercase;color:var(--rr-filigree)">Official &amp; Glitch-Free Guide Suite &middot; Mega Man &middot; 2003</div>
+    <h1 style="margin:.3rem 0 .5rem;font-family:'Cormorant Garamond',Georgia,serif;font-size:clamp(1.9rem,4vw,2.75rem);color:var(--rr-filigree-bright)">Mega Man Battle Chip Challenge — Complete Guides, Maps &amp; Wiki</h1>
+    <p style="margin:0;color:var(--rr-muted);max-width:70ch">Step into Mega Man Battle Chip Challenge, a card game from Inti Creates first released in 2003 on Game Boy Advance and WonderSwan Color, and enjoy one of the many cheerful adventures in the Mega Man family.</p>
+    <div style="display:flex;flex-wrap:wrap;gap:.55rem;margin-top:1rem">
+      <a class="rr-btn" href="#completion">Jump to Guides</a>
+      <a class="rr-btn rr-btn-ghost" href="#maps-atlas">Official Tiered Map Atlas</a>
+      <a class="rr-btn rr-btn-ghost" href="/rr-plays-network/mega-man/mega-man-battle-chip-challenge/">Back to Game Overview</a>
+      <a class="rr-btn rr-btn-ghost" href="/rr-plays-network/wiki/">All 438 Games Wiki</a>
+    </div>
+  </section>
+
+  <div class="rr-guide-layout">
+    <aside class="rr-guide-menu" aria-label="In-Guide Menu">
+      <div style="font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--rr-filigree)">In-Guide Menu</div>
+      <strong style="display:block;margin:.2rem 0 .5rem;font-family:'Cormorant Garamond',Georgia,serif;font-size:1.2rem;color:var(--rr-filigree-bright)">Mega Man Battle Chip Challenge</strong>
+      <ul>
+        <li><a href="#completion">1. Completion Guide</a></li>
+        <li><a href="#collector">2. Collector Guide</a></li>
+        <li><a href="#unlocks">3. Unlock Guide (Stages, Items, Secrets)</a></li>
+        <li><a href="#extra-guides">4. Extra &amp; Deep-Dive Guides</a></li>
+        <li><a href="#stage-map">5. Stage Map</a></li>
+        <li><a href="#item-map">6. Item Map</a></li>
+        <li><a href="#world-map">7. World Map</a></li>
+        <li><a href="#secret-map">8. Secret Map</a></li>
+        <li><a href="#easter-egg-map">9. Easter Egg Map</a></li>
+        <li><a href="#route-map">10. Route Map</a></li>
+        <li><a href="#chest-map">11. Chest Map</a></li>
+        <li><a href="#compendium">12. Amalgamated Compendium</a></li>
+        <li><a href="#wiki-dossier">13. Wiki, Trivia, Sales &amp; Ratings</a></li>
+        <li><a href="#sources">14. Proper Source Credits</a></li>
+        <li><a href="#comments">15. Comments</a></li>
+      </ul>
+      <div class="rr-filigree-rule" style="margin:.9rem 0"><span>Extra Guides</span></div>
+      <ul>
+        <li><a href="/rr-plays-network/guides/completion/castlevania-sotn-200/">Castlevania 200.6% Flagship</a></li>
+        <li><a href="/rr-plays-network/guides/collector/oot-kokiri-gold-skulltulas/">OoT Gold Skulltulas Flagship</a></li>
+        <li><a href="/rr-plays-network/guides/unlocks/stages-items-secrets/">Nintendo Official Unlocks Hub</a></li>
+        <li><a href="/rr-plays-network/guides/maps/">Master Tiered Map Atlas</a></li>
+      </ul>
+    </aside>
+
+    <div>
+      <section id="completion" class="rr-ornate-box" style="padding:1.25rem 1.4rem;border-radius:14px;margin-bottom:1.15rem;background:linear-gradient(165deg,rgba(12,35,25,.94),rgba(4,11,8,.98))">
+      <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:.5rem">
+        <span style="font-size:.73rem;letter-spacing:.14em;text-transform:uppercase;color:var(--rr-filigree)">Completion Guide &middot; Official &amp; Glitch-Free</span>
+        <span class="rr-grade-pill" style="font-size:.74rem">Sourced</span>
+      </div>
+      <h2 style="margin:.3rem 0 .65rem;font-family:'Cormorant Garamond',Georgia,serif;font-size:1.48rem;color:var(--rr-filigree-bright)">Mega Man Battle Chip Challenge Completion Guide</h2>
+      <ul style="margin:0;padding-left:1.2rem;line-height:1.68;color:var(--rr-white)">
+        <li>Story tournaments by class: Class E Novice and Healing (3 battles each); Class D Match, Sapling, Droplet, Battery (4 each); Class C Quick, Block, Cliff (6 each); Class B Firework, Verdant, Stream, Thunder (6 each); Class A East, West (8 each); Class S Master (15 battles), which must be won to clear the story.</li><li>Reaching the semi-finals is enough to open the next class.</li>
+      </ul>
+      <p class="rr-section-credit">Source: <a href="https://www.therockmanexezone.com/wiki/Tournaments_in_Mega_Man_Battle_Chip_Challenge" target="_blank" rel="noopener">The Rockman EXE Zone Wiki</a></p>
+    </section>
+      <section id="collector" class="rr-ornate-box" style="padding:1.25rem 1.4rem;border-radius:14px;margin-bottom:1.15rem;background:linear-gradient(165deg,rgba(12,35,25,.94),rgba(4,11,8,.98))">
+      <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:.5rem">
+        <span style="font-size:.73rem;letter-spacing:.14em;text-transform:uppercase;color:var(--rr-filigree)">Collector Guide &middot; Official &amp; Glitch-Free</span>
+        <span class="rr-grade-pill" style="font-size:.74rem">Sourced</span>
+      </div>
+      <h2 style="margin:.3rem 0 .65rem;font-family:'Cormorant Garamond',Georgia,serif;font-size:1.48rem;color:var(--rr-filigree-bright)">Mega Man Battle Chip Challenge Collector Checklist</h2>
+      <ul style="margin:0;padding-left:1.2rem;line-height:1.68;color:var(--rr-white)">
+        <li>Table of Battle Chip locations by ID and name, e.g.</li><li>Cannon: Sunset and Higsby shops, DenCity/Yumland/Netopia/HackersN Open Battles, and Novice, Healing, Match, Sapling and other tournaments; PanlGrab: Sunset and Higsby shops and Master Tournament 4.</li>
+      </ul>
+      <p class="rr-section-credit">Source: <a href="https://www.therockmanexezone.com/wiki/BattleChips_Locations_in_Mega_Man_Battle_Chip_Challenge" target="_blank" rel="noopener">The Rockman EXE Zone Wiki</a></p>
+    </section>
+      <section id="unlocks" class="rr-ornate-box" style="padding:1.25rem 1.4rem;border-radius:14px;margin-bottom:1.15rem;background:linear-gradient(165deg,rgba(12,35,25,.94),rgba(4,11,8,.98))">
+      <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:.5rem">
+        <span style="font-size:.73rem;letter-spacing:.14em;text-transform:uppercase;color:var(--rr-filigree)">Unlock Guide — Stages, Items &amp; Secrets &middot; Official &amp; Glitch-Free</span>
+        <span class="rr-grade-pill" style="font-size:.74rem">Sourced</span>
+      </div>
+      <h2 style="margin:.3rem 0 .65rem;font-family:'Cormorant Garamond',Georgia,serif;font-size:1.48rem;color:var(--rr-filigree-bright)">Mega Man Battle Chip Challenge Unlocks</h2>
+      <ul style="margin:0;padding-left:1.2rem;line-height:1.68;color:var(--rr-white)">
+        <li>Playable Navis with where each is obtained, e.g.</li><li>Roll: Mayl starter, otherwise Healing Tournament prize; GutsMan: Dex starter, otherwise Guts Tournament prize; ProtoMan: Chaud starter, otherwise Master Tournament or HackersNet Open Battles; Bass: Chaos Tournament; BassGS: HackersNet Open Battle #100.</li>
+      </ul>
+      <p class="rr-section-credit">Source: <a href="https://www.therockmanexezone.com/wiki/Playable_Navis_in_Mega_Man_Battle_Chip_Challenge" target="_blank" rel="noopener">The Rockman EXE Zone Wiki</a></p>
+    </section>
+      <section id="extra-guides" class="rr-ornate-box" style="padding:1.25rem 1.4rem;border-radius:14px;margin-bottom:1.15rem;background:linear-gradient(165deg,rgba(12,35,25,.94),rgba(4,11,8,.98))">
+      <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:.5rem">
+        <span style="font-size:.73rem;letter-spacing:.14em;text-transform:uppercase;color:var(--rr-filigree)">Extra Guides &amp; Deep-Dive Guides &middot; Official &amp; Glitch-Free</span>
+        <span class="rr-grade-pill" style="font-size:.74rem">Sourced</span>
+      </div>
+      <h2 style="margin:.3rem 0 .65rem;font-family:'Cormorant Garamond',Georgia,serif;font-size:1.48rem;color:var(--rr-filigree-bright)">Extra &amp; Deep-Dive: Playable Pairs and Program Deck</h2>
+      <ul style="margin:0;padding-left:1.2rem;line-height:1.68;color:var(--rr-white)">
+        <li>Six playable character pairs: Lan Hikari and MegaMan, Dex Oyama and GutsMan, Mayl Sakurai and Roll, Eugene Chaud and ProtoMan, plus Kai Todoroki and TurboMan and Mary Towa and Ring.</li><li>Bass is unlockable for play.</li><li>Battles use a Program Deck of 12 chips arranged in columns of two, three and four chips; three chips are chosen at random each turn.</li><li>Open Battle lets players pick an area with consecutive battles; every fifth battle awards a new Navi Chip and Zenny.</li>
+      </ul>
+      <p class="rr-section-credit">Source: <a href="https://megaman.fandom.com/wiki/Mega_Man_Battle_Chip_Challenge" target="_blank" rel="noopener">Mega Man Knowledge Base — Mega Man Battle Chip Challenge</a></p>
+    </section>
+
+      <section id="maps-atlas" style="margin:1.5rem 0">
+        <div class="rr-filigree-rule"><span>Official Glitch-Free Tiered Map Atlas</span></div>
+        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:.95rem">
+          <article id="stage-map" class="rr-ornate-box" style="padding:1.05rem 1.2rem;border-radius:13px;background:linear-gradient(165deg,rgba(12,35,25,.92),rgba(4,11,8,.97))">
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:.5rem;margin-bottom:.35rem">
+        <strong style="color:var(--rr-filigree-bright);font-size:1rem">Stage Map</strong>
+        <span class="rr-grade-pill" style="font-size:.72rem">Sourced</span>
+      </div>
+      <p style="margin:0;color:var(--rr-white);font-size:.9rem;line-height:1.6">Tournament list with battle counts: Novice, Healing; Match, Sapling, Droplet, Battery; Quick, Block, Cliff; Firework, Verdant, Stream, Thunder; East, West; Master; post-game Shadow (Class X), Guardian (Class Y) and Chaos (Class Z, 20 battles).</p>
+      <p class="rr-section-credit">Source: <a href="https://www.therockmanexezone.com/wiki/Tournaments_in_Mega_Man_Battle_Chip_Challenge" target="_blank" rel="noopener">The Rockman EXE Zone Wiki</a></p>
+    </article>
+          <article id="item-map" class="rr-ornate-box" style="padding:1.05rem 1.2rem;border-radius:13px;background:linear-gradient(165deg,rgba(12,35,25,.92),rgba(4,11,8,.97))">
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:.5rem;margin-bottom:.35rem">
+        <strong style="color:var(--rr-filigree-bright);font-size:1rem">Item Map</strong>
+        <span class="rr-grade-pill" style="font-size:.72rem">Sourced</span>
+      </div>
+      <p style="margin:0;color:var(--rr-white);font-size:.9rem;line-height:1.6">Shop pools for Higsby&#39;s Chip Shop, the Sunset Shop and the Lab, split into ranks; Higsby&#39;s opens at the start, 1 chip 300z or 10 chips 3000z, with Rank 1 chips such as Cannon, HiCannon, Shotgun, V-Gun, Bubbler, Sword, WideSwrd and LongSwrd.</p>
+      <p class="rr-section-credit">Source: <a href="https://www.therockmanexezone.com/wiki/Shops_(MMBCC)" target="_blank" rel="noopener">The Rockman EXE Zone Wiki</a></p>
+    </article>
+          <article id="world-map" class="rr-ornate-box" style="padding:1.05rem 1.2rem;border-radius:13px;background:linear-gradient(165deg,rgba(12,35,25,.92),rgba(4,11,8,.97))">
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:.5rem;margin-bottom:.35rem">
+        <strong style="color:var(--rr-filigree-bright);font-size:1rem">World Map</strong>
+        <span class="rr-grade-pill" style="font-size:.72rem">Sourced</span>
+      </div>
+      <p style="margin:0;color:var(--rr-white);font-size:.9rem;line-height:1.6">Open Battle areas and unlock points: DenCity Open Battle (after first tournament, 10 battles), Yumland Open Battle (after Class D, 20), Netopia Open Battle (after Class S, 30), HackersN Open Battle (after Class Z, 100).</p>
+      <p class="rr-section-credit">Source: <a href="https://www.therockmanexezone.com/wiki/Open_Battle_in_Mega_Man_Battle_Chip_Challenge" target="_blank" rel="noopener">The Rockman EXE Zone Wiki</a></p>
+    </article>
+          <article id="secret-map" class="rr-ornate-box" style="padding:1.05rem 1.2rem;border-radius:13px;background:linear-gradient(165deg,rgba(12,35,25,.92),rgba(4,11,8,.97))">
+    <div style="display:flex;justify-content:space-between;align-items:center;gap:.5rem;margin-bottom:.35rem">
+      <strong style="color:var(--rr-filigree-bright);font-size:1rem">Secret Map</strong>
+      <span class="rr-grade-pill" style="font-size:.72rem">Sourced</span>
+    </div>
+      <p style="margin:.2rem 0 .35rem;color:var(--rr-filigree);font-size:.8rem;letter-spacing:.04em">Unlockable Playable Bass.EXE and Open Battle Consecutive Areas</p>
+      <p style="margin:0 0 .4rem;color:var(--rr-white);font-size:.9rem;line-height:1.6">Mega Man Knowledge Base documents unlockable NetNavi Bass.EXE alongside the Open Battle survival mode in Mega Man Battle Chip Challenge.</p>
+      <ul style="margin:0 0 .45rem;padding-left:1.15rem;line-height:1.6;color:var(--rr-white);font-size:.86rem"><li>Unlockable Bass.EXE: in addition to the main playable NetOperators and Navis, the Solo NetNavi Bass.EXE can be unlocked as a playable character.</li><li>Open Battle mode: lets players enter selectable areas for consecutive battles, rewarding rare Battle Chips and progression bonuses every fifth victory.</li><li>Returning bosses: includes nearly all NetNavi bosses from Battle Network 1–3, including FreezeMan.EXE (operated by Sean Obihiro).</li></ul>
+      <p class="rr-section-credit">Source: <a href="https://megaman.fandom.com/wiki/Mega_Man_Battle_Chip_Challenge" target="_blank" rel="noopener">Mega Man Knowledge Base — Mega Man Battle Chip Challenge</a></p>
+  </article>
+          <article id="easter-egg-map" class="rr-ornate-box" style="padding:1.05rem 1.2rem;border-radius:13px;background:linear-gradient(165deg,rgba(9,26,18,.84),rgba(4,11,8,.95))">
+    <div style="display:flex;justify-content:space-between;align-items:center;gap:.5rem;margin-bottom:.35rem">
+      <strong style="color:var(--rr-filigree-bright);font-size:1rem">Easter Egg Map</strong>
+      <span class="rr-unsourced-tag">Not yet sourced</span>
+    </div>
+    <p style="margin:0;color:var(--rr-muted);font-size:.86rem">Not yet sourced — official glitch-free map coordinates and layers will be published once verified.</p>
+  </article>
+                    <article id="route-map" class="rr-ornate-box" style="padding:1.05rem 1.2rem;border-radius:13px;background:linear-gradient(165deg,rgba(12,35,25,.92),rgba(4,11,8,.97))">
+    <div style="display:flex;justify-content:space-between;align-items:center;gap:.5rem;margin-bottom:.35rem">
+      <strong style="color:var(--rr-filigree-bright);font-size:1rem">Route Map</strong>
+      <span class="rr-grade-pill" style="font-size:.72rem">Sourced</span>
+    </div>
+      <p style="margin:.2rem 0 .35rem;color:var(--rr-filigree);font-size:.8rem;letter-spacing:.04em">Battle Chip GP tournament bracket and Open Battle area chains</p>
+      <p style="margin:0 0 .4rem;color:var(--rr-white);font-size:.9rem;line-height:1.6">Progression alternates between the international Battle Chip GP tournament and selectable Open Battle circuits.</p>
+      <ul style="margin:0 0 .45rem;padding-left:1.15rem;line-height:1.6;color:var(--rr-white);font-size:.86rem"><li>Main progression runs through the international Battle Chip GP tournament featuring NetNavi bosses from the first three Battle Network games.</li><li>Open Battle lets players select areas with consecutive battle chains, awarding a new Navi Chip and Zenny after every fifth battle.</li></ul>
+      <p class="rr-section-credit">Source: <a href="https://megaman.fandom.com/wiki/Mega_Man_Battle_Chip_Challenge" target="_blank" rel="noopener">Mega Man Knowledge Base: Mega Man Battle Chip Challenge</a></p>
+    </article>
+          <article id="chest-map" class="rr-ornate-box" style="padding:1.05rem 1.2rem;border-radius:13px;background:linear-gradient(165deg,rgba(9,26,18,.84),rgba(4,11,8,.95))">
+    <div style="display:flex;justify-content:space-between;align-items:center;gap:.5rem;margin-bottom:.35rem">
+      <strong style="color:var(--rr-filigree-bright);font-size:1rem">Chest Map</strong>
+      <span class="rr-na-tag">Not applicable</span>
+    </div>
+    <p style="margin:0 0 .4rem;color:var(--rr-muted);font-size:.86rem">Not applicable: Mega Man Battle Chip Challenge does not feature a treasure chest container system in its documented gameplay.</p>
+    <p class="rr-section-credit">Source: <a href="https://megaman.fandom.com/wiki/Mega_Man_Battle_Chip_Challenge" target="_blank" rel="noopener">Mega Man Knowledge Base — Mega Man Battle Chip Challenge</a></p>
+  </article>
+        </div>
+      </section>
+
+            <section id="compendium" class="rr-ornate-box" style="padding:1.25rem 1.4rem;border-radius:14px;margin-bottom:1.15rem;background:linear-gradient(165deg,rgba(12,35,25,.94),rgba(4,11,8,.98))">
+      <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:.5rem">
+        <span style="font-size:.73rem;letter-spacing:.14em;text-transform:uppercase;color:var(--rr-filigree)">Amalgamated Compendium &middot; Official &amp; Glitch-Free</span>
+        <span class="rr-grade-pill" style="font-size:.74rem">Sourced</span>
+      </div>
+      <h2 style="margin:.3rem 0 .65rem;font-family:'Cormorant Garamond',Georgia,serif;font-size:1.48rem;color:var(--rr-filigree-bright)">Mega Man Battle Chip Challenge &mdash; Amalgamated Compendium</h2>
+      <p style="margin:0 0 .6rem;color:var(--rr-muted);max-width:75ch">This compendium combines the 9 sourced guide and map sections already on this page, with their source credits, into one run from the opening and main journey through the routes, collectibles, unlocks, secrets and extra notes. The text is carried over unchanged from those sections; nothing here is added beyond them. Codes and password-style unlocks are left out.</p>
+      <div class="rr-filigree-rule" style="margin:.8rem 0"><span>Compendium Contents</span></div>
+      <ol style="margin:0 0 1rem;padding-left:1.3rem;line-height:1.6;list-style:none"><li><a href="#compendium-completion">1. The Main Journey: Completion Guide</a></li><li><a href="#compendium-world-map">2. World Progression: World Map</a></li><li><a href="#compendium-stage-map">3. Stages: Stage Map</a></li><li><a href="#compendium-route-map">4. Routes and Secret Routes: Route Map</a></li><li><a href="#compendium-item-map">5. Items: Item Map</a></li><li><a href="#compendium-collector">6. Collecting: Collector Guide</a></li><li><a href="#compendium-unlocks">7. Unlocks: Stages, Items and Secrets</a></li><li><a href="#compendium-secret-map">8. Secrets: Secret Map</a></li><li><a href="#compendium-extra-guides">9. Extra and Deep-Dive Notes</a></li></ol>
+    <div id="compendium-completion" class="rr-compendium-part" style="margin:0 0 1.1rem;padding:.2rem 0 .2rem .9rem;border-left:2px solid var(--rr-filigree)">
+      <h3 style="margin:.9rem 0 .45rem;font-family:'Cormorant Garamond',Georgia,serif;font-size:1.22rem;color:var(--rr-filigree-bright)">1. The Main Journey: Completion Guide</h3>
+      <h4 style="margin:.55rem 0 .4rem;font-family:'Cormorant Garamond',Georgia,serif;font-size:1.1rem;color:var(--rr-filigree-bright)">Mega Man Battle Chip Challenge Completion Guide</h4>
+      <ul style="margin:0;padding-left:1.2rem;line-height:1.68;color:var(--rr-white)">
+        <li>Story tournaments by class: Class E Novice and Healing (3 battles each); Class D Match, Sapling, Droplet, Battery (4 each); Class C Quick, Block, Cliff (6 each); Class B Firework, Verdant, Stream, Thunder (6 each); Class A East, West (8 each); Class S Master (15 battles), which must be won to clear the story.</li><li>Reaching the semi-finals is enough to open the next class.</li>
+      </ul>
+      <p class="rr-section-credit">Source: <a href="https://www.therockmanexezone.com/wiki/Tournaments_in_Mega_Man_Battle_Chip_Challenge" target="_blank" rel="noopener">The Rockman EXE Zone Wiki</a></p>
+    </div>
+    <div id="compendium-world-map" class="rr-compendium-part" style="margin:0 0 1.1rem;padding:.2rem 0 .2rem .9rem;border-left:2px solid var(--rr-filigree)">
+      <h3 style="margin:.9rem 0 .45rem;font-family:'Cormorant Garamond',Georgia,serif;font-size:1.22rem;color:var(--rr-filigree-bright)">2. World Progression: World Map</h3>
+      <p style="margin:0;color:var(--rr-white);font-size:.9rem;line-height:1.6">Open Battle areas and unlock points: DenCity Open Battle (after first tournament, 10 battles), Yumland Open Battle (after Class D, 20), Netopia Open Battle (after Class S, 30), HackersN Open Battle (after Class Z, 100).</p>
+      <p class="rr-section-credit">Source: <a href="https://www.therockmanexezone.com/wiki/Open_Battle_in_Mega_Man_Battle_Chip_Challenge" target="_blank" rel="noopener">The Rockman EXE Zone Wiki</a></p>
+    </div>
+    <div id="compendium-stage-map" class="rr-compendium-part" style="margin:0 0 1.1rem;padding:.2rem 0 .2rem .9rem;border-left:2px solid var(--rr-filigree)">
+      <h3 style="margin:.9rem 0 .45rem;font-family:'Cormorant Garamond',Georgia,serif;font-size:1.22rem;color:var(--rr-filigree-bright)">3. Stages: Stage Map</h3>
+      <p style="margin:0;color:var(--rr-white);font-size:.9rem;line-height:1.6">Tournament list with battle counts: Novice, Healing; Match, Sapling, Droplet, Battery; Quick, Block, Cliff; Firework, Verdant, Stream, Thunder; East, West; Master; post-game Shadow (Class X), Guardian (Class Y) and Chaos (Class Z, 20 battles).</p>
+      <p class="rr-section-credit">Source: <a href="https://www.therockmanexezone.com/wiki/Tournaments_in_Mega_Man_Battle_Chip_Challenge" target="_blank" rel="noopener">The Rockman EXE Zone Wiki</a></p>
+    </div>
+    <div id="compendium-route-map" class="rr-compendium-part" style="margin:0 0 1.1rem;padding:.2rem 0 .2rem .9rem;border-left:2px solid var(--rr-filigree)">
+      <h3 style="margin:.9rem 0 .45rem;font-family:'Cormorant Garamond',Georgia,serif;font-size:1.22rem;color:var(--rr-filigree-bright)">4. Routes and Secret Routes: Route Map</h3>
+      <p style="margin:.2rem 0 .35rem;color:var(--rr-filigree);font-size:.8rem;letter-spacing:.04em">Battle Chip GP tournament bracket and Open Battle area chains</p>
+      <p style="margin:0 0 .4rem;color:var(--rr-white);font-size:.9rem;line-height:1.6">Progression alternates between the international Battle Chip GP tournament and selectable Open Battle circuits.</p>
+      <ul style="margin:0 0 .45rem;padding-left:1.15rem;line-height:1.6;color:var(--rr-white);font-size:.86rem"><li>Main progression runs through the international Battle Chip GP tournament featuring NetNavi bosses from the first three Battle Network games.</li><li>Open Battle lets players select areas with consecutive battle chains, awarding a new Navi Chip and Zenny after every fifth battle.</li></ul>
+      <p class="rr-section-credit">Source: <a href="https://megaman.fandom.com/wiki/Mega_Man_Battle_Chip_Challenge" target="_blank" rel="noopener">Mega Man Knowledge Base: Mega Man Battle Chip Challenge</a></p>
+    </div>
+    <div id="compendium-item-map" class="rr-compendium-part" style="margin:0 0 1.1rem;padding:.2rem 0 .2rem .9rem;border-left:2px solid var(--rr-filigree)">
+      <h3 style="margin:.9rem 0 .45rem;font-family:'Cormorant Garamond',Georgia,serif;font-size:1.22rem;color:var(--rr-filigree-bright)">5. Items: Item Map</h3>
+      <p style="margin:0;color:var(--rr-white);font-size:.9rem;line-height:1.6">Shop pools for Higsby&#39;s Chip Shop, the Sunset Shop and the Lab, split into ranks; Higsby&#39;s opens at the start, 1 chip 300z or 10 chips 3000z, with Rank 1 chips such as Cannon, HiCannon, Shotgun, V-Gun, Bubbler, Sword, WideSwrd and LongSwrd.</p>
+      <p class="rr-section-credit">Source: <a href="https://www.therockmanexezone.com/wiki/Shops_(MMBCC)" target="_blank" rel="noopener">The Rockman EXE Zone Wiki</a></p>
+    </div>
+    <div id="compendium-collector" class="rr-compendium-part" style="margin:0 0 1.1rem;padding:.2rem 0 .2rem .9rem;border-left:2px solid var(--rr-filigree)">
+      <h3 style="margin:.9rem 0 .45rem;font-family:'Cormorant Garamond',Georgia,serif;font-size:1.22rem;color:var(--rr-filigree-bright)">6. Collecting: Collector Guide</h3>
+      <h4 style="margin:.55rem 0 .4rem;font-family:'Cormorant Garamond',Georgia,serif;font-size:1.1rem;color:var(--rr-filigree-bright)">Mega Man Battle Chip Challenge Collector Checklist</h4>
+      <ul style="margin:0;padding-left:1.2rem;line-height:1.68;color:var(--rr-white)">
+        <li>Table of Battle Chip locations by ID and name, e.g.</li><li>Cannon: Sunset and Higsby shops, DenCity/Yumland/Netopia/HackersN Open Battles, and Novice, Healing, Match, Sapling and other tournaments; PanlGrab: Sunset and Higsby shops and Master Tournament 4.</li>
+      </ul>
+      <p class="rr-section-credit">Source: <a href="https://www.therockmanexezone.com/wiki/BattleChips_Locations_in_Mega_Man_Battle_Chip_Challenge" target="_blank" rel="noopener">The Rockman EXE Zone Wiki</a></p>
+    </div>
+    <div id="compendium-unlocks" class="rr-compendium-part" style="margin:0 0 1.1rem;padding:.2rem 0 .2rem .9rem;border-left:2px solid var(--rr-filigree)">
+      <h3 style="margin:.9rem 0 .45rem;font-family:'Cormorant Garamond',Georgia,serif;font-size:1.22rem;color:var(--rr-filigree-bright)">7. Unlocks: Stages, Items and Secrets</h3>
+      <h4 style="margin:.55rem 0 .4rem;font-family:'Cormorant Garamond',Georgia,serif;font-size:1.1rem;color:var(--rr-filigree-bright)">Mega Man Battle Chip Challenge Unlocks</h4>
+      <ul style="margin:0;padding-left:1.2rem;line-height:1.68;color:var(--rr-white)">
+        <li>Playable Navis with where each is obtained, e.g.</li><li>Roll: Mayl starter, otherwise Healing Tournament prize; GutsMan: Dex starter, otherwise Guts Tournament prize; ProtoMan: Chaud starter, otherwise Master Tournament or HackersNet Open Battles; Bass: Chaos Tournament; BassGS: HackersNet Open Battle #100.</li>
+      </ul>
+      <p class="rr-section-credit">Source: <a href="https://www.therockmanexezone.com/wiki/Playable_Navis_in_Mega_Man_Battle_Chip_Challenge" target="_blank" rel="noopener">The Rockman EXE Zone Wiki</a></p>
+    </div>
+    <div id="compendium-secret-map" class="rr-compendium-part" style="margin:0 0 1.1rem;padding:.2rem 0 .2rem .9rem;border-left:2px solid var(--rr-filigree)">
+      <h3 style="margin:.9rem 0 .45rem;font-family:'Cormorant Garamond',Georgia,serif;font-size:1.22rem;color:var(--rr-filigree-bright)">8. Secrets: Secret Map</h3>
+      <p style="margin:.2rem 0 .35rem;color:var(--rr-filigree);font-size:.8rem;letter-spacing:.04em">Unlockable Playable Bass.EXE and Open Battle Consecutive Areas</p>
+      <p style="margin:0 0 .4rem;color:var(--rr-white);font-size:.9rem;line-height:1.6">Mega Man Knowledge Base documents unlockable NetNavi Bass.EXE alongside the Open Battle survival mode in Mega Man Battle Chip Challenge.</p>
+      <ul style="margin:0 0 .45rem;padding-left:1.15rem;line-height:1.6;color:var(--rr-white);font-size:.86rem"><li>Unlockable Bass.EXE: in addition to the main playable NetOperators and Navis, the Solo NetNavi Bass.EXE can be unlocked as a playable character.</li><li>Open Battle mode: lets players enter selectable areas for consecutive battles, rewarding rare Battle Chips and progression bonuses every fifth victory.</li><li>Returning bosses: includes nearly all NetNavi bosses from Battle Network 1–3, including FreezeMan.EXE (operated by Sean Obihiro).</li></ul>
+      <p class="rr-section-credit">Source: <a href="https://megaman.fandom.com/wiki/Mega_Man_Battle_Chip_Challenge" target="_blank" rel="noopener">Mega Man Knowledge Base — Mega Man Battle Chip Challenge</a></p>
+    </div>
+    <div id="compendium-extra-guides" class="rr-compendium-part" style="margin:0 0 1.1rem;padding:.2rem 0 .2rem .9rem;border-left:2px solid var(--rr-filigree)">
+      <h3 style="margin:.9rem 0 .45rem;font-family:'Cormorant Garamond',Georgia,serif;font-size:1.22rem;color:var(--rr-filigree-bright)">9. Extra and Deep-Dive Notes</h3>
+      <h4 style="margin:.55rem 0 .4rem;font-family:'Cormorant Garamond',Georgia,serif;font-size:1.1rem;color:var(--rr-filigree-bright)">Extra &amp; Deep-Dive: Playable Pairs and Program Deck</h4>
+      <ul style="margin:0;padding-left:1.2rem;line-height:1.68;color:var(--rr-white)">
+        <li>Six playable character pairs: Lan Hikari and MegaMan, Dex Oyama and GutsMan, Mayl Sakurai and Roll, Eugene Chaud and ProtoMan, plus Kai Todoroki and TurboMan and Mary Towa and Ring.</li><li>Bass is unlockable for play.</li><li>Battles use a Program Deck of 12 chips arranged in columns of two, three and four chips; three chips are chosen at random each turn.</li><li>Open Battle lets players pick an area with consecutive battles; every fifth battle awards a new Navi Chip and Zenny.</li>
+      </ul>
+      <p class="rr-section-credit">Source: <a href="https://megaman.fandom.com/wiki/Mega_Man_Battle_Chip_Challenge" target="_blank" rel="noopener">Mega Man Knowledge Base — Mega Man Battle Chip Challenge</a></p>
+    </div>
+      <p style="margin:.4rem 0 .6rem;color:var(--rr-muted);font-size:.88rem">Not yet sourced on this page, so not included: Chests: Chest Map; Easter Eggs: Easter Egg Map. Booklet notes: not yet sourced.</p>
+      <h3 style="margin:.9rem 0 .45rem;font-family:'Cormorant Garamond',Georgia,serif;font-size:1.22rem;color:var(--rr-filigree-bright)">Sources credited in this compendium</h3>
+      <ul style="margin:0;padding-left:1.2rem;line-height:1.65"><li><a class="rr-wiki-link" href="https://www.therockmanexezone.com/wiki/Tournaments_in_Mega_Man_Battle_Chip_Challenge" target="_blank" rel="noopener">The Rockman EXE Zone Wiki</a></li><li><a class="rr-wiki-link" href="https://www.therockmanexezone.com/wiki/Open_Battle_in_Mega_Man_Battle_Chip_Challenge" target="_blank" rel="noopener">The Rockman EXE Zone Wiki</a></li><li><a class="rr-wiki-link" href="https://www.therockmanexezone.com/wiki/Shops_(MMBCC)" target="_blank" rel="noopener">The Rockman EXE Zone Wiki</a></li><li><a class="rr-wiki-link" href="https://www.therockmanexezone.com/wiki/BattleChips_Locations_in_Mega_Man_Battle_Chip_Challenge" target="_blank" rel="noopener">The Rockman EXE Zone Wiki</a></li><li><a class="rr-wiki-link" href="https://www.therockmanexezone.com/wiki/Playable_Navis_in_Mega_Man_Battle_Chip_Challenge" target="_blank" rel="noopener">The Rockman EXE Zone Wiki</a></li><li><a class="rr-wiki-link" href="https://megaman.fandom.com/wiki/Mega_Man_Battle_Chip_Challenge" target="_blank" rel="noopener">Mega Man Knowledge Base — Mega Man Battle Chip Challenge</a></li></ul>
+    </section>
+
+      <section id="wiki-dossier" class="rr-wiki-infobox" style="margin:1.5rem 0">
+        <div style="font-size:.73rem;letter-spacing:.14em;text-transform:uppercase;color:var(--rr-filigree)">Rewritten Game Wiki &middot; Trivia, Sales &amp; Ratings</div>
+        <h2 style="margin:.25rem 0 .75rem;font-family:'Cormorant Garamond',Georgia,serif;font-size:1.5rem;color:var(--rr-filigree-bright)">Mega Man Battle Chip Challenge — Verified Dossier</h2>
+        <table>
+          <tr><th>Original Platform &amp; Year</th><td>Game Boy Advance, WonderSwan Color (2003)</td></tr>
+          <tr><th>Developer / Publisher</th><td>Inti Creates / Capcom Production Studio 2 / Capcom</td></tr>
+          <tr><th>Genre &amp; Series</th><td>Card battle &middot; Mega Man Battle Network</td></tr>
+          <tr><th>Augmented Nintendo Info</th><td>No Switch / Switch 2 release found in the sources checked (Wikipedia article, list pages, Nintendo Classics list); check the Nintendo eShop for updates</td></tr>
+          <tr><th>Verified Sales</th><td><span class="rr-unsourced-tag">Not yet sourced</span></td></tr>
+          <tr><th>Major Rating Companies</th><td>Metacritic: <strong>54 / 100 (Metacritic, via Wikipedia)</strong></td></tr>
+        </table>
+        <h3 style="margin:1rem 0 .4rem;font-family:'Cormorant Garamond',Georgia,serif;font-size:1.22rem;color:var(--rr-filigree-bright)">Per-Game Trivia Factoids &amp; Wikipedia Notes</h3>
+        <ul style="margin:0;padding-left:1.2rem;line-height:1.65;color:var(--rr-white)"><li>Mega Man Battle Chip Challenge was co-developed by Capcom Production Studio 2 and Inti Creates, the latter of which also developed Capcom&#39;s <a href="/rr-plays-network/mega-man/mega-man-zero/">Mega Man Zero</a> and <a href="/rr-plays-network/mega-man/mega-man-zx/">Mega Man ZX</a> series.</li><li>Zenny can be used to purchase more chips from the character Higsby in the game&#39;s multiple shops.</li><li>A multiplayer feature allows up to two players connect their GBAs for battles.</li></ul>
+      </section>
+
+      <section id="sources" class="rr-sources-card rr-ornate-box" style="padding:1.15rem 1.35rem;border-radius:14px;background:linear-gradient(165deg,#0b2117,#040b08)">
+        <div style="font-size:.73rem;letter-spacing:.14em;text-transform:uppercase;color:var(--rr-filigree)">Proper Source Credits</div>
+        <h2 style="margin:.25rem 0 .5rem;font-family:'Cormorant Garamond',Georgia,serif;font-size:1.35rem;color:var(--rr-filigree-bright)">Sources Checked for Mega Man Battle Chip Challenge</h2>
+        <ul style="margin:0;padding-left:1.2rem;line-height:1.65"><li><a class="rr-wiki-link" href="https://en.wikipedia.org/wiki/Mega_Man_Battle_Chip_Challenge" target="_blank" rel="noopener">Wikipedia — Mega Man Battle Chip Challenge</a> (CC BY-SA)</li><li><a class="rr-wiki-link" href="https://en.wikipedia.org/wiki/Mega_Man_Battle_Chip_Challenge" target="_blank" rel="noopener">Wikipedia — Mega Man Battle Chip Challenge</a></li><li><a class="rr-wiki-link" href="https://megaman.fandom.com/wiki/Mega_Man_Battle_Chip_Challenge" target="_blank" rel="noopener">Mega Man Knowledge Base — Mega Man Battle Chip Challenge</a></li><li><a class="rr-wiki-link" href="https://www.therockmanexezone.com/wiki/Tournaments_in_Mega_Man_Battle_Chip_Challenge" target="_blank" rel="noopener">The Rockman EXE Zone Wiki</a></li><li><a class="rr-wiki-link" href="https://www.therockmanexezone.com/wiki/BattleChips_Locations_in_Mega_Man_Battle_Chip_Challenge" target="_blank" rel="noopener">The Rockman EXE Zone Wiki</a></li><li><a class="rr-wiki-link" href="https://www.therockmanexezone.com/wiki/Playable_Navis_in_Mega_Man_Battle_Chip_Challenge" target="_blank" rel="noopener">The Rockman EXE Zone Wiki</a></li><li><a class="rr-wiki-link" href="https://www.therockmanexezone.com/wiki/Shops_(MMBCC)" target="_blank" rel="noopener">The Rockman EXE Zone Wiki</a></li><li><a class="rr-wiki-link" href="https://www.therockmanexezone.com/wiki/Open_Battle_in_Mega_Man_Battle_Chip_Challenge" target="_blank" rel="noopener">The Rockman EXE Zone Wiki</a></li></ul>
+      </section>
+    </div>
+  </div>
+</main>
+<footer class="foot"><div class="wrap foot-grid">
+  <div>
+    <h3>RR Plays Network</h3>
+    <p>Independent, all-ages Nintendo Switch 2 &amp; retro editorial network by Ray. Official, glitch-free guides and sourced reporting.</p>
+  </div>
+  <div>
+    <h3>Core Hubs</h3>
+    <nav aria-label="Footer hubs"><ul>
+      <li><a href="/rr-plays-network/top-stories/">Top Official Stories</a></li>
+      <li><a href="/rr-plays-network/blog/">Daily Ranked Blog</a></li>
+      <li><a href="/rr-plays-network/news-wire/">Extensive News Vault</a></li>
+      <li><a href="/rr-plays-network/guides/">438-Game Guides &amp; Map Atlas</a></li>
+      <li><a href="/rr-plays-network/wiki/">Rewritten Game Wiki</a></li>
+      <li><a href="/rr-plays-network/forum-signup/">Cross-Platform Forum Signup</a></li>
+      <li><a href="/rr-plays-network/newsletter/#subscribe">Switch 2 Sunday Newsletter</a></li>
+    </ul></nav>
+  </div>
+  <div>
+    <h3>Community &amp; Forum</h3>
+    <nav aria-label="Community"><ul>
+      <li><a href="/rr-plays-network/retro/#community-forum">RR Plays Retro + Forum Hub</a></li>
+      <li><a href="https://github.com/apeloff1/rr-plays-network/discussions" target="_blank" rel="noopener">GitHub Discussions Forum</a></li>
+      <li><a href="https://discord.gg/n2mPDVCrST" target="_blank" rel="noopener">RR Plays Discord</a></li>
+      <li><a href="https://x.com/RRendalsvik" target="_blank" rel="noopener">Ray on X (@RRendalsvik)</a></li>
+    </ul></nav>
+  </div>
+</div></footer>
+<script src="/rr-plays-network/assets/site.js" defer></script>
+
+</body>
+</html>

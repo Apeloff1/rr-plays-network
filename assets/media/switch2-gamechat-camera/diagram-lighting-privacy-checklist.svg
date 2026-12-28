@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560" width="1200" height="560" role="img" aria-labelledby="t4 d4">
+  <title id="t4">4-Step Switch 2 Camera Framing, Lighting &amp; Privacy Checklist</title>
+  <desc id="d4">Practical setup checklist to overcome the Switch 2 Camera's tilt limits, wide-angle distortion, and color cast.</desc>
+  <rect width="1200" height="560" rx="18" fill="#150c0f" stroke="#3b252b" stroke-width="2"/>
+  <text x="44" y="52" fill="#6ee7b7" font-family="system-ui,-apple-system,sans-serif" font-size="15" font-weight="700" letter-spacing="2">EMBER ARCHIVE · PRACTICAL FIX GUIDE</text>
+  <text x="44" y="90" fill="#f6f1ee" font-family="system-ui,-apple-system,sans-serif" font-size="30" font-weight="800">4-Step Setup Checklist for Clean GameChat Framing</text>
+  <text x="44" y="118" fill="#b7a8a3" font-family="system-ui,-apple-system,sans-serif" font-size="16">How to counter the −10° tilt cap, greenish sensor tint, and close-range fisheye stretch without buying a second camera.</text>
+
+  <g font-family="system-ui,-apple-system,sans-serif">
+    <!-- Step 1 -->
+    <rect x="44" y="150" width="540" height="170" rx="12" fill="#1d1115" stroke="#452931"/>
+    <circle cx="84" cy="192" r="20" fill="#e63946"/>
+    <text x="84" y="198" text-anchor="middle" fill="#fff" font-size="18" font-weight="800">1</text>
+    <text x="118" y="198" fill="#f6f1ee" font-size="19" font-weight="700">Elevate to Chest or Eye Level</text>
+    <text x="68" y="234" fill="#d9c8c3" font-size="14">Keep the 170 mm stand off low coffee tables (up-nose framing) and</text>
+    <text x="68" y="256" fill="#d9c8c3" font-size="14">off tall shelves (where −10° downward tilt runs out). Use a small</text>
+    <text x="68" y="278" fill="#f4a261" font-size="14" font-weight="600">8–12 cm desk riser behind the dock to match seated eye level.</text>
+
+    <!-- Step 2 -->
+    <rect x="616" y="150" width="540" height="170" rx="12" fill="#1d1115" stroke="#452931"/>
+    <circle cx="656" cy="192" r="20" fill="#f4a261"/>
+    <text x="656" y="198" text-anchor="middle" fill="#140b0e" font-size="18" font-weight="800">2</text>
+    <text x="690" y="198" fill="#f6f1ee" font-size="19" font-weight="700">Hold the 1.2 m – 2.0 m Sweet Spot</text>
+    <text x="640" y="234" fill="#d9c8c3" font-size="14">Closer than 0.7 m exaggerates the 110° lens curve; farther than 2.1 m</text>
+    <text x="640" y="256" fill="#d9c8c3" font-size="14">forces aggressive digital zoom and soft face-cutout edges.</text>
+    <text x="640" y="278" fill="#6ee7b7" font-size="14" font-weight="600">Test live in Settings → Controllers → USB Camera Operation Check.</text>
+
+    <!-- Step 3 -->
+    <rect x="44" y="346" width="540" height="170" rx="12" fill="#1d1115" stroke="#452931"/>
+    <circle cx="84" cy="388" r="20" fill="#4cc9f0"/>
+    <text x="84" y="394" text-anchor="middle" fill="#140b0e" font-size="18" font-weight="800">3</text>
+    <text x="118" y="394" fill="#f6f1ee" font-size="19" font-weight="700">Front-Light to Tame Background Cutout</text>
+    <text x="68" y="430" fill="#d9c8c3" font-size="14">Low-light sensitivity is strong, but bright windows behind you cause</text>
+    <text x="68" y="452" fill="#d9c8c3" font-size="14">fuzzy hair/shoulder halos in GameChat's silhouette crop mode.</text>
+    <text x="68" y="474" fill="#7be0ff" font-size="14" font-weight="600">Place one warm-neutral lamp behind the TV facing the couch.</text>
+
+    <!-- Step 4 -->
+    <rect x="616" y="346" width="540" height="170" rx="12" fill="#1d1115" stroke="#452931"/>
+    <circle cx="656" cy="388" r="20" fill="#52b788"/>
+    <text x="656" y="394" text-anchor="middle" fill="#140b0e" font-size="18" font-weight="800">4</text>
+    <text x="690" y="394" fill="#f6f1ee" font-size="19" font-weight="700">Route Cable Clip &amp; Twist Shutter Closed</text>
+    <text x="640" y="430" fill="#d9c8c3" font-size="14">Snap the 1.5 m USB-C cable into the lower stem clip so cable drag</text>
+    <text x="640" y="452" fill="#d9c8c3" font-size="14">never spins the lightweight 111 g base off-axis mid-match.</text>
+    <text x="640" y="474" fill="#6ee7b7" font-size="14" font-weight="600">Rotate bezel ring counter-clockwise until the white shutter closes.</text>
+  </g>
+</svg>

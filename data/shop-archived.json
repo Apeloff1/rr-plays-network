@@ -1,0 +1,28 @@
+{
+  "schema_version": "2027.1",
+  "updated_utc": "2026-12-21T14:29:39Z",
+  "items": [
+    {
+      "id": "analogue-fpga-consoles",
+      "name": "Analogue FPGA Retro Consoles (Pocket & Analogue 3D)",
+      "category": "retro-hardware",
+      "category_label": "Retro Hardware",
+      "price_display": "$219.99 – $249.99",
+      "merchant": "Analogue Official",
+      "merchant_url": "https://www.analogue.co/",
+      "fulfillment_tier": "Global",
+      "stock_status": "archived",
+      "image": "/rr-plays-network/media/cards/home.jpg",
+      "image_w": 1200,
+      "image_h": 630,
+      "summary": "Cycle-accurate FPGA hardware playing original Game Boy, GBA, and N64 cartridges in razor-sharp 4K with CRT display modes.",
+      "highlight_tag": "FPGA 4K",
+      "featured_rail": true,
+      "last_verified_utc": "2026-12-21T14:29:39Z",
+      "last_http_status": 200,
+      "shop": "retro",
+      "archived_utc": "2026-12-21T14:29:39Z",
+      "archive_reason": "marker:sold out"
+    }
+  ]
+}

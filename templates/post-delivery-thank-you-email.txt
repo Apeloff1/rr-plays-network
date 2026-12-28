@@ -1,0 +1,20 @@
+Subject: Thank you for your RR Plays Store order (#{{order_id}})!
+
+Hi {{customer_name}},
+
+Your RR Plays Store package (Order #{{order_id}}) has been marked delivered! Thank you so much for supporting the stream and being part of the RR Plays community — I hope you love everything inside.
+
+Order Summary:
+- Order ID: {{order_id}}
+- Delivered On: {{delivered_date}}
+- Carrier & Tracking: {{carrier_name}} ({{tracking_number}})
+- Fulfillment Partner: {{fulfillment_partner_name}}
+
+If you have any questions about your shipment, warranty, or return eligibility, please reach out directly to the fulfillment partner listed on your packing slip and order confirmation with your Order ID so they can help you quickly.
+
+Enjoy your new gear and see you on the next stream!
+— Ray, RR Plays Store
+
+---
+FULFILLMENT & NON-LIABILITY NOTICE
+All items ordered through RR Plays Store are fulfilled, invoiced, and shipped directly by the independent third-party fulfillment partner and Merchant of Record ({{fulfillment_partner_name}}). RR Plays / Ray does not physically handle, inspect, store, or ship inventory and assumes no liability for carrier delays, transit damage, customs duties, product defects, returns, refunds, or warranty claims; all post-delivery obligations, statutory consumer rights, VAT/tax compliance, and return remedies are handled exclusively by the fulfilling partner under their terms of sale.

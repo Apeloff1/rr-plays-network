@@ -1,0 +1,19 @@
+{
+  "totalGames": 438,
+  "totalGuideStyleSlots": 3942,
+  "sourcedStyleSlots": 2933,
+  "unsourcedStyleSlots": 1009,
+  "gamesWithSourcedSalesRatings": 159,
+  "gamesWithSourcedGuides": 435,
+  "sourcedBreakdown": {
+    "completion": 322,
+    "collector": 338,
+    "unlocks": 316,
+    "extra": 379,
+    "stageMap": 380,
+    "itemMap": 321,
+    "worldMap": 344,
+    "secretMap": 221,
+    "easterMap": 312
+  }
+}

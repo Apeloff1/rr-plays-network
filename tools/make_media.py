@@ -232,7 +232,7 @@ def main():
             title_card(os.path.join(lc, fr, "index.webp"), "RR Plays Network", site, B._fmt(u["games_n"], n=len(rows)), m["accent2"], lang); n += 1
         title_card(os.path.join(lc, "home.webp"), "RR Plays Network · Ray", (L["home"]["h1"].rstrip("、") + " " + L["home"]["h1b"]), "Pokémon · Mario · Donkey Kong · Kirby · Metroid", "#2a6df4", lang)
         title_card(os.path.join(lc, "newsletter.webp"), u["newsletter"], "Switch 2 Sunday", L["newsletter"]["lead"][1][:68], "#2a6df4", lang)
-        title_card(os.path.join(lc, "news.webp"), "RR Plays Network", "RR Plays Newsstand", u["news"], "#2a6df4", lang); n += 3
+        title_card(os.path.join(lc, "news.webp"), "RR Plays Network", L["newsindex"]["h1"], u["news"], "#2a6df4", lang); n += 3
     # 640 px variants for every existing card (srcset)
     for p in glob.glob(os.path.join(cards, "**", "*.webp"), recursive=True):
         if p.endswith("-640.webp") or os.path.exists(p[:-5] + "-640.webp"): continue

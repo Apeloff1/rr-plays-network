@@ -254,7 +254,7 @@ NL_UI = {
 NEWSLETTER_ENDPOINT = FIT   # the popup form posts to follow.it (see assets/site.js)
 NEWSLETTER_PAGE = BASE + "/newsletter/#subscribe"
 TODAY = datetime.now(timezone.utc)
-ASSET_V = "2026122105"
+ASSET_V = "2026122202"
 ACCOUNTS = [
  ("X", "https://x.com/RRendalsvik"), ("TikTok", "https://www.tiktok.com/@fenris1332"),
  ("YouTube", "https://www.youtube.com/@battlebrothers9934"), ("YouTube Kids", "https://www.youtube.com/@RRPlaysKids"),
@@ -533,10 +533,10 @@ def page(title, desc, canonical, body, crumbs, og_img=None, kind="website", grap
     graph = ld_base(crumbs) + [webpage] + (graph or [])
     root = f"{P}/" if lang == "en" else f"{P}/{lang}/"
     if lang == "en":
-        nav_items = [(u["home"], root, "home"), (u["news"], root + "news/", "news"), ("Videos", f"{P}/videos/", "videos"), ("Guides", f"{P}/guides/", "guides"), ("Releases", f"{P}/releases/", "releases"), ("Deals", f"{P}/deals/", "deals")]
+        nav_items = [(u["home"], root, "home"), (u["news"], root + "news/", "news"), ("Videos", f"{P}/videos/", "videos"), ("Guides", f"{P}/guides/", "guides"), ("Releases", f"{P}/releases/", "releases"), ("Deals", f"{P}/deals/", "deals"), ("Gear", f"{P}/gear/", "gear"), ("Shop", f"{P}/shop/", "shop"), ("Quiz", f"{P}/quiz/", "quiz")]
     else:
         nav_items = [(u["home"], root, "home"), (u["series"], root + "#series", "series"), (u["news"], root + "news/", "news"), (u["newsletter"], root + "newsletter/", "newsletter")]
-    nav = "".join(f'<a href="{u2}"' + (' aria-current="page"' if section == k else "") + f">{E(n)}</a>" for n, u2, k in nav_items)
+    nav = "".join(f'<a href="{u2}"' + (' class="rr-shop-btn-glow"' if k == "shop" else "") + (' aria-current="page"' if section == k else "") + f">{E(n)}</a>" for n, u2, k in nav_items)
     feedlink = f'<link rel="alternate" type="application/rss+xml" title="{E(feed_title or title)}" href="{feed}">' if feed else ""
     robots = "index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1" if index else "noindex,follow"
     og_abs = og["abs"]
@@ -597,6 +597,7 @@ def page(title, desc, canonical, body, crumbs, og_img=None, kind="website", grap
 {feedlink}
 <script>window.RR={cfg}</script>
 <script src="{P}/assets/site.js?v={ASSET_V}" defer></script>
+<script src="{P}/assets/shop-2027.js?v={ASSET_V}" defer></script>
 {ld_script(graph)}
 </head>
 <body>
@@ -622,7 +623,7 @@ def page(title, desc, canonical, body, crumbs, og_img=None, kind="website", grap
 <div class="ea-foot-disclaimer"><div class="wrap"><p><strong>Unofficial Nintendo Fan Site:</strong> {E(u["footer_about"]) if lang != "en" else "RR Plays is an independent, all-ages Nintendo Switch 2 news, video, and guide hub run by Ray. Not affiliated with, endorsed by, or sponsored by Nintendo Co., Ltd. or its partners. All game titles, trademarks, and official artwork belong to their respective owners."}</p></div></div>
 <div class="wrap">
 <div class="cols">
-<div><h3>RR Plays Network</h3><p><a href="{gox('gh-footer')}" rel="noopener">{E(u["ray_on_x"])}</a> · <a href="{P}/toolkit/">Switch 2 Toolkit</a> · <a href="{P}/support/">Support &amp; Disclosures</a> · <a href="{P}/opml.xml">{E(u["all_feeds"])}</a> · <a href="{P}/sitemap.xml">{E(u["sitemap"])}</a></p><p class="langs">{langlinks}</p></div>
+<div><h3>RR Plays Network</h3><p><a href="{gox('gh-footer')}" rel="noopener">{E(u["ray_on_x"])}</a> · <a href="{P}/gear/">Switch 2 Gear Hub</a> · <a href="{P}/toolkit/">Switch 2 Toolkit</a> · <a href="{P}/quiz/">Playstyle Quiz</a> · <a href="{P}/support/">Support &amp; Disclosures</a> · <a href="{P}/opml.xml">{E(u["all_feeds"])}</a> · <a href="{P}/sitemap.xml">{E(u["sitemap"])}</a></p><p class="langs">{langlinks}</p></div>
 <div><h3>{E(u["footer_series"])}</h3><ul>{series}</ul></div>
 <div><h3>{E(u["footer_find"])}</h3><nav aria-label="Ray on social"><ul>{accounts}</ul></nav></div>
 <div><h3>{E(u["footer_blogs"])}</h3><ul>{blogs}</ul></div>
@@ -1220,8 +1221,47 @@ def build_root(fr_counts, news_counts, groups_by_fr, archive=None):
         ],
     }
 
+    home_sales_spot = (
+        "<section class='rr-home-sales-spot reveal' id='shop-spotlight' aria-labelledby='shop-spot-h'>"
+        "<div class='rr-sales-spot-head'>"
+        "<div><span class='ea-kicker'>2027 Dual-Storefront Showcase · Verified In-Warehouse Stock</span>"
+        "<h2 id='shop-spot-h'>RR Plays Switch 2 Store &amp; Retro Store</h2></div>"
+        "<div class='rr-sales-spot-ctas'>"
+        f"<a class='btn rr-shop-btn-glow' href='{P}/shop/switch-2/'>Shop Switch 2 &amp; Merch &rarr;</a>"
+        f"<a class='btn rr-shop-btn-glow' href='{P}/shop/retro/'>Shop Retro Vault &rarr;</a>"
+        "<button type='button' class='btn ghost' data-rr-cart-open>Cart &amp; Calculator (<span data-rr-cart-count>0</span>)</button>"
+        "</div></div>"
+        "<div class='rr-spot-grid'>"
+        "<article class='rr-spot-card'>"
+        "<div class='rr-spot-card-top'><span class='ea-kicker'>Switch 2 Store</span><span class='shop-highlight'>In Warehouse</span></div>"
+        "<h3>Nintendo Switch 2 GameChat Camera (USB-C)</h3>"
+        "<p>Dispatches in 1–3 business days · Tracked delivery · c/o addressing supported.</p>"
+        "<div class='rr-spot-card-foot'><strong data-rr-base-usd='54.99'>$63.24</strong>"
+        "<button type='button' class='btn' data-rr-add-cart='switch2-gamechat-camera' data-rr-name='Nintendo Switch 2 GameChat Camera (USB-C)' data-rr-shop='switch-2' data-rr-base='54.99' data-rr-weight='0.32' data-rr-vendor='Official Nintendo Store' data-rr-dmin='1' data-rr-dmax='3' data-rr-img='/rr-plays-network/assets/media/switch2-gamechat-camera/nintendo-switch-2-camera-box-official.jpg'>Add to Cart +</button></div></article>"
+        "<article class='rr-spot-card'>"
+        "<div class='rr-spot-card-top'><span class='ea-kicker'>Official Nintendo Merch</span><span class='shop-highlight'>Official Plush</span></div>"
+        "<h3>Pokémon Center Official Pikachu Deluxe Plush</h3>"
+        "<p>Dispatches in 2–5 business days · Tracked delivery · Mail, Parcel &amp; Express rates live.</p>"
+        "<div class='rr-spot-card-foot'><strong data-rr-base-usd='29.99'>$34.49</strong>"
+        "<button type='button' class='btn' data-rr-add-cart='pokemon-center-pikachu-plush' data-rr-name='Pokémon Center Official Pikachu Deluxe Plush (12 in)' data-rr-shop='switch-2' data-rr-base='29.99' data-rr-weight='0.34' data-rr-vendor='Pokémon Center Official' data-rr-dmin='2' data-rr-dmax='5' data-rr-img='/rr-plays-network/media/cards/pokemon/index.webp'>Add to Cart +</button></div></article>"
+        "<article class='rr-spot-card'>"
+        "<div class='rr-spot-card-top'><span class='ea-kicker'>Retro Store</span><span class='shop-highlight'>Official NSO</span></div>"
+        "<h3>Official NSO Classic Wireless Controllers</h3>"
+        "<p>Dispatches in 1–3 business days · Tracked delivery · zero discontinued memorabilia.</p>"
+        "<div class='rr-spot-card-foot'><strong data-rr-base-usd='54.99'>$63.24</strong>"
+        "<button type='button' class='btn' data-rr-add-cart='nso-classic-controllers' data-rr-name='Official NSO Classic Wireless Controllers (NES / SNES / N64 / GameCube)' data-rr-shop='retro' data-rr-base='54.99' data-rr-weight='0.34' data-rr-vendor='Official Nintendo Store' data-rr-dmin='1' data-rr-dmax='3' data-rr-img='/rr-plays-network/media/cards/mario/index.webp'>Add to Cart +</button></div></article>"
+        "<article class='rr-spot-card'>"
+        "<div class='rr-spot-card-top'><span class='ea-kicker'>Support the Stream</span><span class='shop-highlight'>Original Merch</span></div>"
+        "<h3>RR Plays Studio Heavyweight Hoodie</h3>"
+        "<p>Dispatches in 3–6 business days · Tracked studio fulfillment · direct print-on-demand fulfillment.</p>"
+        "<div class='rr-spot-card-foot'><strong data-rr-base-usd='58.00'>$66.70</strong>"
+        "<button type='button' class='btn' data-rr-add-cart='rrplays-studio-hoodie' data-rr-name='RR Plays Studio Heavyweight Hoodie (Ember Archive Edition)' data-rr-shop='switch-2' data-rr-base='58.00' data-rr-weight='0.65' data-rr-vendor='Fourthwall' data-rr-dmin='3' data-rr-dmax='6' data-rr-img='/rr-plays-network/media/cards/home.jpg'>Add to Cart +</button></div></article>"
+        "</div></section>"
+    )
+
     body = [
         f"<section class='ea-bento' aria-label='Featured Switch 2 coverage'>{hero_card}{trending_rail}{spotlights}</section>",
+        home_sales_spot,
         showcase_html,
         "<section class='ea-section reveal' id='toolkit' aria-labelledby='toolkit-h'>"
         "<div class='ea-showcase-head'><div><span class='ea-kicker'>Built for Daily Play &amp; Streams · By Ray</span>"
@@ -1626,10 +1666,10 @@ def L_newsletter(lang, L):
 
 def L_news(lang, L, news_counts):
     u = ui(lang); N = L["newsindex"]; canon = lurl(lang, "/news/")
-    nc = card(f"media/cards/{lang}/news.webp", f"RR Plays Newsstand · {u['news']}", "RR Plays Newsstand")
+    nc = card(f"media/cards/{lang}/news.webp", f"{N['h1']} · {u['news']}", N['h1'])
     imgs = [i for i in [nc] + L_pool(lang, ["switch2", "family"], "news" + lang, 2) if i]
     tiles = "".join(tile(f"{P}/news/{s}/", L["topics"].get(s, n), u["news_kicker"], [_fmt(x, n=L["topics"].get(s, n)) for x in u["topic_tile"]], n=f"{news_counts.get(s, 0)}") for s, n in NEWS.items())
-    body = ["<h1>RR Plays <span class='accent'>Newsstand</span></h1>", blurb("p", N["lead"], cls="lead blurb"), f"<p class='sources'>{E(N['note'])}</p>", gallery(imgs, "RR Plays Newsstand"),
+    body = [f"<h1>{E(N['h1'])}</h1>", blurb("p", N["lead"], cls="lead blurb"), f"<p class='sources'>{E(N['note'])}</p>", gallery(imgs, N['h1']),
             f"<section class='reveal'><h2>{E(N['topics_h'])}</h2><div class='grid'>{tiles}</div></section>", follow_box([_fmt(x, x="Nintendo") for x in L["follow"]], lang)]
     write(os.path.join(OUT, lang, "news", "index.html"), page(N["title"], clip(N["lead"][0]), canon, "\n".join(body), [(u["home"], f"{P}/{lang}/"), (u["news"], f"{P}/{lang}/news/")], og_img=nc, section="news", images=imgs, lang=lang))
     addpage("lang:" + lang, canon, imgs)
@@ -1695,7 +1735,7 @@ def build_llms(rows_by_fr, fr_counts):
 
 
 # ---------------- GoatCounter visitor stats (free, no cookies) ----------------
-GC_SCRIPT = '<script data-goatcounter="https://rrplays.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>'
+GC_SCRIPT = '<script defer src="/rr-plays-network/assets/rr-cookies.js?v=20261227" data-rr-gc="https://rrplays.goatcounter.com/count"></script>'
 X_LINK_RE = re.compile(r"""<a\b[^>]*?href=(["'])https://(?:x|twitter)\.com/(?:RRendalsvik/?|intent/follow\?[^"']*)\1[^>]*>""", re.I)
 def _gc_section(tag, before):
     if 'class="pill"' in tag: return "header"
@@ -1746,7 +1786,7 @@ def goatcounter_pass():
             spans.append((m.start(), m.end(), tag[:-1].rstrip() + f' data-goatcounter-click="x-follow-{sec}" data-goatcounter-referrer="{html.escape(page_path)}">'))
             tagged += 1
         for a, b, new in reversed(spans): s = s[:a] + new + s[b:]
-        if "gc.zgo.at/count.js" not in s:
+        if "gc.zgo.at/count.js" not in s and "data-rr-gc" not in s:  # consent-gated GoatCounter loader carries data-rr-gc
             i = s.rfind("</body>")
             s = s[:i] + GC_SCRIPT + "\n" + s[i:]
         if s != orig:
@@ -1800,6 +1840,14 @@ def main():
             shutil.copyfile(os.path.join(OUT, "news", d, "feed.xml"), os.path.join(OUT, fr, "news", "feed.xml"))
     home_imgs = build_root(fr_counts, news_counts, groups_by_fr, archive)
     ft_url, ft_imgs = build_toolkit()
+    from tools.niche_and_quiz import run_niche_and_quiz_pass
+    niche_urls, quiz_url, quiz_imgs = run_niche_and_quiz_pass(sys.modules[__name__])
+    from tools.gear_hub import run_gear_hub_pass
+    run_gear_hub_pass(sys.modules[__name__])
+    from tools.solar_comedy_blogs import main as run_solar_comedy_pass
+    run_solar_comedy_pass()
+    from tools.storefronts_2027 import main as run_storefronts_pass
+    run_storefronts_pass()
     json.dump(archive, open(arch_path, "w"), indent=0)
     if only_news:
         goatcounter_pass()
@@ -1915,9 +1963,22 @@ def videos_hub_pass():
         og_img=vc, graph=[cp] + v_ld, section="videos", feed=f"{P}/videos/feed.xml"
     ))
 
+def niches_only_pass():
+    from tools.niche_and_quiz import run_niche_and_quiz_pass
+    niche_urls, quiz_url, quiz_imgs = run_niche_and_quiz_pass(sys.modules[__name__])
+    from tools.carousel_and_embeds import run_carousel_and_embeds_pass
+    run_carousel_and_embeds_pass()
+    goatcounter_pass()
+    print("built niches+quiz:", len(niche_urls), "hubs +", quiz_url)
+
 if __name__ == "__main__":
+    if "--niches-only" in sys.argv:
+        niches_only_pass()
+        sys.exit(0)
     main()
     systems_pass()
     trending_pass()
     videos_hub_pass()
+    from tools.carousel_and_embeds import run_carousel_and_embeds_pass
+    run_carousel_and_embeds_pass()
     title_pass()

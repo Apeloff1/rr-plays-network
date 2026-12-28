@@ -1,0 +1,905 @@
+/* ==========================================================================
+   RR PLAYS ORNATE FILIGREE & ALIVE MOTION SYSTEM (2026-12-25 Redesign Upgrade)
+   Palette lock: deep forest green, obsidian black, pale filigree metal, white.
+   No blue, purple, or brown brand panels.
+   ========================================================================== */
+
+:root{
+  --rr-obsidian:#040b08;
+  --rr-forest-deep:#071710;
+  --rr-forest-mid:#0d261b;
+  --rr-forest-lift:#133626;
+  --rr-filigree:#d7c9a3;
+  --rr-filigree-bright:#efe6cc;
+  --rr-filigree-dim:rgba(215,201,163,.34);
+  --rr-filigree-line:rgba(215,201,163,.22);
+  --rr-white:#f4f7f5;
+  --rr-muted:#b5c5bc;
+  --rr-emerald-glow:rgba(38,118,78,.28);
+}
+
+/* Override any legacy purple/blue/red inline borders */
+#all-guide-hubs,
+.panel[style*="rgba(230,57,70"],
+.panel[style*="rgba(130,100,180"]{
+  border-color:var(--rr-filigree-dim) !important;
+  background:linear-gradient(160deg,rgba(13,38,27,.94),rgba(5,14,10,.98)) !important;
+}
+
+/* ---- 1. PAGE-LOAD FILIGREE PROGRESS BAR ---- */
+#rr-load-bar{
+  position:fixed;
+  top:0;left:0;right:0;
+  height:3px;
+  z-index:99999;
+  pointer-events:none;
+  opacity:0;
+  background:linear-gradient(90deg,transparent,var(--rr-filigree),var(--rr-filigree-bright),var(--rr-filigree),transparent);
+  background-size:200% 100%;
+  transform:scaleX(0);
+  transform-origin:left center;
+  transition:transform .38s cubic-bezier(.2,.8,.2,1),opacity .25s ease;
+  box-shadow:0 0 12px rgba(215,201,163,.65);
+}
+#rr-load-bar.is-loading{
+  opacity:1;
+  transform:scaleX(.84);
+  animation:rr-shimmer 1.1s linear infinite;
+}
+#rr-load-bar.is-done{
+  opacity:0;
+  transform:scaleX(1);
+}
+
+@keyframes rr-shimmer{
+  0%{background-position:200% 0}
+  100%{background-position:-200% 0}
+}
+@keyframes rr-frame-sheen{
+  0%,100%{box-shadow:0 10px 30px rgba(0,0,0,.45),inset 0 0 0 1px rgba(215,201,163,.22),inset 0 1px 0 rgba(239,230,204,.16)}
+  50%{box-shadow:0 14px 36px rgba(0,0,0,.55),inset 0 0 0 1px rgba(239,230,204,.38),inset 0 1px 0 rgba(239,230,204,.28)}
+}
+@keyframes rr-corner-pulse{
+  0%,100%{opacity:.58}
+  50%{opacity:.95}
+}
+@keyframes rr-marquee{
+  0%{transform:translate3d(0,0,0)}
+  100%{transform:translate3d(-50%,0,0)}
+}
+@keyframes rr-ripple{
+  0%{transform:translate(-50%,-50%) scale(.2);opacity:.75}
+  100%{transform:translate(-50%,-50%) scale(2.8);opacity:0}
+}
+@keyframes rr-float-in{
+  0%{opacity:0;transform:translateY(10px)}
+  100%{opacity:1;transform:translateY(0)}
+}
+
+/* ---- 2. ORNATE FILIGREE FRAMES ---- */
+.ea-card,
+.panel,
+.tile,
+.rr-ornate-box,
+.rr-comment-section,
+.rr-wiki-infobox,
+.rr-guide-menu,
+.rr-selector-stage,
+.rr-sources-card{
+  position:relative;
+  border:1px solid var(--rr-filigree-dim) !important;
+  box-shadow:0 10px 28px rgba(0,0,0,.42),inset 0 0 0 1px rgba(215,201,163,.14),inset 0 1px 0 rgba(239,230,204,.14);
+  transition:transform .2s cubic-bezier(.22,.9,.32,1),box-shadow .24s ease,border-color .24s ease,background-color .22s ease;
+}
+.ea-card::before,
+.rr-ornate-box::before,
+.rr-comment-section::before,
+.rr-wiki-infobox::before,
+.rr-selector-stage::before{
+  content:"";
+  position:absolute;
+  inset:5px;
+  border:1px solid rgba(215,201,163,.12);
+  border-radius:inherit;
+  pointer-events:none;
+  z-index:1;
+}
+.ea-card:hover,
+.tile:hover,
+.rr-ornate-box:hover{
+  border-color:rgba(239,230,204,.55) !important;
+  box-shadow:0 16px 38px rgba(0,0,0,.58),0 0 22px var(--rr-emerald-glow),inset 0 0 0 1px rgba(239,230,204,.28);
+}
+.rr-ornate-frame-alive{
+  animation:rr-frame-sheen 7s ease-in-out infinite;
+}
+
+/* Engraved SVG corner ornaments */
+.rr-corner-svg{
+  position:absolute;
+  width:22px;height:22px;
+  pointer-events:none;
+  z-index:2;
+  color:var(--rr-filigree);
+  opacity:.72;
+  animation:rr-corner-pulse 6s ease-in-out infinite;
+}
+.rr-corner-svg.tl{top:6px;left:6px}
+.rr-corner-svg.tr{top:6px;right:6px;transform:scaleX(-1)}
+.rr-corner-svg.bl{bottom:6px;left:6px;transform:scaleY(-1)}
+.rr-corner-svg.br{bottom:6px;right:6px;transform:scale(-1,-1)}
+
+/* Ornate filigree divider */
+.rr-filigree-rule{
+  display:flex;
+  align-items:center;
+  gap:.75rem;
+  margin:1.25rem 0;
+  color:var(--rr-filigree);
+  opacity:.82;
+}
+.rr-filigree-rule::before,
+.rr-filigree-rule::after{
+  content:"";
+  flex:1;
+  height:1px;
+  background:linear-gradient(90deg,transparent,var(--rr-filigree-dim),var(--rr-filigree),var(--rr-filigree-dim),transparent);
+}
+.rr-filigree-rule span{
+  font-family:"Cormorant Garamond",Georgia,serif;
+  font-size:.88rem;
+  letter-spacing:.18em;
+  text-transform:uppercase;
+  color:var(--rr-filigree-bright);
+}
+
+/* ---- 3. TACTILE MOUSE-SELECT DEPRESS / BUTTON-PUSH PHYSICS ---- */
+a,button,.btn,.tile,.ea-card,.rr-tab-btn,.rr-nav-drop-btn,.rr-pressable{
+  -webkit-tap-highlight-color:transparent;
+}
+a:active,
+button:active,
+.btn:active,
+.tile:active,
+.ea-card:active,
+.rr-tab-btn:active,
+.rr-is-pressed{
+  transform:translateY(2.5px) scale(.982) !important;
+  box-shadow:0 2px 6px rgba(0,0,0,.65),inset 0 2px 7px rgba(0,0,0,.55),inset 0 0 0 1px rgba(239,230,204,.45) !important;
+  filter:brightness(.94);
+  transition:transform 70ms cubic-bezier(.3,0,.4,1),box-shadow 70ms ease !important;
+}
+.rr-is-navigating{
+  transform:translateY(3px) scale(.976) !important;
+  box-shadow:0 1px 4px rgba(0,0,0,.75),inset 0 3px 10px rgba(0,0,0,.65),0 0 18px rgba(215,201,163,.35) !important;
+  outline:1px solid var(--rr-filigree-bright) !important;
+}
+.rr-press-ripple{
+  position:fixed;
+  width:28px;height:28px;
+  border-radius:50%;
+  border:1.5px solid var(--rr-filigree-bright);
+  background:radial-gradient(circle,rgba(239,230,204,.35),transparent 70%);
+  pointer-events:none;
+  z-index:99998;
+  animation:rr-ripple .45s cubic-bezier(.15,.85,.35,1) forwards;
+}
+
+/* ---- 4. ANIMATED NAVIGATION & DROPDOWN MENUS ---- */
+header.top{
+  border-bottom:1px solid var(--rr-filigree-dim) !important;
+  background:linear-gradient(180deg,rgba(4,11,8,.97),rgba(7,23,16,.95)) !important;
+  backdrop-filter:blur(10px);
+}
+nav.mainnav{
+  display:flex;
+  flex-wrap:wrap;
+  align-items:center;
+  gap:.18rem;
+  position:relative;
+}
+nav.mainnav > a,
+nav.mainnav .rr-nav-group > a{
+  position:relative;
+  display:inline-flex;
+  align-items:center;
+  gap:.3rem;
+  padding:.34rem .52rem;
+  border-radius:8px;
+  font-size:.8rem;
+  font-weight:600;
+  color:var(--rr-white);
+  text-decoration:none;
+  border:1px solid transparent;
+  transition:transform .16s ease,background-color .2s ease,border-color .2s ease,color .2s ease;
+}
+nav.mainnav > a::after,
+nav.mainnav .rr-nav-group > a::after{
+  content:"";
+  position:absolute;
+  left:14%;right:14%;bottom:3px;
+  height:1.5px;
+  background:linear-gradient(90deg,transparent,var(--rr-filigree-bright),transparent);
+  transform:scaleX(0);
+  transition:transform .24s cubic-bezier(.22,.9,.32,1);
+}
+nav.mainnav > a:hover,
+nav.mainnav > a[aria-current="page"],
+nav.mainnav .rr-nav-group:hover > a{
+  background:rgba(19,54,38,.72);
+  border-color:var(--rr-filigree-dim);
+  color:var(--rr-filigree-bright);
+  transform:translateY(-1px);
+}
+nav.mainnav > a:hover::after,
+nav.mainnav > a[aria-current="page"]::after,
+nav.mainnav .rr-nav-group:hover > a::after{
+  transform:scaleX(1);
+}
+
+/* Animated Guides / Hub Dropdown */
+.rr-nav-group{
+  position:relative;
+  display:inline-flex;
+  align-items:center;
+}
+.rr-nav-dropdown{
+  position:absolute;
+  top:calc(100% + 6px);
+  left:0;
+  min-width:248px;
+  padding:.55rem;
+  border-radius:12px;
+  background:linear-gradient(165deg,#0b2117,#040c08);
+  border:1px solid var(--rr-filigree-dim);
+  box-shadow:0 18px 44px rgba(0,0,0,.72),inset 0 0 0 1px rgba(239,230,204,.12);
+  opacity:0;
+  visibility:hidden;
+  transform:translateY(8px) scale(.97);
+  transition:opacity .2s ease,transform .22s cubic-bezier(.2,.9,.3,1),visibility .2s ease;
+  z-index:900;
+  display:flex;
+  flex-direction:column;
+  gap:.22rem;
+}
+.rr-nav-group:hover .rr-nav-dropdown,
+.rr-nav-group:focus-within .rr-nav-dropdown,
+.rr-nav-group.is-open .rr-nav-dropdown{
+  opacity:1;
+  visibility:visible;
+  transform:translateY(0) scale(1);
+}
+.rr-nav-dropdown a{
+  display:flex;
+  flex-direction:column;
+  padding:.48rem .65rem;
+  border-radius:8px;
+  text-decoration:none;
+  color:var(--rr-white);
+  border:1px solid transparent;
+  transition:background-color .16s ease,border-color .16s ease,transform .14s ease;
+}
+.rr-nav-dropdown a:hover{
+  background:rgba(215,201,163,.12);
+  border-color:rgba(215,201,163,.28);
+  transform:translateX(3px);
+}
+.rr-nav-dropdown a strong{
+  font-size:.84rem;
+  color:var(--rr-filigree-bright);
+}
+.rr-nav-dropdown a span{
+  font-size:.74rem;
+  color:var(--rr-muted);
+}
+
+/* ---- 5. YOUTUBE THUMBNAIL EDITORIAL FOREST FRAME (tames purple stills) ---- */
+.ea-yt-shelf img,
+[data-yt-shelf] img,
+.yt-card img{
+  filter:saturate(.78) contrast(1.04) hue-rotate(-8deg);
+  border-bottom:1px solid var(--rr-filigree-dim);
+}
+.ea-yt-shelf .yt-card,
+[data-yt-shelf] article{
+  border:1px solid var(--rr-filigree-dim) !important;
+  background:linear-gradient(170deg,#0b2016,#050e0a) !important;
+}
+
+/* ---- 6. WIKIPEDIA-STYLE SPIDERWEB HYPERLINKS ---- */
+a.rr-wiki-link{
+  color:var(--rr-filigree-bright);
+  text-decoration:underline;
+  text-decoration-color:rgba(215,201,163,.5);
+  text-decoration-style:dotted;
+  text-underline-offset:3px;
+  padding:0 .12rem;
+  border-radius:3px;
+  transition:background-color .16s ease,color .16s ease;
+}
+a.rr-wiki-link:hover{
+  background:rgba(215,201,163,.16);
+  text-decoration-style:solid;
+  color:#fff;
+}
+.rr-spiderweb-box{
+  margin:1.75rem 0;
+  padding:1.2rem 1.35rem;
+  border-radius:14px;
+  background:linear-gradient(160deg,rgba(12,35,25,.92),rgba(5,13,9,.96));
+}
+.rr-spiderweb-chips{
+  display:flex;
+  flex-wrap:wrap;
+  gap:.45rem;
+  margin-top:.75rem;
+}
+.rr-spiderweb-chip{
+  display:inline-flex;
+  align-items:center;
+  gap:.35rem;
+  padding:.36rem .72rem;
+  border-radius:999px;
+  border:1px solid var(--rr-filigree-dim);
+  background:rgba(7,23,16,.9);
+  color:var(--rr-filigree-bright);
+  font-size:.82rem;
+  text-decoration:none;
+}
+.rr-spiderweb-chip:hover{
+  background:rgba(215,201,163,.16);
+  border-color:var(--rr-filigree-bright);
+}
+
+/* ---- 7. UNIVERSAL COMMENT SECTION (with Email Signup + Sensitive-Topic Lock) ---- */
+.rr-comment-section{
+  margin:2.2rem 0;
+  padding:1.5rem 1.6rem;
+  border-radius:16px;
+  background:linear-gradient(165deg,rgba(10,30,21,.95),rgba(4,11,8,.98));
+  animation:rr-float-in .45s ease both;
+}
+.rr-comment-head{
+  display:flex;
+  flex-wrap:wrap;
+  align-items:center;
+  justify-content:space-between;
+  gap:.75rem;
+  margin-bottom:1rem;
+  padding-bottom:.75rem;
+  border-bottom:1px solid var(--rr-filigree-line);
+}
+.rr-comment-head h2{
+  margin:0;
+  font-family:"Cormorant Garamond",Georgia,serif;
+  font-size:1.55rem;
+  color:var(--rr-filigree-bright);
+}
+.rr-sensitive-badge{
+  display:inline-flex;
+  align-items:center;
+  gap:.4rem;
+  font-size:.76rem;
+  padding:.3rem .68rem;
+  border-radius:999px;
+  border:1px solid var(--rr-filigree-dim);
+  background:rgba(4,11,8,.85);
+  color:var(--rr-filigree);
+  cursor:pointer;
+}
+.rr-comment-locked{
+  padding:1rem 1.15rem;
+  border-radius:12px;
+  border:1px dashed var(--rr-filigree-dim);
+  background:rgba(4,11,8,.72);
+  color:var(--rr-muted);
+  font-size:.93rem;
+}
+.rr-comment-gate{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(210px,1fr));
+  gap:.75rem;
+  margin-bottom:.85rem;
+}
+.rr-input,
+.rr-textarea,
+.rr-select{
+  width:100%;
+  box-sizing:border-box;
+  padding:.62rem .82rem;
+  border-radius:10px;
+  border:1px solid var(--rr-filigree-dim);
+  background:rgba(4,11,8,.92);
+  color:var(--rr-white);
+  font:inherit;
+  font-size:.92rem;
+}
+.rr-input:focus,
+.rr-textarea:focus,
+.rr-select:focus{
+  outline:none;
+  border-color:var(--rr-filigree-bright);
+  box-shadow:0 0 0 2px rgba(215,201,163,.2);
+}
+.rr-btn{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  gap:.45rem;
+  padding:.6rem 1.15rem;
+  border-radius:10px;
+  border:1px solid var(--rr-filigree);
+  background:linear-gradient(180deg,#163d2b,#0c2419);
+  color:var(--rr-filigree-bright);
+  font-weight:600;
+  font-size:.88rem;
+  text-decoration:none;
+  cursor:pointer;
+}
+.rr-btn:hover{
+  background:linear-gradient(180deg,#1d4e37,#113022);
+  border-color:var(--rr-filigree-bright);
+  color:#fff;
+}
+.rr-btn-ghost{
+  background:transparent;
+  border-color:var(--rr-filigree-dim);
+  color:var(--rr-filigree);
+}
+.rr-comment-list{
+  display:flex;
+  flex-direction:column;
+  gap:.75rem;
+  margin-top:1.1rem;
+}
+.rr-comment-item{
+  padding:.85rem 1rem;
+  border-radius:11px;
+  border:1px solid var(--rr-filigree-line);
+  background:rgba(4,11,8,.68);
+}
+.rr-comment-meta{
+  display:flex;
+  justify-content:space-between;
+  font-size:.78rem;
+  color:var(--rr-filigree);
+  margin-bottom:.35rem;
+}
+
+/* ---- 8. SELECTOR ALGORITHM & AUTOCYCLE STAGE ---- */
+.rr-selector-stage{
+  padding:1.45rem 1.6rem;
+  border-radius:16px;
+  background:linear-gradient(155deg,rgba(13,38,27,.96),rgba(4,11,8,.98));
+  margin:1.5rem 0;
+}
+.rr-grade-pill{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  min-width:2.1rem;
+  padding:.18rem .5rem;
+  border-radius:6px;
+  border:1px solid var(--rr-filigree);
+  background:rgba(215,201,163,.14);
+  color:var(--rr-filigree-bright);
+  font-family:"Cormorant Garamond",Georgia,serif;
+  font-weight:700;
+  font-size:.92rem;
+}
+.rr-cycle-bar{
+  height:3px;
+  width:100%;
+  background:rgba(215,201,163,.14);
+  border-radius:999px;
+  overflow:hidden;
+  margin-top:.85rem;
+}
+.rr-cycle-fill{
+  height:100%;
+  width:0%;
+  background:linear-gradient(90deg,var(--rr-filigree),var(--rr-filigree-bright));
+  transition:width .18s linear;
+}
+.rr-rank-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fill,minmax(265px,1fr));
+  gap:1rem;
+  margin-top:1.1rem;
+}
+.rr-rank-card{
+  display:flex;
+  flex-direction:column;
+  justify-content:space-between;
+  padding:1.05rem 1.15rem;
+  border-radius:13px;
+  background:linear-gradient(165deg,rgba(10,30,21,.92),rgba(4,11,8,.96));
+  border:1px solid var(--rr-filigree-line);
+  text-decoration:none;
+  color:var(--rr-white);
+}
+.rr-rank-card.is-active{
+  border-color:var(--rr-filigree-bright) !important;
+  box-shadow:0 0 24px rgba(215,201,163,.22),inset 0 0 0 1px rgba(239,230,204,.35);
+}
+
+/* ---- 9. WIKI INFOBOX & GUIDE MENUS ---- */
+.rr-wiki-layout{
+  display:grid;
+  grid-template-columns:minmax(0,1fr) 310px;
+  gap:1.5rem;
+  align-items:start;
+}
+@media(max-width:900px){
+  .rr-wiki-layout{grid-template-columns:1fr}
+}
+.rr-wiki-infobox{
+  padding:1.15rem 1.25rem;
+  border-radius:14px;
+  background:linear-gradient(165deg,#0d271c,#040c08);
+}
+.rr-wiki-infobox table{
+  width:100%;
+  border-collapse:collapse;
+  font-size:.86rem;
+}
+.rr-wiki-infobox th{
+  text-align:left;
+  padding:.42rem .5rem .42rem 0;
+  color:var(--rr-filigree);
+  font-weight:600;
+  border-bottom:1px solid var(--rr-filigree-line);
+  vertical-align:top;
+  width:38%;
+}
+.rr-wiki-infobox td{
+  padding:.42rem 0;
+  color:var(--rr-white);
+  border-bottom:1px solid var(--rr-filigree-line);
+}
+.rr-guide-layout{
+  display:grid;
+  grid-template-columns:260px minmax(0,1fr);
+  gap:1.5rem;
+  align-items:start;
+}
+@media(max-width:900px){
+  .rr-guide-layout{grid-template-columns:1fr}
+}
+.rr-guide-menu{
+  position:sticky;
+  top:82px;
+  padding:1.1rem 1.15rem;
+  border-radius:14px;
+  background:linear-gradient(165deg,#0c2419,#040c08);
+}
+.rr-guide-menu ul{
+  list-style:none;
+  padding:0;margin:.5rem 0 0;
+  display:flex;
+  flex-direction:column;
+  gap:.3rem;
+}
+.rr-guide-menu a{
+  display:block;
+  padding:.38rem .58rem;
+  border-radius:8px;
+  color:var(--rr-white);
+  text-decoration:none;
+  font-size:.85rem;
+  border:1px solid transparent;
+}
+.rr-guide-menu a:hover,
+.rr-guide-menu a.is-active{
+  background:rgba(215,201,163,.12);
+  border-color:var(--rr-filigree-dim);
+  color:var(--rr-filigree-bright);
+}
+.rr-tab-bar{
+  display:flex;
+  flex-wrap:wrap;
+  gap:.5rem;
+  margin:1rem 0 1.25rem;
+}
+.rr-tab-btn{
+  padding:.52rem .95rem;
+  border-radius:999px;
+  border:1px solid var(--rr-filigree-dim);
+  background:rgba(7,23,16,.88);
+  color:var(--rr-filigree);
+  font-weight:600;
+  font-size:.84rem;
+  cursor:pointer;
+}
+.rr-tab-btn.is-active,
+.rr-tab-btn:hover{
+  background:linear-gradient(180deg,#18422f,#0d261b);
+  border-color:var(--rr-filigree-bright);
+  color:var(--rr-filigree-bright);
+}
+.rr-unsourced-tag{
+  display:inline-block;
+  font-size:.74rem;
+  padding:.14rem .5rem;
+  border-radius:999px;
+  border:1px dashed var(--rr-filigree-dim);
+  color:var(--rr-muted);
+  background:rgba(4,11,8,.65);
+}
+
+/* ---- 10. ROLLING SOURCES MARQUEE AT BOTTOM ---- */
+#rr-rolling-sources{
+  position:relative;
+  margin-top:2.5rem;
+  border-top:1px solid var(--rr-filigree-dim);
+  border-bottom:1px solid var(--rr-filigree-dim);
+  background:linear-gradient(90deg,#040b08,#0b2117,#040b08);
+  overflow:hidden;
+  padding:.72rem 0;
+}
+.rr-sources-label{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  max-width:1180px;
+  margin:0 auto .45rem;
+  padding:0 1.25rem;
+  font-size:.75rem;
+  letter-spacing:.14em;
+  text-transform:uppercase;
+  color:var(--rr-filigree);
+}
+.rr-marquee-viewport{
+  overflow:hidden;
+  width:100%;
+  mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent);
+}
+.rr-marquee-track{
+  display:flex;
+  width:max-content;
+  gap:1.1rem;
+  animation:rr-marquee 42s linear infinite;
+}
+#rr-rolling-sources:hover .rr-marquee-track,
+#rr-rolling-sources.is-paused .rr-marquee-track{
+  animation-play-state:paused;
+}
+.rr-source-pill{
+  display:inline-flex;
+  align-items:center;
+  gap:.45rem;
+  padding:.34rem .82rem;
+  border-radius:999px;
+  border:1px solid var(--rr-filigree-line);
+  background:rgba(7,23,16,.9);
+  color:var(--rr-filigree-bright);
+  font-size:.8rem;
+  text-decoration:none;
+  white-space:nowrap;
+}
+.rr-source-pill small{
+  color:var(--rr-muted);
+  font-size:.72rem;
+}
+
+@media (prefers-reduced-motion: reduce){
+  .rr-marquee-track,
+  .rr-ornate-frame-alive,
+  .rr-corner-svg,
+  #rr-load-bar.is-loading{
+    animation:none !important;
+  }
+}
+
+/* Per-section source credits */
+.rr-section-credit{
+  margin:.75rem 0 0;
+  padding-top:.5rem;
+  border-top:1px solid rgba(215,201,163,.16);
+  font-size:.76rem;
+  color:var(--rr-filigree);
+}
+.rr-section-credit a{
+  color:var(--rr-filigree-bright);
+  text-decoration:underline;
+  text-underline-offset:2px;
+}
+
+/* ---- 11. INTERACTION REVIEW FIXES (2026-12-25, redesign copy) ----
+   a) The Guides dropdown is absolutely positioned below nav.mainnav, but
+      site.css gives nav.mainnav overflow-x:auto, which also computes
+      overflow-y to auto and clipped the dropdown (pointer users could not
+      see or click it; keyboard focus scrolled the nav strip instead).
+      Unclip only while the pointer or focus is inside the nav, so the
+      resting horizontal scroll behaviour is unchanged. */
+nav.mainnav:hover,
+nav.mainnav:focus-within{
+  overflow:visible !important;
+}
+/* b) Phones (<=700px, where the header stacks and nav.mainnav spans the full
+      row): anchor the open dropdown to the nav box so it stays inside the
+      screen instead of running off the right edge. Not applied from 701px to
+      800px, where some headers squeeze nav.mainnav into a narrow column and a
+      nav-anchored panel would be squeezed with it. */
+@media (max-width:700px){
+  nav.mainnav .rr-nav-group{position:static}
+  nav.mainnav .rr-nav-dropdown{
+    left:0;
+    right:0;
+    min-width:0;
+    width:auto;
+  }
+}
+/* c) Pressed feedback for <summary> controls (language switcher, FAQ),
+      which the section 3 :active list did not cover. */
+summary:active{
+  transform:translateY(2px) scale(.982);
+  filter:brightness(.94);
+  transition:transform 70ms cubic-bezier(.3,0,.4,1);
+}
+
+/* ---- 12. INTERACTION FOLLOW-UP FIXES (2026-12-25, redesign copy) ----
+   a) Guides dropdown is now a plain <ul> list of links (menu roles removed in
+      rr-engines.js). Reset list styling so the panel looks exactly as before. */
+ul.rr-nav-dropdown{
+  list-style:none;
+  margin:0;
+}
+ul.rr-nav-dropdown > li{
+  list-style:none;
+  margin:0;
+  padding:0;
+}
+ul.rr-nav-dropdown > li > a{
+  display:flex;
+}
+/* b) Escape / outside-press dismissal. While .is-dismissed is set, hover and
+      focus-within no longer reveal the panel, so returning focus to the trigger
+      after Escape does not reopen it. Cleared when the pointer or focus leaves
+      the group, or when the user reopens it (tap, arrow key). */
+.rr-nav-group.is-dismissed .rr-nav-dropdown,
+.rr-nav-group.is-dismissed:hover .rr-nav-dropdown,
+.rr-nav-group.is-dismissed:focus-within .rr-nav-dropdown{
+  opacity:0;
+  visibility:hidden;
+  transform:translateY(8px) scale(.97);
+  pointer-events:none;
+}
+/* c) Unclip the nav while the dropdown is shown by tap (.is-open), matching the
+      section 11 hover / focus-within rule. */
+nav.mainnav.rr-nav-dd-open{
+  overflow:visible !important;
+}
+/* d) /news/ (and other headers with the wide .tools cluster, e.g. the cart
+      button) at 761-1100px: the single-row header squeezed nav.mainnav down to
+      ~21px at 768px, clipping labels to their first letters. Let those headers
+      wrap and give the nav its own full-width row, the same arrangement the
+      <=760px rule in site.css already uses. Headers without .tools (blog,
+      guide suites) are not affected. */
+@media (min-width:761px) and (max-width:1100px){
+  header.top .wrap:has(> .tools){
+    flex-wrap:wrap;
+    row-gap:.25rem;
+    padding-top:.3rem;
+    padding-bottom:.3rem;
+  }
+  header.top .wrap:has(> .tools) > .brand{order:1}
+  header.top .wrap:has(> .tools) > .tools{order:2;margin-left:auto}
+  header.top .wrap:has(> .tools) > nav.mainnav{
+    order:3;
+    flex:1 0 100%;
+    width:100%;
+    padding:.1rem 0 .2rem;
+  }
+}
+
+/* ---- 13. OFF-BRAND COLOUR FIXES (2026-12-25, redesign copy) ----
+   Appended override. Sections 1-12 above are unchanged.
+   a) Series tile top line: Donkey Kong brown #8b4513, Mega Man blue #1f6fd1
+      and Castlevania purple #5c3d7a are repainted as pale-metal filigree.
+      Other series accents are left as they are. Tiles with .has-img keep
+      their line hidden (site.css .tile.has-img::before). */
+.tile[style*="--fa:#8b4513"]::before,
+.tile[style*="--fa:#1f6fd1"]::before,
+.tile[style*="--fa:#5c3d7a"]::before{
+  background:linear-gradient(90deg,var(--rr-filigree),var(--rr-filigree-bright));
+}
+/* b) Guide pages under guides/: old purple proof styling from each page's own
+      <style> block (in <head>, before this stylesheet is loaded by site.js or
+      linked directly). Forest green panels, filigree borders, white text.
+      The amber left edge on .proof-box (#f0a830) and gold text are kept. */
+.proof-stamp{
+  background:var(--rr-forest-deep);
+  border-color:var(--rr-filigree-dim);
+}
+.proof-box{
+  background:linear-gradient(135deg,var(--rr-forest-mid) 0%,var(--rr-forest-deep) 100%);
+  color:var(--rr-white);
+  border-top-color:var(--rr-filigree-dim);
+  border-right-color:var(--rr-filigree-dim);
+  border-bottom-color:var(--rr-filigree-dim);
+}
+.proof-box a{
+  color:var(--rr-filigree-bright);
+}
+.proof-card-fig{
+  background:var(--rr-forest-deep);
+  border-color:var(--rr-filigree-dim);
+}
+.proof-card-fig figcaption{
+  background:var(--rr-forest-deep);
+}
+.proof-table th,
+.proof-table td{
+  border-bottom-color:var(--rr-filigree-line);
+}
+.proof-table th{
+  background:var(--rr-forest-deep);
+}
+.cta-bar{
+  background:var(--rr-forest-deep);
+  color:var(--rr-white);
+  border-color:var(--rr-filigree-dim);
+}
+.cta-bar a.cta-btn{
+  color:var(--rr-obsidian);
+}
+.spider-card{
+  border-color:var(--rr-filigree-line);
+}
+.fan-note{
+  border-top-color:var(--rr-filigree-line);
+}
+.hub-card{
+  border-color:var(--rr-filigree-line);
+  background:rgba(13,38,27,.05);
+}
+.hub-tag{
+  background:var(--rr-forest-deep);
+}
+/* c) Shop tier pills: .shop-tier-pill.tier-continental in site.css uses purple
+      border #A78BFA and lavender text #DDD6FE. Filigree instead. */
+.shop-tier-pill.tier-continental{
+  border-color:var(--rr-filigree-dim);
+  color:var(--rr-filigree-bright);
+}
+
+/* ---- 14. LEFTOVER INTERACTION FIXES (2026-12-25, redesign copy) ----
+   a) Headers with the wide .tools cluster (/, /news/, game pages) between
+      1101px and 1230px: the single-row header left nav.mainnav only ~336-456px
+      wide, so the labels broke into a cramped 3-line column. Keep the stacked
+      arrangement from section 12d up to 1230px. From 1231px the nav column is
+      wide enough for the same 2-line layout it has at 1280px, so the
+      single-row header returns there. Headers without .tools are unaffected. */
+@media (min-width:1101px) and (max-width:1230px){
+  header.top .wrap:has(> .tools){
+    flex-wrap:wrap;
+    row-gap:.25rem;
+    padding-top:.3rem;
+    padding-bottom:.3rem;
+  }
+  header.top .wrap:has(> .tools) > .brand{order:1}
+  header.top .wrap:has(> .tools) > .tools{order:2;margin-left:auto}
+  header.top .wrap:has(> .tools) > nav.mainnav{
+    order:3;
+    flex:1 0 100%;
+    width:100%;
+    padding:.1rem 0 .2rem;
+  }
+}
+/* b) Language menu open animation: same fade + slide as the Guides dropdown
+      (opacity 0 -> 1, translateY(8px) scale(.97) -> none, ~0.2s). Runs once
+      each time details.langsw opens; no loop, no strobe. */
+@keyframes rr-langmenu-in{
+  from{opacity:0;transform:translateY(8px) scale(.97)}
+  to{opacity:1;transform:translateY(0) scale(1)}
+}
+details.langsw[open] > .langmenu{
+  transform-origin:top right;
+  animation:rr-langmenu-in .2s cubic-bezier(.2,.9,.3,1) both;
+}
+@media (prefers-reduced-motion: reduce){
+  details.langsw[open] > .langmenu{
+    animation:none !important;
+  }
+}
