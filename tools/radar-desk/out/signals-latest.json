@@ -1,18 +1,18 @@
 {
- "at": "2026-12-28T13:50:17.808472+00:00",
+ "at": "2026-12-28T15:50:09.562639+00:00",
  "errors": [],
  "top": [
   {
-   "key": "zelda|trailer|ocarina-player",
+   "key": "zelda|trailer|ocarina-trailer",
    "topic": "zelda",
    "etype": "trailer",
-   "score": 84,
+   "score": 74,
    "parts": {
     "coverage": 35,
     "fresh": 20,
     "official": 0,
     "video_velocity": 0,
-    "search_trend": 10,
+    "search_trend": 0,
     "wiki_spike": 0,
     "x_radar": 0,
     "topic_heat": 10,
@@ -20,206 +20,13 @@
     "heatmap": 4
    },
    "outlets": [
-    "le temps",
-    "martin cid magazine",
+    "gamesradar+",
     "mashable",
-    "nintendo everything",
     "nintendo life",
     "otakukart",
     "polygon.com",
     "screenrant",
     "techjuice"
-   ],
-   "vph": 0,
-   "trends": [
-    "the legend of zelda ocarina of time"
-   ],
-   "heat": {
-    "boost": 4,
-    "weekday": "Mon",
-    "weekday_index": 112,
-    "best_windows_oslo": [
-     "night 00:00-06:00",
-     "midday 11:00-14:00"
-    ],
-    "formats": [
-     "media",
-     "x-article"
-    ],
-    "day_topics": [
-     "disgaea",
-     "mario",
-     "kirby"
-    ]
-   },
-   "age_h": 1.4,
-   "lead": "Zelda: Ocarina of Time Remake Gets a 4-Player Co-Op Mod!"
-  },
-  {
-   "key": "zelda|news|franchise-potential",
-   "topic": "zelda",
-   "etype": "news",
-   "score": 59,
-   "parts": {
-    "coverage": 23,
-    "fresh": 12,
-    "official": 0,
-    "video_velocity": 0,
-    "search_trend": 10,
-    "wiki_spike": 0,
-    "x_radar": 0,
-    "topic_heat": 10,
-    "event": 0,
-    "heatmap": 4
-   },
-   "outlets": [
-    "happy gamer",
-    "mezha",
-    "nintendo life"
-   ],
-   "vph": 0,
-   "trends": [
-    "the legend of zelda ocarina of time"
-   ],
-   "heat": {
-    "boost": 4,
-    "weekday": "Mon",
-    "weekday_index": 112,
-    "best_windows_oslo": [
-     "night 00:00-06:00",
-     "midday 11:00-14:00"
-    ],
-    "formats": [
-     "media",
-     "x-article"
-    ],
-    "day_topics": [
-     "disgaea",
-     "mario",
-     "kirby"
-    ]
-   },
-   "age_h": 10.3,
-   "lead": "Future \"The Legend of Zelda\" Games Will Fully Unlock Nintendo Switch 2’s Potential, Franchise Producer Says"
-  },
-  {
-   "key": "switch-2|news|accessory-spotted",
-   "topic": "switch-2",
-   "etype": "news",
-   "score": 58,
-   "parts": {
-    "coverage": 32,
-    "fresh": 8,
-    "official": 0,
-    "video_velocity": 0,
-    "search_trend": 10,
-    "wiki_spike": 0,
-    "x_radar": 0,
-    "topic_heat": 4,
-    "event": 0,
-    "heatmap": 4
-   },
-   "outlets": [
-    "gonintendo",
-    "nintendo life",
-    "opencritic",
-    "shattered.io"
-   ],
-   "vph": 0,
-   "trends": [
-    "the legend of zelda ocarina of time"
-   ],
-   "heat": {
-    "boost": 4,
-    "weekday": "Mon",
-    "weekday_index": 112,
-    "best_windows_oslo": [
-     "night 00:00-06:00",
-     "midday 11:00-14:00"
-    ],
-    "formats": [
-     "media",
-     "x-article"
-    ],
-    "day_topics": [
-     "disgaea",
-     "mario",
-     "kirby"
-    ]
-   },
-   "age_h": 12.9,
-   "lead": "Marvel Rivals Switch 2 accessory kit spotted in the wild"
-  },
-  {
-   "key": "switch-2|news|convincing-companies",
-   "topic": "switch-2",
-   "etype": "news",
-   "score": 57,
-   "parts": {
-    "coverage": 23,
-    "fresh": 16,
-    "official": 0,
-    "video_velocity": 0,
-    "search_trend": 10,
-    "wiki_spike": 0,
-    "x_radar": 0,
-    "topic_heat": 4,
-    "event": 0,
-    "heatmap": 4
-   },
-   "outlets": [
-    "ggrecon",
-    "nintendo everything",
-    "nintendo life"
-   ],
-   "vph": 0,
-   "trends": [
-    "the legend of zelda ocarina of time"
-   ],
-   "heat": {
-    "boost": 4,
-    "weekday": "Mon",
-    "weekday_index": 112,
-    "best_windows_oslo": [
-     "night 00:00-06:00",
-     "midday 11:00-14:00"
-    ],
-    "formats": [
-     "media",
-     "x-article"
-    ],
-    "day_topics": [
-     "disgaea",
-     "mario",
-     "kirby"
-    ]
-   },
-   "age_h": 4.5,
-   "lead": "This Nintendo Switch 2 third-party publisher is convincing companies to avoid game-key cards"
-  },
-  {
-   "key": "pokemon|news|extractions-accepting",
-   "topic": "pokemon",
-   "etype": "news",
-   "score": 57,
-   "parts": {
-    "coverage": 35,
-    "fresh": 8,
-    "official": 0,
-    "video_velocity": 0,
-    "search_trend": 0,
-    "wiki_spike": 0,
-    "x_radar": 0,
-    "topic_heat": 10,
-    "event": 0,
-    "heatmap": 4
-   },
-   "outlets": [
-    "business today",
-    "everything edinburgh",
-    "hindustan times",
-    "kotaku",
-    "new york post"
    ],
    "vph": 0,
    "trends": [],
@@ -241,34 +48,39 @@
      "kirby"
     ]
    },
-   "age_h": 15.3,
-   "lead": "Dentist accepting Pokémon cards as payment for tooth extractions, fillings as collector’s market booms"
+   "age_h": 1.1,
+   "lead": "Zelda: Ocarina of Time Remake Trailer Gives First Look at ‘Dark Link’"
   },
   {
-   "key": "zelda|trailer|franchises-action",
-   "topic": "zelda",
-   "etype": "trailer",
-   "score": 55,
+   "key": "pokemon|news|patients-dentist",
+   "topic": "pokemon",
+   "etype": "news",
+   "score": 69,
    "parts": {
-    "coverage": 14,
-    "fresh": 12,
+    "coverage": 35,
+    "fresh": 20,
     "official": 0,
     "video_velocity": 0,
-    "search_trend": 10,
+    "search_trend": 0,
     "wiki_spike": 0,
     "x_radar": 0,
     "topic_heat": 10,
-    "event": 5,
+    "event": 0,
     "heatmap": 4
    },
    "outlets": [
-    "comicbook.com",
-    "wazzuptechph"
+    "business today",
+    "everything edinburgh",
+    "gonintendo",
+    "hindustan times",
+    "india today",
+    "kotaku",
+    "moneycontrol.com",
+    "wide open country",
+    "wion"
    ],
    "vph": 0,
-   "trends": [
-    "the legend of zelda ocarina of time"
-   ],
+   "trends": [],
    "heat": {
     "boost": 4,
     "weekday": "Mon",
@@ -287,54 +99,8 @@
      "kirby"
     ]
    },
-   "age_h": 8.4,
-   "lead": "4 Nintendo Franchises That Need Live-Action Movies After Legend of Zelda"
-  },
-  {
-   "key": "zelda|release|officially-echoes",
-   "topic": "zelda",
-   "etype": "release",
-   "score": 55,
-   "parts": {
-    "coverage": 14,
-    "fresh": 12,
-    "official": 0,
-    "video_velocity": 0,
-    "search_trend": 10,
-    "wiki_spike": 0,
-    "x_radar": 0,
-    "topic_heat": 10,
-    "event": 5,
-    "heatmap": 4
-   },
-   "outlets": [
-    "polygon.com",
-    "screenrant"
-   ],
-   "vph": 0,
-   "trends": [
-    "the legend of zelda ocarina of time"
-   ],
-   "heat": {
-    "boost": 4,
-    "weekday": "Mon",
-    "weekday_index": 112,
-    "best_windows_oslo": [
-     "night 00:00-06:00",
-     "midday 11:00-14:00"
-    ],
-    "formats": [
-     "media",
-     "x-article"
-    ],
-    "day_topics": [
-     "disgaea",
-     "mario",
-     "kirby"
-    ]
-   },
-   "age_h": 8.3,
-   "lead": "The Legend of Zelda: Echoes of Hyrule officially out now"
+   "age_h": 0.9,
+   "lead": "Dentist Allows Patients To Pay With Pokémon Cards"
   },
   {
    "key": "pokemon|release|january-sleep",
@@ -378,7 +144,7 @@
      "kirby"
     ]
    },
-   "age_h": 7.1,
+   "age_h": 9.1,
    "lead": "Pokémon Sleep: New Moon Day (January 2027)"
   },
   {
@@ -422,17 +188,195 @@
      "kirby"
     ]
    },
-   "age_h": 0.5,
+   "age_h": 2.5,
    "lead": "Pokémon Winds and Waves: Starters, Region, Release Date"
+  },
+  {
+   "key": "pokemon|release|anniversary-faithfully",
+   "topic": "pokemon",
+   "etype": "release",
+   "score": 53,
+   "parts": {
+    "coverage": 14,
+    "fresh": 20,
+    "official": 0,
+    "video_velocity": 0,
+    "search_trend": 0,
+    "wiki_spike": 0,
+    "x_radar": 0,
+    "topic_heat": 10,
+    "event": 5,
+    "heatmap": 4
+   },
+   "outlets": [
+    "saiga nak",
+    "screenrant"
+   ],
+   "vph": 0,
+   "trends": [],
+   "heat": {
+    "boost": 4,
+    "weekday": "Mon",
+    "weekday_index": 112,
+    "best_windows_oslo": [
+     "night 00:00-06:00",
+     "midday 11:00-14:00"
+    ],
+    "formats": [
+     "media",
+     "x-article"
+    ],
+    "day_topics": [
+     "disgaea",
+     "mario",
+     "kirby"
+    ]
+   },
+   "age_h": 1.5,
+   "lead": "\"Pokémon Kids: Pokémon 30th Anniversary Edition\" is now on sale! The packaging design and cards from the original 1996 release have been faithfully reproduced."
+  },
+  {
+   "key": "switch-2|news|accessory-spotted",
+   "topic": "switch-2",
+   "etype": "news",
+   "score": 48,
+   "parts": {
+    "coverage": 32,
+    "fresh": 8,
+    "official": 0,
+    "video_velocity": 0,
+    "search_trend": 0,
+    "wiki_spike": 0,
+    "x_radar": 0,
+    "topic_heat": 4,
+    "event": 0,
+    "heatmap": 4
+   },
+   "outlets": [
+    "gonintendo",
+    "nintendo life",
+    "opencritic",
+    "shattered.io"
+   ],
+   "vph": 0,
+   "trends": [],
+   "heat": {
+    "boost": 4,
+    "weekday": "Mon",
+    "weekday_index": 112,
+    "best_windows_oslo": [
+     "night 00:00-06:00",
+     "midday 11:00-14:00"
+    ],
+    "formats": [
+     "media",
+     "x-article"
+    ],
+    "day_topics": [
+     "disgaea",
+     "mario",
+     "kirby"
+    ]
+   },
+   "age_h": 14.9,
+   "lead": "Marvel Rivals Switch 2 accessory kit spotted in the wild"
+  },
+  {
+   "key": "pokemon|news|downloaded-pokopia",
+   "topic": "pokemon",
+   "etype": "news",
+   "score": 48,
+   "parts": {
+    "coverage": 14,
+    "fresh": 20,
+    "official": 0,
+    "video_velocity": 0,
+    "search_trend": 0,
+    "wiki_spike": 0,
+    "x_radar": 0,
+    "topic_heat": 10,
+    "event": 0,
+    "heatmap": 4
+   },
+   "outlets": [
+    "happy gamer",
+    "my nintendo news"
+   ],
+   "vph": 0,
+   "trends": [],
+   "heat": {
+    "boost": 4,
+    "weekday": "Mon",
+    "weekday_index": 112,
+    "best_windows_oslo": [
+     "night 00:00-06:00",
+     "midday 11:00-14:00"
+    ],
+    "formats": [
+     "media",
+     "x-article"
+    ],
+    "day_topics": [
+     "disgaea",
+     "mario",
+     "kirby"
+    ]
+   },
+   "age_h": 1.6,
+   "lead": "Japan: Pokemon Pokopia was most downloaded Nintendo Switch 2 game in 2026"
+  },
+  {
+   "key": "switch-2|update|confirmed-release",
+   "topic": "switch-2",
+   "etype": "update",
+   "score": 47,
+   "parts": {
+    "coverage": 14,
+    "fresh": 20,
+    "official": 0,
+    "video_velocity": 0,
+    "search_trend": 0,
+    "wiki_spike": 0,
+    "x_radar": 0,
+    "topic_heat": 4,
+    "event": 5,
+    "heatmap": 4
+   },
+   "outlets": [
+    "nintendo everything",
+    "nintendo life"
+   ],
+   "vph": 0,
+   "trends": [],
+   "heat": {
+    "boost": 4,
+    "weekday": "Mon",
+    "weekday_index": 112,
+    "best_windows_oslo": [
+     "night 00:00-06:00",
+     "midday 11:00-14:00"
+    ],
+    "formats": [
+     "media",
+     "x-article"
+    ],
+    "day_topics": [
+     "disgaea",
+     "mario",
+     "kirby"
+    ]
+   },
+   "age_h": 1.8,
+   "lead": "Nintendo Switch 2: All Confirmed Games & Release Dates"
   },
   {
    "key": "mario|news|credits-seconds",
    "topic": "mario",
    "etype": "news",
-   "score": 51,
+   "score": 47,
    "parts": {
     "coverage": 14,
-    "fresh": 20,
+    "fresh": 16,
     "official": 0,
     "video_velocity": 0,
     "search_trend": 0,
@@ -466,65 +410,20 @@
      "kirby"
     ]
    },
-   "age_h": 1.8,
+   "age_h": 3.8,
    "lead": "Super Mario Bros. credits warp found with AI ends game in 57 seconds"
   },
   {
-   "key": "zelda|news|potential-untapped",
-   "topic": "zelda",
-   "etype": "news",
-   "score": 49,
-   "parts": {
-    "coverage": 5,
-    "fresh": 20,
-    "official": 0,
-    "video_velocity": 0,
-    "search_trend": 10,
-    "wiki_spike": 0,
-    "x_radar": 0,
-    "topic_heat": 10,
-    "event": 0,
-    "heatmap": 4
-   },
-   "outlets": [
-    "shattered.io"
-   ],
-   "vph": 0,
-   "trends": [
-    "the legend of zelda ocarina of time"
-   ],
-   "heat": {
-    "boost": 4,
-    "weekday": "Mon",
-    "weekday_index": 112,
-    "best_windows_oslo": [
-     "night 00:00-06:00",
-     "midday 11:00-14:00"
-    ],
-    "formats": [
-     "media",
-     "x-article"
-    ],
-    "day_topics": [
-     "disgaea",
-     "mario",
-     "kirby"
-    ]
-   },
-   "age_h": 0.9,
-   "lead": "Aonuma: Switch 2 Has Untapped Potential, No Zelda Details"
-  },
-  {
-   "key": "zelda|trailer|releases-trailer",
+   "key": "zelda|trailer|franchises-action",
    "topic": "zelda",
    "etype": "trailer",
-   "score": 47,
+   "score": 45,
    "parts": {
     "coverage": 14,
-    "fresh": 4,
+    "fresh": 12,
     "official": 0,
     "video_velocity": 0,
-    "search_trend": 10,
+    "search_trend": 0,
     "wiki_spike": 0,
     "x_radar": 0,
     "topic_heat": 10,
@@ -532,54 +431,8 @@
     "heatmap": 4
    },
    "outlets": [
-    "aol.com",
-    "bleeding fool"
-   ],
-   "vph": 0,
-   "trends": [
-    "the legend of zelda ocarina of time"
-   ],
-   "heat": {
-    "boost": 4,
-    "weekday": "Mon",
-    "weekday_index": 112,
-    "best_windows_oslo": [
-     "night 00:00-06:00",
-     "midday 11:00-14:00"
-    ],
-    "formats": [
-     "media",
-     "x-article"
-    ],
-    "day_topics": [
-     "disgaea",
-     "mario",
-     "kirby"
-    ]
-   },
-   "age_h": 39.3,
-   "lead": "Trailer Watch: Nintendo Releases First ‘Legend of Zelda’ Trailer"
-  },
-  {
-   "key": "mario|news|comparisons-fandub",
-   "topic": "mario",
-   "etype": "news",
-   "score": 47,
-   "parts": {
-    "coverage": 14,
-    "fresh": 16,
-    "official": 0,
-    "video_velocity": 0,
-    "search_trend": 0,
-    "wiki_spike": 0,
-    "x_radar": 0,
-    "topic_heat": 10,
-    "event": 0,
-    "heatmap": 7
-   },
-   "outlets": [
-    "manila standard",
-    "youtube"
+    "comicbook.com",
+    "wazzuptechph"
    ],
    "vph": 0,
    "trends": [],
@@ -601,60 +454,15 @@
      "kirby"
     ]
    },
-   "age_h": 5.4,
-   "lead": "Super Mario Anime movie (3 fandub comparisons)"
+   "age_h": 10.4,
+   "lead": "4 Nintendo Franchises That Need Live-Action Movies After Legend of Zelda"
   },
   {
-   "key": "zelda|news|restocked-confirms",
+   "key": "zelda|news|franchise-potential",
    "topic": "zelda",
    "etype": "news",
    "score": 45,
    "parts": {
-    "coverage": 5,
-    "fresh": 16,
-    "official": 0,
-    "video_velocity": 0,
-    "search_trend": 10,
-    "wiki_spike": 0,
-    "x_radar": 0,
-    "topic_heat": 10,
-    "event": 0,
-    "heatmap": 4
-   },
-   "outlets": [
-    "mashable"
-   ],
-   "vph": 0,
-   "trends": [
-    "the legend of zelda ocarina of time"
-   ],
-   "heat": {
-    "boost": 4,
-    "weekday": "Mon",
-    "weekday_index": 112,
-    "best_windows_oslo": [
-     "night 00:00-06:00",
-     "midday 11:00-14:00"
-    ],
-    "formats": [
-     "media",
-     "x-article"
-    ],
-    "day_topics": [
-     "disgaea",
-     "mario",
-     "kirby"
-    ]
-   },
-   "age_h": 3.8,
-   "lead": "Nintendo confirms Legend of Zelda Switch 2 will be restocked"
-  },
-  {
-   "key": "pokemon|news|stolen-cards",
-   "topic": "pokemon",
-   "etype": "news",
-   "score": 45,
-   "parts": {
     "coverage": 23,
     "fresh": 8,
     "official": 0,
@@ -667,9 +475,9 @@
     "heatmap": 4
    },
    "outlets": [
-    "abc7 bay area",
-    "hoodline",
-    "nbc bay area"
+    "happy gamer",
+    "mezha",
+    "nintendo life"
    ],
    "vph": 0,
    "trends": [],
@@ -691,29 +499,29 @@
      "kirby"
     ]
    },
-   "age_h": 22.3,
-   "lead": "$20,000 in Pokémon cards stolen from San Jose shop"
+   "age_h": 12.3,
+   "lead": "Future \"The Legend of Zelda\" Games Will Fully Unlock Nintendo Switch 2’s Potential, Franchise Producer Says"
   },
   {
-   "key": "eshop-deals|sale|sale-year",
-   "topic": "eshop-deals",
-   "etype": "sale",
+   "key": "zelda|release|officially-echoes",
+   "topic": "zelda",
+   "etype": "release",
    "score": 45,
    "parts": {
-    "coverage": 23,
-    "fresh": 8,
+    "coverage": 14,
+    "fresh": 12,
     "official": 0,
     "video_velocity": 0,
     "search_trend": 0,
+    "wiki_spike": 0,
     "x_radar": 0,
     "topic_heat": 10,
-    "event": 0,
+    "event": 5,
     "heatmap": 4
    },
    "outlets": [
-    "limapagi",
-    "peradaban.id",
-    "technosports media group"
+    "polygon.com",
+    "screenrant"
    ],
    "vph": 0,
    "trends": [],
@@ -735,8 +543,8 @@
      "kirby"
     ]
    },
-   "age_h": 16.3,
-   "lead": "Nintendo eShop New Year Sale: Switch 2 Deals From Dec 28"
+   "age_h": 10.3,
+   "lead": "The Legend of Zelda: Echoes of Hyrule officially out now"
   },
   {
    "key": "pokemon|news|delivering-delibird",
@@ -779,78 +587,31 @@
      "kirby"
     ]
    },
-   "age_h": 3.9,
+   "age_h": 5.9,
    "lead": "Reminder: Delibird’s Gift Swap Event: Part 2 is Delivering Festive Fun in Pokémon Pokopia Right Now"
   },
   {
-   "key": "switch-2|news|predictions-talking",
-   "topic": "switch-2",
-   "etype": "news",
-   "score": 43,
+   "key": "pokemon|release|cyndaquil-larvesta",
+   "topic": "pokemon",
+   "etype": "release",
+   "score": 44,
    "parts": {
     "coverage": 5,
     "fresh": 20,
     "official": 0,
     "video_velocity": 0,
-    "search_trend": 10,
+    "search_trend": 0,
     "wiki_spike": 0,
     "x_radar": 0,
-    "topic_heat": 4,
-    "event": 0,
+    "topic_heat": 10,
+    "event": 5,
     "heatmap": 4
    },
    "outlets": [
-    "nintendo life"
+    "pokemon-france.com"
    ],
    "vph": 0,
-   "trends": [
-    "the legend of zelda ocarina of time"
-   ],
-   "heat": {
-    "boost": 4,
-    "weekday": "Mon",
-    "weekday_index": 112,
-    "best_windows_oslo": [
-     "night 00:00-06:00",
-     "midday 11:00-14:00"
-    ],
-    "formats": [
-     "media",
-     "x-article"
-    ],
-    "day_topics": [
-     "disgaea",
-     "mario",
-     "kirby"
-    ]
-   },
-   "age_h": 1.8,
-   "lead": "Talking Point: Our 2027 Nintendo And Switch 2 Predictions"
-  },
-  {
-   "key": "switch-2|news|playstation-capture",
-   "topic": "switch-2",
-   "etype": "news",
-   "score": 43,
-   "parts": {
-    "coverage": 5,
-    "fresh": 20,
-    "official": 0,
-    "video_velocity": 0,
-    "search_trend": 10,
-    "wiki_spike": 0,
-    "x_radar": 0,
-    "topic_heat": 4,
-    "event": 0,
-    "heatmap": 4
-   },
-   "outlets": [
-    "gamegpu"
-   ],
-   "vph": 0,
-   "trends": [
-    "the legend of zelda ocarina of time"
-   ],
+   "trends": [],
    "heat": {
     "boost": 4,
     "weekday": "Mon",
@@ -870,19 +631,62 @@
     ]
    },
    "age_h": 1.7,
-   "lead": "The PlayStation 6 console will follow the Nintendo Switch 2 model to quickly capture the paying base."
+   "lead": "Vulpix, Cyndaquil and Larvesta: three new cuddly plush toys are coming to Pokémon Center in Japan"
   },
   {
-   "key": "switch-2|news|downloaded-reveals",
-   "topic": "switch-2",
-   "etype": "news",
-   "score": 43,
+   "key": "pokemon|release|keyboard-official",
+   "topic": "pokemon",
+   "etype": "release",
+   "score": 44,
    "parts": {
     "coverage": 5,
     "fresh": 20,
     "official": 0,
     "video_velocity": 0,
-    "search_trend": 10,
+    "search_trend": 0,
+    "wiki_spike": 0,
+    "x_radar": 0,
+    "topic_heat": 10,
+    "event": 5,
+    "heatmap": 4
+   },
+   "outlets": [
+    "essential japan"
+   ],
+   "vph": 0,
+   "trends": [],
+   "heat": {
+    "boost": 4,
+    "weekday": "Mon",
+    "weekday_index": 112,
+    "best_windows_oslo": [
+     "night 00:00-06:00",
+     "midday 11:00-14:00"
+    ],
+    "formats": [
+     "media",
+     "x-article"
+    ],
+    "day_topics": [
+     "disgaea",
+     "mario",
+     "kirby"
+    ]
+   },
+   "age_h": 0.4,
+   "lead": "Pokémon’s Official Pikachu Gaming Keyboard Goes Global 3 Years After Its Original Release"
+  },
+  {
+   "key": "switch-2|news|convincing-companies",
+   "topic": "switch-2",
+   "etype": "news",
+   "score": 43,
+   "parts": {
+    "coverage": 23,
+    "fresh": 12,
+    "official": 0,
+    "video_velocity": 0,
+    "search_trend": 0,
     "wiki_spike": 0,
     "x_radar": 0,
     "topic_heat": 4,
@@ -890,12 +694,12 @@
     "heatmap": 4
    },
    "outlets": [
-    "nintendo everything"
+    "ggrecon",
+    "nintendo everything",
+    "nintendo life"
    ],
    "vph": 0,
-   "trends": [
-    "the legend of zelda ocarina of time"
-   ],
+   "trends": [],
    "heat": {
     "boost": 4,
     "weekday": "Mon",
@@ -914,212 +718,32 @@
      "kirby"
     ]
    },
-   "age_h": 1.4,
-   "lead": "Nintendo reveals Japan’s most-downloaded Switch 2 and Switch games of 2026"
+   "age_h": 6.5,
+   "lead": "This Nintendo Switch 2 third-party publisher is convincing companies to avoid game-key cards"
   },
   {
-   "key": "mario|sale|christ-theory",
-   "topic": "mario",
+   "key": "eshop-deals|sale|sale-year",
+   "topic": "eshop-deals",
    "etype": "sale",
    "score": 43,
    "parts": {
-    "coverage": 14,
-    "fresh": 12,
-    "official": 0,
-    "video_velocity": 0,
-    "search_trend": 0,
-    "wiki_spike": 0,
-    "x_radar": 0,
-    "topic_heat": 10,
-    "event": 0,
-    "heatmap": 7
-   },
-   "outlets": [
-    "know your meme",
-    "saiga nak"
-   ],
-   "vph": 0,
-   "trends": [],
-   "heat": {
-    "boost": 4,
-    "weekday": "Mon",
-    "weekday_index": 112,
-    "best_windows_oslo": [
-     "night 00:00-06:00",
-     "midday 11:00-14:00"
-    ],
-    "formats": [
-     "media",
-     "x-article"
-    ],
-    "day_topics": [
-     "disgaea",
-     "mario",
-     "kirby"
-    ]
-   },
-   "age_h": 11.6,
-   "lead": "Game Theory: Yoshi is Jesus Christ? | Super Mario"
-  },
-  {
-   "key": "zelda|milestone|legendofzelda-illustration",
-   "topic": "zelda",
-   "etype": "milestone",
-   "score": 42,
-   "parts": {
-    "coverage": 14,
-    "fresh": 4,
-    "official": 0,
-    "video_velocity": 0,
-    "search_trend": 10,
-    "wiki_spike": 0,
-    "x_radar": 0,
-    "topic_heat": 10,
-    "event": 0,
-    "heatmap": 4
-   },
-   "outlets": [
-    "newsbreak: local news & alerts",
-    "nintendo everything"
-   ],
-   "vph": 0,
-   "trends": [
-    "the legend of zelda ocarina of time"
-   ],
-   "heat": {
-    "boost": 4,
-    "weekday": "Mon",
-    "weekday_index": 112,
-    "best_windows_oslo": [
-     "night 00:00-06:00",
-     "midday 11:00-14:00"
-    ],
-    "formats": [
-     "media",
-     "x-article"
-    ],
-    "day_topics": [
-     "disgaea",
-     "mario",
-     "kirby"
-    ]
-   },
-   "age_h": 35.8,
-   "lead": "ily new zelda from legend of zelda movie 🫶🏽 #zelda #zeldamovie #nintendo #legendofzelda #illustration"
-  },
-  {
-   "key": "mario|news|incredibly-milestone",
-   "topic": "mario",
-   "etype": "news",
-   "score": 42,
-   "parts": {
-    "coverage": 5,
-    "fresh": 20,
-    "official": 0,
-    "video_velocity": 0,
-    "search_trend": 0,
-    "wiki_spike": 0,
-    "x_radar": 0,
-    "topic_heat": 10,
-    "event": 0,
-    "heatmap": 7
-   },
-   "outlets": [
-    "opencritic"
-   ],
-   "vph": 0,
-   "trends": [],
-   "heat": {
-    "boost": 4,
-    "weekday": "Mon",
-    "weekday_index": 112,
-    "best_windows_oslo": [
-     "night 00:00-06:00",
-     "midday 11:00-14:00"
-    ],
-    "formats": [
-     "media",
-     "x-article"
-    ],
-    "day_topics": [
-     "disgaea",
-     "mario",
-     "kirby"
-    ]
-   },
-   "age_h": 1.6,
-   "lead": "New Super Mario Bros Just Hit A Milestone That Will Make You Feel Incredibly Old"
-  },
-  {
-   "key": "zelda|milestone|edition-january",
-   "topic": "zelda",
-   "etype": "milestone",
-   "score": 41,
-   "parts": {
-    "coverage": 5,
-    "fresh": 12,
-    "official": 0,
-    "video_velocity": 0,
-    "search_trend": 10,
-    "wiki_spike": 0,
-    "x_radar": 0,
-    "topic_heat": 10,
-    "event": 0,
-    "heatmap": 4
-   },
-   "outlets": [
-    "screenrant"
-   ],
-   "vph": 0,
-   "trends": [
-    "the legend of zelda ocarina of time"
-   ],
-   "heat": {
-    "boost": 4,
-    "weekday": "Mon",
-    "weekday_index": 112,
-    "best_windows_oslo": [
-     "night 00:00-06:00",
-     "midday 11:00-14:00"
-    ],
-    "formats": [
-     "media",
-     "x-article"
-    ],
-    "day_topics": [
-     "disgaea",
-     "mario",
-     "kirby"
-    ]
-   },
-   "age_h": 10.8,
-   "lead": "Sold-Out Zelda Switch 2 Edition Gets January 2027 Restock"
-  },
-  {
-   "key": "switch-2|sale|stranger-digimon",
-   "topic": "switch-2",
-   "etype": "sale",
-   "score": 40,
-   "parts": {
-    "coverage": 14,
+    "coverage": 23,
     "fresh": 8,
     "official": 0,
     "video_velocity": 0,
-    "search_trend": 10,
-    "wiki_spike": 0,
+    "search_trend": 0,
     "x_radar": 0,
-    "topic_heat": 4,
+    "topic_heat": 8,
     "event": 0,
     "heatmap": 4
    },
    "outlets": [
-    "cwibc.co.id",
-    "nintendo everything"
+    "limapagi",
+    "peradaban.id",
+    "technosports media group"
    ],
    "vph": 0,
-   "trends": [
-    "the legend of zelda ocarina of time"
-   ],
+   "trends": [],
    "heat": {
     "boost": 4,
     "weekday": "Mon",
@@ -1138,8 +762,357 @@
      "kirby"
     ]
    },
-   "age_h": 21.4,
-   "lead": "Bandai Namco hosting Nintendo Switch 2 and Switch holiday 2026 sale with new low prices for Digimon Story: Time Stranger, Tales of Arise, Pac-Man World 2 Re-Pac, more"
+   "age_h": 18.3,
+   "lead": "Nintendo eShop New Year Sale: Switch 2 Deals From Dec 28"
+  },
+  {
+   "key": "mario|news|comparisons-fandub",
+   "topic": "mario",
+   "etype": "news",
+   "score": 43,
+   "parts": {
+    "coverage": 14,
+    "fresh": 12,
+    "official": 0,
+    "video_velocity": 0,
+    "search_trend": 0,
+    "wiki_spike": 0,
+    "x_radar": 0,
+    "topic_heat": 10,
+    "event": 0,
+    "heatmap": 7
+   },
+   "outlets": [
+    "manila standard",
+    "youtube"
+   ],
+   "vph": 0,
+   "trends": [],
+   "heat": {
+    "boost": 4,
+    "weekday": "Mon",
+    "weekday_index": 112,
+    "best_windows_oslo": [
+     "night 00:00-06:00",
+     "midday 11:00-14:00"
+    ],
+    "formats": [
+     "media",
+     "x-article"
+    ],
+    "day_topics": [
+     "disgaea",
+     "mario",
+     "kirby"
+    ]
+   },
+   "age_h": 7.4,
+   "lead": "Super Mario Anime movie (3 fandub comparisons)"
+  },
+  {
+   "key": "disgaea|news|citizens-japanese",
+   "topic": "disgaea",
+   "etype": "news",
+   "score": 43,
+   "parts": {
+    "coverage": 14,
+    "fresh": 20,
+    "official": 0,
+    "video_velocity": 0,
+    "search_trend": 0,
+    "wiki_spike": 0,
+    "x_radar": 0,
+    "topic_heat": 2,
+    "event": 0,
+    "heatmap": 7
+   },
+   "outlets": [
+    "automaton",
+    "noisy pixel"
+   ],
+   "vph": 0,
+   "trends": [],
+   "heat": {
+    "boost": 4,
+    "weekday": "Mon",
+    "weekday_index": 112,
+    "best_windows_oslo": [
+     "night 00:00-06:00",
+     "midday 11:00-14:00"
+    ],
+    "formats": [
+     "media",
+     "x-article"
+    ],
+    "day_topics": [
+     "disgaea",
+     "mario",
+     "kirby"
+    ]
+   },
+   "age_h": 0.1,
+   "lead": "Nippon Ichi Software now offers free copies of Village in the Shade to Japanese citizens as a reward for paying their taxes"
+  },
+  {
+   "key": "switch-2|news|acquisition-potential",
+   "topic": "switch-2",
+   "etype": "news",
+   "score": 42,
+   "parts": {
+    "coverage": 14,
+    "fresh": 20,
+    "official": 0,
+    "video_velocity": 0,
+    "search_trend": 0,
+    "wiki_spike": 0,
+    "x_radar": 0,
+    "topic_heat": 4,
+    "event": 0,
+    "heatmap": 4
+   },
+   "outlets": [
+    "games.gg",
+    "tweaktown"
+   ],
+   "vph": 0,
+   "trends": [],
+   "heat": {
+    "boost": 4,
+    "weekday": "Mon",
+    "weekday_index": 112,
+    "best_windows_oslo": [
+     "night 00:00-06:00",
+     "midday 11:00-14:00"
+    ],
+    "formats": [
+     "media",
+     "x-article"
+    ],
+    "day_topics": [
+     "disgaea",
+     "mario",
+     "kirby"
+    ]
+   },
+   "age_h": 0.4,
+   "lead": "Aonuma thinks Switch 2 has 'untapped potential,' and Nintendo's new acquisition could help unlock it"
+  },
+  {
+   "key": "pokemon|news|stolen-cards",
+   "topic": "pokemon",
+   "etype": "news",
+   "score": 41,
+   "parts": {
+    "coverage": 23,
+    "fresh": 4,
+    "official": 0,
+    "video_velocity": 0,
+    "search_trend": 0,
+    "wiki_spike": 0,
+    "x_radar": 0,
+    "topic_heat": 10,
+    "event": 0,
+    "heatmap": 4
+   },
+   "outlets": [
+    "abc7 bay area",
+    "hoodline",
+    "nbc bay area"
+   ],
+   "vph": 0,
+   "trends": [],
+   "heat": {
+    "boost": 4,
+    "weekday": "Mon",
+    "weekday_index": 112,
+    "best_windows_oslo": [
+     "night 00:00-06:00",
+     "midday 11:00-14:00"
+    ],
+    "formats": [
+     "media",
+     "x-article"
+    ],
+    "day_topics": [
+     "disgaea",
+     "mario",
+     "kirby"
+    ]
+   },
+   "age_h": 24.3,
+   "lead": "$20,000 in Pokémon cards stolen from San Jose shop"
+  },
+  {
+   "key": "mega-man|update|anniversary-unofficial",
+   "topic": "mega-man",
+   "etype": "update",
+   "score": 40,
+   "parts": {
+    "coverage": 5,
+    "fresh": 20,
+    "official": 0,
+    "video_velocity": 0,
+    "search_trend": 0,
+    "wiki_spike": 0,
+    "x_radar": 0,
+    "topic_heat": 6,
+    "event": 5,
+    "heatmap": 4
+   },
+   "outlets": [
+    "time extension"
+   ],
+   "vph": 0,
+   "trends": [],
+   "heat": {
+    "boost": 4,
+    "weekday": "Mon",
+    "weekday_index": 112,
+    "best_windows_oslo": [
+     "night 00:00-06:00",
+     "midday 11:00-14:00"
+    ],
+    "formats": [
+     "media",
+     "x-article"
+    ],
+    "day_topics": [
+     "disgaea",
+     "mario",
+     "kirby"
+    ]
+   },
+   "age_h": 1.8,
+   "lead": "Game Boy Mega Man II Receives Unofficial 35th Anniversary Update, Inc. Fixes, Tweaks, New OST, and More"
+  },
+  {
+   "key": "pokemon|release|keyboard-launches",
+   "topic": "pokemon",
+   "etype": "release",
+   "score": 40,
+   "parts": {
+    "coverage": 5,
+    "fresh": 16,
+    "official": 0,
+    "video_velocity": 0,
+    "search_trend": 0,
+    "wiki_spike": 0,
+    "x_radar": 0,
+    "topic_heat": 10,
+    "event": 5,
+    "heatmap": 4
+   },
+   "outlets": [
+    "gizmochina"
+   ],
+   "vph": 0,
+   "trends": [],
+   "heat": {
+    "boost": 4,
+    "weekday": "Mon",
+    "weekday_index": 112,
+    "best_windows_oslo": [
+     "night 00:00-06:00",
+     "midday 11:00-14:00"
+    ],
+    "formats": [
+     "media",
+     "x-article"
+    ],
+    "day_topics": [
+     "disgaea",
+     "mario",
+     "kirby"
+    ]
+   },
+   "age_h": 5.0,
+   "lead": "Cherry launches Pokémon Ditto keyboard, mouse, and desk mat"
+  },
+  {
+   "key": "zelda|news|potential-untapped",
+   "topic": "zelda",
+   "etype": "news",
+   "score": 39,
+   "parts": {
+    "coverage": 5,
+    "fresh": 20,
+    "official": 0,
+    "video_velocity": 0,
+    "search_trend": 0,
+    "wiki_spike": 0,
+    "x_radar": 0,
+    "topic_heat": 10,
+    "event": 0,
+    "heatmap": 4
+   },
+   "outlets": [
+    "shattered.io"
+   ],
+   "vph": 0,
+   "trends": [],
+   "heat": {
+    "boost": 4,
+    "weekday": "Mon",
+    "weekday_index": 112,
+    "best_windows_oslo": [
+     "night 00:00-06:00",
+     "midday 11:00-14:00"
+    ],
+    "formats": [
+     "media",
+     "x-article"
+    ],
+    "day_topics": [
+     "disgaea",
+     "mario",
+     "kirby"
+    ]
+   },
+   "age_h": 2.9,
+   "lead": "Aonuma: Switch 2 Has Untapped Potential, No Zelda Details"
+  },
+  {
+   "key": "pokemon|news|scolipede-revealed",
+   "topic": "pokemon",
+   "etype": "news",
+   "score": 39,
+   "parts": {
+    "coverage": 5,
+    "fresh": 20,
+    "official": 0,
+    "video_velocity": 0,
+    "search_trend": 0,
+    "wiki_spike": 0,
+    "x_radar": 0,
+    "topic_heat": 10,
+    "event": 0,
+    "heatmap": 4
+   },
+   "outlets": [
+    "玩具人 toy people"
+   ],
+   "vph": 0,
+   "trends": [],
+   "heat": {
+    "boost": 4,
+    "weekday": "Mon",
+    "weekday_index": 112,
+    "best_windows_oslo": [
+     "night 00:00-06:00",
+     "midday 11:00-14:00"
+    ],
+    "formats": [
+     "media",
+     "x-article"
+    ],
+    "day_topics": [
+     "disgaea",
+     "mario",
+     "kirby"
+    ]
+   },
+   "age_h": 1.0,
+   "lead": "BANDAI’s 1/20 Scale POKEMON SCALE WORLD Lumiose City Corbeau & Mega Scolipede Set Revealed!"
   }
  ]
 }
