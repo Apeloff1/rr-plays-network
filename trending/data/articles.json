@@ -1,5 +1,358 @@
 [
  {
+  "slug": "pokemon-starters-release-dec28",
+  "lane": "pokemon",
+  "topic": "pokemon",
+  "topic_name": "Pokémon",
+  "etype": "update",
+  "key": "pokemon|update|starters-release",
+  "title": "Pokémon Winds and Waves: Starters, Region, Release Date",
+  "h1": "Pokémon update: what changed and how to grab it",
+  "desc": "Pokémon Winds and Waves: Starters, Region, Release Date: the sources, a little Pokémon history, and friendly tips for players.",
+  "lead": [
+   "FuransuJapon reported “Pokémon Winds and Waves: Starters, Region, Release Date” on 27 Dec 2026. Nintendo has not posted about it on its official channels yet, so the linked sources below are the place to read the details.",
+   "Pokémon fans are talking about “Pokémon Winds and Waves: Starters, Region, Release Date”, reported by FuransuJapon on 27 Dec 2026. Every source is linked below, together with a little history and friendly tips."
+  ],
+  "quick": [
+   "What: Pokémon Winds and Waves: Starters, Region, Release Date (FuransuJapon).",
+   "Who is sharing it: 3 outlets.",
+   "First spotted: 27 Dec, 14:20 Oslo time.",
+   "Best next step: what changed and how to grab it, below."
+  ],
+  "limits": [
+   "Reported by FuransuJapon (3 outlets); awaiting direct confirmation on Nintendo's official page.",
+   "Verified 28 Dec 2026 (Europe/Oslo). Check your regional Nintendo eShop or official Nintendo page for local edition, patch, and release-window details before acting.",
+   "Details not stated in the linked primary source(s) below remain unconfirmed."
+  ],
+  "headlines": [
+   {
+    "title": "Pokémon Winds and Waves: Starters, Region, Release Date",
+    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5WOHJ2eExsbUxTcnNlNnFwSy1VdXVlNDlQWjEyOHRYMjBicU9OQXBkSjVqbVVCZ1g5S2hhRnBVNF95WVpYa2V3V25fT2l6Wmd4d0dzQnJ2cTFocWYzZXhyQU1KbUZfNlNaOFJlSmJR?oc=5",
+    "outlet": "FuransuJapon",
+    "dt": "2026-12-27T13:20:00+00:00"
+   },
+   {
+    "title": "Pokémon Winds and Waves: Release Date, Starters and UAE Price",
+    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9jX0g5VVBHRUszQUw3Q2hIbzdsVDZhZzlFZ0o2LW04ajZoRmdNYkZOajk0blR5QUFRM2FiQ1dQaWFYUFR5UmMzUHRCQ2hCeGph?oc=5",
+    "outlet": "Tbreak UAE",
+    "dt": "2026-12-28T19:08:00+00:00"
+   },
+   {
+    "title": "Pokémon Winds and Waves development update",
+    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZDN2N3d4MUtmNDFHbVZidS1weFNmT2xWejFGS0EtZEZUWTFNQzBldkt2T1VsVm03eE42OU0wMl9nOG5BaW1UYl9aU245Z3lMX2Q3cjY3TEZseUh2ZzdiVHhCYVZGaXR2NXhRNEJldFd1VEMzbkczZUtvakRkM3RreEpady1Ubm5TMUFBNlF0WHFoSzIteGE4akNPb3VfVjlURUxueVpiaGEtLWdTX1ZFa0ZYOTRXR1RyeGQ5d2xR?oc=5",
+    "outlet": "KarloBag.eu",
+    "dt": "2026-12-28T13:21:37+00:00"
+   }
+  ],
+  "then_now": [
+   "In 1996, Pokémon Red and Blue arrived on Game Boy. Today, Pokémon Winds and Waves: Starters, Region, Release Date carries the same spark. A small start and a big family, and both are loved.",
+   "Then, a single screenshot could keep a whole school talking for a week. Now the whole community is sharing this story together, across 3 outlets.",
+   "Want to feel the then and the now yourself? Pokémon: Let's Go, Pikachu! and Let's Go, Eevee! (2018) is playable today: Native Nintendo Switch release."
+  ],
+  "tips": [
+   {
+    "h": "How to update in a few seconds",
+    "p": "On the HOME Menu, highlight the game, press the + or − button, choose Software Update, then Via the Internet. Your save data stays on your system."
+   },
+   {
+    "h": "Read the official notes",
+    "p": "Nintendo's support site lists the notes for its games' updates, so you know exactly what is new before you jump back in."
+   },
+   {
+    "h": "Make room first",
+    "p": "If the download pauses, check System Settings > Data Management to see your free space and archive a game you are not playing right now."
+   },
+   {
+    "h": "Try the new bits first",
+    "p": "Jump straight to whatever the update added. A fresh mode or track is the best excuse to invite a friend back in."
+   }
+  ],
+  "meaning": [
+   "An update means the game you already own just grew a little. Same cartridge or download, more to enjoy.",
+   "For Pokémon fans it is a lovely reason to revisit a favourite, try something new, and share the moment with a friend."
+  ],
+  "play_today": [
+   {
+    "fr": "pokemon",
+    "slug": "pokemon-yellow",
+    "title": "Pokémon Yellow",
+    "year": 1998,
+    "why": "First released in 1998 on Game Boy, Pokémon Yellow brings a role-playing adventure full of Pokémon charm. Developed…"
+   },
+   {
+    "fr": "pokemon",
+    "slug": "pokemon-legends-z-a",
+    "title": "Pokémon Legends: Z-A",
+    "year": 2025,
+    "why": "Step into Pokémon Legends: Z-A, a role-playing adventure from Game Freak first released in 2025 on Nintendo Switch…"
+   },
+   {
+    "fr": "pokemon",
+    "slug": "pokemon-champions",
+    "title": "Pokémon Champions",
+    "year": 2026,
+    "why": "Pokémon Champions is a strategy game from The Pokémon Works, first released in 2026 on Nintendo Switch. It is a…"
+   },
+   {
+    "fr": "pokemon",
+    "slug": "pokemon-pokopia",
+    "title": "Pokémon Pokopia",
+    "year": 2026,
+    "why": "Pokémon Pokopia is a simulation game developed by Game Freak and first released in 2026 on Nintendo Switch 2. It…"
+   }
+  ],
+  "faq": [
+   [
+    "What is trending in Pokémon today?",
+    "FuransuJapon shares “Pokémon Winds and Waves: Starters, Region, Release Date”, and 3 outlets are covering it. Every source is linked on this page."
+   ],
+   [
+    "Where can I play Pokémon games today?",
+    "Pokémon Pokopia is a lovely pick: Native Nintendo Switch 2 release. Our series pages list where every game can be played on Nintendo Switch and Switch 2."
+   ],
+   [
+    "How do I follow Pokémon news?",
+    "Subscribe to the Pokémon trending RSS feed on this site, read Ray's weekly Switch 2 Sunday newsletter, and follow X @RRendalsvik for live reactions."
+   ]
+  ],
+  "video": null,
+  "tags": [
+   "Pokémon",
+   "update",
+   "Nintendo",
+   "Switch 2",
+   "trending"
+  ],
+  "created": "2026-12-28T19:18:32.840785+00:00",
+  "updated": "2026-12-28T19:18:32.840785+00:00",
+  "score": 62,
+  "peak_score": 62,
+  "short_url": "https://tinyurl.com/rr-pokemon-starters-release",
+  "style_tag": "positive-heartfelt-juxtaposition-helpful"
+ },
+ {
+  "slug": "zelda-hearing-ocarina-dec28",
+  "lane": "zelda",
+  "topic": "zelda",
+  "topic_name": "Zelda",
+  "etype": "news",
+  "key": "zelda|news|hearing-ocarina",
+  "title": "Hearing The Legend of Zelda: Ocarina of Time's Saria's Song for the very first time made me want to live in Kokiri Forest",
+  "h1": "Zelda news: what it means and how to jump in",
+  "desc": "Hearing The Legend of Zelda: Ocarina of Time's Saria's Song for the very first time made me want to live in Kokiri Forest: explained kindly, with then and now, practical tips and what it means for players.",
+  "lead": [
+   "Hearing The Legend of Zelda: Ocarina of Time's Saria's Song for the very first time made me want to live in Kokiri Forest — reported by Eurogamer.net (28 Dec 2026). Reported by Eurogamer.net (5 outlets); awaiting direct confirmation on Nintendo's official page. Below: the concrete takeaway, practical next steps, and what is still unconfirmed.",
+   "Eurogamer.net reports “Hearing The Legend of Zelda: Ocarina of Time's Saria's Song for the very first time made me want to live in Kokiri Forest” (28 Dec 2026). Here is the proof-first breakdown for Zelda players: what is confirmed today, what to check next, and the caveats.",
+   "New Zelda update (28 Dec 2026): “Hearing The Legend of Zelda: Ocarina of Time's Saria's Song for the very first time made me want to live in Kokiri Forest” via Eurogamer.net. Key facts first, followed by what it means and how to jump in and open questions.",
+   "Zelda check-in (28 Dec 2026): Eurogamer.net shares “Hearing The Legend of Zelda: Ocarina of Time's Saria's Song for the very first time made me want to live in Kokiri Forest”. Confirmed details, practical steps for tonight, and what still needs official verification."
+  ],
+  "quick": [
+   "What: Hearing The Legend of Zelda: Ocarina of Time's Saria's Song for the very first time made me want to live in Kokiri Forest (Eurogamer.net).",
+   "Who is sharing it: 5 outlets.",
+   "First spotted: 26 Dec, 11:00 Oslo time.",
+   "Best next step: what it means and how to jump in, below."
+  ],
+  "limits": [
+   "Reported by Eurogamer.net (5 outlets); awaiting direct confirmation on Nintendo's official page.",
+   "Verified 28 Dec 2026 (Europe/Oslo). Check your regional Nintendo eShop or official Nintendo page for local edition, patch, and release-window details before acting.",
+   "Details not stated in the linked primary source(s) below remain unconfirmed."
+  ],
+  "headlines": [
+   {
+    "title": "Hearing The Legend of Zelda: Ocarina of Time's Saria's Song for the very first time made me want to live in Kokiri Forest",
+    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5WcVEtVjJRSXNCSU9ZZFpuOVQ5RjhfY1FabmJyNzkxNG5UT1dWMUlwR2g2TmJ2b2hncGRkQ1BQQVRWNTdYV083ZlRISm9kWnlqTUFJZnRSSU91LWRTYmczMWh0OUpXZ1dhQzd4UHF4MkxaWWRPNnVwczRURFE1U2s?oc=5",
+    "outlet": "Eurogamer.net",
+    "dt": "2026-12-26T10:00:00+00:00"
+   },
+   {
+    "title": "The Legend of Zelda: Ocarina of Time Remake",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1WNm5ibmlWRWFoaW1aVVl3TTJ5aVhVaXFyOUpkaUppN0VyMHBxNktrYjlCQWFZZkpvWHZJOWFpX3VvYVRka2gxN24tMkpOcW9LSVBpVTFxdERidmFtZVk1NUY0bFo1MXJTaTFLTUVocDVvUnBDaFE?oc=5",
+    "outlet": "Polygon.com",
+    "dt": "2026-12-27T11:46:50+00:00"
+   },
+   {
+    "title": "With \"The Legend of Zelda: Ocarina of Time\", Nintendo revives one of the greatest games of all time",
+    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPMmttMzM4Nmg5LTJJM2Fxa01Md2JTWHpULXYzZlpLWm9yNFBmaENQNG56bjVOUi1yUV96MVc2dTV4SDBGVk5HVlNDd2ZVTEw0T2Y4YkZEa01TX1NlRnZ4bzJTYzA2cU5MX0YtUXBpOW9YLTdPaUU3ZUlmaTY1WFBsWU9uaEVmTFN6aUd2MHNvSUZ0MFFRU0xkODdJZE9nM2V4UzgxTlZua243ZFR2MGI2VmxObHpRaGVIWC0xVGNEaFpOV0NQS0ZIeHpCTkU3cVVFVmhZM0ZR?oc=5",
+    "outlet": "Le Temps",
+    "dt": "2026-12-27T08:11:41+00:00"
+   },
+   {
+    "title": "Zelda: Ocarina of Time amiibo rewards (Switch 2 remake)",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxObFk2VTY5anoyV2ZDVEtrMWVHMkV1bmRNQ3JqVF9MOHkza3lINXRPZmQ2OEdQWUZ5YW1qM1pMLTk5MGp2NnlTUXE5cVpRbGdocldZVFdYOEJyblZxZlZCWGVGRF9xUUNvS2xZYnFDOElOeDZia2VUWkk2QzBXYTNwR3FlQTRnR1NCd1QwelpnM21vSEk?oc=5",
+    "outlet": "Nintendo Life",
+    "dt": "2026-12-26T20:56:46+00:00"
+   },
+   {
+    "title": "Zelda: Ocarina of Time Remake Gets a 4-Player Co-Op Mod!",
+    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOdllMUkpFSzRJZUY1T1ZhdUZjRjZOWm5RdHd4c1VwMHZ3dzZmY3Z2aGFwVWw2SW9nOVVNYlBjT2VrM3NUM2FuYmZaZ3l5SjhoOXZFaFZFMDZFd3FMMEtyeG5qWUFQR0xIbHBHLXJqOThjSTZxUWtKZXNLRGZBaHpxUjR5UzZLRW8?oc=5",
+    "outlet": "TechJuice",
+    "dt": "2026-12-26T15:29:45+00:00"
+   }
+  ],
+  "then_now": [
+   "In 1986 The Legend of Zelda opened a hand-drawn map of Hyrule on the Famicom Disk System, and the NES release came in that famous gold cartridge; today Breath of the Wild and Tears of the Kingdom have Nintendo Switch 2 Editions, so the same sense of wonder runs on the newest hardware.",
+   "Then, news like this travelled by magazine and playground chat. Now 5 outlets are sharing it within hours, and you can catch up in a minute right here."
+  ],
+  "tips": [
+   {
+    "h": "Read the original story",
+    "p": "Each headline on this page links straight to its source, so you get the details first-hand."
+   },
+   {
+    "h": "Follow the topic",
+    "p": "Subscribe to this lane's RSS feed and new stories land in your reader the moment they are explained here."
+   },
+   {
+    "h": "See where to play",
+    "p": "Our series pages show where each game can be played today on Nintendo Switch and Switch 2."
+   },
+   {
+    "h": "Talk about it live",
+    "p": "Ray reacts to Nintendo news live on X @RRendalsvik, and friendly questions are always welcome."
+   }
+  ],
+  "meaning": [
+   "Fresh news means more to look forward to. The headlines below link to every original source.",
+   "For Zelda fans it is a lovely reason to revisit a favourite, try something new, and share the moment with a friend."
+  ],
+  "play_today": [],
+  "faq": [
+   [
+    "What is trending in Zelda today?",
+    "Eurogamer.net shares “Hearing The Legend of Zelda: Ocarina of Time's Saria's Song for the very first time made me want to live in Kokiri Forest”, and 5 outlets are covering it. Every source is linked on this page."
+   ],
+   [
+    "Where can I play Zelda games today?",
+    "Our series pages list where every game can be played on Nintendo Switch and Switch 2."
+   ],
+   [
+    "How do I follow Zelda news?",
+    "Subscribe to the Zelda trending RSS feed on this site, read Ray's weekly Switch 2 Sunday newsletter, and follow X @RRendalsvik for live reactions."
+   ]
+  ],
+  "video": null,
+  "tags": [
+   "Zelda",
+   "news",
+   "Nintendo",
+   "Switch 2",
+   "trending"
+  ],
+  "created": "2026-12-28T07:10:22.689069+00:00",
+  "updated": "2026-12-28T07:10:22.689069+00:00",
+  "score": 57,
+  "peak_score": 57,
+  "short_url": "https://tinyurl.com/rr-zelda-hearing-ocarina-dec28",
+  "style_tag": "positive-heartfelt-juxtaposition-helpful"
+ },
+ {
+  "slug": "zelda-details-trailer-dec28",
+  "lane": "zelda",
+  "topic": "zelda",
+  "topic_name": "Zelda",
+  "etype": "trailer",
+  "key": "zelda|trailer|details-trailer",
+  "title": "Small Details You Missed In The Legend Of Zelda Movie Trailer",
+  "h1": "Zelda new trailer: what we saw and where to watch",
+  "desc": "Small Details You Missed In The Legend Of Zelda Movie Trailer: the sources, a little Zelda history, and friendly tips for players.",
+  "lead": [
+   "AOL.com reported “Small Details You Missed In The Legend Of Zelda Movie Trailer” on 26 Dec 2026. Nintendo has not posted about it on its official channels yet, so the linked sources below are the place to read the details.",
+   "Zelda fans are talking about “Small Details You Missed In The Legend Of Zelda Movie Trailer”, reported by AOL.com on 26 Dec 2026. Every source is linked below, together with a little history and friendly tips."
+  ],
+  "quick": [
+   "What: Small Details You Missed In The Legend Of Zelda Movie Trailer (AOL.com).",
+   "Who is sharing it: 4 outlets.",
+   "First spotted: 26 Dec, 23:29 Oslo time.",
+   "Best next step: what we saw and where to watch, below."
+  ],
+  "limits": [
+   "Reported by AOL.com (4 outlets); awaiting direct confirmation on Nintendo's official page.",
+   "Verified 28 Dec 2026 (Europe/Oslo). Check your regional Nintendo eShop or official Nintendo page for local edition, patch, and release-window details before acting.",
+   "Details not stated in the linked primary source(s) below remain unconfirmed."
+  ],
+  "headlines": [
+   {
+    "title": "Small Details You Missed In The Legend Of Zelda Movie Trailer",
+    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOaVVCR2d6QXhzT25kMFNxRnNqXzdmb0VEZzNlQ2JwUFR4cFh1RlpfVktRWEw4XzdWajVmUUwzaGV2Q2k0RUJ0REtkYU13QXdPWEtweWQ0N3BNTXREZzNZMjRJVjBOajgtUE1LMDNTMEtQT0IzM2Eyd2llQjNBWUwwdlpUVQ?oc=5",
+    "outlet": "AOL.com",
+    "dt": "2026-12-26T22:29:56+00:00"
+   },
+   {
+    "title": "The Legend of Zelda movie: Breaking down everything seen in the first trailer",
+    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPWGpBY1NDZENrVThKWGc2NW5yalN0aGlKZF9SN205clRjb3YtUUxXMG45MVdkSTlFUmhZaF9Dc0dITERXVmxGaHZLcDdZSFJxelNrZlgzUFRNVVg1elRWMnRYR0tfcmd3bGpvcVd3N3ItbG9qUGs3U2cwa1hDMWNYU2NIaDZrYUJZckFUeEt3bzJFekZyT3dTLTcxODRES25CS3FiZnlCbzhMVjBJenZYNmFySTNUTElsYUE?oc=5",
+    "outlet": "Nintendo Wire",
+    "dt": "2026-12-28T18:33:43+00:00"
+   },
+   {
+    "title": "The Legend of Zelda Movie Trailer Out Now With Major Cast Revealed",
+    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQcWpUV0Y0V09KR0I3YzRtVVlvSzBPYnFsSFk5NWVOd0szeTdveUFESUllbUVCMTVwUFZ6cjNicnBFM0tlMjlCTG9xcG91ZFZKYS1laXg1SEFHOVB6TjN5UnlXaWhVYkh2eDJwQndrdmwzOThqdjZsUDlObXNBU0ItOUV1cll5WE96N05JMTlR?oc=5",
+    "outlet": "The Movie Blog",
+    "dt": "2026-12-28T16:04:04+00:00"
+   },
+   {
+    "title": "The Legend of Zelda Live-Action Movie Gets First Official Trailer, Adds More Cast Members",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSkQ5bDVfNlFaN2VaZ1NDZ2o2VWdzN3pRMkNtYVhUTnZDekVDR2M1UTRmOTFLb2l4Yy0tWTZ0LU04U3l0ZFdiRF9sQ3d0MFM1RnJpWDVlTF9PdEl3dzFMdWRkdHFxVERQVE1odzZDc3g2U3F5anNVa3kyU0FpVGYwX0xvMkx5VGZjelM5Zy03V0N3c211dExMZGFWMDhia0NZT1FSUzJpeUtIRngzSno3Wk9DOHk?oc=5",
+    "outlet": "Wazzuptechph",
+    "dt": "2026-12-28T05:24:23+00:00"
+   }
+  ],
+  "then_now": [
+   "In 1986 The Legend of Zelda opened a hand-drawn map of Hyrule on the Famicom Disk System, and the NES release came in that famous gold cartridge; today Breath of the Wild and Tears of the Kingdom have Nintendo Switch 2 Editions, so the same sense of wonder runs on the newest hardware.",
+   "Then, news like this travelled by magazine and playground chat. Now 4 outlets are sharing it within hours, and you can catch up in a minute right here."
+  ],
+  "tips": [
+   {
+    "h": "Watch on the official channel",
+    "p": "The full-quality version lives on Nintendo's official YouTube channel. Full screen and a pause button reveal lovely little details."
+   },
+   {
+    "h": "Look for the date and platform",
+    "p": "The last seconds of a trailer usually show the release window and the systems it is coming to."
+   },
+   {
+    "h": "Wishlist it",
+    "p": "Add the game to your Nintendo eShop wishlist once its page goes up, so it waits for you on launch day."
+   },
+   {
+    "h": "Share the moment",
+    "p": "Trailers are more fun together. Send it to the friend you play co-op with."
+   }
+  ],
+  "meaning": [
+   "A trailer is a promise of what is coming. It is the best time to learn the basics, so you are ready when the game arrives.",
+   "For Zelda fans it is a lovely reason to revisit a favourite, try something new, and share the moment with a friend."
+  ],
+  "play_today": [],
+  "faq": [
+   [
+    "What is trending in Zelda today?",
+    "AOL.com shares “Small Details You Missed In The Legend Of Zelda Movie Trailer”, and 4 outlets are covering it. Every source is linked on this page."
+   ],
+   [
+    "Where can I play Zelda games today?",
+    "Our series pages list where every game can be played on Nintendo Switch and Switch 2."
+   ],
+   [
+    "How do I follow Zelda news?",
+    "Subscribe to the Zelda trending RSS feed on this site, read Ray's weekly Switch 2 Sunday newsletter, and follow X @RRendalsvik for live reactions."
+   ]
+  ],
+  "video": null,
+  "tags": [
+   "Zelda",
+   "new trailer",
+   "Nintendo",
+   "Switch 2",
+   "trending"
+  ],
+  "created": "2026-12-28T19:18:32.840785+00:00",
+  "updated": "2026-12-28T19:18:32.840785+00:00",
+  "score": 71,
+  "peak_score": 71,
+  "short_url": "https://tinyurl.com/rr-zelda-details-trailer-dec28",
+  "style_tag": "positive-heartfelt-juxtaposition-helpful"
+ },
+ {
   "slug": "pokemon-downloaded-pokopia-dec28",
   "lane": "pokemon",
   "topic": "pokemon",
@@ -237,121 +590,6 @@
   "score": 71,
   "peak_score": 71,
   "short_url": "https://tinyurl.com/rr-zelda-exploring-mechanics",
-  "style_tag": "positive-heartfelt-juxtaposition-helpful"
- },
- {
-  "slug": "zelda-hearing-ocarina-dec28",
-  "lane": "zelda",
-  "topic": "zelda",
-  "topic_name": "Zelda",
-  "etype": "news",
-  "key": "zelda|news|hearing-ocarina",
-  "title": "Hearing The Legend of Zelda: Ocarina of Time's Saria's Song for the very first time made me want to live in Kokiri Forest",
-  "h1": "Zelda news: what it means and how to jump in",
-  "desc": "Hearing The Legend of Zelda: Ocarina of Time's Saria's Song for the very first time made me want to live in Kokiri Forest: explained kindly, with then and now, practical tips and what it means for players.",
-  "lead": [
-   "Hearing The Legend of Zelda: Ocarina of Time's Saria's Song for the very first time made me want to live in Kokiri Forest — reported by Eurogamer.net (28 Dec 2026). Reported by Eurogamer.net (5 outlets); awaiting direct confirmation on Nintendo's official page. Below: the concrete takeaway, practical next steps, and what is still unconfirmed.",
-   "Eurogamer.net reports “Hearing The Legend of Zelda: Ocarina of Time's Saria's Song for the very first time made me want to live in Kokiri Forest” (28 Dec 2026). Here is the proof-first breakdown for Zelda players: what is confirmed today, what to check next, and the caveats.",
-   "New Zelda update (28 Dec 2026): “Hearing The Legend of Zelda: Ocarina of Time's Saria's Song for the very first time made me want to live in Kokiri Forest” via Eurogamer.net. Key facts first, followed by what it means and how to jump in and open questions.",
-   "Zelda check-in (28 Dec 2026): Eurogamer.net shares “Hearing The Legend of Zelda: Ocarina of Time's Saria's Song for the very first time made me want to live in Kokiri Forest”. Confirmed details, practical steps for tonight, and what still needs official verification."
-  ],
-  "quick": [
-   "What: Hearing The Legend of Zelda: Ocarina of Time's Saria's Song for the very first time made me want to live in Kokiri Forest (Eurogamer.net).",
-   "Who is sharing it: 5 outlets.",
-   "First spotted: 26 Dec, 11:00 Oslo time.",
-   "Best next step: what it means and how to jump in, below."
-  ],
-  "limits": [
-   "Reported by Eurogamer.net (5 outlets); awaiting direct confirmation on Nintendo's official page.",
-   "Verified 28 Dec 2026 (Europe/Oslo). Check your regional Nintendo eShop or official Nintendo page for local edition, patch, and release-window details before acting.",
-   "Details not stated in the linked primary source(s) below remain unconfirmed."
-  ],
-  "headlines": [
-   {
-    "title": "Hearing The Legend of Zelda: Ocarina of Time's Saria's Song for the very first time made me want to live in Kokiri Forest",
-    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5WcVEtVjJRSXNCSU9ZZFpuOVQ5RjhfY1FabmJyNzkxNG5UT1dWMUlwR2g2TmJ2b2hncGRkQ1BQQVRWNTdYV083ZlRISm9kWnlqTUFJZnRSSU91LWRTYmczMWh0OUpXZ1dhQzd4UHF4MkxaWWRPNnVwczRURFE1U2s?oc=5",
-    "outlet": "Eurogamer.net",
-    "dt": "2026-12-26T10:00:00+00:00"
-   },
-   {
-    "title": "The Legend of Zelda: Ocarina of Time Remake",
-    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1WNm5ibmlWRWFoaW1aVVl3TTJ5aVhVaXFyOUpkaUppN0VyMHBxNktrYjlCQWFZZkpvWHZJOWFpX3VvYVRka2gxN24tMkpOcW9LSVBpVTFxdERidmFtZVk1NUY0bFo1MXJTaTFLTUVocDVvUnBDaFE?oc=5",
-    "outlet": "Polygon.com",
-    "dt": "2026-12-27T11:46:50+00:00"
-   },
-   {
-    "title": "With \"The Legend of Zelda: Ocarina of Time\", Nintendo revives one of the greatest games of all time",
-    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPMmttMzM4Nmg5LTJJM2Fxa01Md2JTWHpULXYzZlpLWm9yNFBmaENQNG56bjVOUi1yUV96MVc2dTV4SDBGVk5HVlNDd2ZVTEw0T2Y4YkZEa01TX1NlRnZ4bzJTYzA2cU5MX0YtUXBpOW9YLTdPaUU3ZUlmaTY1WFBsWU9uaEVmTFN6aUd2MHNvSUZ0MFFRU0xkODdJZE9nM2V4UzgxTlZua243ZFR2MGI2VmxObHpRaGVIWC0xVGNEaFpOV0NQS0ZIeHpCTkU3cVVFVmhZM0ZR?oc=5",
-    "outlet": "Le Temps",
-    "dt": "2026-12-27T08:11:41+00:00"
-   },
-   {
-    "title": "Zelda: Ocarina of Time amiibo rewards (Switch 2 remake)",
-    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxObFk2VTY5anoyV2ZDVEtrMWVHMkV1bmRNQ3JqVF9MOHkza3lINXRPZmQ2OEdQWUZ5YW1qM1pMLTk5MGp2NnlTUXE5cVpRbGdocldZVFdYOEJyblZxZlZCWGVGRF9xUUNvS2xZYnFDOElOeDZia2VUWkk2QzBXYTNwR3FlQTRnR1NCd1QwelpnM21vSEk?oc=5",
-    "outlet": "Nintendo Life",
-    "dt": "2026-12-26T20:56:46+00:00"
-   },
-   {
-    "title": "Zelda: Ocarina of Time Remake Gets a 4-Player Co-Op Mod!",
-    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOdllMUkpFSzRJZUY1T1ZhdUZjRjZOWm5RdHd4c1VwMHZ3dzZmY3Z2aGFwVWw2SW9nOVVNYlBjT2VrM3NUM2FuYmZaZ3l5SjhoOXZFaFZFMDZFd3FMMEtyeG5qWUFQR0xIbHBHLXJqOThjSTZxUWtKZXNLRGZBaHpxUjR5UzZLRW8?oc=5",
-    "outlet": "TechJuice",
-    "dt": "2026-12-26T15:29:45+00:00"
-   }
-  ],
-  "then_now": [
-   "In 1986 The Legend of Zelda opened a hand-drawn map of Hyrule on the Famicom Disk System, and the NES release came in that famous gold cartridge; today Breath of the Wild and Tears of the Kingdom have Nintendo Switch 2 Editions, so the same sense of wonder runs on the newest hardware.",
-   "Then, news like this travelled by magazine and playground chat. Now 5 outlets are sharing it within hours, and you can catch up in a minute right here."
-  ],
-  "tips": [
-   {
-    "h": "Read the original story",
-    "p": "Each headline on this page links straight to its source, so you get the details first-hand."
-   },
-   {
-    "h": "Follow the topic",
-    "p": "Subscribe to this lane's RSS feed and new stories land in your reader the moment they are explained here."
-   },
-   {
-    "h": "See where to play",
-    "p": "Our series pages show where each game can be played today on Nintendo Switch and Switch 2."
-   },
-   {
-    "h": "Talk about it live",
-    "p": "Ray reacts to Nintendo news live on X @RRendalsvik, and friendly questions are always welcome."
-   }
-  ],
-  "meaning": [
-   "Fresh news means more to look forward to. The headlines below link to every original source.",
-   "For Zelda fans it is a lovely reason to revisit a favourite, try something new, and share the moment with a friend."
-  ],
-  "play_today": [],
-  "faq": [
-   [
-    "What is trending in Zelda today?",
-    "Eurogamer.net shares “Hearing The Legend of Zelda: Ocarina of Time's Saria's Song for the very first time made me want to live in Kokiri Forest”, and 5 outlets are covering it. Every source is linked on this page."
-   ],
-   [
-    "Where can I play Zelda games today?",
-    "Our series pages list where every game can be played on Nintendo Switch and Switch 2."
-   ],
-   [
-    "How do I follow Zelda news?",
-    "Subscribe to the Zelda trending RSS feed on this site, read Ray's weekly Switch 2 Sunday newsletter, and follow X @RRendalsvik for live reactions."
-   ]
-  ],
-  "video": null,
-  "tags": [
-   "Zelda",
-   "news",
-   "Nintendo",
-   "Switch 2",
-   "trending"
-  ],
-  "created": "2026-12-28T07:10:22.689069+00:00",
-  "updated": "2026-12-28T07:10:22.689069+00:00",
-  "score": 57,
-  "peak_score": 57,
-  "short_url": "https://tinyurl.com/rr-zelda-hearing-ocarina-dec28",
   "style_tag": "positive-heartfelt-juxtaposition-helpful"
  },
  {
