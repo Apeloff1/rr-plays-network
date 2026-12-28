@@ -1,5 +1,580 @@
 [
  {
+  "slug": "zelda-hearing-ocarina-dec28",
+  "lane": "zelda",
+  "topic": "zelda",
+  "topic_name": "Zelda",
+  "etype": "news",
+  "key": "zelda|news|hearing-ocarina",
+  "title": "Hearing The Legend of Zelda: Ocarina of Time's Saria's Song for the very first time made me want to live in Kokiri Forest",
+  "h1": "Zelda news: what it means and how to jump in",
+  "desc": "Hearing The Legend of Zelda: Ocarina of Time's Saria's Song for the very first time made me want to live in Kokiri Forest: explained kindly, with then and now, practical tips and what it means for players.",
+  "lead": [
+   "Hearing The Legend of Zelda: Ocarina of Time's Saria's Song for the very first time made me want to live in Kokiri Forest — reported by Eurogamer.net (28 Dec 2026). Reported by Eurogamer.net (5 outlets); awaiting direct confirmation on Nintendo's official page. Below: the concrete takeaway, practical next steps, and what is still unconfirmed.",
+   "Eurogamer.net reports “Hearing The Legend of Zelda: Ocarina of Time's Saria's Song for the very first time made me want to live in Kokiri Forest” (28 Dec 2026). Here is the proof-first breakdown for Zelda players: what is confirmed today, what to check next, and the caveats.",
+   "New Zelda update (28 Dec 2026): “Hearing The Legend of Zelda: Ocarina of Time's Saria's Song for the very first time made me want to live in Kokiri Forest” via Eurogamer.net. Key facts first, followed by what it means and how to jump in and open questions.",
+   "Zelda check-in (28 Dec 2026): Eurogamer.net shares “Hearing The Legend of Zelda: Ocarina of Time's Saria's Song for the very first time made me want to live in Kokiri Forest”. Confirmed details, practical steps for tonight, and what still needs official verification."
+  ],
+  "quick": [
+   "What: Hearing The Legend of Zelda: Ocarina of Time's Saria's Song for the very first time made me want to live in Kokiri Forest (Eurogamer.net).",
+   "Who is sharing it: 5 outlets.",
+   "First spotted: 26 Dec, 11:00 Oslo time.",
+   "Best next step: what it means and how to jump in, below."
+  ],
+  "limits": [
+   "Reported by Eurogamer.net (5 outlets); awaiting direct confirmation on Nintendo's official page.",
+   "Verified 28 Dec 2026 (Europe/Oslo). Check your regional Nintendo eShop or official Nintendo page for local edition, patch, and release-window details before acting.",
+   "Details not stated in the linked primary source(s) below remain unconfirmed."
+  ],
+  "headlines": [
+   {
+    "title": "Hearing The Legend of Zelda: Ocarina of Time's Saria's Song for the very first time made me want to live in Kokiri Forest",
+    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5WcVEtVjJRSXNCSU9ZZFpuOVQ5RjhfY1FabmJyNzkxNG5UT1dWMUlwR2g2TmJ2b2hncGRkQ1BQQVRWNTdYV083ZlRISm9kWnlqTUFJZnRSSU91LWRTYmczMWh0OUpXZ1dhQzd4UHF4MkxaWWRPNnVwczRURFE1U2s?oc=5",
+    "outlet": "Eurogamer.net",
+    "dt": "2026-12-26T10:00:00+00:00"
+   },
+   {
+    "title": "The Legend of Zelda: Ocarina of Time Remake",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1WNm5ibmlWRWFoaW1aVVl3TTJ5aVhVaXFyOUpkaUppN0VyMHBxNktrYjlCQWFZZkpvWHZJOWFpX3VvYVRka2gxN24tMkpOcW9LSVBpVTFxdERidmFtZVk1NUY0bFo1MXJTaTFLTUVocDVvUnBDaFE?oc=5",
+    "outlet": "Polygon.com",
+    "dt": "2026-12-27T11:46:50+00:00"
+   },
+   {
+    "title": "With \"The Legend of Zelda: Ocarina of Time\", Nintendo revives one of the greatest games of all time",
+    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPMmttMzM4Nmg5LTJJM2Fxa01Md2JTWHpULXYzZlpLWm9yNFBmaENQNG56bjVOUi1yUV96MVc2dTV4SDBGVk5HVlNDd2ZVTEw0T2Y4YkZEa01TX1NlRnZ4bzJTYzA2cU5MX0YtUXBpOW9YLTdPaUU3ZUlmaTY1WFBsWU9uaEVmTFN6aUd2MHNvSUZ0MFFRU0xkODdJZE9nM2V4UzgxTlZua243ZFR2MGI2VmxObHpRaGVIWC0xVGNEaFpOV0NQS0ZIeHpCTkU3cVVFVmhZM0ZR?oc=5",
+    "outlet": "Le Temps",
+    "dt": "2026-12-27T08:11:41+00:00"
+   },
+   {
+    "title": "Zelda: Ocarina of Time amiibo rewards (Switch 2 remake)",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxObFk2VTY5anoyV2ZDVEtrMWVHMkV1bmRNQ3JqVF9MOHkza3lINXRPZmQ2OEdQWUZ5YW1qM1pMLTk5MGp2NnlTUXE5cVpRbGdocldZVFdYOEJyblZxZlZCWGVGRF9xUUNvS2xZYnFDOElOeDZia2VUWkk2QzBXYTNwR3FlQTRnR1NCd1QwelpnM21vSEk?oc=5",
+    "outlet": "Nintendo Life",
+    "dt": "2026-12-26T20:56:46+00:00"
+   },
+   {
+    "title": "Zelda: Ocarina of Time Remake Gets a 4-Player Co-Op Mod!",
+    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOdllMUkpFSzRJZUY1T1ZhdUZjRjZOWm5RdHd4c1VwMHZ3dzZmY3Z2aGFwVWw2SW9nOVVNYlBjT2VrM3NUM2FuYmZaZ3l5SjhoOXZFaFZFMDZFd3FMMEtyeG5qWUFQR0xIbHBHLXJqOThjSTZxUWtKZXNLRGZBaHpxUjR5UzZLRW8?oc=5",
+    "outlet": "TechJuice",
+    "dt": "2026-12-26T15:29:45+00:00"
+   }
+  ],
+  "then_now": [
+   "In 1986 The Legend of Zelda opened a hand-drawn map of Hyrule on the Famicom Disk System, and the NES release came in that famous gold cartridge; today Breath of the Wild and Tears of the Kingdom have Nintendo Switch 2 Editions, so the same sense of wonder runs on the newest hardware.",
+   "Then, news like this travelled by magazine and playground chat. Now 5 outlets are sharing it within hours, and you can catch up in a minute right here."
+  ],
+  "tips": [
+   {
+    "h": "Read the original story",
+    "p": "Each headline on this page links straight to its source, so you get the details first-hand."
+   },
+   {
+    "h": "Follow the topic",
+    "p": "Subscribe to this lane's RSS feed and new stories land in your reader the moment they are explained here."
+   },
+   {
+    "h": "See where to play",
+    "p": "Our series pages show where each game can be played today on Nintendo Switch and Switch 2."
+   },
+   {
+    "h": "Talk about it live",
+    "p": "Ray reacts to Nintendo news live on X @RRendalsvik, and friendly questions are always welcome."
+   }
+  ],
+  "meaning": [
+   "Fresh news means more to look forward to. The headlines below link to every original source.",
+   "For Zelda fans it is a lovely reason to revisit a favourite, try something new, and share the moment with a friend."
+  ],
+  "play_today": [],
+  "faq": [
+   [
+    "What is trending in Zelda today?",
+    "Eurogamer.net shares “Hearing The Legend of Zelda: Ocarina of Time's Saria's Song for the very first time made me want to live in Kokiri Forest”, and 5 outlets are covering it. Every source is linked on this page."
+   ],
+   [
+    "Where can I play Zelda games today?",
+    "Our series pages list where every game can be played on Nintendo Switch and Switch 2."
+   ],
+   [
+    "How do I follow Zelda news?",
+    "Subscribe to the Zelda trending RSS feed on this site, read Ray's weekly Switch 2 Sunday newsletter, and follow X @RRendalsvik for live reactions."
+   ]
+  ],
+  "video": null,
+  "tags": [
+   "Zelda",
+   "news",
+   "Nintendo",
+   "Switch 2",
+   "trending"
+  ],
+  "created": "2026-12-28T07:10:22.689069+00:00",
+  "updated": "2026-12-28T07:10:22.689069+00:00",
+  "score": 57,
+  "peak_score": 57,
+  "short_url": "https://tinyurl.com/rr-zelda-hearing-ocarina-dec28",
+  "style_tag": "positive-heartfelt-juxtaposition-helpful"
+ },
+ {
+  "slug": "zelda-exploring-mechanics-dec28",
+  "lane": "zelda",
+  "topic": "zelda",
+  "topic_name": "Zelda",
+  "etype": "trailer",
+  "key": "zelda|trailer|exploring-mechanics",
+  "title": "“Switch 2 Still Has a Lot of Untapped Potential” – Zelda Producer Eiji Aonuma Says He’s Exploring New Gameplay Mechanics for Future Games",
+  "h1": "Zelda new trailer: what we saw and where to watch",
+  "desc": "“Switch 2 Still Has a Lot of Untapped Potential” – Zelda Producer Eiji Aonuma Says He’s Exploring New Gameplay Mechanics for Future Games: explained kindly, with then and now, practical tips and what it means for players.",
+  "lead": [
+   "“Switch 2 Still Has a Lot of Untapped Potential” – Zelda Producer Eiji Aonuma Says He’s Exploring New Gameplay Mechanics for Future Games — reported by OtakuKart (28 Dec 2026). Reported by OtakuKart (4 outlets); awaiting direct confirmation on Nintendo's official page. Below: the concrete takeaway, practical next steps, and what is still unconfirmed.",
+   "OtakuKart reports ““Switch 2 Still Has a Lot of Untapped Potential” – Zelda Producer Eiji Aonuma Says He’s Exploring New Gameplay Mechanics for Future Games” (28 Dec 2026). Here is the proof-first breakdown for Zelda players: what is confirmed today, what to check next, and the caveats.",
+   "New Zelda update (28 Dec 2026): ““Switch 2 Still Has a Lot of Untapped Potential” – Zelda Producer Eiji Aonuma Says He’s Exploring New Gameplay Mechanics for Future Games” via OtakuKart. Key facts first, followed by what we saw and where to watch and open questions.",
+   "Zelda check-in (28 Dec 2026): OtakuKart shares ““Switch 2 Still Has a Lot of Untapped Potential” – Zelda Producer Eiji Aonuma Says He’s Exploring New Gameplay Mechanics for Future Games”. Confirmed details, practical steps for tonight, and what still needs official verification."
+  ],
+  "quick": [
+   "What: “Switch 2 Still Has a Lot of Untapped Potential” – Zelda Producer Eiji Aonuma Says He’s Exploring New Gameplay Mechanics for Future Games (OtakuKart).",
+   "Who is sharing it: 4 outlets.",
+   "First spotted: 26 Dec, 12:25 Oslo time.",
+   "Best next step: what we saw and where to watch, below."
+  ],
+  "limits": [
+   "Reported by OtakuKart (4 outlets); awaiting direct confirmation on Nintendo's official page.",
+   "Verified 28 Dec 2026 (Europe/Oslo). Check your regional Nintendo eShop or official Nintendo page for local edition, patch, and release-window details before acting.",
+   "Details not stated in the linked primary source(s) below remain unconfirmed."
+  ],
+  "headlines": [
+   {
+    "title": "“Switch 2 Still Has a Lot of Untapped Potential” – Zelda Producer Eiji Aonuma Says He’s Exploring New Gameplay Mechanics for Future Games",
+    "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOV2dRblJScmg3dXlVZEM0WlM2TjZVcFpkUTFBaWE5dGtlclRGdzE1ZFUyWTI1cEcwbEw2d3J4LVdER3hmdm5nLWdXYUdUcWZXM2g0VjdnY3JDTFA3NFNrb2liNVp1WDk2alRLRDVpWENBd1FnVXBNTVMxV0tXZk5WbXZ1cmtycWZ2VUN5S1hpWjdveWNjckdHRUwyYWc4VU5yRF9VVU1fd2lrcjMxTW4tbUh3Nk9rWDgtWTVvU2RIN1k0aDhoU0tGUzlHUXNQRlhGNXozaFRicW5oM19rQ0lMd2V1MEhHZ0M0UVNr?oc=5",
+    "outlet": "OtakuKart",
+    "dt": "2026-12-26T11:25:07+00:00"
+   },
+   {
+    "title": "Zelda Producer Aonuma Says Switch 2 Still Has Untapped Potential",
+    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBvcC1tVTdFdUR3QV9HTW1SNXdnM3R3QmlOcG5lOEIxY0ZTREdjTS0yN2dQZEhVekNiS1FodTNyYTh2eDRNSmZSU2dZV3BvazlNNTdSNEhNUUx4VnZoYXUtQ01DLS1xR0R5VFhKMG9JdjFiMUMtSFZlTjdaQQ?oc=5",
+    "outlet": "Happy Gamer",
+    "dt": "2026-12-28T03:33:07+00:00"
+   },
+   {
+    "title": "Zelda Producer Eiji Aonuma Says Switch 2 \"Still Has A Lot Of Untapped Potential\"",
+    "link": "https://www.nintendolife.com/news/2026/12/zelda-producer-eiji-aonuma-says-switch-2-still-has-a-lot-of-untapped-potential",
+    "outlet": "Nintendo Life",
+    "dt": "2026-12-27T06:00:00+00:00"
+   },
+   {
+    "title": "Future \"The Legend of Zelda\" Games Will Fully Unlock Nintendo Switch 2’s Potential, Franchise Producer Says",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNQk9oU0d3UzM4bEJKRnZmalJUZUFjRUkzN3lIYlVIZ2J0cVhnaFcwV3BaUnd2aFU5NGk4SUpseEhtWXhVMWtHTC1sOExOX1NkNjh1bUg1QUdaUlRDcnV6VGc4X1QxMnJOZi0tdUdMUThESlBJRWVsZ1VxWjFuTXVLOFd3Q2sxRF9ES3BUM1VqU18zT0dCVGFPam52aHdNU2Z2a3VKT3F3SdIBrAFBVV95cUxPMWQ4ZEhSaWdwRkhDemNtLUF5ZW1QTDVrNWlqRlFRSjFCOTZTSGthLVVUek9Wa0lScWE1TU9yc21sWHVTWWg1ZVl2Ul9oeUJnOFZJLWN4LV9LZ1FBblpYdGpaUVZOMlZqODByQTFyTkYxQTdjZXM4SGh5MUNqeUp5ZERSWGpmaXNhMGxIYWNMb0QxaTBmYndvaXVSRFBSRS1GMTdWSHA5b3pwdDVG?oc=5",
+    "outlet": "Mezha",
+    "dt": "2026-12-26T16:55:00+00:00"
+   }
+  ],
+  "then_now": [
+   "In 1986 The Legend of Zelda opened a hand-drawn map of Hyrule on the Famicom Disk System, and the NES release came in that famous gold cartridge; today Breath of the Wild and Tears of the Kingdom have Nintendo Switch 2 Editions, so the same sense of wonder runs on the newest hardware.",
+   "Then, we waited for the next magazine. Now the news reaches every player at once, and 4 outlets are already sharing this one."
+  ],
+  "tips": [
+   {
+    "h": "Watch on the official channel",
+    "p": "The full-quality version lives on Nintendo's official YouTube channel. Full screen and a pause button reveal lovely little details."
+   },
+   {
+    "h": "Look for the date and platform",
+    "p": "The last seconds of a trailer usually show the release window and the systems it is coming to."
+   },
+   {
+    "h": "Wishlist it",
+    "p": "Add the game to your Nintendo eShop wishlist once its page goes up, so it waits for you on launch day."
+   },
+   {
+    "h": "Share the moment",
+    "p": "Trailers are more fun together. Send it to the friend you play co-op with."
+   }
+  ],
+  "meaning": [
+   "A trailer is a promise of what is coming. It is the best time to learn the basics, so you are ready when the game arrives.",
+   "For Zelda fans it is a lovely reason to revisit a favourite, try something new, and share the moment with a friend."
+  ],
+  "play_today": [],
+  "faq": [
+   [
+    "What is trending in Zelda today?",
+    "OtakuKart shares ““Switch 2 Still Has a Lot of Untapped Potential” – Zelda Producer Eiji Aonuma Says He’s Exploring New Gameplay Mechanics for Future Games”, and 4 outlets are covering it. Every source is linked on this page."
+   ],
+   [
+    "Where can I play Zelda games today?",
+    "Our series pages list where every game can be played on Nintendo Switch and Switch 2."
+   ],
+   [
+    "How do I follow Zelda news?",
+    "Subscribe to the Zelda trending RSS feed on this site, read Ray's weekly Switch 2 Sunday newsletter, and follow X @RRendalsvik for live reactions."
+   ]
+  ],
+  "video": null,
+  "tags": [
+   "Zelda",
+   "new trailer",
+   "Nintendo",
+   "Switch 2",
+   "trending"
+  ],
+  "created": "2026-12-28T06:31:21.373322+00:00",
+  "updated": "2026-12-28T06:31:21.373322+00:00",
+  "score": 71,
+  "peak_score": 71,
+  "short_url": "https://tinyurl.com/rr-zelda-exploring-mechanics",
+  "style_tag": "positive-heartfelt-juxtaposition-helpful"
+ },
+ {
+  "slug": "pokemon-prerelease-evolution-dec28",
+  "lane": "pokemon",
+  "topic": "pokemon",
+  "topic_name": "Pokémon",
+  "etype": "news",
+  "key": "pokemon|news|prerelease-evolution",
+  "title": "Play at a Pokémon TCG: Mega Evolution—Flowing Fists Prerelease Event",
+  "h1": "Pokémon news: what it means and how to jump in",
+  "desc": "Play at a Pokémon TCG: Mega Evolution—Flowing Fists Prerelease Event: the sources, a little Pokémon history, and friendly tips for players.",
+  "lead": [
+   "Pokemon.com has shared “Play at a Pokémon TCG: Mega Evolution—Flowing Fists Prerelease Event” (28 Dec 2026). It comes from an official Nintendo source, and every source for this story is linked below.",
+   "Good news for Pokémon fans: “Play at a Pokémon TCG: Mega Evolution—Flowing Fists Prerelease Event”, shared by Pokemon.com on 28 Dec 2026. Below you will find the sources, a little history, and friendly tips for enjoying it."
+  ],
+  "quick": [
+   "What: Play at a Pokémon TCG: Mega Evolution—Flowing Fists Prerelease Event (Pokemon.com).",
+   "Who is sharing it: 2 outlets, including an official Nintendo source.",
+   "First spotted: 28 Dec, 17:12 Oslo time.",
+   "Best next step: what it means and how to jump in, below."
+  ],
+  "limits": [
+   "Confirmed on an official Nintendo source.",
+   "Verified 28 Dec 2026 (Europe/Oslo). Check your regional Nintendo eShop or official Nintendo page for local edition, patch, and release-window details before acting.",
+   "Details not stated in the linked primary source(s) below remain unconfirmed."
+  ],
+  "headlines": [
+   {
+    "title": "Play at a Pokémon TCG: Mega Evolution—Flowing Fists Prerelease Event",
+    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPUlZqTnBJY1JaUTlyeUktZURObE1sOEhnNm1mWWFteEJXeTV0YTFuUlNIMzk3eS1vQTJmdmJzXzUzQWlVS1dGaTFWY1QwNmpLdm8tTHdieVdIaUFrNmN2TXBBTG5SeGpNa2gxZ1dCaUJJaFB2b0JvRzFhZWlDcXc4ZDlOc3htY1hXWENmV0JaWGRPOERoWDU0bTRWMWxxczlH?oc=5",
+    "outlet": "Pokemon.com",
+    "dt": "2026-12-28T16:12:21+00:00"
+   },
+   {
+    "title": "Pokémon Flowing Fists Prerelease Promos Revealed, Featuring Kanto Originals",
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOajdzS29TRWhtMkxnNXlIWUMyd2JiaDY0ZC1rbFNkdkhvbnJkdUpBVklFbVE3MjVRZzJ2ZlhIaUh5WER2Nnk2VnlvdzZ3bHVjVXdRd25BOTdoRThvckl6dTNydm5xbnFsS2xFNTA1YW5MZTluc1dtWXBCUEFxUVd0UVE4QU9NUGZVU0J1Rkh6ZTVvUHVQZUNNU2x3eEs2LUkxZEpRQTZIdFBzU1Y3ejFhd2V6TGItRzg?oc=5",
+    "outlet": "Joseph Writer Anderson",
+    "dt": "2026-12-28T17:05:00+00:00"
+   }
+  ],
+  "then_now": [
+   "In 1996, Pokémon Red and Blue arrived on Game Boy. Today, Play at a Pokémon TCG: Mega Evolution—Flowing Fists Prerelease Event carries the same spark. A small start and a big family, and both are loved.",
+   "Then, news like this travelled by magazine and playground chat. Now 2 outlets are sharing it within hours, and you can catch up in a minute right here.",
+   "Want to feel the then and the now yourself? Pokémon Café Mix (2020) is playable today: Native Nintendo Switch release."
+  ],
+  "tips": [
+   {
+    "h": "Read the original story",
+    "p": "Each headline on this page links straight to its source, so you get the details first-hand."
+   },
+   {
+    "h": "Follow the topic",
+    "p": "Subscribe to this lane's RSS feed and new stories land in your reader the moment they are explained here."
+   },
+   {
+    "h": "See where to play",
+    "p": "Our series pages show where each game can be played today on Nintendo Switch and Switch 2."
+   },
+   {
+    "h": "Talk about it live",
+    "p": "Ray reacts to Nintendo news live on X @RRendalsvik, and friendly questions are always welcome."
+   }
+  ],
+  "meaning": [
+   "Fresh news means more to look forward to. The headlines below link to every original source.",
+   "For Pokémon fans it is a lovely reason to revisit a favourite, try something new, and share the moment with a friend."
+  ],
+  "play_today": [
+   {
+    "fr": "pokemon",
+    "slug": "pokemon-yellow",
+    "title": "Pokémon Yellow",
+    "year": 1998,
+    "why": "First released in 1998 on Game Boy, Pokémon Yellow brings a role-playing adventure full of Pokémon charm. Developed…"
+   },
+   {
+    "fr": "pokemon",
+    "slug": "pokemon-legends-z-a",
+    "title": "Pokémon Legends: Z-A",
+    "year": 2025,
+    "why": "Step into Pokémon Legends: Z-A, a role-playing adventure from Game Freak first released in 2025 on Nintendo Switch…"
+   },
+   {
+    "fr": "pokemon",
+    "slug": "pokemon-champions",
+    "title": "Pokémon Champions",
+    "year": 2026,
+    "why": "Pokémon Champions is a strategy game from The Pokémon Works, first released in 2026 on Nintendo Switch. It is a…"
+   },
+   {
+    "fr": "pokemon",
+    "slug": "pokemon-pokopia",
+    "title": "Pokémon Pokopia",
+    "year": 2026,
+    "why": "Pokémon Pokopia is a simulation game developed by Game Freak and first released in 2026 on Nintendo Switch 2. It…"
+   }
+  ],
+  "faq": [
+   [
+    "What is trending in Pokémon today?",
+    "Pokemon.com shares “Play at a Pokémon TCG: Mega Evolution—Flowing Fists Prerelease Event”, and 2 outlets are covering it. Every source is linked on this page."
+   ],
+   [
+    "Where can I play Pokémon games today?",
+    "Pokémon Pokopia is a lovely pick: Native Nintendo Switch 2 release. Our series pages list where every game can be played on Nintendo Switch and Switch 2."
+   ],
+   [
+    "How do I follow Pokémon news?",
+    "Subscribe to the Pokémon trending RSS feed on this site, read Ray's weekly Switch 2 Sunday newsletter, and follow X @RRendalsvik for live reactions."
+   ]
+  ],
+  "video": null,
+  "tags": [
+   "Pokémon",
+   "news",
+   "Nintendo",
+   "Switch 2",
+   "trending"
+  ],
+  "created": "2026-12-28T17:45:37.996340+00:00",
+  "updated": "2026-12-28T17:45:37.996340+00:00",
+  "score": 63,
+  "peak_score": 63,
+  "short_url": "https://tinyurl.com/rr-pokemon-prerelease-dec28",
+  "style_tag": "positive-heartfelt-juxtaposition-helpful"
+ },
+ {
+  "slug": "zelda-ocarina-player-dec28",
+  "lane": "zelda",
+  "topic": "zelda",
+  "topic_name": "Zelda",
+  "etype": "trailer",
+  "key": "zelda|trailer|ocarina-player",
+  "title": "Zelda: Ocarina of Time Remake Gets a 4-Player Co-Op Mod!",
+  "h1": "Zelda new trailer: what we saw and where to watch",
+  "desc": "Zelda: Ocarina of Time Remake Gets a 4-Player Co-Op Mod!: the sources, a little Zelda history, and friendly tips for players.",
+  "lead": [
+   "TechJuice reported “Zelda: Ocarina of Time Remake Gets a 4-Player Co-Op Mod!” on 26 Dec 2026. Nintendo has not posted about it on its official channels yet, so the linked sources below are the place to read the details.",
+   "Zelda fans are talking about “Zelda: Ocarina of Time Remake Gets a 4-Player Co-Op Mod!”, reported by TechJuice on 26 Dec 2026. Every source is linked below, together with a little history and friendly tips."
+  ],
+  "quick": [
+   "What: Zelda: Ocarina of Time Remake Gets a 4-Player Co-Op Mod! (TechJuice).",
+   "Who is sharing it: 9 outlets.",
+   "First spotted: 26 Dec, 16:29 Oslo time.",
+   "Best next step: what we saw and where to watch, below."
+  ],
+  "limits": [
+   "Reported by TechJuice (9 outlets); awaiting direct confirmation on Nintendo's official page.",
+   "Verified 28 Dec 2026 (Europe/Oslo). Check your regional Nintendo eShop or official Nintendo page for local edition, patch, and release-window details before acting.",
+   "Details not stated in the linked primary source(s) below remain unconfirmed."
+  ],
+  "headlines": [
+   {
+    "title": "Zelda: Ocarina of Time Remake Gets a 4-Player Co-Op Mod!",
+    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOdllMUkpFSzRJZUY1T1ZhdUZjRjZOWm5RdHd4c1VwMHZ3dzZmY3Z2aGFwVWw2SW9nOVVNYlBjT2VrM3NUM2FuYmZaZ3l5SjhoOXZFaFZFMDZFd3FMMEtyeG5qWUFQR0xIbHBHLXJqOThjSTZxUWtKZXNLRGZBaHpxUjR5UzZLRW8?oc=5",
+    "outlet": "TechJuice",
+    "dt": "2026-12-26T15:29:45+00:00"
+   },
+   {
+    "title": "Zelda: Ocarina of Time Remake Players Discover a Hidden Hyrule Castle Gate Shortcut That Costs Just 10 Rupees",
+    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQeGozbTFsSVRVWXBHanMzYWVPSHJfUUVud3RRYXg3NU5jOGZ5TFo2TXB3Y0hFSzVYVTJnYnZhU2VBc1lFekRicWh2R0ZnZWpnQjdaRXZUM0RXRXlXcjl0Yjc5N25XMUpyb2lkU0hteWRLUE9WTjFNcEVpbG5zTHNFTlVXWjZ1Mmt6WmRLR2p3OVNMY3NrVlNZNENDRjgyTjFwcjhzNDVENzJHcWxpeldKZkJaWURSVXZDUXhZSmFCM1pvR05tbzBZRVMtaw?oc=5",
+    "outlet": "OtakuKart",
+    "dt": "2026-12-28T12:26:11+00:00"
+   },
+   {
+    "title": "The Legend of Zelda: Ocarina of Time Remake",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1WNm5ibmlWRWFoaW1aVVl3TTJ5aVhVaXFyOUpkaUppN0VyMHBxNktrYjlCQWFZZkpvWHZJOWFpX3VvYVRka2gxN24tMkpOcW9LSVBpVTFxdERidmFtZVk1NUY0bFo1MXJTaTFLTUVocDVvUnBDaFE?oc=5",
+    "outlet": "Polygon.com",
+    "dt": "2026-12-28T11:48:24+00:00"
+   },
+   {
+    "title": "Save $10 on preorders for Nintendo's 'The Legend of Zelda: Ocarina of Time' remake",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNa3VNclFaX1VpR0hudGFDbE5wRVBBaEFscVpGeGdGSjFyMVBjYjZGOEJyN1ViSDlHSUpHbHRsYUpQTDBSVEVhMzdZc0lyTW9mc2ZucnU1d3Q1VW93NGJjR3JZUUpVSzNCUU11RU1tbDdvTGFnTDd3OFNpZXZPOVVmRzhoYjR2cXN3NlM3NHRTMElmSkR4WEdhVDc0QzhzQXVPUHE5czVZM28?oc=5",
+    "outlet": "Mashable",
+    "dt": "2026-12-28T08:07:51+00:00"
+   },
+   {
+    "title": "All Great Fairy Fountain locations in Zelda: Ocarina of Time (Switch 2)",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQbVZDMVlLWC11Q1FzcW94MUdVNTR2OFJfTnE1MDZPRjkwZmRUUEhJcnk2RkNlWGJ4VXFaTHQwUVJrdE10U1RxejRhWjdQMVJJdWxXMm96YUJucUdONklWUndHYzdZVWs4UXRjMnFqaTJNd0M2MWtRTjJsSTlQaFlSVVNpbVhrbXVBVmxQZkdfUzNlcFBZVXd1emQ3LUtpVEpnTENj?oc=5",
+    "outlet": "Nintendo Life",
+    "dt": "2026-12-27T12:44:45+00:00"
+   },
+   {
+    "title": "Zelda: Ocarina Of Time Remake Amiibo Masks Will Arrive In 2027",
+    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE45dFE2bnNiblR5c1BNZ1NHNTBNbU9Nc3NDQVEtWmRObTJlQ3o1cDdpRnUyZXRVRVRLMWxyMGN3emNpTkp4U3l2OWFEUE11dG10b2hJRW5WSlRmclFzeTBCRFVib3BCSE9DQ2NhM2hNeDV3YkU?oc=5",
+    "outlet": "ScreenRant",
+    "dt": "2026-12-27T10:00:17+00:00"
+   },
+   {
+    "title": "Zelda producer Eiji Aonuma’s Switch 2 tease came before Ocarina of Time was out",
+    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPcEhVSlpXZ0hTV3YtbjRQOW0tcmdEcXpKSm50WW5VTy05TWpsMVBTM0JlMEtLMmFnUWZqWjFtZ3ZHNHh2ZDJTTzVtc01KSjhmTm5sMWQxRDJZU2pUR1EyZUQ5aHI0OG5ncUx0Qmd6cTJJMlk1bDlnZHV4MFJFRW5oWU43WW44SzhTMTJlaV9LcXlXd214b2dURVdVdVl3MkJ1VVVpcg?oc=5",
+    "outlet": "Martin Cid Magazine",
+    "dt": "2026-12-27T09:44:56+00:00"
+   },
+   {
+    "title": "Zelda: Ocarina of Time Remake Gives ‘Wise Owl’ a Major Glow-Up",
+    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOOEdJaXQxekNoaXI5M1Z6YklyZHFMWFdoSTRiTWczaHRxRzFGZVNPT2lhVDR0c3BGUDU0amZXX2JROUI3cGl2RVY3OEhKR3pUZmJJaG5jdlJ0dFBYZnlpOE93Si1tTzFLYUw4ZjFoLWlZX0ptWnc0d2FUb1FYZFZDYy1JZkt3YXVvb1QzaGhR?oc=5",
+    "outlet": "TechJuice",
+    "dt": "2026-12-27T08:37:36+00:00"
+   }
+  ],
+  "then_now": [
+   "In 1986 The Legend of Zelda opened a hand-drawn map of Hyrule on the Famicom Disk System, and the NES release came in that famous gold cartridge; today Breath of the Wild and Tears of the Kingdom have Nintendo Switch 2 Editions, so the same sense of wonder runs on the newest hardware.",
+   "Then, news like this travelled by magazine and playground chat. Now 9 outlets are sharing it within hours, and you can catch up in a minute right here."
+  ],
+  "tips": [
+   {
+    "h": "Watch on the official channel",
+    "p": "The full-quality version lives on Nintendo's official YouTube channel. Full screen and a pause button reveal lovely little details."
+   },
+   {
+    "h": "Look for the date and platform",
+    "p": "The last seconds of a trailer usually show the release window and the systems it is coming to."
+   },
+   {
+    "h": "Wishlist it",
+    "p": "Add the game to your Nintendo eShop wishlist once its page goes up, so it waits for you on launch day."
+   },
+   {
+    "h": "Share the moment",
+    "p": "Trailers are more fun together. Send it to the friend you play co-op with."
+   }
+  ],
+  "meaning": [
+   "A trailer is a promise of what is coming. It is the best time to learn the basics, so you are ready when the game arrives.",
+   "For Zelda fans it is a lovely reason to revisit a favourite, try something new, and share the moment with a friend."
+  ],
+  "play_today": [],
+  "faq": [
+   [
+    "What is trending in Zelda today?",
+    "TechJuice shares “Zelda: Ocarina of Time Remake Gets a 4-Player Co-Op Mod!”, and 9 outlets are covering it. Every source is linked on this page."
+   ],
+   [
+    "Where can I play Zelda games today?",
+    "Our series pages list where every game can be played on Nintendo Switch and Switch 2."
+   ],
+   [
+    "How do I follow Zelda news?",
+    "Subscribe to the Zelda trending RSS feed on this site, read Ray's weekly Switch 2 Sunday newsletter, and follow X @RRendalsvik for live reactions."
+   ]
+  ],
+  "video": null,
+  "tags": [
+   "Zelda",
+   "new trailer",
+   "Nintendo",
+   "Switch 2",
+   "trending"
+  ],
+  "created": "2026-12-28T13:40:23.500813+00:00",
+  "updated": "2026-12-28T13:40:23.500813+00:00",
+  "score": 84,
+  "peak_score": 84,
+  "short_url": "https://tinyurl.com/rr-zelda-ocarina-player-dec28",
+  "style_tag": "positive-heartfelt-juxtaposition-helpful"
+ },
+ {
+  "slug": "zelda-franchises-action-dec28",
+  "lane": "zelda",
+  "topic": "zelda",
+  "topic_name": "Zelda",
+  "etype": "trailer",
+  "key": "zelda|trailer|franchises-action",
+  "title": "4 Nintendo Franchises That Need Live-Action Movies After Legend of Zelda",
+  "h1": "Zelda new trailer: what we saw and where to watch",
+  "desc": "4 Nintendo Franchises That Need Live-Action Movies After Legend of Zelda: the sources, a little Zelda history, and friendly tips for players.",
+  "lead": [
+   "ComicBook.com reported “4 Nintendo Franchises That Need Live-Action Movies After Legend of Zelda” on 26 Dec 2026. Nintendo has not posted about it on its official channels yet, so the linked sources below are the place to read the details.",
+   "Zelda fans are talking about “4 Nintendo Franchises That Need Live-Action Movies After Legend of Zelda”, reported by ComicBook.com on 26 Dec 2026. Every source is linked below, together with a little history and friendly tips."
+  ],
+  "quick": [
+   "What: 4 Nintendo Franchises That Need Live-Action Movies After Legend of Zelda (ComicBook.com).",
+   "Who is sharing it: 2 outlets.",
+   "First spotted: 26 Dec, 17:47 Oslo time.",
+   "Best next step: what we saw and where to watch, below."
+  ],
+  "limits": [
+   "Reported by ComicBook.com (2 outlets); awaiting direct confirmation on Nintendo's official page.",
+   "Verified 28 Dec 2026 (Europe/Oslo). Check your regional Nintendo eShop or official Nintendo page for local edition, patch, and release-window details before acting.",
+   "Details not stated in the linked primary source(s) below remain unconfirmed."
+  ],
+  "headlines": [
+   {
+    "title": "4 Nintendo Franchises That Need Live-Action Movies After Legend of Zelda",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMkFwNkduQVZHSWhSX0RHZHQ0RkR3R3kzTUZ1Ul9hNFZPMmdEdkhkdEJCNVpHOU56T0lXbzkxNzZfcTZsQ25NMnRXOF9HRXItU2tCOHlfbG1TQTkxTWFxQjM1UVRJalpsTlB5dnJ5OGtlTmtNQ3BfcmZxcE9qYzhNUEstcnp2eHcyNnVWZm5kSWQwLUlwSzBsTGFVclRUU2pUcHRrWlhTOFBJVms?oc=5",
+    "outlet": "ComicBook.com",
+    "dt": "2026-12-26T16:47:00+00:00"
+   },
+   {
+    "title": "The Legend of Zelda Live-Action Movie Gets First Official Trailer, Adds More Cast Members",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSkQ5bDVfNlFaN2VaZ1NDZ2o2VWdzN3pRMkNtYVhUTnZDekVDR2M1UTRmOTFLb2l4Yy0tWTZ0LU04U3l0ZFdiRF9sQ3d0MFM1RnJpWDVlTF9PdEl3dzFMdWRkdHFxVERQVE1odzZDc3g2U3F5anNVa3kyU0FpVGYwX0xvMkx5VGZjelM5Zy03V0N3c211dExMZGFWMDhia0NZT1FSUzJpeUtIRngzSno3Wk9DOHk?oc=5",
+    "outlet": "Wazzuptechph",
+    "dt": "2026-12-28T05:24:23+00:00"
+   }
+  ],
+  "then_now": [
+   "In 1986 The Legend of Zelda opened a hand-drawn map of Hyrule on the Famicom Disk System, and the NES release came in that famous gold cartridge; today Breath of the Wild and Tears of the Kingdom have Nintendo Switch 2 Editions, so the same sense of wonder runs on the newest hardware.",
+   "Then, a single screenshot could keep a whole school talking for a week. Now the whole community is sharing this story together, across 2 outlets."
+  ],
+  "tips": [
+   {
+    "h": "Watch on the official channel",
+    "p": "The full-quality version lives on Nintendo's official YouTube channel. Full screen and a pause button reveal lovely little details."
+   },
+   {
+    "h": "Look for the date and platform",
+    "p": "The last seconds of a trailer usually show the release window and the systems it is coming to."
+   },
+   {
+    "h": "Wishlist it",
+    "p": "Add the game to your Nintendo eShop wishlist once its page goes up, so it waits for you on launch day."
+   },
+   {
+    "h": "Share the moment",
+    "p": "Trailers are more fun together. Send it to the friend you play co-op with."
+   }
+  ],
+  "meaning": [
+   "A trailer is a promise of what is coming. It is the best time to learn the basics, so you are ready when the game arrives.",
+   "For Zelda fans it is a lovely reason to revisit a favourite, try something new, and share the moment with a friend."
+  ],
+  "play_today": [],
+  "faq": [
+   [
+    "What is trending in Zelda today?",
+    "ComicBook.com shares “4 Nintendo Franchises That Need Live-Action Movies After Legend of Zelda”, and 2 outlets are covering it. Every source is linked on this page."
+   ],
+   [
+    "Where can I play Zelda games today?",
+    "Our series pages list where every game can be played on Nintendo Switch and Switch 2."
+   ],
+   [
+    "How do I follow Zelda news?",
+    "Subscribe to the Zelda trending RSS feed on this site, read Ray's weekly Switch 2 Sunday newsletter, and follow X @RRendalsvik for live reactions."
+   ]
+  ],
+  "video": null,
+  "tags": [
+   "Zelda",
+   "new trailer",
+   "Nintendo",
+   "Switch 2",
+   "trending"
+  ],
+  "created": "2026-12-28T13:40:23.500813+00:00",
+  "updated": "2026-12-28T13:40:23.500813+00:00",
+  "score": 55,
+  "peak_score": 55,
+  "short_url": "https://tinyurl.com/rr-zelda-franchises-action",
+  "style_tag": "positive-heartfelt-juxtaposition-helpful"
+ },
+ {
   "slug": "switch-2-suggesting-accessory-dec28",
   "lane": "switch-2",
   "topic": "switch-2",
@@ -231,232 +806,6 @@
   "score": 57,
   "peak_score": 57,
   "short_url": "https://tinyurl.com/rr-mario-credits-seconds-dec28",
-  "style_tag": "positive-heartfelt-juxtaposition-helpful"
- },
- {
-  "slug": "zelda-franchises-action-dec28",
-  "lane": "zelda",
-  "topic": "zelda",
-  "topic_name": "Zelda",
-  "etype": "trailer",
-  "key": "zelda|trailer|franchises-action",
-  "title": "4 Nintendo Franchises That Need Live-Action Movies After Legend of Zelda",
-  "h1": "Zelda new trailer: what we saw and where to watch",
-  "desc": "4 Nintendo Franchises That Need Live-Action Movies After Legend of Zelda: the sources, a little Zelda history, and friendly tips for players.",
-  "lead": [
-   "ComicBook.com reported “4 Nintendo Franchises That Need Live-Action Movies After Legend of Zelda” on 26 Dec 2026. Nintendo has not posted about it on its official channels yet, so the linked sources below are the place to read the details.",
-   "Zelda fans are talking about “4 Nintendo Franchises That Need Live-Action Movies After Legend of Zelda”, reported by ComicBook.com on 26 Dec 2026. Every source is linked below, together with a little history and friendly tips."
-  ],
-  "quick": [
-   "What: 4 Nintendo Franchises That Need Live-Action Movies After Legend of Zelda (ComicBook.com).",
-   "Who is sharing it: 2 outlets.",
-   "First spotted: 26 Dec, 17:47 Oslo time.",
-   "Best next step: what we saw and where to watch, below."
-  ],
-  "limits": [
-   "Reported by ComicBook.com (2 outlets); awaiting direct confirmation on Nintendo's official page.",
-   "Verified 28 Dec 2026 (Europe/Oslo). Check your regional Nintendo eShop or official Nintendo page for local edition, patch, and release-window details before acting.",
-   "Details not stated in the linked primary source(s) below remain unconfirmed."
-  ],
-  "headlines": [
-   {
-    "title": "4 Nintendo Franchises That Need Live-Action Movies After Legend of Zelda",
-    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMkFwNkduQVZHSWhSX0RHZHQ0RkR3R3kzTUZ1Ul9hNFZPMmdEdkhkdEJCNVpHOU56T0lXbzkxNzZfcTZsQ25NMnRXOF9HRXItU2tCOHlfbG1TQTkxTWFxQjM1UVRJalpsTlB5dnJ5OGtlTmtNQ3BfcmZxcE9qYzhNUEstcnp2eHcyNnVWZm5kSWQwLUlwSzBsTGFVclRUU2pUcHRrWlhTOFBJVms?oc=5",
-    "outlet": "ComicBook.com",
-    "dt": "2026-12-26T16:47:00+00:00"
-   },
-   {
-    "title": "The Legend of Zelda Live-Action Movie Gets First Official Trailer, Adds More Cast Members",
-    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSkQ5bDVfNlFaN2VaZ1NDZ2o2VWdzN3pRMkNtYVhUTnZDekVDR2M1UTRmOTFLb2l4Yy0tWTZ0LU04U3l0ZFdiRF9sQ3d0MFM1RnJpWDVlTF9PdEl3dzFMdWRkdHFxVERQVE1odzZDc3g2U3F5anNVa3kyU0FpVGYwX0xvMkx5VGZjelM5Zy03V0N3c211dExMZGFWMDhia0NZT1FSUzJpeUtIRngzSno3Wk9DOHk?oc=5",
-    "outlet": "Wazzuptechph",
-    "dt": "2026-12-28T05:24:23+00:00"
-   }
-  ],
-  "then_now": [
-   "In 1986 The Legend of Zelda opened a hand-drawn map of Hyrule on the Famicom Disk System, and the NES release came in that famous gold cartridge; today Breath of the Wild and Tears of the Kingdom have Nintendo Switch 2 Editions, so the same sense of wonder runs on the newest hardware.",
-   "Then, a single screenshot could keep a whole school talking for a week. Now the whole community is sharing this story together, across 2 outlets."
-  ],
-  "tips": [
-   {
-    "h": "Watch on the official channel",
-    "p": "The full-quality version lives on Nintendo's official YouTube channel. Full screen and a pause button reveal lovely little details."
-   },
-   {
-    "h": "Look for the date and platform",
-    "p": "The last seconds of a trailer usually show the release window and the systems it is coming to."
-   },
-   {
-    "h": "Wishlist it",
-    "p": "Add the game to your Nintendo eShop wishlist once its page goes up, so it waits for you on launch day."
-   },
-   {
-    "h": "Share the moment",
-    "p": "Trailers are more fun together. Send it to the friend you play co-op with."
-   }
-  ],
-  "meaning": [
-   "A trailer is a promise of what is coming. It is the best time to learn the basics, so you are ready when the game arrives.",
-   "For Zelda fans it is a lovely reason to revisit a favourite, try something new, and share the moment with a friend."
-  ],
-  "play_today": [],
-  "faq": [
-   [
-    "What is trending in Zelda today?",
-    "ComicBook.com shares “4 Nintendo Franchises That Need Live-Action Movies After Legend of Zelda”, and 2 outlets are covering it. Every source is linked on this page."
-   ],
-   [
-    "Where can I play Zelda games today?",
-    "Our series pages list where every game can be played on Nintendo Switch and Switch 2."
-   ],
-   [
-    "How do I follow Zelda news?",
-    "Subscribe to the Zelda trending RSS feed on this site, read Ray's weekly Switch 2 Sunday newsletter, and follow X @RRendalsvik for live reactions."
-   ]
-  ],
-  "video": null,
-  "tags": [
-   "Zelda",
-   "new trailer",
-   "Nintendo",
-   "Switch 2",
-   "trending"
-  ],
-  "created": "2026-12-28T13:40:23.500813+00:00",
-  "updated": "2026-12-28T13:40:23.500813+00:00",
-  "score": 55,
-  "peak_score": 55,
-  "short_url": "https://tinyurl.com/rr-zelda-franchises-action",
-  "style_tag": "positive-heartfelt-juxtaposition-helpful"
- },
- {
-  "slug": "zelda-ocarina-player-dec28",
-  "lane": "zelda",
-  "topic": "zelda",
-  "topic_name": "Zelda",
-  "etype": "trailer",
-  "key": "zelda|trailer|ocarina-player",
-  "title": "Zelda: Ocarina of Time Remake Gets a 4-Player Co-Op Mod!",
-  "h1": "Zelda new trailer: what we saw and where to watch",
-  "desc": "Zelda: Ocarina of Time Remake Gets a 4-Player Co-Op Mod!: the sources, a little Zelda history, and friendly tips for players.",
-  "lead": [
-   "TechJuice reported “Zelda: Ocarina of Time Remake Gets a 4-Player Co-Op Mod!” on 26 Dec 2026. Nintendo has not posted about it on its official channels yet, so the linked sources below are the place to read the details.",
-   "Zelda fans are talking about “Zelda: Ocarina of Time Remake Gets a 4-Player Co-Op Mod!”, reported by TechJuice on 26 Dec 2026. Every source is linked below, together with a little history and friendly tips."
-  ],
-  "quick": [
-   "What: Zelda: Ocarina of Time Remake Gets a 4-Player Co-Op Mod! (TechJuice).",
-   "Who is sharing it: 9 outlets.",
-   "First spotted: 26 Dec, 16:29 Oslo time.",
-   "Best next step: what we saw and where to watch, below."
-  ],
-  "limits": [
-   "Reported by TechJuice (9 outlets); awaiting direct confirmation on Nintendo's official page.",
-   "Verified 28 Dec 2026 (Europe/Oslo). Check your regional Nintendo eShop or official Nintendo page for local edition, patch, and release-window details before acting.",
-   "Details not stated in the linked primary source(s) below remain unconfirmed."
-  ],
-  "headlines": [
-   {
-    "title": "Zelda: Ocarina of Time Remake Gets a 4-Player Co-Op Mod!",
-    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOdllMUkpFSzRJZUY1T1ZhdUZjRjZOWm5RdHd4c1VwMHZ3dzZmY3Z2aGFwVWw2SW9nOVVNYlBjT2VrM3NUM2FuYmZaZ3l5SjhoOXZFaFZFMDZFd3FMMEtyeG5qWUFQR0xIbHBHLXJqOThjSTZxUWtKZXNLRGZBaHpxUjR5UzZLRW8?oc=5",
-    "outlet": "TechJuice",
-    "dt": "2026-12-26T15:29:45+00:00"
-   },
-   {
-    "title": "Zelda: Ocarina of Time Remake Players Discover a Hidden Hyrule Castle Gate Shortcut That Costs Just 10 Rupees",
-    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQeGozbTFsSVRVWXBHanMzYWVPSHJfUUVud3RRYXg3NU5jOGZ5TFo2TXB3Y0hFSzVYVTJnYnZhU2VBc1lFekRicWh2R0ZnZWpnQjdaRXZUM0RXRXlXcjl0Yjc5N25XMUpyb2lkU0hteWRLUE9WTjFNcEVpbG5zTHNFTlVXWjZ1Mmt6WmRLR2p3OVNMY3NrVlNZNENDRjgyTjFwcjhzNDVENzJHcWxpeldKZkJaWURSVXZDUXhZSmFCM1pvR05tbzBZRVMtaw?oc=5",
-    "outlet": "OtakuKart",
-    "dt": "2026-12-28T12:26:11+00:00"
-   },
-   {
-    "title": "The Legend of Zelda: Ocarina of Time Remake",
-    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1WNm5ibmlWRWFoaW1aVVl3TTJ5aVhVaXFyOUpkaUppN0VyMHBxNktrYjlCQWFZZkpvWHZJOWFpX3VvYVRka2gxN24tMkpOcW9LSVBpVTFxdERidmFtZVk1NUY0bFo1MXJTaTFLTUVocDVvUnBDaFE?oc=5",
-    "outlet": "Polygon.com",
-    "dt": "2026-12-28T11:48:24+00:00"
-   },
-   {
-    "title": "Save $10 on preorders for Nintendo's 'The Legend of Zelda: Ocarina of Time' remake",
-    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNa3VNclFaX1VpR0hudGFDbE5wRVBBaEFscVpGeGdGSjFyMVBjYjZGOEJyN1ViSDlHSUpHbHRsYUpQTDBSVEVhMzdZc0lyTW9mc2ZucnU1d3Q1VW93NGJjR3JZUUpVSzNCUU11RU1tbDdvTGFnTDd3OFNpZXZPOVVmRzhoYjR2cXN3NlM3NHRTMElmSkR4WEdhVDc0QzhzQXVPUHE5czVZM28?oc=5",
-    "outlet": "Mashable",
-    "dt": "2026-12-28T08:07:51+00:00"
-   },
-   {
-    "title": "All Great Fairy Fountain locations in Zelda: Ocarina of Time (Switch 2)",
-    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQbVZDMVlLWC11Q1FzcW94MUdVNTR2OFJfTnE1MDZPRjkwZmRUUEhJcnk2RkNlWGJ4VXFaTHQwUVJrdE10U1RxejRhWjdQMVJJdWxXMm96YUJucUdONklWUndHYzdZVWs4UXRjMnFqaTJNd0M2MWtRTjJsSTlQaFlSVVNpbVhrbXVBVmxQZkdfUzNlcFBZVXd1emQ3LUtpVEpnTENj?oc=5",
-    "outlet": "Nintendo Life",
-    "dt": "2026-12-27T12:44:45+00:00"
-   },
-   {
-    "title": "Zelda: Ocarina Of Time Remake Amiibo Masks Will Arrive In 2027",
-    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE45dFE2bnNiblR5c1BNZ1NHNTBNbU9Nc3NDQVEtWmRObTJlQ3o1cDdpRnUyZXRVRVRLMWxyMGN3emNpTkp4U3l2OWFEUE11dG10b2hJRW5WSlRmclFzeTBCRFVib3BCSE9DQ2NhM2hNeDV3YkU?oc=5",
-    "outlet": "ScreenRant",
-    "dt": "2026-12-27T10:00:17+00:00"
-   },
-   {
-    "title": "Zelda producer Eiji Aonuma’s Switch 2 tease came before Ocarina of Time was out",
-    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPcEhVSlpXZ0hTV3YtbjRQOW0tcmdEcXpKSm50WW5VTy05TWpsMVBTM0JlMEtLMmFnUWZqWjFtZ3ZHNHh2ZDJTTzVtc01KSjhmTm5sMWQxRDJZU2pUR1EyZUQ5aHI0OG5ncUx0Qmd6cTJJMlk1bDlnZHV4MFJFRW5oWU43WW44SzhTMTJlaV9LcXlXd214b2dURVdVdVl3MkJ1VVVpcg?oc=5",
-    "outlet": "Martin Cid Magazine",
-    "dt": "2026-12-27T09:44:56+00:00"
-   },
-   {
-    "title": "Zelda: Ocarina of Time Remake Gives ‘Wise Owl’ a Major Glow-Up",
-    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOOEdJaXQxekNoaXI5M1Z6YklyZHFMWFdoSTRiTWczaHRxRzFGZVNPT2lhVDR0c3BGUDU0amZXX2JROUI3cGl2RVY3OEhKR3pUZmJJaG5jdlJ0dFBYZnlpOE93Si1tTzFLYUw4ZjFoLWlZX0ptWnc0d2FUb1FYZFZDYy1JZkt3YXVvb1QzaGhR?oc=5",
-    "outlet": "TechJuice",
-    "dt": "2026-12-27T08:37:36+00:00"
-   }
-  ],
-  "then_now": [
-   "In 1986 The Legend of Zelda opened a hand-drawn map of Hyrule on the Famicom Disk System, and the NES release came in that famous gold cartridge; today Breath of the Wild and Tears of the Kingdom have Nintendo Switch 2 Editions, so the same sense of wonder runs on the newest hardware.",
-   "Then, news like this travelled by magazine and playground chat. Now 9 outlets are sharing it within hours, and you can catch up in a minute right here."
-  ],
-  "tips": [
-   {
-    "h": "Watch on the official channel",
-    "p": "The full-quality version lives on Nintendo's official YouTube channel. Full screen and a pause button reveal lovely little details."
-   },
-   {
-    "h": "Look for the date and platform",
-    "p": "The last seconds of a trailer usually show the release window and the systems it is coming to."
-   },
-   {
-    "h": "Wishlist it",
-    "p": "Add the game to your Nintendo eShop wishlist once its page goes up, so it waits for you on launch day."
-   },
-   {
-    "h": "Share the moment",
-    "p": "Trailers are more fun together. Send it to the friend you play co-op with."
-   }
-  ],
-  "meaning": [
-   "A trailer is a promise of what is coming. It is the best time to learn the basics, so you are ready when the game arrives.",
-   "For Zelda fans it is a lovely reason to revisit a favourite, try something new, and share the moment with a friend."
-  ],
-  "play_today": [],
-  "faq": [
-   [
-    "What is trending in Zelda today?",
-    "TechJuice shares “Zelda: Ocarina of Time Remake Gets a 4-Player Co-Op Mod!”, and 9 outlets are covering it. Every source is linked on this page."
-   ],
-   [
-    "Where can I play Zelda games today?",
-    "Our series pages list where every game can be played on Nintendo Switch and Switch 2."
-   ],
-   [
-    "How do I follow Zelda news?",
-    "Subscribe to the Zelda trending RSS feed on this site, read Ray's weekly Switch 2 Sunday newsletter, and follow X @RRendalsvik for live reactions."
-   ]
-  ],
-  "video": null,
-  "tags": [
-   "Zelda",
-   "new trailer",
-   "Nintendo",
-   "Switch 2",
-   "trending"
-  ],
-  "created": "2026-12-28T13:40:23.500813+00:00",
-  "updated": "2026-12-28T13:40:23.500813+00:00",
-  "score": 84,
-  "peak_score": 84,
-  "short_url": "https://tinyurl.com/rr-zelda-ocarina-player-dec28",
   "style_tag": "positive-heartfelt-juxtaposition-helpful"
  },
  {
@@ -778,121 +1127,6 @@
   "score": 57,
   "peak_score": 57,
   "short_url": "https://tinyurl.com/rr-switch-2-convincing-dec28",
-  "style_tag": "positive-heartfelt-juxtaposition-helpful"
- },
- {
-  "slug": "zelda-hearing-ocarina-dec28",
-  "lane": "zelda",
-  "topic": "zelda",
-  "topic_name": "Zelda",
-  "etype": "news",
-  "key": "zelda|news|hearing-ocarina",
-  "title": "Hearing The Legend of Zelda: Ocarina of Time's Saria's Song for the very first time made me want to live in Kokiri Forest",
-  "h1": "Zelda news: what it means and how to jump in",
-  "desc": "Hearing The Legend of Zelda: Ocarina of Time's Saria's Song for the very first time made me want to live in Kokiri Forest: explained kindly, with then and now, practical tips and what it means for players.",
-  "lead": [
-   "Hearing The Legend of Zelda: Ocarina of Time's Saria's Song for the very first time made me want to live in Kokiri Forest — reported by Eurogamer.net (28 Dec 2026). Reported by Eurogamer.net (5 outlets); awaiting direct confirmation on Nintendo's official page. Below: the concrete takeaway, practical next steps, and what is still unconfirmed.",
-   "Eurogamer.net reports “Hearing The Legend of Zelda: Ocarina of Time's Saria's Song for the very first time made me want to live in Kokiri Forest” (28 Dec 2026). Here is the proof-first breakdown for Zelda players: what is confirmed today, what to check next, and the caveats.",
-   "New Zelda update (28 Dec 2026): “Hearing The Legend of Zelda: Ocarina of Time's Saria's Song for the very first time made me want to live in Kokiri Forest” via Eurogamer.net. Key facts first, followed by what it means and how to jump in and open questions.",
-   "Zelda check-in (28 Dec 2026): Eurogamer.net shares “Hearing The Legend of Zelda: Ocarina of Time's Saria's Song for the very first time made me want to live in Kokiri Forest”. Confirmed details, practical steps for tonight, and what still needs official verification."
-  ],
-  "quick": [
-   "What: Hearing The Legend of Zelda: Ocarina of Time's Saria's Song for the very first time made me want to live in Kokiri Forest (Eurogamer.net).",
-   "Who is sharing it: 5 outlets.",
-   "First spotted: 26 Dec, 11:00 Oslo time.",
-   "Best next step: what it means and how to jump in, below."
-  ],
-  "limits": [
-   "Reported by Eurogamer.net (5 outlets); awaiting direct confirmation on Nintendo's official page.",
-   "Verified 28 Dec 2026 (Europe/Oslo). Check your regional Nintendo eShop or official Nintendo page for local edition, patch, and release-window details before acting.",
-   "Details not stated in the linked primary source(s) below remain unconfirmed."
-  ],
-  "headlines": [
-   {
-    "title": "Hearing The Legend of Zelda: Ocarina of Time's Saria's Song for the very first time made me want to live in Kokiri Forest",
-    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5WcVEtVjJRSXNCSU9ZZFpuOVQ5RjhfY1FabmJyNzkxNG5UT1dWMUlwR2g2TmJ2b2hncGRkQ1BQQVRWNTdYV083ZlRISm9kWnlqTUFJZnRSSU91LWRTYmczMWh0OUpXZ1dhQzd4UHF4MkxaWWRPNnVwczRURFE1U2s?oc=5",
-    "outlet": "Eurogamer.net",
-    "dt": "2026-12-26T10:00:00+00:00"
-   },
-   {
-    "title": "The Legend of Zelda: Ocarina of Time Remake",
-    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1WNm5ibmlWRWFoaW1aVVl3TTJ5aVhVaXFyOUpkaUppN0VyMHBxNktrYjlCQWFZZkpvWHZJOWFpX3VvYVRka2gxN24tMkpOcW9LSVBpVTFxdERidmFtZVk1NUY0bFo1MXJTaTFLTUVocDVvUnBDaFE?oc=5",
-    "outlet": "Polygon.com",
-    "dt": "2026-12-27T11:46:50+00:00"
-   },
-   {
-    "title": "With \"The Legend of Zelda: Ocarina of Time\", Nintendo revives one of the greatest games of all time",
-    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPMmttMzM4Nmg5LTJJM2Fxa01Md2JTWHpULXYzZlpLWm9yNFBmaENQNG56bjVOUi1yUV96MVc2dTV4SDBGVk5HVlNDd2ZVTEw0T2Y4YkZEa01TX1NlRnZ4bzJTYzA2cU5MX0YtUXBpOW9YLTdPaUU3ZUlmaTY1WFBsWU9uaEVmTFN6aUd2MHNvSUZ0MFFRU0xkODdJZE9nM2V4UzgxTlZua243ZFR2MGI2VmxObHpRaGVIWC0xVGNEaFpOV0NQS0ZIeHpCTkU3cVVFVmhZM0ZR?oc=5",
-    "outlet": "Le Temps",
-    "dt": "2026-12-27T08:11:41+00:00"
-   },
-   {
-    "title": "Zelda: Ocarina of Time amiibo rewards (Switch 2 remake)",
-    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxObFk2VTY5anoyV2ZDVEtrMWVHMkV1bmRNQ3JqVF9MOHkza3lINXRPZmQ2OEdQWUZ5YW1qM1pMLTk5MGp2NnlTUXE5cVpRbGdocldZVFdYOEJyblZxZlZCWGVGRF9xUUNvS2xZYnFDOElOeDZia2VUWkk2QzBXYTNwR3FlQTRnR1NCd1QwelpnM21vSEk?oc=5",
-    "outlet": "Nintendo Life",
-    "dt": "2026-12-26T20:56:46+00:00"
-   },
-   {
-    "title": "Zelda: Ocarina of Time Remake Gets a 4-Player Co-Op Mod!",
-    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOdllMUkpFSzRJZUY1T1ZhdUZjRjZOWm5RdHd4c1VwMHZ3dzZmY3Z2aGFwVWw2SW9nOVVNYlBjT2VrM3NUM2FuYmZaZ3l5SjhoOXZFaFZFMDZFd3FMMEtyeG5qWUFQR0xIbHBHLXJqOThjSTZxUWtKZXNLRGZBaHpxUjR5UzZLRW8?oc=5",
-    "outlet": "TechJuice",
-    "dt": "2026-12-26T15:29:45+00:00"
-   }
-  ],
-  "then_now": [
-   "In 1986 The Legend of Zelda opened a hand-drawn map of Hyrule on the Famicom Disk System, and the NES release came in that famous gold cartridge; today Breath of the Wild and Tears of the Kingdom have Nintendo Switch 2 Editions, so the same sense of wonder runs on the newest hardware.",
-   "Then, news like this travelled by magazine and playground chat. Now 5 outlets are sharing it within hours, and you can catch up in a minute right here."
-  ],
-  "tips": [
-   {
-    "h": "Read the original story",
-    "p": "Each headline on this page links straight to its source, so you get the details first-hand."
-   },
-   {
-    "h": "Follow the topic",
-    "p": "Subscribe to this lane's RSS feed and new stories land in your reader the moment they are explained here."
-   },
-   {
-    "h": "See where to play",
-    "p": "Our series pages show where each game can be played today on Nintendo Switch and Switch 2."
-   },
-   {
-    "h": "Talk about it live",
-    "p": "Ray reacts to Nintendo news live on X @RRendalsvik, and friendly questions are always welcome."
-   }
-  ],
-  "meaning": [
-   "Fresh news means more to look forward to. The headlines below link to every original source.",
-   "For Zelda fans it is a lovely reason to revisit a favourite, try something new, and share the moment with a friend."
-  ],
-  "play_today": [],
-  "faq": [
-   [
-    "What is trending in Zelda today?",
-    "Eurogamer.net shares “Hearing The Legend of Zelda: Ocarina of Time's Saria's Song for the very first time made me want to live in Kokiri Forest”, and 5 outlets are covering it. Every source is linked on this page."
-   ],
-   [
-    "Where can I play Zelda games today?",
-    "Our series pages list where every game can be played on Nintendo Switch and Switch 2."
-   ],
-   [
-    "How do I follow Zelda news?",
-    "Subscribe to the Zelda trending RSS feed on this site, read Ray's weekly Switch 2 Sunday newsletter, and follow X @RRendalsvik for live reactions."
-   ]
-  ],
-  "video": null,
-  "tags": [
-   "Zelda",
-   "news",
-   "Nintendo",
-   "Switch 2",
-   "trending"
-  ],
-  "created": "2026-12-28T07:10:22.689069+00:00",
-  "updated": "2026-12-28T07:10:22.689069+00:00",
-  "score": 57,
-  "peak_score": 57,
-  "short_url": "https://tinyurl.com/rr-zelda-hearing-ocarina-dec28",
   "style_tag": "positive-heartfelt-juxtaposition-helpful"
  },
  {
@@ -1405,115 +1639,6 @@
   "score": 71,
   "peak_score": 71,
   "short_url": "https://tinyurl.com/rr-pokemon-extractions-dec28",
-  "style_tag": "positive-heartfelt-juxtaposition-helpful"
- },
- {
-  "slug": "zelda-exploring-mechanics-dec28",
-  "lane": "zelda",
-  "topic": "zelda",
-  "topic_name": "Zelda",
-  "etype": "trailer",
-  "key": "zelda|trailer|exploring-mechanics",
-  "title": "“Switch 2 Still Has a Lot of Untapped Potential” – Zelda Producer Eiji Aonuma Says He’s Exploring New Gameplay Mechanics for Future Games",
-  "h1": "Zelda new trailer: what we saw and where to watch",
-  "desc": "“Switch 2 Still Has a Lot of Untapped Potential” – Zelda Producer Eiji Aonuma Says He’s Exploring New Gameplay Mechanics for Future Games: explained kindly, with then and now, practical tips and what it means for players.",
-  "lead": [
-   "“Switch 2 Still Has a Lot of Untapped Potential” – Zelda Producer Eiji Aonuma Says He’s Exploring New Gameplay Mechanics for Future Games — reported by OtakuKart (28 Dec 2026). Reported by OtakuKart (4 outlets); awaiting direct confirmation on Nintendo's official page. Below: the concrete takeaway, practical next steps, and what is still unconfirmed.",
-   "OtakuKart reports ““Switch 2 Still Has a Lot of Untapped Potential” – Zelda Producer Eiji Aonuma Says He’s Exploring New Gameplay Mechanics for Future Games” (28 Dec 2026). Here is the proof-first breakdown for Zelda players: what is confirmed today, what to check next, and the caveats.",
-   "New Zelda update (28 Dec 2026): ““Switch 2 Still Has a Lot of Untapped Potential” – Zelda Producer Eiji Aonuma Says He’s Exploring New Gameplay Mechanics for Future Games” via OtakuKart. Key facts first, followed by what we saw and where to watch and open questions.",
-   "Zelda check-in (28 Dec 2026): OtakuKart shares ““Switch 2 Still Has a Lot of Untapped Potential” – Zelda Producer Eiji Aonuma Says He’s Exploring New Gameplay Mechanics for Future Games”. Confirmed details, practical steps for tonight, and what still needs official verification."
-  ],
-  "quick": [
-   "What: “Switch 2 Still Has a Lot of Untapped Potential” – Zelda Producer Eiji Aonuma Says He’s Exploring New Gameplay Mechanics for Future Games (OtakuKart).",
-   "Who is sharing it: 4 outlets.",
-   "First spotted: 26 Dec, 12:25 Oslo time.",
-   "Best next step: what we saw and where to watch, below."
-  ],
-  "limits": [
-   "Reported by OtakuKart (4 outlets); awaiting direct confirmation on Nintendo's official page.",
-   "Verified 28 Dec 2026 (Europe/Oslo). Check your regional Nintendo eShop or official Nintendo page for local edition, patch, and release-window details before acting.",
-   "Details not stated in the linked primary source(s) below remain unconfirmed."
-  ],
-  "headlines": [
-   {
-    "title": "“Switch 2 Still Has a Lot of Untapped Potential” – Zelda Producer Eiji Aonuma Says He’s Exploring New Gameplay Mechanics for Future Games",
-    "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOV2dRblJScmg3dXlVZEM0WlM2TjZVcFpkUTFBaWE5dGtlclRGdzE1ZFUyWTI1cEcwbEw2d3J4LVdER3hmdm5nLWdXYUdUcWZXM2g0VjdnY3JDTFA3NFNrb2liNVp1WDk2alRLRDVpWENBd1FnVXBNTVMxV0tXZk5WbXZ1cmtycWZ2VUN5S1hpWjdveWNjckdHRUwyYWc4VU5yRF9VVU1fd2lrcjMxTW4tbUh3Nk9rWDgtWTVvU2RIN1k0aDhoU0tGUzlHUXNQRlhGNXozaFRicW5oM19rQ0lMd2V1MEhHZ0M0UVNr?oc=5",
-    "outlet": "OtakuKart",
-    "dt": "2026-12-26T11:25:07+00:00"
-   },
-   {
-    "title": "Zelda Producer Aonuma Says Switch 2 Still Has Untapped Potential",
-    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBvcC1tVTdFdUR3QV9HTW1SNXdnM3R3QmlOcG5lOEIxY0ZTREdjTS0yN2dQZEhVekNiS1FodTNyYTh2eDRNSmZSU2dZV3BvazlNNTdSNEhNUUx4VnZoYXUtQ01DLS1xR0R5VFhKMG9JdjFiMUMtSFZlTjdaQQ?oc=5",
-    "outlet": "Happy Gamer",
-    "dt": "2026-12-28T03:33:07+00:00"
-   },
-   {
-    "title": "Zelda Producer Eiji Aonuma Says Switch 2 \"Still Has A Lot Of Untapped Potential\"",
-    "link": "https://www.nintendolife.com/news/2026/12/zelda-producer-eiji-aonuma-says-switch-2-still-has-a-lot-of-untapped-potential",
-    "outlet": "Nintendo Life",
-    "dt": "2026-12-27T06:00:00+00:00"
-   },
-   {
-    "title": "Future \"The Legend of Zelda\" Games Will Fully Unlock Nintendo Switch 2’s Potential, Franchise Producer Says",
-    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNQk9oU0d3UzM4bEJKRnZmalJUZUFjRUkzN3lIYlVIZ2J0cVhnaFcwV3BaUnd2aFU5NGk4SUpseEhtWXhVMWtHTC1sOExOX1NkNjh1bUg1QUdaUlRDcnV6VGc4X1QxMnJOZi0tdUdMUThESlBJRWVsZ1VxWjFuTXVLOFd3Q2sxRF9ES3BUM1VqU18zT0dCVGFPam52aHdNU2Z2a3VKT3F3SdIBrAFBVV95cUxPMWQ4ZEhSaWdwRkhDemNtLUF5ZW1QTDVrNWlqRlFRSjFCOTZTSGthLVVUek9Wa0lScWE1TU9yc21sWHVTWWg1ZVl2Ul9oeUJnOFZJLWN4LV9LZ1FBblpYdGpaUVZOMlZqODByQTFyTkYxQTdjZXM4SGh5MUNqeUp5ZERSWGpmaXNhMGxIYWNMb0QxaTBmYndvaXVSRFBSRS1GMTdWSHA5b3pwdDVG?oc=5",
-    "outlet": "Mezha",
-    "dt": "2026-12-26T16:55:00+00:00"
-   }
-  ],
-  "then_now": [
-   "In 1986 The Legend of Zelda opened a hand-drawn map of Hyrule on the Famicom Disk System, and the NES release came in that famous gold cartridge; today Breath of the Wild and Tears of the Kingdom have Nintendo Switch 2 Editions, so the same sense of wonder runs on the newest hardware.",
-   "Then, we waited for the next magazine. Now the news reaches every player at once, and 4 outlets are already sharing this one."
-  ],
-  "tips": [
-   {
-    "h": "Watch on the official channel",
-    "p": "The full-quality version lives on Nintendo's official YouTube channel. Full screen and a pause button reveal lovely little details."
-   },
-   {
-    "h": "Look for the date and platform",
-    "p": "The last seconds of a trailer usually show the release window and the systems it is coming to."
-   },
-   {
-    "h": "Wishlist it",
-    "p": "Add the game to your Nintendo eShop wishlist once its page goes up, so it waits for you on launch day."
-   },
-   {
-    "h": "Share the moment",
-    "p": "Trailers are more fun together. Send it to the friend you play co-op with."
-   }
-  ],
-  "meaning": [
-   "A trailer is a promise of what is coming. It is the best time to learn the basics, so you are ready when the game arrives.",
-   "For Zelda fans it is a lovely reason to revisit a favourite, try something new, and share the moment with a friend."
-  ],
-  "play_today": [],
-  "faq": [
-   [
-    "What is trending in Zelda today?",
-    "OtakuKart shares ““Switch 2 Still Has a Lot of Untapped Potential” – Zelda Producer Eiji Aonuma Says He’s Exploring New Gameplay Mechanics for Future Games”, and 4 outlets are covering it. Every source is linked on this page."
-   ],
-   [
-    "Where can I play Zelda games today?",
-    "Our series pages list where every game can be played on Nintendo Switch and Switch 2."
-   ],
-   [
-    "How do I follow Zelda news?",
-    "Subscribe to the Zelda trending RSS feed on this site, read Ray's weekly Switch 2 Sunday newsletter, and follow X @RRendalsvik for live reactions."
-   ]
-  ],
-  "video": null,
-  "tags": [
-   "Zelda",
-   "new trailer",
-   "Nintendo",
-   "Switch 2",
-   "trending"
-  ],
-  "created": "2026-12-28T06:31:21.373322+00:00",
-  "updated": "2026-12-28T06:31:21.373322+00:00",
-  "score": 71,
-  "peak_score": 71,
-  "short_url": "https://tinyurl.com/rr-zelda-exploring-mechanics",
   "style_tag": "positive-heartfelt-juxtaposition-helpful"
  },
  {

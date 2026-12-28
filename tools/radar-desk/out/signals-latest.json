@@ -1,11 +1,11 @@
 {
- "at": "2026-12-28T16:06:20.029578+00:00",
+ "at": "2026-12-28T17:45:37.996340+00:00",
  "errors": [],
  "top": [
   {
-   "key": "pokemon|release|january-sleep",
-   "topic": "pokemon",
-   "etype": "release",
+   "key": "zelda|trailer|details-trailer",
+   "topic": "zelda",
+   "etype": "trailer",
    "score": 71,
    "parts": {
     "coverage": 32,
@@ -20,61 +20,10 @@
     "heatmap": 4
    },
    "outlets": [
-    "joseph writer anderson",
-    "pokemon-france.com",
-    "pokémon go hub",
-    "vice"
-   ],
-   "vph": 0,
-   "trends": [],
-   "heat": {
-    "boost": 4,
-    "weekday": "Mon",
-    "weekday_index": 112,
-    "best_windows_oslo": [
-     "night 00:00-06:00",
-     "midday 11:00-14:00"
-    ],
-    "formats": [
-     "media",
-     "x-article"
-    ],
-    "day_topics": [
-     "disgaea",
-     "mario",
-     "kirby"
-    ]
-   },
-   "age_h": 0.1,
-   "lead": "Pokémon Sleep: New Moon Day (January 2027)"
-  },
-  {
-   "key": "zelda|milestone|ocarina-rewards",
-   "topic": "zelda",
-   "etype": "milestone",
-   "score": 69,
-   "parts": {
-    "coverage": 35,
-    "fresh": 20,
-    "official": 0,
-    "video_velocity": 0,
-    "search_trend": 0,
-    "wiki_spike": 0,
-    "x_radar": 0,
-    "topic_heat": 10,
-    "event": 0,
-    "heatmap": 4
-   },
-   "outlets": [
-    "gamesradar+",
-    "le temps",
-    "martin cid magazine",
-    "mashable",
+    "aol.com",
     "nintendo everything",
-    "nintendo life",
-    "otakukart",
-    "polygon.com",
-    "screenrant"
+    "the movie blog",
+    "wazzuptechph"
    ],
    "vph": 0,
    "trends": [],
@@ -96,8 +45,8 @@
      "kirby"
     ]
    },
-   "age_h": 1.4,
-   "lead": "Zelda: Ocarina of Time amiibo rewards (Switch 2 remake)"
+   "age_h": 1.7,
+   "lead": "Small Details You Missed In The Legend Of Zelda Movie Trailer"
   },
   {
    "key": "pokemon|news|patients-dentist",
@@ -120,10 +69,7 @@
     "business today",
     "everything edinburgh",
     "gonintendo",
-    "hindustan times",
-    "india today",
     "kotaku",
-    "moneycontrol.com",
     "wide open country",
     "wion"
    ],
@@ -147,16 +93,16 @@
      "kirby"
     ]
    },
-   "age_h": 1.2,
+   "age_h": 2.8,
    "lead": "Dentist Allows Patients To Pay With Pokémon Cards"
   },
   {
-   "key": "zelda|trailer|releases-trailer",
+   "key": "zelda|milestone|december-holidays",
    "topic": "zelda",
-   "etype": "trailer",
-   "score": 62,
+   "etype": "milestone",
+   "score": 66,
    "parts": {
-    "coverage": 23,
+    "coverage": 32,
     "fresh": 20,
     "official": 0,
     "video_velocity": 0,
@@ -164,13 +110,14 @@
     "wiki_spike": 0,
     "x_radar": 0,
     "topic_heat": 10,
-    "event": 5,
+    "event": 0,
     "heatmap": 4
    },
    "outlets": [
-    "aol.com",
-    "bleeding fool",
-    "the movie blog"
+    "happy gamer",
+    "nintendo everything",
+    "nintendo life",
+    "polygon.com"
    ],
    "vph": 0,
    "trends": [],
@@ -192,34 +139,32 @@
      "kirby"
     ]
    },
-   "age_h": 0.0,
-   "lead": "Trailer Watch: Nintendo Releases First ‘Legend of Zelda’ Trailer"
+   "age_h": 0.7,
+   "lead": "Nintendo Switch 2 eShop charts - December 27, 2026 - Zelda: Ocarina of Time leads for the holidays"
   },
   {
-   "key": "mario|news|credits-seconds",
-   "topic": "mario",
+   "key": "pokemon|news|prerelease-evolution",
+   "topic": "pokemon",
    "etype": "news",
-   "score": 57,
+   "score": 63,
    "parts": {
     "coverage": 14,
-    "fresh": 16,
-    "official": 0,
+    "fresh": 20,
+    "official": 15,
     "video_velocity": 0,
-    "search_trend": 10,
+    "search_trend": 0,
     "wiki_spike": 0,
     "x_radar": 0,
     "topic_heat": 10,
     "event": 0,
-    "heatmap": 7
+    "heatmap": 4
    },
    "outlets": [
-    "shiftdelete.net",
-    "thegamer"
+    "joseph writer anderson",
+    "pokemon.com"
    ],
    "vph": 0,
-   "trends": [
-    "carlos gimenez"
-   ],
+   "trends": [],
    "heat": {
     "boost": 4,
     "weekday": "Mon",
@@ -238,31 +183,30 @@
      "kirby"
     ]
    },
-   "age_h": 4.1,
-   "lead": "Super Mario Bros. credits warp found with AI ends game in 57 seconds"
+   "age_h": 0.7,
+   "lead": "Play at a Pokémon TCG: Mega Evolution—Flowing Fists Prerelease Event"
   },
   {
-   "key": "switch-2|news|accessory-spotted",
-   "topic": "switch-2",
+   "key": "zelda|news|potential-producer",
+   "topic": "zelda",
    "etype": "news",
-   "score": 55,
+   "score": 62,
    "parts": {
-    "coverage": 35,
-    "fresh": 12,
+    "coverage": 32,
+    "fresh": 16,
     "official": 0,
     "video_velocity": 0,
     "search_trend": 0,
     "wiki_spike": 0,
     "x_radar": 0,
-    "topic_heat": 4,
+    "topic_heat": 10,
     "event": 0,
     "heatmap": 4
    },
    "outlets": [
-    "gonintendo",
-    "new game network",
+    "happy gamer",
+    "martin cid magazine",
     "nintendo life",
-    "opencritic",
     "shattered.io"
    ],
    "vph": 0,
@@ -285,17 +229,151 @@
      "kirby"
     ]
    },
-   "age_h": 7.2,
-   "lead": "Marvel Rivals Switch 2 accessory kit spotted in the wild"
+   "age_h": 4.8,
+   "lead": "Zelda Producer Eiji Aonuma Says Switch 2 \"Still Has A Lot Of Untapped Potential\""
+  },
+  {
+   "key": "pokemon|release|january-sleep",
+   "topic": "pokemon",
+   "etype": "release",
+   "score": 62,
+   "parts": {
+    "coverage": 23,
+    "fresh": 20,
+    "official": 0,
+    "video_velocity": 0,
+    "search_trend": 0,
+    "wiki_spike": 0,
+    "x_radar": 0,
+    "topic_heat": 10,
+    "event": 5,
+    "heatmap": 4
+   },
+   "outlets": [
+    "joseph writer anderson",
+    "pokémon go hub",
+    "vice"
+   ],
+   "vph": 0,
+   "trends": [],
+   "heat": {
+    "boost": 4,
+    "weekday": "Mon",
+    "weekday_index": 112,
+    "best_windows_oslo": [
+     "night 00:00-06:00",
+     "midday 11:00-14:00"
+    ],
+    "formats": [
+     "media",
+     "x-article"
+    ],
+    "day_topics": [
+     "disgaea",
+     "mario",
+     "kirby"
+    ]
+   },
+   "age_h": 1.7,
+   "lead": "Pokémon Sleep: New Moon Day (January 2027)"
+  },
+  {
+   "key": "zelda|release|greatest-ocarina",
+   "topic": "zelda",
+   "etype": "release",
+   "score": 58,
+   "parts": {
+    "coverage": 23,
+    "fresh": 16,
+    "official": 0,
+    "video_velocity": 0,
+    "search_trend": 0,
+    "wiki_spike": 0,
+    "x_radar": 0,
+    "topic_heat": 10,
+    "event": 5,
+    "heatmap": 4
+   },
+   "outlets": [
+    "gamesradar+",
+    "le temps",
+    "mashable"
+   ],
+   "vph": 0,
+   "trends": [],
+   "heat": {
+    "boost": 4,
+    "weekday": "Mon",
+    "weekday_index": 112,
+    "best_windows_oslo": [
+     "night 00:00-06:00",
+     "midday 11:00-14:00"
+    ],
+    "formats": [
+     "media",
+     "x-article"
+    ],
+    "day_topics": [
+     "disgaea",
+     "mario",
+     "kirby"
+    ]
+   },
+   "age_h": 3.0,
+   "lead": "With \"The Legend of Zelda: Ocarina of Time\", Nintendo revives one of the greatest games of all time"
+  },
+  {
+   "key": "zelda|release|release-poster",
+   "topic": "zelda",
+   "etype": "release",
+   "score": 53,
+   "parts": {
+    "coverage": 14,
+    "fresh": 20,
+    "official": 0,
+    "video_velocity": 0,
+    "search_trend": 0,
+    "wiki_spike": 0,
+    "x_radar": 0,
+    "topic_heat": 10,
+    "event": 5,
+    "heatmap": 4
+   },
+   "outlets": [
+    "a 90s kid",
+    "comicbook.com"
+   ],
+   "vph": 0,
+   "trends": [],
+   "heat": {
+    "boost": 4,
+    "weekday": "Mon",
+    "weekday_index": 112,
+    "best_windows_oslo": [
+     "night 00:00-06:00",
+     "midday 11:00-14:00"
+    ],
+    "formats": [
+     "media",
+     "x-article"
+    ],
+    "day_topics": [
+     "disgaea",
+     "mario",
+     "kirby"
+    ]
+   },
+   "age_h": 0.9,
+   "lead": "Nintendo and Sony debut first Zelda movie poster with 2027 release date"
   },
   {
    "key": "pokemon|update|starters-release",
    "topic": "pokemon",
    "etype": "update",
-   "score": 53,
+   "score": 49,
    "parts": {
     "coverage": 14,
-    "fresh": 20,
+    "fresh": 16,
     "official": 0,
     "video_velocity": 0,
     "search_trend": 0,
@@ -329,17 +407,17 @@
      "kirby"
     ]
    },
-   "age_h": 2.7,
+   "age_h": 4.4,
    "lead": "Pokémon Winds and Waves: Starters, Region, Release Date"
   },
   {
    "key": "pokemon|release|anniversary-faithfully",
    "topic": "pokemon",
    "etype": "release",
-   "score": 53,
+   "score": 49,
    "parts": {
     "coverage": 14,
-    "fresh": 20,
+    "fresh": 16,
     "official": 0,
     "video_velocity": 0,
     "search_trend": 0,
@@ -373,300 +451,29 @@
      "kirby"
     ]
    },
-   "age_h": 1.8,
+   "age_h": 3.5,
    "lead": "\"Pokémon Kids: Pokémon 30th Anniversary Edition\" is now on sale! The packaging design and cards from the original 1996 release have been faithfully reproduced."
   },
   {
-   "key": "mario|news|comparisons-fandub",
+   "key": "mario|news|credits-seconds",
    "topic": "mario",
    "etype": "news",
-   "score": 53,
-   "parts": {
-    "coverage": 14,
-    "fresh": 12,
-    "official": 0,
-    "video_velocity": 0,
-    "search_trend": 10,
-    "wiki_spike": 0,
-    "x_radar": 0,
-    "topic_heat": 10,
-    "event": 0,
-    "heatmap": 7
-   },
-   "outlets": [
-    "manila standard",
-    "youtube"
-   ],
-   "vph": 0,
-   "trends": [
-    "carlos gimenez"
-   ],
-   "heat": {
-    "boost": 4,
-    "weekday": "Mon",
-    "weekday_index": 112,
-    "best_windows_oslo": [
-     "night 00:00-06:00",
-     "midday 11:00-14:00"
-    ],
-    "formats": [
-     "media",
-     "x-article"
-    ],
-    "day_topics": [
-     "disgaea",
-     "mario",
-     "kirby"
-    ]
-   },
-   "age_h": 7.7,
-   "lead": "Super Mario Anime movie (3 fandub comparisons)"
-  },
-  {
-   "key": "mario|news|graphics-tracing",
-   "topic": "mario",
-   "etype": "news",
-   "score": 49,
-   "parts": {
-    "coverage": 14,
-    "fresh": 8,
-    "official": 0,
-    "video_velocity": 0,
-    "search_trend": 10,
-    "wiki_spike": 0,
-    "x_radar": 0,
-    "topic_heat": 10,
-    "event": 0,
-    "heatmap": 7
-   },
-   "outlets": [
-    "news.lavx.hu",
-    "notebookcheck"
-   ],
-   "vph": 0,
-   "trends": [
-    "carlos gimenez"
-   ],
-   "heat": {
-    "boost": 4,
-    "weekday": "Mon",
-    "weekday_index": 112,
-    "best_windows_oslo": [
-     "night 00:00-06:00",
-     "midday 11:00-14:00"
-    ],
-    "formats": [
-     "media",
-     "x-article"
-    ],
-    "day_topics": [
-     "disgaea",
-     "mario",
-     "kirby"
-    ]
-   },
-   "age_h": 21.0,
-   "lead": "Free Super Mario Galaxy port brings 8K graphics and ray tracing to modern PCs"
-  },
-  {
-   "key": "mario|sale|christ-theory",
-   "topic": "mario",
-   "etype": "sale",
-   "score": 49,
-   "parts": {
-    "coverage": 14,
-    "fresh": 8,
-    "official": 0,
-    "video_velocity": 0,
-    "search_trend": 10,
-    "wiki_spike": 0,
-    "x_radar": 0,
-    "topic_heat": 10,
-    "event": 0,
-    "heatmap": 7
-   },
-   "outlets": [
-    "know your meme",
-    "saiga nak"
-   ],
-   "vph": 0,
-   "trends": [
-    "carlos gimenez"
-   ],
-   "heat": {
-    "boost": 4,
-    "weekday": "Mon",
-    "weekday_index": 112,
-    "best_windows_oslo": [
-     "night 00:00-06:00",
-     "midday 11:00-14:00"
-    ],
-    "formats": [
-     "media",
-     "x-article"
-    ],
-    "day_topics": [
-     "disgaea",
-     "mario",
-     "kirby"
-    ]
-   },
-   "age_h": 13.9,
-   "lead": "Game Theory: Yoshi is Jesus Christ? | Super Mario"
-  },
-  {
-   "key": "pokemon|news|downloaded-pokopia",
-   "topic": "pokemon",
-   "etype": "news",
-   "score": 48,
-   "parts": {
-    "coverage": 14,
-    "fresh": 20,
-    "official": 0,
-    "video_velocity": 0,
-    "search_trend": 0,
-    "wiki_spike": 0,
-    "x_radar": 0,
-    "topic_heat": 10,
-    "event": 0,
-    "heatmap": 4
-   },
-   "outlets": [
-    "happy gamer",
-    "my nintendo news"
-   ],
-   "vph": 0,
-   "trends": [],
-   "heat": {
-    "boost": 4,
-    "weekday": "Mon",
-    "weekday_index": 112,
-    "best_windows_oslo": [
-     "night 00:00-06:00",
-     "midday 11:00-14:00"
-    ],
-    "formats": [
-     "media",
-     "x-article"
-    ],
-    "day_topics": [
-     "disgaea",
-     "mario",
-     "kirby"
-    ]
-   },
-   "age_h": 1.9,
-   "lead": "Japan: Pokemon Pokopia was most downloaded Nintendo Switch 2 game in 2026"
-  },
-  {
-   "key": "mario|news|incredibly-milestone",
-   "topic": "mario",
-   "etype": "news",
-   "score": 48,
-   "parts": {
-    "coverage": 5,
-    "fresh": 16,
-    "official": 0,
-    "video_velocity": 0,
-    "search_trend": 10,
-    "wiki_spike": 0,
-    "x_radar": 0,
-    "topic_heat": 10,
-    "event": 0,
-    "heatmap": 7
-   },
-   "outlets": [
-    "opencritic"
-   ],
-   "vph": 0,
-   "trends": [
-    "carlos gimenez"
-   ],
-   "heat": {
-    "boost": 4,
-    "weekday": "Mon",
-    "weekday_index": 112,
-    "best_windows_oslo": [
-     "night 00:00-06:00",
-     "midday 11:00-14:00"
-    ],
-    "formats": [
-     "media",
-     "x-article"
-    ],
-    "day_topics": [
-     "disgaea",
-     "mario",
-     "kirby"
-    ]
-   },
-   "age_h": 3.9,
-   "lead": "New Super Mario Bros Just Hit A Milestone That Will Make You Feel Incredibly Old"
-  },
-  {
-   "key": "switch-2|update|confirmed-release",
-   "topic": "switch-2",
-   "etype": "update",
    "score": 47,
    "parts": {
     "coverage": 14,
-    "fresh": 20,
-    "official": 0,
-    "video_velocity": 0,
-    "search_trend": 0,
-    "wiki_spike": 0,
-    "x_radar": 0,
-    "topic_heat": 4,
-    "event": 5,
-    "heatmap": 4
-   },
-   "outlets": [
-    "nintendo everything",
-    "nintendo life"
-   ],
-   "vph": 0,
-   "trends": [],
-   "heat": {
-    "boost": 4,
-    "weekday": "Mon",
-    "weekday_index": 112,
-    "best_windows_oslo": [
-     "night 00:00-06:00",
-     "midday 11:00-14:00"
-    ],
-    "formats": [
-     "media",
-     "x-article"
-    ],
-    "day_topics": [
-     "disgaea",
-     "mario",
-     "kirby"
-    ]
-   },
-   "age_h": 2.1,
-   "lead": "Nintendo Switch 2: All Confirmed Games & Release Dates"
-  },
-  {
-   "key": "zelda|trailer|franchises-action",
-   "topic": "zelda",
-   "etype": "trailer",
-   "score": 45,
-   "parts": {
-    "coverage": 14,
-    "fresh": 12,
+    "fresh": 16,
     "official": 0,
     "video_velocity": 0,
     "search_trend": 0,
     "wiki_spike": 0,
     "x_radar": 0,
     "topic_heat": 10,
-    "event": 5,
-    "heatmap": 4
+    "event": 0,
+    "heatmap": 7
    },
    "outlets": [
-    "comicbook.com",
-    "wazzuptechph"
+    "shiftdelete.net",
+    "thegamer"
    ],
    "vph": 0,
    "trends": [],
@@ -688,17 +495,17 @@
      "kirby"
     ]
    },
-   "age_h": 10.7,
-   "lead": "4 Nintendo Franchises That Need Live-Action Movies After Legend of Zelda"
+   "age_h": 5.8,
+   "lead": "Super Mario Bros. credits warp found with AI ends game in 57 seconds"
   },
   {
-   "key": "zelda|news|franchise-potential",
+   "key": "zelda|news|ocarina-amiibo",
    "topic": "zelda",
    "etype": "news",
-   "score": 45,
+   "score": 44,
    "parts": {
-    "coverage": 23,
-    "fresh": 8,
+    "coverage": 14,
+    "fresh": 16,
     "official": 0,
     "video_velocity": 0,
     "search_trend": 0,
@@ -709,52 +516,7 @@
     "heatmap": 4
    },
    "outlets": [
-    "happy gamer",
-    "mezha",
-    "nintendo life"
-   ],
-   "vph": 0,
-   "trends": [],
-   "heat": {
-    "boost": 4,
-    "weekday": "Mon",
-    "weekday_index": 112,
-    "best_windows_oslo": [
-     "night 00:00-06:00",
-     "midday 11:00-14:00"
-    ],
-    "formats": [
-     "media",
-     "x-article"
-    ],
-    "day_topics": [
-     "disgaea",
-     "mario",
-     "kirby"
-    ]
-   },
-   "age_h": 12.6,
-   "lead": "Future \"The Legend of Zelda\" Games Will Fully Unlock Nintendo Switch 2’s Potential, Franchise Producer Says"
-  },
-  {
-   "key": "zelda|release|officially-echoes",
-   "topic": "zelda",
-   "etype": "release",
-   "score": 45,
-   "parts": {
-    "coverage": 14,
-    "fresh": 12,
-    "official": 0,
-    "video_velocity": 0,
-    "search_trend": 0,
-    "wiki_spike": 0,
-    "x_radar": 0,
-    "topic_heat": 10,
-    "event": 5,
-    "heatmap": 4
-   },
-   "outlets": [
-    "polygon.com",
+    "otakukart",
     "screenrant"
    ],
    "vph": 0,
@@ -777,54 +539,11 @@
      "kirby"
     ]
    },
-   "age_h": 10.6,
-   "lead": "The Legend of Zelda: Echoes of Hyrule officially out now"
+   "age_h": 5.3,
+   "lead": "Zelda: Ocarina Of Time Remake Amiibo Masks Will Arrive In 2027"
   },
   {
-   "key": "pokemon|release|cyndaquil-larvesta",
-   "topic": "pokemon",
-   "etype": "release",
-   "score": 44,
-   "parts": {
-    "coverage": 5,
-    "fresh": 20,
-    "official": 0,
-    "video_velocity": 0,
-    "search_trend": 0,
-    "wiki_spike": 0,
-    "x_radar": 0,
-    "topic_heat": 10,
-    "event": 5,
-    "heatmap": 4
-   },
-   "outlets": [
-    "pokemon-france.com"
-   ],
-   "vph": 0,
-   "trends": [],
-   "heat": {
-    "boost": 4,
-    "weekday": "Mon",
-    "weekday_index": 112,
-    "best_windows_oslo": [
-     "night 00:00-06:00",
-     "midday 11:00-14:00"
-    ],
-    "formats": [
-     "media",
-     "x-article"
-    ],
-    "day_topics": [
-     "disgaea",
-     "mario",
-     "kirby"
-    ]
-   },
-   "age_h": 2.0,
-   "lead": "Vulpix, Cyndaquil and Larvesta: three new cuddly plush toys are coming to Pokémon Center in Japan"
-  },
-  {
-   "key": "pokemon|release|keyboard-official",
+   "key": "pokemon|release|exclusive-keyboard",
    "topic": "pokemon",
    "etype": "release",
    "score": 44,
@@ -863,33 +582,32 @@
      "kirby"
     ]
    },
-   "age_h": 0.6,
-   "lead": "Pokémon’s Official Pikachu Gaming Keyboard Goes Global 3 Years After Its Original Release"
+   "age_h": 2.3,
+   "lead": "Pokémon’s Region-Exclusive Ditto Gaming Keyboard Finally Goes Global"
   },
   {
-   "key": "mario|news|guardians-unseats",
-   "topic": "mario",
+   "key": "pokemon|news|downloaded-pokopia",
+   "topic": "pokemon",
    "etype": "news",
    "score": 44,
    "parts": {
-    "coverage": 5,
-    "fresh": 12,
+    "coverage": 14,
+    "fresh": 16,
     "official": 0,
     "video_velocity": 0,
-    "search_trend": 10,
+    "search_trend": 0,
     "wiki_spike": 0,
     "x_radar": 0,
     "topic_heat": 10,
     "event": 0,
-    "heatmap": 7
+    "heatmap": 4
    },
    "outlets": [
-    "manila standard"
+    "happy gamer",
+    "my nintendo news"
    ],
    "vph": 0,
-   "trends": [
-    "carlos gimenez"
-   ],
+   "trends": [],
    "heat": {
     "boost": 4,
     "weekday": "Mon",
@@ -908,8 +626,53 @@
      "kirby"
     ]
    },
-   "age_h": 7.5,
-   "lead": "Third ‘Guardians’ film unseats ‘Super Mario’ at the top of the tills"
+   "age_h": 3.6,
+   "lead": "Japan: Pokemon Pokopia was most downloaded Nintendo Switch 2 game in 2026"
+  },
+  {
+   "key": "switch-2|news|supposedly-accessory",
+   "topic": "switch-2",
+   "etype": "news",
+   "score": 43,
+   "parts": {
+    "coverage": 23,
+    "fresh": 12,
+    "official": 0,
+    "video_velocity": 0,
+    "search_trend": 0,
+    "wiki_spike": 0,
+    "x_radar": 0,
+    "topic_heat": 4,
+    "event": 0,
+    "heatmap": 4
+   },
+   "outlets": [
+    "new game network",
+    "nintendo life",
+    "opencritic"
+   ],
+   "vph": 0,
+   "trends": [],
+   "heat": {
+    "boost": 4,
+    "weekday": "Mon",
+    "weekday_index": 112,
+    "best_windows_oslo": [
+     "night 00:00-06:00",
+     "midday 11:00-14:00"
+    ],
+    "formats": [
+     "media",
+     "x-article"
+    ],
+    "day_topics": [
+     "disgaea",
+     "mario",
+     "kirby"
+    ]
+   },
+   "age_h": 8.8,
+   "lead": "Marvel Rivals Switch 2 Accessory Pack Supposedly Spotted In Stores"
   },
   {
    "key": "switch-2|news|convincing-companies",
@@ -953,8 +716,52 @@
      "kirby"
     ]
    },
-   "age_h": 6.8,
+   "age_h": 8.5,
    "lead": "This Nintendo Switch 2 third-party publisher is convincing companies to avoid game-key cards"
+  },
+  {
+   "key": "switch-2|update|confirmed-release",
+   "topic": "switch-2",
+   "etype": "update",
+   "score": 43,
+   "parts": {
+    "coverage": 14,
+    "fresh": 16,
+    "official": 0,
+    "video_velocity": 0,
+    "search_trend": 0,
+    "wiki_spike": 0,
+    "x_radar": 0,
+    "topic_heat": 4,
+    "event": 5,
+    "heatmap": 4
+   },
+   "outlets": [
+    "nintendo everything",
+    "nintendo life"
+   ],
+   "vph": 0,
+   "trends": [],
+   "heat": {
+    "boost": 4,
+    "weekday": "Mon",
+    "weekday_index": 112,
+    "best_windows_oslo": [
+     "night 00:00-06:00",
+     "midday 11:00-14:00"
+    ],
+    "formats": [
+     "media",
+     "x-article"
+    ],
+    "day_topics": [
+     "disgaea",
+     "mario",
+     "kirby"
+    ]
+   },
+   "age_h": 3.8,
+   "lead": "Nintendo Switch 2: All Confirmed Games & Release Dates"
   },
   {
    "key": "eshop-deals|sale|sale-year",
@@ -997,8 +804,52 @@
      "kirby"
     ]
    },
-   "age_h": 18.6,
+   "age_h": 20.2,
    "lead": "Nintendo eShop New Year Sale: Switch 2 Deals From Dec 28"
+  },
+  {
+   "key": "mario|news|comparisons-fandub",
+   "topic": "mario",
+   "etype": "news",
+   "score": 43,
+   "parts": {
+    "coverage": 14,
+    "fresh": 12,
+    "official": 0,
+    "video_velocity": 0,
+    "search_trend": 0,
+    "wiki_spike": 0,
+    "x_radar": 0,
+    "topic_heat": 10,
+    "event": 0,
+    "heatmap": 7
+   },
+   "outlets": [
+    "manila standard",
+    "youtube"
+   ],
+   "vph": 0,
+   "trends": [],
+   "heat": {
+    "boost": 4,
+    "weekday": "Mon",
+    "weekday_index": 112,
+    "best_windows_oslo": [
+     "night 00:00-06:00",
+     "midday 11:00-14:00"
+    ],
+    "formats": [
+     "media",
+     "x-article"
+    ],
+    "day_topics": [
+     "disgaea",
+     "mario",
+     "kirby"
+    ]
+   },
+   "age_h": 9.3,
+   "lead": "Super Mario Anime movie (3 fandub comparisons)"
   },
   {
    "key": "disgaea|news|citizens-japanese",
@@ -1041,7 +892,7 @@
      "kirby"
     ]
    },
-   "age_h": 0.3,
+   "age_h": 2.0,
    "lead": "Nippon Ichi Software now offers free copies of Village in the Shade to Japanese citizens as a reward for paying their taxes"
   },
   {
@@ -1085,8 +936,52 @@
      "kirby"
     ]
    },
-   "age_h": 0.7,
+   "age_h": 2.4,
    "lead": "Aonuma thinks Switch 2 has 'untapped potential,' and Nintendo's new acquisition could help unlock it"
+  },
+  {
+   "key": "zelda|release|officially-echoes",
+   "topic": "zelda",
+   "etype": "release",
+   "score": 41,
+   "parts": {
+    "coverage": 14,
+    "fresh": 8,
+    "official": 0,
+    "video_velocity": 0,
+    "search_trend": 0,
+    "wiki_spike": 0,
+    "x_radar": 0,
+    "topic_heat": 10,
+    "event": 5,
+    "heatmap": 4
+   },
+   "outlets": [
+    "polygon.com",
+    "screenrant"
+   ],
+   "vph": 0,
+   "trends": [],
+   "heat": {
+    "boost": 4,
+    "weekday": "Mon",
+    "weekday_index": 112,
+    "best_windows_oslo": [
+     "night 00:00-06:00",
+     "midday 11:00-14:00"
+    ],
+    "formats": [
+     "media",
+     "x-article"
+    ],
+    "day_topics": [
+     "disgaea",
+     "mario",
+     "kirby"
+    ]
+   },
+   "age_h": 12.3,
+   "lead": "The Legend of Zelda: Echoes of Hyrule officially out now"
   },
   {
    "key": "pokemon|news|stolen-cards",
@@ -1130,8 +1025,96 @@
      "kirby"
     ]
    },
-   "age_h": 24.5,
+   "age_h": 26.2,
    "lead": "$20,000 in Pokémon cards stolen from San Jose shop"
+  },
+  {
+   "key": "zelda|news|hyrulewarriorsageofcalamitydefinitiveedition-hyrulewarriorsageofcalamity",
+   "topic": "zelda",
+   "etype": "news",
+   "score": 40,
+   "parts": {
+    "coverage": 14,
+    "fresh": 12,
+    "official": 0,
+    "video_velocity": 0,
+    "search_trend": 0,
+    "wiki_spike": 0,
+    "x_radar": 0,
+    "topic_heat": 10,
+    "event": 0,
+    "heatmap": 4
+   },
+   "outlets": [
+    "ign adria",
+    "newsbreak: local news & alerts"
+   ],
+   "vph": 0,
+   "trends": [],
+   "heat": {
+    "boost": 4,
+    "weekday": "Mon",
+    "weekday_index": 112,
+    "best_windows_oslo": [
+     "night 00:00-06:00",
+     "midday 11:00-14:00"
+    ],
+    "formats": [
+     "media",
+     "x-article"
+    ],
+    "day_topics": [
+     "disgaea",
+     "mario",
+     "kirby"
+    ]
+   },
+   "age_h": 6.4,
+   "lead": "HYRULE WARRIORS: AGE OF CALAMITY DEFINITIVE EDITION SERÁ FORMATO GAME KEY CARD EN NINTENDO SWITCH 2 | #hyrulewarriorsageofcalamity #hyrulewarriorsageofcalamitydefinitiveedition #hyrulewarriors"
+  },
+  {
+   "key": "pokemon|news|delivering-delibird",
+   "topic": "pokemon",
+   "etype": "news",
+   "score": 40,
+   "parts": {
+    "coverage": 14,
+    "fresh": 12,
+    "official": 0,
+    "video_velocity": 0,
+    "search_trend": 0,
+    "wiki_spike": 0,
+    "x_radar": 0,
+    "topic_heat": 10,
+    "event": 0,
+    "heatmap": 4
+   },
+   "outlets": [
+    "eurogamer.net",
+    "gonintendo"
+   ],
+   "vph": 0,
+   "trends": [],
+   "heat": {
+    "boost": 4,
+    "weekday": "Mon",
+    "weekday_index": 112,
+    "best_windows_oslo": [
+     "night 00:00-06:00",
+     "midday 11:00-14:00"
+    ],
+    "formats": [
+     "media",
+     "x-article"
+    ],
+    "day_topics": [
+     "disgaea",
+     "mario",
+     "kirby"
+    ]
+   },
+   "age_h": 7.8,
+   "lead": "Reminder: Delibird’s Gift Swap Event: Part 2 is Delivering Festive Fun in Pokémon Pokopia Right Now"
   }
  ]
 }
