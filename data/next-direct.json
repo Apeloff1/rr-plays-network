@@ -1,0 +1,18 @@
+{
+  "note": "Official Nintendo Direct schedule used by the Next Direct banner. The banner shows the earliest Direct that has not finished yet.",
+  "directs": [
+    {
+      "title": "The Legend of Zelda Movie Direct",
+      "start": "2026-12-22T15:00:00+01:00",
+      "duration_hours": 1,
+      "source": "Nintendo"
+    },
+    {
+      "title": "Metroid Ravenous Direct",
+      "start": "2027-01-07T15:00:00+01:00",
+      "duration_hours": 1,
+      "source": "Nintendo official site: Tune in to the Metroid Ravenous Direct on Jan. 7 at 6 a.m. PST",
+      "source_url": "https://www.nintendo.com/us/whatsnew/tune-in-to-the-metroid-ravenous-direct-on-jan-7-at-6am-pt/"
+    }
+  ]
+}

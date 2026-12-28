@@ -520,6 +520,37 @@ BOOT = ("(function(){var h=document.documentElement;try{var t=localStorage.getIt
 # choice (rr-lang) and in-site navigation are never redirected. Source: tools/geo_redirect.js
 GEO = open(os.path.join(HERE, "tools", "geo_redirect.js"), encoding="utf-8").read().strip()
 
+
+def _next_direct():
+    """Earliest official Nintendo Direct in data/next-direct.json that has not finished."""
+    from datetime import timedelta
+    try:
+        data = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "data", "next-direct.json"), encoding="utf-8"))
+    except Exception:
+        return None
+    now = datetime.now(timezone.utc)
+    best = None
+    for d in data.get("directs", []):
+        start = datetime.fromisoformat(d["start"])
+        if start + timedelta(hours=d.get("duration_hours", 1)) > now and (best is None or start < best[0]):
+            best = (start, d)
+    return best[1] if best else None
+
+
+def _next_direct_text():
+    from datetime import timedelta, timezone as _tz
+    d = _next_direct()
+    if not d:
+        return "Next Nintendo Direct: date to be announced by Nintendo"
+    start = datetime.fromisoformat(d["start"]).astimezone(_tz(timedelta(hours=1)))
+    return f"{html.escape(d['title'], quote=False)} · {start.strftime('%b')} {start.day}, {start.strftime('%H:%M')} CET"
+
+
+def _next_direct_start():
+    d = _next_direct()
+    return d["start"] if d else ""
+
+
 def page(title, desc, canonical, body, crumbs, og_img=None, kind="website", graph=None, section="", feed=None, feed_title=None, article=False, subnav="", images=None, lastmod=None, index=True, lang="en"):
     u = ui(lang)
     og = og_img or card("media/cards/home.webp", "RR Plays Network by Ray")
@@ -546,8 +577,8 @@ def page(title, desc, canonical, body, crumbs, og_img=None, kind="website", grap
     hero_preload = ""
     event_bar = (f'<div class="ea-event-bar" role="region" aria-label="Upcoming Nintendo Direct"><div class="wrap">'
                  f'<span class="ea-event-pill">Next Direct</span>'
-                 f'<span>The Legend of Zelda Movie Direct · Dec 22, 15:00 CET</span>'
-                 f'<span data-ea-countdown="2026-12-22T15:00:00+01:00"></span>'
+                 f'<span>{_next_direct_text()}</span>'
+                 f'<span data-ea-countdown="{_next_direct_start()}"></span>'
                  f'<a href="{P}/videos/">Watch Briefing &rarr;</a>'
                  f'</div></div>') if lang == "en" else ""
     accounts = "".join(f'<li><a href="{u2}" rel="me noopener" target="_blank">{E(n)}</a></li>' for n, u2 in ACCOUNTS)

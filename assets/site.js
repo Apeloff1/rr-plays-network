@@ -1445,12 +1445,6 @@ if (evEl) {
 /* Auto-load RR Plays 2026-12-25 Ornate CSS & Interactive Engines */
 (function(){
   var d = document, R = (d.documentElement.dataset.root || "/rr-plays-network").replace(/\/$/, "");
-  if (!d.querySelector('link[href*="rr-ornate.css"]')) {
-    var lnk = d.createElement("link");
-    lnk.rel = "stylesheet";
-    lnk.href = R + "/assets/rr-ornate.css";
-    (d.head || d.documentElement).appendChild(lnk);
-  }
   if (!d.querySelector('script[src*="rr-engines.js"]')) {
     var sc = d.createElement("script");
     sc.src = R + "/assets/rr-engines.js";

@@ -56,7 +56,7 @@ def detect_asset_version() -> str:
         m = re.search(r"assets/site\.css\?v=([0-9A-Za-z_-]+)", idx.read_text(encoding="utf-8", errors="replace"))
         if m:
             return m.group(1)
-    return "2026122105"
+    return "2026122202"
 
 
 def jd_from_utc(d: dt.datetime) -> float:
