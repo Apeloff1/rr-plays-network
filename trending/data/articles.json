@@ -1,5 +1,261 @@
 [
  {
+  "slug": "pokemon-playground-portfolio-dec28",
+  "lane": "pokemon",
+  "topic": "pokemon",
+  "topic_name": "Pokémon",
+  "etype": "news",
+  "key": "pokemon|news|playground-portfolio",
+  "title": "From playground to portfolio: Inside Korea's Pokemon card frenzy",
+  "h1": "Pokémon news: what it means and how to jump in",
+  "desc": "From playground to portfolio: Inside Korea's Pokemon card frenzy: the sources, a little Pokémon history, and friendly tips for players.",
+  "lead": [
+   "The Korea Herald reported “From playground to portfolio: Inside Korea's Pokemon card frenzy” on 27 Dec 2026. Nintendo has not posted about it on its official channels yet, so the linked sources below are the place to read the details.",
+   "Pokémon fans are talking about “From playground to portfolio: Inside Korea's Pokemon card frenzy”, reported by The Korea Herald on 27 Dec 2026. Every source is linked below, together with a little history and friendly tips."
+  ],
+  "quick": [
+   "What: From playground to portfolio: Inside Korea's Pokemon card frenzy (The Korea Herald).",
+   "Who is sharing it: 3 outlets.",
+   "First spotted: 27 Dec, 01:48 Oslo time.",
+   "Best next step: what it means and how to jump in, below."
+  ],
+  "limits": [
+   "Reported by The Korea Herald (3 outlets); awaiting direct confirmation on Nintendo's official page.",
+   "Verified 28 Dec 2026 (Europe/Oslo). Check your regional Nintendo eShop or official Nintendo page for local edition, patch, and release-window details before acting.",
+   "Details not stated in the linked primary source(s) below remain unconfirmed."
+  ],
+  "headlines": [
+   {
+    "title": "From playground to portfolio: Inside Korea's Pokemon card frenzy",
+    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE44UExHMkd5R1JlT1FLUnBoSEFsdGZ5VWdvdjhxRWpYNzZmSTVPQmpFMDc1SW9MdnQtTHl3blJUVFdrOXE5RWJWczRWNGZWRXdPWnNfU1BtWQ?oc=5",
+    "outlet": "The Korea Herald",
+    "dt": "2026-12-27T00:48:49+00:00"
+   },
+   {
+    "title": "From playground to portfolio: Inside South Korea’s Pokemon card frenzy",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOeVJ1VzVpS2JIMmpfWld6Vmh3QmFZNFhzcUUwRWkzaGtDcm8yUk5VUDk3OG9vM3UwMEVDdTROOGY4VXJHVm5WSTFGakFHd3V5RlBLSjVLb0t1TjJJV1JWVzNNYUFiTkczRFhaTHhzeVJNRkw5S2NqZVBlQ0dwRkI5OHZLZEo1OWlKczV0VXQyR0szWl9EWGxscXVWUXVya255eTM3VDRUbEFVUQ?oc=5",
+    "outlet": "The Straits Times",
+    "dt": "2026-12-27T08:12:00+00:00"
+   },
+   {
+    "title": "South Korea’s Pokémon card investment frenzy",
+    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1DWUozc1Q0cVlHZll2aWZaS092NmItdU1EN2ZBY0Z1U015QWJCRVBiTU0zRjRpbGJ2T1l5QlVPSFRkTTNIMXJENG1IVTV6QWo5VlIzdEZCVE9vVndLSVNpU3dWSXlXWFphTTRhWWwwZWtscWYyOUJhbllGa25EYkk?oc=5",
+    "outlet": "Borneo Bulletin",
+    "dt": "2026-12-27T02:00:05+00:00"
+   }
+  ],
+  "then_now": [
+   "In 1996, Pokémon Red and Blue arrived on Game Boy. Today, From playground to portfolio: Inside Korea's Pokemon card frenzy carries the same spark. A small start and a big family, and both are loved.",
+   "Then, news like this travelled by magazine and playground chat. Now 3 outlets are sharing it within hours, and you can catch up in a minute right here.",
+   "Want to feel the then and the now yourself? Pokémon Yellow (1998) is playable today: Switch remake: Pokémon: Let's Go, Pikachu! and Let's Go, Eevee! (Nintendo Switch, 2018).."
+  ],
+  "tips": [
+   {
+    "h": "Read the original story",
+    "p": "Each headline on this page links straight to its source, so you get the details first-hand."
+   },
+   {
+    "h": "Follow the topic",
+    "p": "Subscribe to this lane's RSS feed and new stories land in your reader the moment they are explained here."
+   },
+   {
+    "h": "See where to play",
+    "p": "Our series pages show where each game can be played today on Nintendo Switch and Switch 2."
+   },
+   {
+    "h": "Talk about it live",
+    "p": "Ray reacts to Nintendo news live on X @RRendalsvik, and friendly questions are always welcome."
+   }
+  ],
+  "meaning": [
+   "Fresh news means more to look forward to. The headlines below link to every original source.",
+   "For Pokémon fans it is a lovely reason to revisit a favourite, try something new, and share the moment with a friend."
+  ],
+  "play_today": [
+   {
+    "fr": "pokemon",
+    "slug": "pokemon-yellow",
+    "title": "Pokémon Yellow",
+    "year": 1998,
+    "why": "First released in 1998 on Game Boy, Pokémon Yellow brings a role-playing adventure full of Pokémon charm. Developed…"
+   },
+   {
+    "fr": "pokemon",
+    "slug": "pokemon-legends-z-a",
+    "title": "Pokémon Legends: Z-A",
+    "year": 2025,
+    "why": "Step into Pokémon Legends: Z-A, a role-playing adventure from Game Freak first released in 2025 on Nintendo Switch…"
+   },
+   {
+    "fr": "pokemon",
+    "slug": "pokemon-champions",
+    "title": "Pokémon Champions",
+    "year": 2026,
+    "why": "Pokémon Champions is a strategy game from The Pokémon Works, first released in 2026 on Nintendo Switch. It is a…"
+   },
+   {
+    "fr": "pokemon",
+    "slug": "pokemon-pokopia",
+    "title": "Pokémon Pokopia",
+    "year": 2026,
+    "why": "Pokémon Pokopia is a simulation game developed by Game Freak and first released in 2026 on Nintendo Switch 2. It…"
+   }
+  ],
+  "faq": [
+   [
+    "What is trending in Pokémon today?",
+    "The Korea Herald shares “From playground to portfolio: Inside Korea's Pokemon card frenzy”, and 3 outlets are covering it. Every source is linked on this page."
+   ],
+   [
+    "Where can I play Pokémon games today?",
+    "Pokémon Pokopia is a lovely pick: Native Nintendo Switch 2 release. Our series pages list where every game can be played on Nintendo Switch and Switch 2."
+   ],
+   [
+    "How do I follow Pokémon news?",
+    "Subscribe to the Pokémon trending RSS feed on this site, read Ray's weekly Switch 2 Sunday newsletter, and follow X @RRendalsvik for live reactions."
+   ]
+  ],
+  "video": null,
+  "tags": [
+   "Pokémon",
+   "news",
+   "Nintendo",
+   "Switch 2",
+   "trending"
+  ],
+  "created": "2026-12-28T08:03:18.785599+00:00",
+  "updated": "2026-12-28T08:03:18.785599+00:00",
+  "score": 55,
+  "peak_score": 55,
+  "short_url": "https://tinyurl.com/rr-pokemon-playground-dec28",
+  "style_tag": "positive-heartfelt-juxtaposition-helpful"
+ },
+ {
+  "slug": "pokemon-january-sleep-dec28",
+  "lane": "pokemon",
+  "topic": "pokemon",
+  "topic_name": "Pokémon",
+  "etype": "release",
+  "key": "pokemon|release|january-sleep",
+  "title": "Pokémon Sleep: New Moon Day (January 2027)",
+  "h1": "Pokémon release news: where to get it and how to prepare",
+  "desc": "Pokémon Sleep: New Moon Day (January 2027): the sources, a little Pokémon history, and friendly tips for players.",
+  "lead": [
+   "Pokémon GO Hub reported “Pokémon Sleep: New Moon Day (January 2027)” on 26 Dec 2026. Nintendo has not posted about it on its official channels yet, so the linked sources below are the place to read the details.",
+   "Pokémon fans are talking about “Pokémon Sleep: New Moon Day (January 2027)”, reported by Pokémon GO Hub on 26 Dec 2026. Every source is linked below, together with a little history and friendly tips."
+  ],
+  "quick": [
+   "What: Pokémon Sleep: New Moon Day (January 2027) (Pokémon GO Hub).",
+   "Who is sharing it: 2 outlets.",
+   "First spotted: 26 Dec, 22:23 Oslo time.",
+   "Best next step: where to get it and how to prepare, below."
+  ],
+  "limits": [
+   "Reported by Pokémon GO Hub (2 outlets); awaiting direct confirmation on Nintendo's official page.",
+   "Verified 28 Dec 2026 (Europe/Oslo). Check your regional Nintendo eShop or official Nintendo page for local edition, patch, and release-window details before acting.",
+   "Details not stated in the linked primary source(s) below remain unconfirmed."
+  ],
+  "headlines": [
+   {
+    "title": "Pokémon Sleep: New Moon Day (January 2027)",
+    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNelc3X2xXbS1WSUVyN1h1aHZ4dzV2bjVJOElIclFCbGZ2SU5mRklSSW9CdTlheUdhall6Wm9yWGlwbDdpV0RmTnQ2NWJHWmVpRHJOc2pJdTRkRlJnTWRfclU0VGdvZ2ZIajl0bmJKcXZpZnAwczhKRGl2N0w0OGJ0SkVB?oc=5",
+    "outlet": "Pokémon GO Hub",
+    "dt": "2026-12-26T21:23:27+00:00"
+   },
+   {
+    "title": "Pokémon Day 2027 Collection Preorders Drop Under $30 on TCGplayer",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVUY2bk1zb3V2bGZpQVI5U2YyRFZEelNzRXR2R09RMzNTb29aTkFILVRxSmhESmNsYUZZc05ubV94cG5VLXJUV3FEMHlxUnBpTEh3emxwTmhDMHIzU2JKdUtXdXd0ZE1faDNDSTRod1pFWGdPTEJDLXNXakx0cUkzc19kR19mZ0x0MGF4UHU5OHZnTnJXNDFCTElJVGU4UWFHcEc1RFFYVEM0akdQeFE?oc=5",
+    "outlet": "Joseph Writer Anderson",
+    "dt": "2026-12-28T06:41:21+00:00"
+   }
+  ],
+  "then_now": [
+   "In 1996, Pokémon Red and Blue arrived on Game Boy. Today, Pokémon Sleep: New Moon Day (January 2027) carries the same spark. A small start and a big family, and both are loved.",
+   "Then, a single screenshot could keep a whole school talking for a week. Now the whole community is sharing this story together, across 2 outlets.",
+   "Want to feel the then and the now yourself? Pokémon Pokopia (2026) is playable today: Native Nintendo Switch 2 release."
+  ],
+  "tips": [
+   {
+    "h": "Check the eShop page",
+    "p": "The game's Nintendo eShop page shows the release date, file size, languages and age rating, which is handy for families."
+   },
+   {
+    "h": "Pre-purchase and pre-load",
+    "p": "Many eShop games can be bought before launch and downloaded early, so they are ready the moment the clock strikes."
+   },
+   {
+    "h": "Free up space",
+    "p": "Look in System Settings > Data Management before launch day so the download never has to wait."
+   },
+   {
+    "h": "Start with the basics",
+    "p": "Play the opening hour slowly. Most Nintendo games teach their best tricks gently at the start."
+   }
+  ],
+  "meaning": [
+   "A release means a new adventure is ready to start. A little preparation (space, a pre-load, a free evening) makes day one feel wonderful.",
+   "For Pokémon fans it is a lovely reason to revisit a favourite, try something new, and share the moment with a friend."
+  ],
+  "play_today": [
+   {
+    "fr": "pokemon",
+    "slug": "pokemon-yellow",
+    "title": "Pokémon Yellow",
+    "year": 1998,
+    "why": "First released in 1998 on Game Boy, Pokémon Yellow brings a role-playing adventure full of Pokémon charm. Developed…"
+   },
+   {
+    "fr": "pokemon",
+    "slug": "pokemon-legends-z-a",
+    "title": "Pokémon Legends: Z-A",
+    "year": 2025,
+    "why": "Step into Pokémon Legends: Z-A, a role-playing adventure from Game Freak first released in 2025 on Nintendo Switch…"
+   },
+   {
+    "fr": "pokemon",
+    "slug": "pokemon-champions",
+    "title": "Pokémon Champions",
+    "year": 2026,
+    "why": "Pokémon Champions is a strategy game from The Pokémon Works, first released in 2026 on Nintendo Switch. It is a…"
+   },
+   {
+    "fr": "pokemon",
+    "slug": "pokemon-pokopia",
+    "title": "Pokémon Pokopia",
+    "year": 2026,
+    "why": "Pokémon Pokopia is a simulation game developed by Game Freak and first released in 2026 on Nintendo Switch 2. It…"
+   }
+  ],
+  "faq": [
+   [
+    "What is trending in Pokémon today?",
+    "Pokémon GO Hub shares “Pokémon Sleep: New Moon Day (January 2027)”, and 2 outlets are covering it. Every source is linked on this page."
+   ],
+   [
+    "Where can I play Pokémon games today?",
+    "Pokémon Pokopia is a lovely pick: Native Nintendo Switch 2 release. Our series pages list where every game can be played on Nintendo Switch and Switch 2."
+   ],
+   [
+    "How do I follow Pokémon news?",
+    "Subscribe to the Pokémon trending RSS feed on this site, read Ray's weekly Switch 2 Sunday newsletter, and follow X @RRendalsvik for live reactions."
+   ]
+  ],
+  "video": null,
+  "tags": [
+   "Pokémon",
+   "release news",
+   "Nintendo",
+   "Switch 2",
+   "trending"
+  ],
+  "created": "2026-12-28T08:03:18.785599+00:00",
+  "updated": "2026-12-28T08:03:18.785599+00:00",
+  "score": 63,
+  "peak_score": 63,
+  "short_url": "https://tinyurl.com/rr-pokemon-january-sleep-dec28",
+  "style_tag": "positive-heartfelt-juxtaposition-helpful"
+ },
+ {
   "slug": "zelda-hearing-ocarina-dec28",
   "lane": "zelda",
   "topic": "zelda",

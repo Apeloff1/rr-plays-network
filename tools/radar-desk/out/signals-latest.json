@@ -1,11 +1,56 @@
 {
- "at": "2026-12-28T07:36:14.002123+00:00",
- "errors": [
-  "yt:Nintendo of America:HTTP Error 503: Service Unavailable",
-  "yt:Nintendo:HTTP Error 503: Service Unavailable",
-  "yt:The Pokémon Company:HTTP Error 503: Service Unavailable"
- ],
+ "at": "2026-12-28T08:03:18.785599+00:00",
+ "errors": [],
  "top": [
+  {
+   "key": "pokemon|news|extractions-accepting",
+   "topic": "pokemon",
+   "etype": "news",
+   "score": 71,
+   "parts": {
+    "coverage": 35,
+    "fresh": 12,
+    "official": 0,
+    "video_velocity": 0,
+    "search_trend": 10,
+    "wiki_spike": 0,
+    "x_radar": 0,
+    "topic_heat": 10,
+    "event": 0,
+    "heatmap": 4
+   },
+   "outlets": [
+    "business today",
+    "everything edinburgh",
+    "hindustan times",
+    "kotaku",
+    "new york post"
+   ],
+   "vph": 0,
+   "trends": [
+    "pokemon winds and waves gameplay leaks"
+   ],
+   "heat": {
+    "boost": 4,
+    "weekday": "Mon",
+    "weekday_index": 112,
+    "best_windows_oslo": [
+     "night 00:00-06:00",
+     "midday 11:00-14:00"
+    ],
+    "formats": [
+     "media",
+     "x-article"
+    ],
+    "day_topics": [
+     "disgaea",
+     "mario",
+     "kirby"
+    ]
+   },
+   "age_h": 9.5,
+   "lead": "Dentist accepting Pokémon cards as payment for tooth extractions, fillings as collector’s market booms"
+  },
   {
    "key": "zelda|trailer|exploring-mechanics",
    "topic": "zelda",
@@ -49,35 +94,34 @@
      "kirby"
     ]
    },
-   "age_h": 4.1,
+   "age_h": 4.5,
    "lead": "“Switch 2 Still Has a Lot of Untapped Potential” – Zelda Producer Eiji Aonuma Says He’s Exploring New Gameplay Mechanics for Future Games"
   },
   {
-   "key": "pokemon|news|extractions-accepting",
+   "key": "pokemon|release|january-sleep",
    "topic": "pokemon",
-   "etype": "news",
-   "score": 61,
+   "etype": "release",
+   "score": 63,
    "parts": {
-    "coverage": 35,
-    "fresh": 12,
+    "coverage": 14,
+    "fresh": 20,
     "official": 0,
     "video_velocity": 0,
-    "search_trend": 0,
+    "search_trend": 10,
     "wiki_spike": 0,
     "x_radar": 0,
     "topic_heat": 10,
-    "event": 0,
+    "event": 5,
     "heatmap": 4
    },
    "outlets": [
-    "business today",
-    "everything edinburgh",
-    "hindustan times",
-    "kotaku",
-    "new york post"
+    "joseph writer anderson",
+    "pokémon go hub"
    ],
    "vph": 0,
-   "trends": [],
+   "trends": [
+    "pokemon winds and waves gameplay leaks"
+   ],
    "heat": {
     "boost": 4,
     "weekday": "Mon",
@@ -96,8 +140,8 @@
      "kirby"
     ]
    },
-   "age_h": 9.1,
-   "lead": "Dentist accepting Pokémon cards as payment for tooth extractions, fillings as collector’s market booms"
+   "age_h": 1.4,
+   "lead": "Pokémon Sleep: New Moon Day (January 2027)"
   },
   {
    "key": "switch-2|release|suggesting-accessory",
@@ -142,7 +186,7 @@
      "kirby"
     ]
    },
-   "age_h": 9.9,
+   "age_h": 10.3,
    "lead": "Official Marvel Rivals Nintendo Switch 2 accessory kits spotted suggesting imminent release"
   },
   {
@@ -189,8 +233,102 @@
      "kirby"
     ]
    },
-   "age_h": 19.8,
+   "age_h": 20.3,
    "lead": "Hearing The Legend of Zelda: Ocarina of Time's Saria's Song for the very first time made me want to live in Kokiri Forest"
+  },
+  {
+   "key": "pokemon|news|stolen-cards",
+   "topic": "pokemon",
+   "etype": "news",
+   "score": 55,
+   "parts": {
+    "coverage": 23,
+    "fresh": 8,
+    "official": 0,
+    "video_velocity": 0,
+    "search_trend": 10,
+    "wiki_spike": 0,
+    "x_radar": 0,
+    "topic_heat": 10,
+    "event": 0,
+    "heatmap": 4
+   },
+   "outlets": [
+    "abc7 bay area",
+    "hoodline",
+    "nbc bay area"
+   ],
+   "vph": 0,
+   "trends": [
+    "pokemon winds and waves gameplay leaks"
+   ],
+   "heat": {
+    "boost": 4,
+    "weekday": "Mon",
+    "weekday_index": 112,
+    "best_windows_oslo": [
+     "night 00:00-06:00",
+     "midday 11:00-14:00"
+    ],
+    "formats": [
+     "media",
+     "x-article"
+    ],
+    "day_topics": [
+     "disgaea",
+     "mario",
+     "kirby"
+    ]
+   },
+   "age_h": 16.5,
+   "lead": "$20,000 in Pokémon cards stolen from San Jose shop"
+  },
+  {
+   "key": "pokemon|news|playground-portfolio",
+   "topic": "pokemon",
+   "etype": "news",
+   "score": 55,
+   "parts": {
+    "coverage": 23,
+    "fresh": 8,
+    "official": 0,
+    "video_velocity": 0,
+    "search_trend": 10,
+    "wiki_spike": 0,
+    "x_radar": 0,
+    "topic_heat": 10,
+    "event": 0,
+    "heatmap": 4
+   },
+   "outlets": [
+    "borneo bulletin",
+    "the korea herald",
+    "the straits times"
+   ],
+   "vph": 0,
+   "trends": [
+    "pokemon winds and waves gameplay leaks"
+   ],
+   "heat": {
+    "boost": 4,
+    "weekday": "Mon",
+    "weekday_index": 112,
+    "best_windows_oslo": [
+     "night 00:00-06:00",
+     "midday 11:00-14:00"
+    ],
+    "formats": [
+     "media",
+     "x-article"
+    ],
+    "day_topics": [
+     "disgaea",
+     "mario",
+     "kirby"
+    ]
+   },
+   "age_h": 23.9,
+   "lead": "From playground to portfolio: Inside Korea's Pokemon card frenzy"
   },
   {
    "key": "zelda|trailer|franchises-action",
@@ -233,7 +371,7 @@
      "kirby"
     ]
    },
-   "age_h": 2.2,
+   "age_h": 2.6,
    "lead": "4 Nintendo Franchises That Need Live-Action Movies After Legend of Zelda"
   },
   {
@@ -277,52 +415,8 @@
      "kirby"
     ]
    },
-   "age_h": 2.1,
+   "age_h": 2.6,
    "lead": "The Legend of Zelda: Echoes of Hyrule officially out now"
-  },
-  {
-   "key": "pokemon|release|january-sleep",
-   "topic": "pokemon",
-   "etype": "release",
-   "score": 53,
-   "parts": {
-    "coverage": 14,
-    "fresh": 20,
-    "official": 0,
-    "video_velocity": 0,
-    "search_trend": 0,
-    "wiki_spike": 0,
-    "x_radar": 0,
-    "topic_heat": 10,
-    "event": 5,
-    "heatmap": 4
-   },
-   "outlets": [
-    "joseph writer anderson",
-    "pokémon go hub"
-   ],
-   "vph": 0,
-   "trends": [],
-   "heat": {
-    "boost": 4,
-    "weekday": "Mon",
-    "weekday_index": 112,
-    "best_windows_oslo": [
-     "night 00:00-06:00",
-     "midday 11:00-14:00"
-    ],
-    "formats": [
-     "media",
-     "x-article"
-    ],
-    "day_topics": [
-     "disgaea",
-     "mario",
-     "kirby"
-    ]
-   },
-   "age_h": 0.9,
-   "lead": "Pokémon Sleep: New Moon Day (January 2027)"
   },
   {
    "key": "mario|release|launches-january",
@@ -365,8 +459,54 @@
      "kirby"
     ]
    },
-   "age_h": 5.4,
+   "age_h": 5.8,
    "lead": "LEGO Fire Mario & Bowser’s Castle (72060) Launches January 1 for $99.99: 850 Pieces and a Trap Door Into the Lava"
+  },
+  {
+   "key": "pokemon|release|flowing-release",
+   "topic": "pokemon",
+   "etype": "release",
+   "score": 51,
+   "parts": {
+    "coverage": 14,
+    "fresh": 8,
+    "official": 0,
+    "video_velocity": 0,
+    "search_trend": 10,
+    "wiki_spike": 0,
+    "x_radar": 0,
+    "topic_heat": 10,
+    "event": 5,
+    "heatmap": 4
+   },
+   "outlets": [
+    "mashable",
+    "stupiddope"
+   ],
+   "vph": 0,
+   "trends": [
+    "pokemon winds and waves gameplay leaks"
+   ],
+   "heat": {
+    "boost": 4,
+    "weekday": "Mon",
+    "weekday_index": 112,
+    "best_windows_oslo": [
+     "night 00:00-06:00",
+     "midday 11:00-14:00"
+    ],
+    "formats": [
+     "media",
+     "x-article"
+    ],
+    "day_topics": [
+     "disgaea",
+     "mario",
+     "kirby"
+    ]
+   },
+   "age_h": 13.9,
+   "lead": "Pokémon TCG Flowing Fists Elite Trainer Box Price and Release Date"
   },
   {
    "key": "eshop-deals|sale|sale-year",
@@ -409,20 +549,20 @@
      "kirby"
     ]
    },
-   "age_h": 10.1,
+   "age_h": 10.5,
    "lead": "Nintendo eShop New Year Sale: Switch 2 Deals From Dec 28"
   },
   {
-   "key": "pokemon|news|stolen-cards",
+   "key": "pokemon|news|funniest-horizons",
    "topic": "pokemon",
    "etype": "news",
-   "score": 45,
+   "score": 48,
    "parts": {
-    "coverage": 23,
-    "fresh": 8,
-    "official": 0,
+    "coverage": 5,
+    "fresh": 4,
+    "official": 15,
     "video_velocity": 0,
-    "search_trend": 0,
+    "search_trend": 10,
     "wiki_spike": 0,
     "x_radar": 0,
     "topic_heat": 10,
@@ -430,12 +570,12 @@
     "heatmap": 4
    },
    "outlets": [
-    "abc7 bay area",
-    "hoodline",
-    "nbc bay area"
+    "the pokémon company"
    ],
-   "vph": 0,
-   "trends": [],
+   "vph": 391,
+   "trends": [
+    "pokemon winds and waves gameplay leaks"
+   ],
    "heat": {
     "boost": 4,
     "weekday": "Mon",
@@ -454,33 +594,33 @@
      "kirby"
     ]
    },
-   "age_h": 16.0,
-   "lead": "$20,000 in Pokémon cards stolen from San Jose shop"
+   "age_h": 37.1,
+   "lead": "Funniest Moments from Season 3 | Pokémon Horizons: The Series"
   },
   {
-   "key": "pokemon|news|playground-portfolio",
+   "key": "pokemon|release|international-charizard",
    "topic": "pokemon",
-   "etype": "news",
-   "score": 45,
+   "etype": "release",
+   "score": 46,
    "parts": {
-    "coverage": 23,
-    "fresh": 8,
+    "coverage": 5,
+    "fresh": 12,
     "official": 0,
     "video_velocity": 0,
-    "search_trend": 0,
+    "search_trend": 10,
     "wiki_spike": 0,
     "x_radar": 0,
     "topic_heat": 10,
-    "event": 0,
+    "event": 5,
     "heatmap": 4
    },
    "outlets": [
-    "borneo bulletin",
-    "the korea herald",
-    "the straits times"
+    "essential japan"
    ],
    "vph": 0,
-   "trends": [],
+   "trends": [
+    "pokemon winds and waves gameplay leaks"
+   ],
    "heat": {
     "boost": 4,
     "weekday": "Mon",
@@ -499,8 +639,235 @@
      "kirby"
     ]
    },
-   "age_h": 23.4,
-   "lead": "From playground to portfolio: Inside Korea's Pokemon card frenzy"
+   "age_h": 9.1,
+   "lead": "Pokémon’s Exclusive $229 Charizard Gaming Keyboard Finally Spreads Its Wings With International Release"
+  },
+  {
+   "key": "pokemon|news|blasters-confetti",
+   "topic": "pokemon",
+   "etype": "news",
+   "score": 46,
+   "parts": {
+    "coverage": 14,
+    "fresh": 8,
+    "official": 0,
+    "video_velocity": 0,
+    "search_trend": 10,
+    "wiki_spike": 0,
+    "x_radar": 0,
+    "topic_heat": 10,
+    "event": 0,
+    "heatmap": 4
+   },
+   "outlets": [
+    "digg",
+    "gonintendo"
+   ],
+   "vph": 0,
+   "trends": [
+    "pokemon winds and waves gameplay leaks"
+   ],
+   "heat": {
+    "boost": 4,
+    "weekday": "Mon",
+    "weekday_index": 112,
+    "best_windows_oslo": [
+     "night 00:00-06:00",
+     "midday 11:00-14:00"
+    ],
+    "formats": [
+     "media",
+     "x-article"
+    ],
+    "day_topics": [
+     "disgaea",
+     "mario",
+     "kirby"
+    ]
+   },
+   "age_h": 14.0,
+   "lead": "Delibird’s Gift Swap Part 2 is live in Pokémon Pokopia, confetti blasters and all"
+  },
+  {
+   "key": "pokemon|news|procedures-accepting",
+   "topic": "pokemon",
+   "etype": "news",
+   "score": 46,
+   "parts": {
+    "coverage": 14,
+    "fresh": 8,
+    "official": 0,
+    "video_velocity": 0,
+    "search_trend": 10,
+    "wiki_spike": 0,
+    "x_radar": 0,
+    "topic_heat": 10,
+    "event": 0,
+    "heatmap": 4
+   },
+   "outlets": [
+    "gonintendo",
+    "india today"
+   ],
+   "vph": 0,
+   "trends": [
+    "pokemon winds and waves gameplay leaks"
+   ],
+   "heat": {
+    "boost": 4,
+    "weekday": "Mon",
+    "weekday_index": 112,
+    "best_windows_oslo": [
+     "night 00:00-06:00",
+     "midday 11:00-14:00"
+    ],
+    "formats": [
+     "media",
+     "x-article"
+    ],
+    "day_topics": [
+     "disgaea",
+     "mario",
+     "kirby"
+    ]
+   },
+   "age_h": 21.3,
+   "lead": "A dentist is now accepting Pokémon TCG trades to pay for dental procedures"
+  },
+  {
+   "key": "pokemon|release|officially-nostalgic",
+   "topic": "pokemon",
+   "etype": "release",
+   "score": 46,
+   "parts": {
+    "coverage": 5,
+    "fresh": 12,
+    "official": 0,
+    "video_velocity": 0,
+    "search_trend": 10,
+    "wiki_spike": 0,
+    "x_radar": 0,
+    "topic_heat": 10,
+    "event": 5,
+    "heatmap": 4
+   },
+   "outlets": [
+    "essential japan"
+   ],
+   "vph": 0,
+   "trends": [
+    "pokemon winds and waves gameplay leaks"
+   ],
+   "heat": {
+    "boost": 4,
+    "weekday": "Mon",
+    "weekday_index": 112,
+    "best_windows_oslo": [
+     "night 00:00-06:00",
+     "midday 11:00-14:00"
+    ],
+    "formats": [
+     "media",
+     "x-article"
+    ],
+    "day_topics": [
+     "disgaea",
+     "mario",
+     "kirby"
+    ]
+   },
+   "age_h": 6.6,
+   "lead": "Pokémon Officially Revives a 30-Year-Old Retro Classic With 11 Nostalgic New Releases"
+  },
+  {
+   "key": "pokemon|news|december-mondays",
+   "topic": "pokemon",
+   "etype": "news",
+   "score": 45,
+   "parts": {
+    "coverage": 5,
+    "fresh": 16,
+    "official": 0,
+    "video_velocity": 0,
+    "search_trend": 10,
+    "wiki_spike": 0,
+    "x_radar": 0,
+    "topic_heat": 10,
+    "event": 0,
+    "heatmap": 4
+   },
+   "outlets": [
+    "nintendo wire"
+   ],
+   "vph": 0,
+   "trends": [
+    "pokemon winds and waves gameplay leaks"
+   ],
+   "heat": {
+    "boost": 4,
+    "weekday": "Mon",
+    "weekday_index": 112,
+    "best_windows_oslo": [
+     "night 00:00-06:00",
+     "midday 11:00-14:00"
+    ],
+    "formats": [
+     "media",
+     "x-article"
+    ],
+    "day_topics": [
+     "disgaea",
+     "mario",
+     "kirby"
+    ]
+   },
+   "age_h": 5.6,
+   "lead": "Pokémon GO Max Mondays for Monday, December 28th, 2026"
+  },
+  {
+   "key": "pokemon|news|encounter-legendary",
+   "topic": "pokemon",
+   "etype": "news",
+   "score": 45,
+   "parts": {
+    "coverage": 5,
+    "fresh": 16,
+    "official": 0,
+    "video_velocity": 0,
+    "search_trend": 10,
+    "wiki_spike": 0,
+    "x_radar": 0,
+    "topic_heat": 10,
+    "event": 0,
+    "heatmap": 4
+   },
+   "outlets": [
+    "the geekiary"
+   ],
+   "vph": 0,
+   "trends": [
+    "pokemon winds and waves gameplay leaks"
+   ],
+   "heat": {
+    "boost": 4,
+    "weekday": "Mon",
+    "weekday_index": 112,
+    "best_windows_oslo": [
+     "night 00:00-06:00",
+     "midday 11:00-14:00"
+    ],
+    "formats": [
+     "media",
+     "x-article"
+    ],
+    "day_topics": [
+     "disgaea",
+     "mario",
+     "kirby"
+    ]
+   },
+   "age_h": 3.5,
+   "lead": "I Went to the Encounter Legendary Pokémon Legend Research Event in Tokyo!"
   },
   {
    "key": "switch-2|news|convincing-companies",
@@ -543,8 +910,144 @@
      "kirby"
     ]
    },
-   "age_h": 1.6,
+   "age_h": 2.1,
    "lead": "This Nintendo Switch 2 third-party publisher is convincing companies to avoid game-key cards"
+  },
+  {
+   "key": "pokemon|news|2027-week",
+   "topic": "pokemon",
+   "etype": "news",
+   "score": 42,
+   "parts": {
+    "coverage": 14,
+    "fresh": 4,
+    "official": 0,
+    "video_velocity": 0,
+    "search_trend": 10,
+    "wiki_spike": 0,
+    "x_radar": 0,
+    "topic_heat": 10,
+    "event": 0,
+    "heatmap": 4
+   },
+   "outlets": [
+    "pokemon-france.com",
+    "pokémon go hub"
+   ],
+   "vph": 0,
+   "trends": [
+    "pokemon winds and waves gameplay leaks"
+   ],
+   "heat": {
+    "boost": 4,
+    "weekday": "Mon",
+    "weekday_index": 112,
+    "best_windows_oslo": [
+     "night 00:00-06:00",
+     "midday 11:00-14:00"
+    ],
+    "formats": [
+     "media",
+     "x-article"
+    ],
+    "day_topics": [
+     "disgaea",
+     "mario",
+     "kirby"
+    ]
+   },
+   "age_h": 24.1,
+   "lead": "This Week in Pokémon GO (Dec 28 to Jan 3) | New Year 2027"
+  },
+  {
+   "key": "pokemon|release|starters-release",
+   "topic": "pokemon",
+   "etype": "release",
+   "score": 42,
+   "parts": {
+    "coverage": 5,
+    "fresh": 8,
+    "official": 0,
+    "video_velocity": 0,
+    "search_trend": 10,
+    "wiki_spike": 0,
+    "x_radar": 0,
+    "topic_heat": 10,
+    "event": 5,
+    "heatmap": 4
+   },
+   "outlets": [
+    "furansujapon"
+   ],
+   "vph": 0,
+   "trends": [
+    "pokemon winds and waves gameplay leaks"
+   ],
+   "heat": {
+    "boost": 4,
+    "weekday": "Mon",
+    "weekday_index": 112,
+    "best_windows_oslo": [
+     "night 00:00-06:00",
+     "midday 11:00-14:00"
+    ],
+    "formats": [
+     "media",
+     "x-article"
+    ],
+    "day_topics": [
+     "disgaea",
+     "mario",
+     "kirby"
+    ]
+   },
+   "age_h": 18.7,
+   "lead": "Pokémon Winds and Waves: Starters, Region, Release Date"
+  },
+  {
+   "key": "pokemon|release|favorites-releases",
+   "topic": "pokemon",
+   "etype": "release",
+   "score": 42,
+   "parts": {
+    "coverage": 5,
+    "fresh": 8,
+    "official": 0,
+    "video_velocity": 0,
+    "search_trend": 10,
+    "wiki_spike": 0,
+    "x_radar": 0,
+    "topic_heat": 10,
+    "event": 5,
+    "heatmap": 4
+   },
+   "outlets": [
+    "comic book resources"
+   ],
+   "vph": 0,
+   "trends": [
+    "pokemon winds and waves gameplay leaks"
+   ],
+   "heat": {
+    "boost": 4,
+    "weekday": "Mon",
+    "weekday_index": 112,
+    "best_windows_oslo": [
+     "night 00:00-06:00",
+     "midday 11:00-14:00"
+    ],
+    "formats": [
+     "media",
+     "x-article"
+    ],
+    "day_topics": [
+     "disgaea",
+     "mario",
+     "kirby"
+    ]
+   },
+   "age_h": 12.5,
+   "lead": "Pokémon Brings Back 3 Fan Favorites With New Plush Releases Coming January 9"
   },
   {
    "key": "zelda|trailer|ocarina-trailer",
@@ -587,195 +1090,20 @@
      "kirby"
     ]
    },
-   "age_h": 21.6,
+   "age_h": 22.1,
    "lead": "Zelda: Ocarina of Time Remake Trailer Gives First Look at ‘Dark Link’"
   },
   {
-   "key": "mario|news|graphics-tracing",
-   "topic": "mario",
-   "etype": "news",
-   "score": 39,
-   "parts": {
-    "coverage": 14,
-    "fresh": 8,
-    "official": 0,
-    "video_velocity": 0,
-    "search_trend": 0,
-    "wiki_spike": 0,
-    "x_radar": 0,
-    "topic_heat": 10,
-    "event": 0,
-    "heatmap": 7
-   },
-   "outlets": [
-    "news.lavx.hu",
-    "notebookcheck"
-   ],
-   "vph": 0,
-   "trends": [],
-   "heat": {
-    "boost": 4,
-    "weekday": "Mon",
-    "weekday_index": 112,
-    "best_windows_oslo": [
-     "night 00:00-06:00",
-     "midday 11:00-14:00"
-    ],
-    "formats": [
-     "media",
-     "x-article"
-    ],
-    "day_topics": [
-     "disgaea",
-     "mario",
-     "kirby"
-    ]
-   },
-   "age_h": 12.5,
-   "lead": "Free Super Mario Galaxy port brings 8K graphics and ray tracing to modern PCs"
-  },
-  {
-   "key": "mega-man|anniversary|anniversary-celebrate",
-   "topic": "mega-man",
-   "etype": "anniversary",
-   "score": 38,
-   "parts": {
-    "coverage": 14,
-    "fresh": 16,
-    "official": 0,
-    "video_velocity": 0,
-    "search_trend": 0,
-    "wiki_spike": 0,
-    "x_radar": 0,
-    "topic_heat": 4,
-    "event": 0,
-    "heatmap": 4
-   },
-   "outlets": [
-    "gamefragger.com",
-    "nintendo life"
-   ],
-   "vph": 0,
-   "trends": [],
-   "heat": {
-    "boost": 4,
-    "weekday": "Mon",
-    "weekday_index": 112,
-    "best_windows_oslo": [
-     "night 00:00-06:00",
-     "midday 11:00-14:00"
-    ],
-    "formats": [
-     "media",
-     "x-article"
-    ],
-    "day_topics": [
-     "disgaea",
-     "mario",
-     "kirby"
-    ]
-   },
-   "age_h": 5.4,
-   "lead": "Mega Man Team Hopes To Celebrate Series' 40th Anniversary With \"Lots Of Good News\""
-  },
-  {
-   "key": "zelda|trailer|releases-trailer",
-   "topic": "zelda",
-   "etype": "trailer",
-   "score": 37,
-   "parts": {
-    "coverage": 14,
-    "fresh": 4,
-    "official": 0,
-    "video_velocity": 0,
-    "search_trend": 0,
-    "wiki_spike": 0,
-    "x_radar": 0,
-    "topic_heat": 10,
-    "event": 5,
-    "heatmap": 4
-   },
-   "outlets": [
-    "aol.com",
-    "bleeding fool"
-   ],
-   "vph": 0,
-   "trends": [],
-   "heat": {
-    "boost": 4,
-    "weekday": "Mon",
-    "weekday_index": 112,
-    "best_windows_oslo": [
-     "night 00:00-06:00",
-     "midday 11:00-14:00"
-    ],
-    "formats": [
-     "media",
-     "x-article"
-    ],
-    "day_topics": [
-     "disgaea",
-     "mario",
-     "kirby"
-    ]
-   },
-   "age_h": 33.1,
-   "lead": "Trailer Watch: Nintendo Releases First ‘Legend of Zelda’ Trailer"
-  },
-  {
-   "key": "pokemon|release|international-charizard",
+   "key": "pokemon|news|solamachi-skytree",
    "topic": "pokemon",
-   "etype": "release",
-   "score": 36,
+   "etype": "news",
+   "score": 41,
    "parts": {
     "coverage": 5,
     "fresh": 12,
     "official": 0,
     "video_velocity": 0,
-    "search_trend": 0,
-    "wiki_spike": 0,
-    "x_radar": 0,
-    "topic_heat": 10,
-    "event": 5,
-    "heatmap": 4
-   },
-   "outlets": [
-    "essential japan"
-   ],
-   "vph": 0,
-   "trends": [],
-   "heat": {
-    "boost": 4,
-    "weekday": "Mon",
-    "weekday_index": 112,
-    "best_windows_oslo": [
-     "night 00:00-06:00",
-     "midday 11:00-14:00"
-    ],
-    "formats": [
-     "media",
-     "x-article"
-    ],
-    "day_topics": [
-     "disgaea",
-     "mario",
-     "kirby"
-    ]
-   },
-   "age_h": 8.7,
-   "lead": "Pokémon’s Exclusive $229 Charizard Gaming Keyboard Finally Spreads Its Wings With International Release"
-  },
-  {
-   "key": "pokemon|news|blasters-confetti",
-   "topic": "pokemon",
-   "etype": "news",
-   "score": 36,
-   "parts": {
-    "coverage": 14,
-    "fresh": 8,
-    "official": 0,
-    "video_velocity": 0,
-    "search_trend": 0,
+    "search_trend": 10,
     "wiki_spike": 0,
     "x_radar": 0,
     "topic_heat": 10,
@@ -783,11 +1111,12 @@
     "heatmap": 4
    },
    "outlets": [
-    "digg",
-    "gonintendo"
+    "haunted attraction network"
    ],
    "vph": 0,
-   "trends": [],
+   "trends": [
+    "pokemon winds and waves gameplay leaks"
+   ],
    "heat": {
     "boost": 4,
     "weekday": "Mon",
@@ -806,312 +1135,8 @@
      "kirby"
     ]
    },
-   "age_h": 13.5,
-   "lead": "Delibird’s Gift Swap Part 2 is live in Pokémon Pokopia, confetti blasters and all"
-  },
-  {
-   "key": "pokemon|news|procedures-accepting",
-   "topic": "pokemon",
-   "etype": "news",
-   "score": 36,
-   "parts": {
-    "coverage": 14,
-    "fresh": 8,
-    "official": 0,
-    "video_velocity": 0,
-    "search_trend": 0,
-    "wiki_spike": 0,
-    "x_radar": 0,
-    "topic_heat": 10,
-    "event": 0,
-    "heatmap": 4
-   },
-   "outlets": [
-    "gonintendo",
-    "india today"
-   ],
-   "vph": 0,
-   "trends": [],
-   "heat": {
-    "boost": 4,
-    "weekday": "Mon",
-    "weekday_index": 112,
-    "best_windows_oslo": [
-     "night 00:00-06:00",
-     "midday 11:00-14:00"
-    ],
-    "formats": [
-     "media",
-     "x-article"
-    ],
-    "day_topics": [
-     "disgaea",
-     "mario",
-     "kirby"
-    ]
-   },
-   "age_h": 20.9,
-   "lead": "A dentist is now accepting Pokémon TCG trades to pay for dental procedures"
-  },
-  {
-   "key": "pokemon|news|2027-week",
-   "topic": "pokemon",
-   "etype": "news",
-   "score": 36,
-   "parts": {
-    "coverage": 14,
-    "fresh": 8,
-    "official": 0,
-    "video_velocity": 0,
-    "search_trend": 0,
-    "wiki_spike": 0,
-    "x_radar": 0,
-    "topic_heat": 10,
-    "event": 0,
-    "heatmap": 4
-   },
-   "outlets": [
-    "pokemon-france.com",
-    "pokémon go hub"
-   ],
-   "vph": 0,
-   "trends": [],
-   "heat": {
-    "boost": 4,
-    "weekday": "Mon",
-    "weekday_index": 112,
-    "best_windows_oslo": [
-     "night 00:00-06:00",
-     "midday 11:00-14:00"
-    ],
-    "formats": [
-     "media",
-     "x-article"
-    ],
-    "day_topics": [
-     "disgaea",
-     "mario",
-     "kirby"
-    ]
-   },
-   "age_h": 23.7,
-   "lead": "This Week in Pokémon GO (Dec 28 to Jan 3) | New Year 2027"
-  },
-  {
-   "key": "pokemon|release|officially-nostalgic",
-   "topic": "pokemon",
-   "etype": "release",
-   "score": 36,
-   "parts": {
-    "coverage": 5,
-    "fresh": 12,
-    "official": 0,
-    "video_velocity": 0,
-    "search_trend": 0,
-    "wiki_spike": 0,
-    "x_radar": 0,
-    "topic_heat": 10,
-    "event": 5,
-    "heatmap": 4
-   },
-   "outlets": [
-    "essential japan"
-   ],
-   "vph": 0,
-   "trends": [],
-   "heat": {
-    "boost": 4,
-    "weekday": "Mon",
-    "weekday_index": 112,
-    "best_windows_oslo": [
-     "night 00:00-06:00",
-     "midday 11:00-14:00"
-    ],
-    "formats": [
-     "media",
-     "x-article"
-    ],
-    "day_topics": [
-     "disgaea",
-     "mario",
-     "kirby"
-    ]
-   },
-   "age_h": 6.2,
-   "lead": "Pokémon Officially Revives a 30-Year-Old Retro Classic With 11 Nostalgic New Releases"
-  },
-  {
-   "key": "zelda|milestone|edition-january",
-   "topic": "zelda",
-   "etype": "milestone",
-   "score": 35,
-   "parts": {
-    "coverage": 5,
-    "fresh": 16,
-    "official": 0,
-    "video_velocity": 0,
-    "search_trend": 0,
-    "wiki_spike": 0,
-    "x_radar": 0,
-    "topic_heat": 10,
-    "event": 0,
-    "heatmap": 4
-   },
-   "outlets": [
-    "screenrant"
-   ],
-   "vph": 0,
-   "trends": [],
-   "heat": {
-    "boost": 4,
-    "weekday": "Mon",
-    "weekday_index": 112,
-    "best_windows_oslo": [
-     "night 00:00-06:00",
-     "midday 11:00-14:00"
-    ],
-    "formats": [
-     "media",
-     "x-article"
-    ],
-    "day_topics": [
-     "disgaea",
-     "mario",
-     "kirby"
-    ]
-   },
-   "age_h": 4.6,
-   "lead": "Sold-Out Zelda Switch 2 Edition Gets January 2027 Restock"
-  },
-  {
-   "key": "pokemon|news|december-mondays",
-   "topic": "pokemon",
-   "etype": "news",
-   "score": 35,
-   "parts": {
-    "coverage": 5,
-    "fresh": 16,
-    "official": 0,
-    "video_velocity": 0,
-    "search_trend": 0,
-    "wiki_spike": 0,
-    "x_radar": 0,
-    "topic_heat": 10,
-    "event": 0,
-    "heatmap": 4
-   },
-   "outlets": [
-    "nintendo wire"
-   ],
-   "vph": 0,
-   "trends": [],
-   "heat": {
-    "boost": 4,
-    "weekday": "Mon",
-    "weekday_index": 112,
-    "best_windows_oslo": [
-     "night 00:00-06:00",
-     "midday 11:00-14:00"
-    ],
-    "formats": [
-     "media",
-     "x-article"
-    ],
-    "day_topics": [
-     "disgaea",
-     "mario",
-     "kirby"
-    ]
-   },
-   "age_h": 5.2,
-   "lead": "Pokémon GO Max Mondays for Monday, December 28th, 2026"
-  },
-  {
-   "key": "pokemon|news|encounter-legendary",
-   "topic": "pokemon",
-   "etype": "news",
-   "score": 35,
-   "parts": {
-    "coverage": 5,
-    "fresh": 16,
-    "official": 0,
-    "video_velocity": 0,
-    "search_trend": 0,
-    "wiki_spike": 0,
-    "x_radar": 0,
-    "topic_heat": 10,
-    "event": 0,
-    "heatmap": 4
-   },
-   "outlets": [
-    "the geekiary"
-   ],
-   "vph": 0,
-   "trends": [],
-   "heat": {
-    "boost": 4,
-    "weekday": "Mon",
-    "weekday_index": 112,
-    "best_windows_oslo": [
-     "night 00:00-06:00",
-     "midday 11:00-14:00"
-    ],
-    "formats": [
-     "media",
-     "x-article"
-    ],
-    "day_topics": [
-     "disgaea",
-     "mario",
-     "kirby"
-    ]
-   },
-   "age_h": 3.0,
-   "lead": "I Went to the Encounter Legendary Pokémon Legend Research Event in Tokyo!"
-  },
-  {
-   "key": "switch-2|news|adventure-announced",
-   "topic": "switch-2",
-   "etype": "news",
-   "score": 34,
-   "parts": {
-    "coverage": 14,
-    "fresh": 12,
-    "official": 0,
-    "video_velocity": 0,
-    "search_trend": 0,
-    "wiki_spike": 0,
-    "x_radar": 0,
-    "topic_heat": 4,
-    "event": 0,
-    "heatmap": 4
-   },
-   "outlets": [
-    "a 90s kid",
-    "nintendo everything"
-   ],
-   "vph": 0,
-   "trends": [],
-   "heat": {
-    "boost": 4,
-    "weekday": "Mon",
-    "weekday_index": 112,
-    "best_windows_oslo": [
-     "night 00:00-06:00",
-     "midday 11:00-14:00"
-    ],
-    "formats": [
-     "media",
-     "x-article"
-    ],
-    "day_topics": [
-     "disgaea",
-     "mario",
-     "kirby"
-    ]
-   },
-   "age_h": 10.4,
-   "lead": "Ever Fables, a dark fairy-tale adventure game, announced for Nintendo Switch 2"
+   "age_h": 11.6,
+   "lead": "Tokyo Solamachi: Ghibli, Pokémon and Kirby Shops Under Tokyo Skytree"
   }
  ]
 }
