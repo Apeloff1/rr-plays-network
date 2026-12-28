@@ -647,6 +647,11 @@ def main():
     if u.returncode:
         raise SystemExit("template unify failed")
     print("language menus restored:", keep_language_menus(snap))
+    # Keep older English blog wording friendly, and keep reading times filled on translated blog pages.
+    repair = subprocess.run([sys.executable, "tools/repair_blog_quality.py"], capture_output=True, text=True)
+    print(repair.stdout.strip(), repair.stderr.strip()[-500:])
+    if repair.returncode:
+        raise SystemExit("blog quality repair failed")
     problems = check_protected(snap)
     auto = visible_auto()
     print("pokemon newest before:", before_news, "after:", newest_day(read("news/pokemon/index.html")))
