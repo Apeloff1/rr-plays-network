@@ -374,9 +374,9 @@ def seo_headline(hl):
     h = re.sub(r"\s+[#＃][A-Za-z_]\w*", "", h)
     h = re.sub(r"\s+", " ", h).strip(" -–—|:")
     if len(h) < 25 or re.search(r"\b(fan ?art|sketch|drawing|uncensored)\b", h, re.I): return ""
-    if len(h) > 65:
-        cut = h[:64].rsplit(" ", 1)[0].rstrip(" -–—|:,")
-        h = cut + "…" if len(cut) >= 30 else h[:64]
+    # Keep the whole headline. A title cut off with "…" reads as broken to readers.
+    if len(h) > 140:
+        h = h[:140].rsplit(" ", 1)[0].rstrip(" -–—|:,")
     return h
 
 def write_article(c, existing=None):
@@ -410,10 +410,17 @@ def write_article(c, existing=None):
         f"Verified {stamp} (Europe/Oslo). Check your regional Nintendo eShop or official Nintendo page for local edition, patch, and release-window details before acting.",
         "Details not stated in the linked primary source(s) below remain unconfirmed.",
     ]
-    leads = [f"{hl} — reported by {outlet} ({stamp}). {ver_note} Below: the concrete takeaway, practical next steps, and what is still unconfirmed.",
-             f"{outlet} reports “{hl}” ({stamp}). Here is the proof-first breakdown for {name} players: what is confirmed today, what to check next, and the caveats.",
-             f"New {name} update ({stamp}): “{hl}” via {outlet}. Key facts first, followed by {EHOOK.get(e)} and open questions.",
-             f"{name} check-in ({stamp}): {outlet} shares “{hl}”. Confirmed details, practical steps for tonight, and what still needs official verification."]
+    day = oslo(lead["dt"]).strftime("%-d %b %Y") if lead.get("dt") else stamp
+    if has_official:
+        leads = [
+            f"{outlet} has shared “{hl}” ({day}). It comes from an official Nintendo source, and every source for this story is linked below.",
+            f"Good news for {name} fans: “{hl}”, shared by {outlet} on {day}. Below you will find the sources, a little history, and friendly tips for enjoying it.",
+        ]
+    else:
+        leads = [
+            f"{outlet} reported “{hl}” on {day}. Nintendo has not posted about it on its official channels yet, so the linked sources below are the place to read the details.",
+            f"{name} fans are talking about “{hl}”, reported by {outlet} on {day}. Every source is linked below, together with a little history and friendly tips.",
+        ]
     headlines = [dict(title=i["title"], link=i["link"], outlet=i.get("outlet", ""), dt=i["dt"].isoformat()) for i in c["items"][:8] if i.get("link")]
     play_today = []
     if t.get("fr") and hist["play"]:
@@ -428,7 +435,9 @@ def write_article(c, existing=None):
     vid = next((dict(id=i["video"], title=i["title"], channel=i.get("outlet")) for i in c["items"] if i.get("video")), None)
     h1 = f"{name} {EPHRASE.get(e, 'news')}: {EHOOK.get(e)}"
     title = seo_headline(hl) or f"{name} {EPHRASE.get(e, 'news')} today ({stamp}): {EHOOK.get(e)}"
-    desc = f"{hl}: explained kindly, with then and now, practical tips and what it means for players."[:300]
+    desc = f"{hl}: the sources, a little {name} history, and friendly tips for players."
+    if len(desc) > 158:
+        desc = f"{name} news: the sources, a little history, and friendly tips for players."
     created = existing["created"] if existing else NOW.isoformat()
     if existing: c = dict(c, key=existing["key"])
     keep = {k: existing[k] for k in ("facts", "facts_sources") if existing and existing.get(k)}   # verified facts added by hand stay on refresh
@@ -438,10 +447,41 @@ def write_article(c, existing=None):
                 short_url=(existing or {}).get("short_url"), style_tag="positive-heartfelt-juxtaposition-helpful", **keep)
 
 VISIBLE_BAD = re.compile(r"\bauto|automatic|fan wire|noindex|rr-plays\.apps\.grok\.bot|dagonay", re.I)
+NEGATIVE_STORY = re.compile(r"stolen|theft|thie(f|ves)|charged|sentence[sd]?|arrest|lawsuit|sued|dies|died|death|killed|layoff|hack(ed|er)?s?\b|scam|fraud|dentist|payment for tooth", re.I)
+NON_ENGLISH_NAME = re.compile(r"[぀-ヿ㐀-鿿가-힯Ѐ-ӿ]")
+BROKEN = re.compile(r"\{(?:RT|[A-Z_]{2,})\}|\bundefined\b|\bNaN\b|\bNone\b|\blorem\b|&(?:amp|quot|#x27);|\s,|\(\s*\)")
+
+def _sentences(t):
+    return [x.strip().lower() for x in re.split(r"(?<=[.!?])\s+", t or "") if len(x.strip()) > 25]
+
 def text_ok(a):
     ours = json.dumps({k: a[k] for k in ("title", "h1", "then_now", "tips", "meaning", "faq")}, ensure_ascii=False)
     m = VISIBLE_BAD.search(json.dumps(a, ensure_ascii=False)) or BLOCK.search(ours)
-    return True if not m else m.group(0)
+    if m:
+        return m.group(0)
+    heads = " ".join([a.get("title", "")] + [h.get("title", "") for h in a.get("headlines", [])[:3]])
+    m = NEGATIVE_STORY.search(heads)
+    if m:
+        return "negative story: " + m.group(0)
+    if NON_ENGLISH_NAME.search(a.get("title", "")):
+        return "title is not an English game name"
+    if (a.get("title") or "").rstrip().endswith("…"):
+        return "title cut off"
+    own = " ".join([a.get("title", ""), a.get("desc", "")] + list(a.get("lead") or []) + list(a.get("then_now") or []) + list(a.get("meaning") or []))
+    m = BROKEN.search(own)
+    if m:
+        return "broken text: " + m.group(0)
+    for field in ("lead", "then_now", "meaning", "quick", "limits"):
+        seen = set()
+        for para in a.get(field) or []:
+            for sent in _sentences(para if isinstance(para, str) else " ".join(map(str, para))):
+                if sent in seen:
+                    return "duplicated sentence in " + field
+                seen.add(sent)
+    leads = a.get("lead") or []
+    if leads and len(set(leads)) != len(leads):
+        return "duplicated lead"
+    return True
 
 def _tk(t): return {w for w in re.findall(r"[a-z0-9]+", t.lower()) if len(w) > 2} - set("the and for with new now nintendo switch game games out gets get release date trailer update".split())
 def same_story(c, arts):

@@ -489,14 +489,16 @@ def paras(lst):
 def build_clean_lead(a, m, official):
     outlet = primary_outlet(a)
     stamp = dt(a, "updated").strftime("%Y-%m-%d")
+    stored = [x for x in (a.get("lead") or []) if x]
+    if stored and not any(bad in stored[0] for bad in ("proof-first", "concrete takeaway", "check-in", "Below:")):
+        return stored[:2]
     if official:
-        l0 = f"{a['title']} — confirmed via {outlet} ({stamp}). Below: the inspectable facts, official verification trail, practical Switch 2 and Nintendo Classics steps, and explicit limits."
+        l0 = f"{outlet} has shared “{a['title']}” ({stamp}). It comes from an official Nintendo source, and every source for this story is linked below."
     else:
-        l0 = f"{a['title']} — reported by {outlet} ({stamp}); awaiting direct official Nintendo confirmation. Below: what is verified today, practical next steps, and what remains unconfirmed."
+        l0 = f"{outlet} reported “{a['title']}” on {stamp}. Nintendo has not posted about it on its official channels yet, so the linked sources below are the place to read the details."
     return [
         l0,
-        f"Proof-first {m['name']} briefing ({stamp}): concrete outcomes, official-vs-press source audit, platform readiness, and player FAQs.",
-        f"{m['name']} desk update ({stamp}): key verified facts first, followed by step-by-step preparation and honest caveats.",
+        f"Below you will find the sources for this {m['name']} story, a little history of the series, and friendly tips for enjoying it.",
     ]
 
 
@@ -830,6 +832,9 @@ def article_page(a, arts):
         og_img=og, kind="article", graph=graph, section="news", feed=f"{P}/trending/feed.xml",
         feed_title="Trending now · RR Plays Network", article=True, images=imgs, lastmod=a.get("updated") or a.get("created")
     )
+    if "{RT}" in doc:
+        words = len(re.sub(r"<[^>]+>", " ", doc).split())
+        doc = doc.replace("{RT}", str(max(1, round(words / 220))))
     B.write(os.path.join(OUT, "trending", a["lane"], a["slug"], "index.html"), doc)
     return url, imgs
 

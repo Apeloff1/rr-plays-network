@@ -476,6 +476,136 @@ def visible_auto():
     return bad
 
 
+
+# ---------- Next Direct discovery ----------
+def discover_directs():
+    r = subprocess.run([sys.executable, "tools/discover_next_direct.py"], capture_output=True, text=True)
+    print(r.stdout.strip(), r.stderr.strip()[-400:])
+    return r.returncode == 0
+
+
+# ---------- Blog quality ----------
+PAGE_NEGATIVE = re.compile(r"stolen|theft|thie(f|ves)|charged|sentences?|suspended sentence|arrest|lawsuit|sued|dies|died|death|killed|layoff|hack(ed|er)?s?\b|scam|fraud|dentist|payment for tooth", re.I)
+PAGE_BROKEN = re.compile(r"\{(?:RT|[A-Z_]{2,})\}|\bundefined\b|\bNaN\b|\blorem ipsum\b", re.I)
+
+
+def visible_text(s):
+    v = re.sub(r"<script.*?</script>|<style.*?</style>|<!--.*?-->|<svg.*?</svg>", " ", s, flags=re.S)
+    v = html.unescape(re.sub(r"<[^>]+>", "\n", v))
+    return [l.strip() for l in v.split("\n") if l.strip()]
+
+
+def read_minutes(s):
+    words = len(re.sub(r"<[^>]+>", " ", s).split())
+    return str(max(1, round(words / 220)))
+
+
+def polish_english_blogs():
+    """English Trending now blog pages: fill the broken '{RT} min read' placeholder and restore
+    headlines that were cut off with an ellipsis, using the full headline stored for that story.
+    Stored titles are repaired too, so the blog hubs and feeds show the full headline next time."""
+    try:
+        arts_list = json.load(open("trending/data/articles.json", encoding="utf-8"))
+        arts = {a["slug"]: a for a in arts_list}
+    except Exception:
+        arts_list, arts = [], {}
+    rt_fixed = title_fixed = 0
+    repairs = {}
+    for slug, a in arts.items():
+        if (a.get("title") or "").endswith("…"):
+            pre = a["title"][:-1]
+            full = next((h["title"] for h in a.get("headlines", []) if h.get("title", "").startswith(pre) and len(h["title"]) > len(pre)), "")
+            if full:
+                repairs[a["title"]] = full
+    for f in glob.glob("trending/**/*.html", recursive=True) + glob.glob("trending/**/*.xml", recursive=True):
+        s = read(f)
+        o = s
+        if "{RT}" in s and f.count("/") == 3:
+            s = s.replace("{RT}", read_minutes(s))
+            rt_fixed += 1
+        for cut, full in repairs.items():
+            for c, w in ((cut, full), (html.escape(cut, quote=True), html.escape(full, quote=True)),
+                         (html.escape(cut, quote=False), html.escape(full, quote=False)),
+                         (json.dumps(cut, ensure_ascii=False)[1:-1], json.dumps(full, ensure_ascii=False)[1:-1])):
+                if c in s:
+                    s = s.replace(c, w)
+        if s != o:
+            write(f, s)
+            if f.count("/") == 3:
+                title_fixed += 1
+    if repairs and arts_list:
+        for a in arts_list:
+            if a.get("title") in repairs:
+                a["title"] = repairs[a["title"]]
+        json.dump(arts_list, open("trending/data/articles.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+        state = "tools/radar-desk/state/articles.json"
+        if os.path.exists(state):
+            st = json.load(open(state, encoding="utf-8"))
+            for a in st:
+                if a.get("title") in repairs:
+                    a["title"] = repairs[a["title"]]
+            json.dump(st, open(state, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    return rt_fixed, title_fixed
+
+
+def check_new_blogs(before_pages):
+    """Unpublish new blog pages whose visible text is broken, duplicated, negative, or says 'auto'."""
+    removed = []
+    try:
+        arts = json.load(open("trending/data/articles.json", encoding="utf-8"))
+    except Exception:
+        return removed
+    bad_slugs = set()
+    for f in glob.glob("trending/*/*/index.html"):
+        if f in before_pages:
+            continue
+        s = read(f)
+        lines = visible_text(s)
+        text = "\n".join(lines)
+        title = html.unescape(re.search(r"<title>(.*?)</title>", s, re.S).group(1)) if "<title>" in s else ""
+        why = None
+        if PAGE_BROKEN.search(text):
+            why = "broken placeholder"
+        elif re.search(r"\bauto", text, re.I):
+            why = "visible auto wording"
+        elif PAGE_NEGATIVE.search(title):
+            why = "negative story"
+        elif re.search(r"[\u3040-\u30ff\u3400-\u9fff\uac00-\ud7af\u0400-\u04ff]", title):
+            why = "title not in English"
+        elif re.sub(r"\s*\|\s*RR Plays\s*$", "", title).endswith("…"):
+            why = "title cut off"
+        else:
+            counts = {}
+            for l in lines:
+                if len(l) > 60:
+                    counts[l] = counts.get(l, 0) + 1
+            if any(c >= 3 for c in counts.values()):
+                why = "duplicated paragraph"
+        if why:
+            slug = f.split("/")[2]
+            bad_slugs.add(slug)
+            shutil.rmtree(os.path.dirname(f))
+            removed.append(f"{f}: {why}")
+    if bad_slugs:
+        arts = [a for a in arts if a.get("slug") not in bad_slugs]
+        json.dump(arts, open("trending/data/articles.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+        state = "tools/radar-desk/state/articles.json"
+        if os.path.exists(state):
+            json.dump(arts, open(state, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    return removed
+
+
+def drop_from_trending_sitemap(paths):
+    p = "trending/sitemap.xml"
+    if not os.path.exists(p):
+        return
+    s = read(p)
+    for f in paths:
+        url = BASE + "/" + os.path.dirname(f) + "/"
+        s = re.sub(r"<url>\s*<loc>" + re.escape(url) + r"</loc>.*?</url>\s*", "", s, flags=re.S)
+    write(p, s)
+
+
 def main():
     snap = snapshot()
     before_news = newest_day(snap.get("news/pokemon/index.html", ""))
@@ -506,6 +636,12 @@ def main():
     print("homepage mario kart link kept:", refresh_home_trending_strip())
     print("trending strips tidied:", tidy_trending_strips())
     print("language menus restored:", keep_language_menus(snap))
+    print("next direct discovery ok:", discover_directs())
+    print("blog pages polished (read time, full titles):", polish_english_blogs())
+    held = check_new_blogs(before_pages)
+    print("new blog pages held back:", held)
+    if held:
+        drop_from_trending_sitemap([h.split(":")[0] for h in held])
     u = subprocess.run([sys.executable, "tools/unify_template.py"], capture_output=True, text=True)
     print("template and banner:", u.stdout.strip(), u.stderr.strip()[-500:])
     if u.returncode:
