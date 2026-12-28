@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-28T13:40:23.500813+00:00",
+ "updated": "2026-12-28T13:50:17.808472+00:00",
  "breaking_point": 80,
  "article_point": 55,
- "ring": true,
+ "ring": false,
  "alarms": [
   {
    "key": "zelda|trailer|ocarina-player",
