@@ -1,5 +1,267 @@
 [
  {
+  "slug": "metroid-spectacular-lenticular-dec29",
+  "lane": "metroid",
+  "topic": "metroid",
+  "topic_name": "Metroid",
+  "etype": "news",
+  "key": "metroid|news|spectacular-lenticular",
+  "title": "Metroid Ravenous will be getting a spectacular lenticular art-card",
+  "h1": "Metroid news: what it means and how to jump in",
+  "desc": "Metroid Ravenous will be getting a spectacular lenticular art-card: the sources, a little Metroid history, and friendly tips for players.",
+  "lead": [
+   "My Nintendo News reported “Metroid Ravenous will be getting a spectacular lenticular art-card” on 28 Dec 2026. Nintendo has not posted about it on its official channels yet, so the linked sources below are the place to read the details.",
+   "Metroid fans are talking about “Metroid Ravenous will be getting a spectacular lenticular art-card”, reported by My Nintendo News on 28 Dec 2026. Every source is linked below, together with a little history and friendly tips."
+  ],
+  "quick": [
+   "What: Metroid Ravenous will be getting a spectacular lenticular art-card (My Nintendo News).",
+   "Who is sharing it: 3 outlets.",
+   "First spotted: 28 Dec, 12:47 Oslo time.",
+   "Best next step: what it means and how to jump in, below."
+  ],
+  "limits": [
+   "Reported by My Nintendo News (3 outlets); awaiting direct confirmation on Nintendo's official page.",
+   "Verified 29 Dec 2026 (Europe/Oslo). Check your regional Nintendo eShop or official Nintendo page for local edition, patch, and release-window details before acting.",
+   "Details not stated in the linked primary source(s) below remain unconfirmed."
+  ],
+  "headlines": [
+   {
+    "title": "Metroid Ravenous will be getting a spectacular lenticular art-card",
+    "link": "https://mynintendonews.com/2026/12/28/metroid-ravenous-will-be-getting-a-spectacular-lenticular-art-card/",
+    "outlet": "My Nintendo News",
+    "dt": "2026-12-28T11:47:55+00:00"
+   },
+   {
+    "title": "Metroid Ravenous Switch 2 eShop Download Card Includes Lenticular Art",
+    "link": "https://www.nintendolife.com/news/2026/12/metroid-ravenous-switch-2-eshop-download-card-includes-lenticular-art",
+    "outlet": "Nintendo Life",
+    "dt": "2026-12-29T01:00:00+00:00"
+   },
+   {
+    "title": "Metroid Ravenous download card features a special lenticular design",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNRENpRFpydnZBR3d2WFJMa1VNSVk5V3JqTHFCV2ctaWYyOWJGb2JoNG1KWHB4Vk1zZGhEQnhYY3dXZmkxVzlqQXgyRjFGV2hMSDNmSzhOMWVYcFZ2X2xxMTdTcmQ0REZmczU5VU1na3JjSm9zUDZiZGxpaVpOR25GMEpUOUFnR2NfcmJ4d0ZrWEduNnpIMnhnVWI4VEhfOFR6YzZyS3F4anhsRE1wenc?oc=5",
+    "outlet": "GoNintendo",
+    "dt": "2026-12-28T18:52:22+00:00"
+   }
+  ],
+  "then_now": [
+   "In 1986, Metroid arrived on Famicom Disk System. Today, Metroid Ravenous will be getting a spectacular lenticular art-card carries the same spark. A small start and a big family, and both are loved.",
+   "Then, a single screenshot could keep a whole school talking for a week. Now the whole community is sharing this story together, across 3 outlets.",
+   "Want to feel the then and the now yourself? Metroid (1986) is playable today: Nintendo Classics (NES library) on Nintendo Switch / Switch 2 via Nintendo Switch Online."
+  ],
+  "tips": [
+   {
+    "h": "Read the original story",
+    "p": "Each headline on this page links straight to its source, so you get the details first-hand."
+   },
+   {
+    "h": "Follow the topic",
+    "p": "Subscribe to this lane's RSS feed and new stories land in your reader the moment they are explained here."
+   },
+   {
+    "h": "See where to play",
+    "p": "Our series pages show where each game can be played today on Nintendo Switch and Switch 2."
+   },
+   {
+    "h": "Talk about it live",
+    "p": "Ray reacts to Nintendo news live on X @RRendalsvik, and friendly questions are always welcome."
+   }
+  ],
+  "meaning": [
+   "Fresh news means more to look forward to. The headlines below link to every original source.",
+   "For Metroid fans it is a lovely reason to revisit a favourite, try something new, and share the moment with a friend."
+  ],
+  "play_today": [
+   {
+    "fr": "metroid",
+    "slug": "metroid",
+    "title": "Metroid",
+    "year": 1986,
+    "why": "First released in 1986 on Famicom Disk System, Metroid brings an adventure game full of Metroid charm. Developed by…"
+   },
+   {
+    "fr": "metroid",
+    "slug": "metroid-dread",
+    "title": "Metroid Dread",
+    "year": 2021,
+    "why": "Metroid Dread is an adventure game from MercurySteam, first released in 2021 on Nintendo Switch. It is a bright,…"
+   },
+   {
+    "fr": "metroid",
+    "slug": "metroid-prime-remastered",
+    "title": "Metroid Prime Remastered",
+    "year": 2023,
+    "why": "From its 2023 debut on Nintendo Switch, Metroid Prime Remastered has been an adventure game that fans of Metroid…"
+   },
+   {
+    "fr": "metroid",
+    "slug": "metroid-prime-4-beyond",
+    "title": "Metroid Prime 4: Beyond",
+    "year": 2025,
+    "why": "Metroid Prime 4: Beyond is an adventure game from Retro Studios, first released in 2025 on Nintendo Switch and…"
+   }
+  ],
+  "faq": [
+   [
+    "What is trending in Metroid today?",
+    "My Nintendo News shares “Metroid Ravenous will be getting a spectacular lenticular art-card”, and 3 outlets are covering it. Every source is linked on this page."
+   ],
+   [
+    "Where can I play Metroid games today?",
+    "Metroid Prime 4: Beyond is a lovely pick: Nintendo Switch and Nintendo Switch 2. Our series pages list where every game can be played on Nintendo Switch and Switch 2."
+   ],
+   [
+    "How do I follow Metroid news?",
+    "Subscribe to the Metroid trending RSS feed on this site, read Ray's weekly Switch 2 Sunday newsletter, and follow X @RRendalsvik for live reactions."
+   ]
+  ],
+  "video": null,
+  "tags": [
+   "Metroid",
+   "news",
+   "Nintendo",
+   "Switch 2",
+   "trending"
+  ],
+  "created": "2026-12-29T03:08:16.426681+00:00",
+  "updated": "2026-12-29T03:08:16.426681+00:00",
+  "score": 55,
+  "peak_score": 55,
+  "short_url": "https://tinyurl.com/rr-metroid-spectacular-dec29",
+  "style_tag": "positive-heartfelt-juxtaposition-helpful"
+ },
+ {
+  "slug": "mario-stunning-appears-dec30",
+  "lane": "mario",
+  "topic": "mario",
+  "topic_name": "Mario",
+  "etype": "news",
+  "key": "mario|news|stunning-appears",
+  "title": "Stunning batch of Super Mario Galaxy Movie concept art appears online",
+  "h1": "Mario news: what it means and how to jump in",
+  "desc": "Stunning batch of Super Mario Galaxy Movie concept art appears online: the sources, a little Mario history, and friendly tips for players.",
+  "lead": [
+   "My Nintendo News reported “Stunning batch of Super Mario Galaxy Movie concept art appears online” on 30 Dec 2026. Nintendo has not posted about it on its official channels yet, so the linked sources below are the place to read the details.",
+   "Mario fans are talking about “Stunning batch of Super Mario Galaxy Movie concept art appears online”, reported by My Nintendo News on 30 Dec 2026. Every source is linked below, together with a little history and friendly tips."
+  ],
+  "quick": [
+   "What: Stunning batch of Super Mario Galaxy Movie concept art appears online (My Nintendo News).",
+   "Who is sharing it: 3 outlets.",
+   "First spotted: 30 Dec, 13:40 Oslo time.",
+   "Best next step: what it means and how to jump in, below."
+  ],
+  "limits": [
+   "Reported by My Nintendo News (3 outlets); awaiting direct confirmation on Nintendo's official page.",
+   "Verified 30 Dec 2026 (Europe/Oslo). Check your regional Nintendo eShop or official Nintendo page for local edition, patch, and release-window details before acting.",
+   "Details not stated in the linked primary source(s) below remain unconfirmed."
+  ],
+  "headlines": [
+   {
+    "title": "Stunning batch of Super Mario Galaxy Movie concept art appears online",
+    "link": "https://mynintendonews.com/2026/12/30/stunning-batch-of-super-mario-galaxy-movie-concept-art-appears-online/",
+    "outlet": "My Nintendo News",
+    "dt": "2026-12-30T12:40:09+00:00"
+   },
+   {
+    "title": "The Super Mario Galaxy Movie concept art surfaces",
+    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQTXNDTzVRWnhmdmpjM1VZNHMxQVdGMU1scFZ5c0NLRXRaM3pYQ003VDhGZi1rbzBQY1Rqc2oyREFQN0pFd2dmanBKZ0t6SUkwdWUyMEJtRWVYcTI1SURXVXotM1JTOWpRWFNuWkxSMElqNU00TEZJdS0zcHFubmxIUlRON0d3OWk0RUdoMWtmMlM?oc=5",
+    "outlet": "GoNintendo",
+    "dt": "2026-12-30T18:28:44+00:00"
+   },
+   {
+    "title": "Tons of The Super Mario Galaxy Movie concept art has surfaced",
+    "link": "https://nintendoeverything.com/tons-of-the-super-mario-galaxy-movie-concept-art-has-surfaced/",
+    "outlet": "Nintendo Everything",
+    "dt": "2026-12-30T13:46:48+00:00"
+   }
+  ],
+  "then_now": [
+   "In 1983, Mario Bros. arrived on Arcade. Today, Stunning batch of Super Mario Galaxy Movie concept art appears online carries the same spark. A small start and a big family, and both are loved.",
+   "Then, news like this travelled by magazine and playground chat. Now 3 outlets are sharing it within hours, and you can catch up in a minute right here.",
+   "Want to feel the then and the now yourself? Super Mario Sunshine (2002) is playable today: Nintendo Switch via Super Mario 3D All-Stars (2020); Nintendo Switch 2 via Nintendo Classics (GameCube library), added August 13, 2026.."
+  ],
+  "tips": [
+   {
+    "h": "Read the original story",
+    "p": "Each headline on this page links straight to its source, so you get the details first-hand."
+   },
+   {
+    "h": "Follow the topic",
+    "p": "Subscribe to this lane's RSS feed and new stories land in your reader the moment they are explained here."
+   },
+   {
+    "h": "See where to play",
+    "p": "Our series pages show where each game can be played today on Nintendo Switch and Switch 2."
+   },
+   {
+    "h": "Talk about it live",
+    "p": "Ray reacts to Nintendo news live on X @RRendalsvik, and friendly questions are always welcome."
+   }
+  ],
+  "meaning": [
+   "Fresh news means more to look forward to. The headlines below link to every original source.",
+   "For Mario fans it is a lovely reason to revisit a favourite, try something new, and share the moment with a friend."
+  ],
+  "play_today": [
+   {
+    "fr": "mario",
+    "slug": "mario-bros",
+    "title": "Mario Bros.",
+    "year": 1983,
+    "why": "Mario Bros. is a platformer from Nintendo R&D1, first released in 1983 in arcades. It is a bright, welcoming stop on…"
+   },
+   {
+    "fr": "mario",
+    "slug": "mario-kart-world",
+    "title": "Mario Kart World",
+    "year": 2025,
+    "why": "Step into Mario Kart World, a kart racing game from Nintendo EPD first released in 2025 on Nintendo Switch 2, and…"
+   },
+   {
+    "fr": "mario",
+    "slug": "mario-tennis-fever",
+    "title": "Mario Tennis Fever",
+    "year": 2026,
+    "why": "From its 2026 debut on Nintendo Switch 2, Mario Tennis Fever has been a sports game that fans of Mario love to…"
+   },
+   {
+    "fr": "mario",
+    "slug": "yoshi-and-the-mysterious-book",
+    "title": "Yoshi and the Mysterious Book",
+    "year": 2026,
+    "why": "First released in 2026 on Nintendo Switch 2, Yoshi and the Mysterious Book brings a platformer full of Mario charm.…"
+   }
+  ],
+  "faq": [
+   [
+    "What is trending in Mario today?",
+    "My Nintendo News shares “Stunning batch of Super Mario Galaxy Movie concept art appears online”, and 3 outlets are covering it. Every source is linked on this page."
+   ],
+   [
+    "Where can I play Mario games today?",
+    "Mario Paint is a lovely pick: Nintendo Classics (SNES library) on Nintendo Switch / Switch 2 via Nintendo Switch Online. Our series pages list where every game can be played on Nintendo Switch and Switch 2."
+   ],
+   [
+    "How do I follow Mario news?",
+    "Subscribe to the Mario trending RSS feed on this site, read Ray's weekly Switch 2 Sunday newsletter, and follow X @RRendalsvik for live reactions."
+   ]
+  ],
+  "video": null,
+  "tags": [
+   "Mario",
+   "news",
+   "Nintendo",
+   "Switch 2",
+   "trending"
+  ],
+  "created": "2026-12-30T19:47:08.124212+00:00",
+  "updated": "2026-12-30T19:47:08.124212+00:00",
+  "score": 56,
+  "peak_score": 56,
+  "short_url": "https://tinyurl.com/rr-mario-stunning-appears",
+  "style_tag": "positive-heartfelt-juxtaposition-helpful"
+ },
+ {
   "slug": "pokemon-downloaded-pokopia-dec28",
   "lane": "pokemon",
   "topic": "pokemon",
@@ -128,6 +390,131 @@
   "score": 57,
   "peak_score": 57,
   "short_url": "https://tinyurl.com/rr-pokemon-downloaded-pokopia",
+  "style_tag": "positive-heartfelt-juxtaposition-helpful"
+ },
+ {
+  "slug": "pokemon-january-sleep-dec28",
+  "lane": "pokemon",
+  "topic": "pokemon",
+  "topic_name": "Pokémon",
+  "etype": "release",
+  "key": "pokemon|release|january-sleep",
+  "title": "Pokémon Sleep: New Moon Day (January 2027)",
+  "h1": "Pokémon release news: where to get it and how to prepare",
+  "desc": "Pokémon Sleep: New Moon Day (January 2027): the sources, a little Pokémon history, and friendly tips for players.",
+  "lead": [
+   "Pokémon GO Hub reported “Pokémon Sleep: New Moon Day (January 2027)” on 26 Dec 2026. Nintendo has not posted about it on its official channels yet, so the linked sources below are the place to read the details.",
+   "Pokémon fans are talking about “Pokémon Sleep: New Moon Day (January 2027)”, reported by Pokémon GO Hub on 26 Dec 2026. Every source is linked below, together with a little history and friendly tips."
+  ],
+  "quick": [
+   "What: Pokémon Sleep: New Moon Day (January 2027) (Pokémon GO Hub).",
+   "Who is sharing it: 2 outlets.",
+   "First spotted: 26 Dec, 22:23 Oslo time.",
+   "Best next step: where to get it and how to prepare, below."
+  ],
+  "limits": [
+   "Reported by Pokémon GO Hub (2 outlets); awaiting direct confirmation on Nintendo's official page.",
+   "Verified 28 Dec 2026 (Europe/Oslo). Check your regional Nintendo eShop or official Nintendo page for local edition, patch, and release-window details before acting.",
+   "Details not stated in the linked primary source(s) below remain unconfirmed."
+  ],
+  "headlines": [
+   {
+    "title": "Pokémon Sleep: New Moon Day (January 2027)",
+    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNelc3X2xXbS1WSUVyN1h1aHZ4dzV2bjVJOElIclFCbGZ2SU5mRklSSW9CdTlheUdhall6Wm9yWGlwbDdpV0RmTnQ2NWJHWmVpRHJOc2pJdTRkRlJnTWRfclU0VGdvZ2ZIajl0bmJKcXZpZnAwczhKRGl2N0w0OGJ0SkVB?oc=5",
+    "outlet": "Pokémon GO Hub",
+    "dt": "2026-12-26T21:23:27+00:00"
+   },
+   {
+    "title": "Pokémon Day 2027 Collection Preorders Drop Under $30 on TCGplayer",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVUY2bk1zb3V2bGZpQVI5U2YyRFZEelNzRXR2R09RMzNTb29aTkFILVRxSmhESmNsYUZZc05ubV94cG5VLXJUV3FEMHlxUnBpTEh3emxwTmhDMHIzU2JKdUtXdXd0ZE1faDNDSTRod1pFWGdPTEJDLXNXakx0cUkzc19kR19mZ0x0MGF4UHU5OHZnTnJXNDFCTElJVGU4UWFHcEc1RFFYVEM0akdQeFE?oc=5",
+    "outlet": "Joseph Writer Anderson",
+    "dt": "2026-12-28T06:41:21+00:00"
+   }
+  ],
+  "then_now": [
+   "In 1996, Pokémon Red and Blue arrived on Game Boy. Today, Pokémon Sleep: New Moon Day (January 2027) carries the same spark. A small start and a big family, and both are loved.",
+   "Then, a single screenshot could keep a whole school talking for a week. Now the whole community is sharing this story together, across 2 outlets.",
+   "Want to feel the then and the now yourself? Pokémon Pokopia (2026) is playable today: Native Nintendo Switch 2 release."
+  ],
+  "tips": [
+   {
+    "h": "Check the eShop page",
+    "p": "The game's Nintendo eShop page shows the release date, file size, languages and age rating, which is handy for families."
+   },
+   {
+    "h": "Pre-purchase and pre-load",
+    "p": "Many eShop games can be bought before launch and downloaded early, so they are ready the moment the clock strikes."
+   },
+   {
+    "h": "Free up space",
+    "p": "Look in System Settings > Data Management before launch day so the download never has to wait."
+   },
+   {
+    "h": "Start with the basics",
+    "p": "Play the opening hour slowly. Most Nintendo games teach their best tricks gently at the start."
+   }
+  ],
+  "meaning": [
+   "A release means a new adventure is ready to start. A little preparation (space, a pre-load, a free evening) makes day one feel wonderful.",
+   "For Pokémon fans it is a lovely reason to revisit a favourite, try something new, and share the moment with a friend."
+  ],
+  "play_today": [
+   {
+    "fr": "pokemon",
+    "slug": "pokemon-yellow",
+    "title": "Pokémon Yellow",
+    "year": 1998,
+    "why": "First released in 1998 on Game Boy, Pokémon Yellow brings a role-playing adventure full of Pokémon charm. Developed…"
+   },
+   {
+    "fr": "pokemon",
+    "slug": "pokemon-legends-z-a",
+    "title": "Pokémon Legends: Z-A",
+    "year": 2025,
+    "why": "Step into Pokémon Legends: Z-A, a role-playing adventure from Game Freak first released in 2025 on Nintendo Switch…"
+   },
+   {
+    "fr": "pokemon",
+    "slug": "pokemon-champions",
+    "title": "Pokémon Champions",
+    "year": 2026,
+    "why": "Pokémon Champions is a strategy game from The Pokémon Works, first released in 2026 on Nintendo Switch. It is a…"
+   },
+   {
+    "fr": "pokemon",
+    "slug": "pokemon-pokopia",
+    "title": "Pokémon Pokopia",
+    "year": 2026,
+    "why": "Pokémon Pokopia is a simulation game developed by Game Freak and first released in 2026 on Nintendo Switch 2. It…"
+   }
+  ],
+  "faq": [
+   [
+    "What is trending in Pokémon today?",
+    "Pokémon GO Hub shares “Pokémon Sleep: New Moon Day (January 2027)”, and 2 outlets are covering it. Every source is linked on this page."
+   ],
+   [
+    "Where can I play Pokémon games today?",
+    "Pokémon Pokopia is a lovely pick: Native Nintendo Switch 2 release. Our series pages list where every game can be played on Nintendo Switch and Switch 2."
+   ],
+   [
+    "How do I follow Pokémon news?",
+    "Subscribe to the Pokémon trending RSS feed on this site, read Ray's weekly Switch 2 Sunday newsletter, and follow X @RRendalsvik for live reactions."
+   ]
+  ],
+  "video": null,
+  "tags": [
+   "Pokémon",
+   "release news",
+   "Nintendo",
+   "Switch 2",
+   "trending"
+  ],
+  "created": "2026-12-28T08:03:18.785599+00:00",
+  "updated": "2026-12-28T08:03:18.785599+00:00",
+  "score": 63,
+  "peak_score": 63,
+  "short_url": "https://tinyurl.com/rr-pokemon-january-sleep-dec28",
   "style_tag": "positive-heartfelt-juxtaposition-helpful"
  },
  {
@@ -360,137 +747,6 @@
   "score": 57,
   "peak_score": 57,
   "short_url": "https://tinyurl.com/rr-switch-2-convincing-dec28",
-  "style_tag": "positive-heartfelt-juxtaposition-helpful"
- },
- {
-  "slug": "metroid-spectacular-lenticular-dec29",
-  "lane": "metroid",
-  "topic": "metroid",
-  "topic_name": "Metroid",
-  "etype": "news",
-  "key": "metroid|news|spectacular-lenticular",
-  "title": "Metroid Ravenous will be getting a spectacular lenticular art-card",
-  "h1": "Metroid news: what it means and how to jump in",
-  "desc": "Metroid Ravenous will be getting a spectacular lenticular art-card: the sources, a little Metroid history, and friendly tips for players.",
-  "lead": [
-   "My Nintendo News reported “Metroid Ravenous will be getting a spectacular lenticular art-card” on 28 Dec 2026. Nintendo has not posted about it on its official channels yet, so the linked sources below are the place to read the details.",
-   "Metroid fans are talking about “Metroid Ravenous will be getting a spectacular lenticular art-card”, reported by My Nintendo News on 28 Dec 2026. Every source is linked below, together with a little history and friendly tips."
-  ],
-  "quick": [
-   "What: Metroid Ravenous will be getting a spectacular lenticular art-card (My Nintendo News).",
-   "Who is sharing it: 3 outlets.",
-   "First spotted: 28 Dec, 12:47 Oslo time.",
-   "Best next step: what it means and how to jump in, below."
-  ],
-  "limits": [
-   "Reported by My Nintendo News (3 outlets); awaiting direct confirmation on Nintendo's official page.",
-   "Verified 29 Dec 2026 (Europe/Oslo). Check your regional Nintendo eShop or official Nintendo page for local edition, patch, and release-window details before acting.",
-   "Details not stated in the linked primary source(s) below remain unconfirmed."
-  ],
-  "headlines": [
-   {
-    "title": "Metroid Ravenous will be getting a spectacular lenticular art-card",
-    "link": "https://mynintendonews.com/2026/12/28/metroid-ravenous-will-be-getting-a-spectacular-lenticular-art-card/",
-    "outlet": "My Nintendo News",
-    "dt": "2026-12-28T11:47:55+00:00"
-   },
-   {
-    "title": "Metroid Ravenous Switch 2 eShop Download Card Includes Lenticular Art",
-    "link": "https://www.nintendolife.com/news/2026/12/metroid-ravenous-switch-2-eshop-download-card-includes-lenticular-art",
-    "outlet": "Nintendo Life",
-    "dt": "2026-12-29T01:00:00+00:00"
-   },
-   {
-    "title": "Metroid Ravenous download card features a special lenticular design",
-    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNRENpRFpydnZBR3d2WFJMa1VNSVk5V3JqTHFCV2ctaWYyOWJGb2JoNG1KWHB4Vk1zZGhEQnhYY3dXZmkxVzlqQXgyRjFGV2hMSDNmSzhOMWVYcFZ2X2xxMTdTcmQ0REZmczU5VU1na3JjSm9zUDZiZGxpaVpOR25GMEpUOUFnR2NfcmJ4d0ZrWEduNnpIMnhnVWI4VEhfOFR6YzZyS3F4anhsRE1wenc?oc=5",
-    "outlet": "GoNintendo",
-    "dt": "2026-12-28T18:52:22+00:00"
-   }
-  ],
-  "then_now": [
-   "In 1986, Metroid arrived on Famicom Disk System. Today, Metroid Ravenous will be getting a spectacular lenticular art-card carries the same spark. A small start and a big family, and both are loved.",
-   "Then, a single screenshot could keep a whole school talking for a week. Now the whole community is sharing this story together, across 3 outlets.",
-   "Want to feel the then and the now yourself? Metroid (1986) is playable today: Nintendo Classics (NES library) on Nintendo Switch / Switch 2 via Nintendo Switch Online."
-  ],
-  "tips": [
-   {
-    "h": "Read the original story",
-    "p": "Each headline on this page links straight to its source, so you get the details first-hand."
-   },
-   {
-    "h": "Follow the topic",
-    "p": "Subscribe to this lane's RSS feed and new stories land in your reader the moment they are explained here."
-   },
-   {
-    "h": "See where to play",
-    "p": "Our series pages show where each game can be played today on Nintendo Switch and Switch 2."
-   },
-   {
-    "h": "Talk about it live",
-    "p": "Ray reacts to Nintendo news live on X @RRendalsvik, and friendly questions are always welcome."
-   }
-  ],
-  "meaning": [
-   "Fresh news means more to look forward to. The headlines below link to every original source.",
-   "For Metroid fans it is a lovely reason to revisit a favourite, try something new, and share the moment with a friend."
-  ],
-  "play_today": [
-   {
-    "fr": "metroid",
-    "slug": "metroid",
-    "title": "Metroid",
-    "year": 1986,
-    "why": "First released in 1986 on Famicom Disk System, Metroid brings an adventure game full of Metroid charm. Developed by…"
-   },
-   {
-    "fr": "metroid",
-    "slug": "metroid-dread",
-    "title": "Metroid Dread",
-    "year": 2021,
-    "why": "Metroid Dread is an adventure game from MercurySteam, first released in 2021 on Nintendo Switch. It is a bright,…"
-   },
-   {
-    "fr": "metroid",
-    "slug": "metroid-prime-remastered",
-    "title": "Metroid Prime Remastered",
-    "year": 2023,
-    "why": "From its 2023 debut on Nintendo Switch, Metroid Prime Remastered has been an adventure game that fans of Metroid…"
-   },
-   {
-    "fr": "metroid",
-    "slug": "metroid-prime-4-beyond",
-    "title": "Metroid Prime 4: Beyond",
-    "year": 2025,
-    "why": "Metroid Prime 4: Beyond is an adventure game from Retro Studios, first released in 2025 on Nintendo Switch and…"
-   }
-  ],
-  "faq": [
-   [
-    "What is trending in Metroid today?",
-    "My Nintendo News shares “Metroid Ravenous will be getting a spectacular lenticular art-card”, and 3 outlets are covering it. Every source is linked on this page."
-   ],
-   [
-    "Where can I play Metroid games today?",
-    "Metroid Prime 4: Beyond is a lovely pick: Nintendo Switch and Nintendo Switch 2. Our series pages list where every game can be played on Nintendo Switch and Switch 2."
-   ],
-   [
-    "How do I follow Metroid news?",
-    "Subscribe to the Metroid trending RSS feed on this site, read Ray's weekly Switch 2 Sunday newsletter, and follow X @RRendalsvik for live reactions."
-   ]
-  ],
-  "video": null,
-  "tags": [
-   "Metroid",
-   "news",
-   "Nintendo",
-   "Switch 2",
-   "trending"
-  ],
-  "created": "2026-12-29T03:08:16.426681+00:00",
-  "updated": "2026-12-29T03:08:16.426681+00:00",
-  "score": 55,
-  "peak_score": 55,
-  "short_url": "https://tinyurl.com/rr-metroid-spectacular-dec29",
   "style_tag": "positive-heartfelt-juxtaposition-helpful"
  },
  {
@@ -1883,131 +2139,6 @@
   "score": 57,
   "peak_score": 57,
   "short_url": "https://tinyurl.com/rr-mario-credits-seconds-dec28",
-  "style_tag": "positive-heartfelt-juxtaposition-helpful"
- },
- {
-  "slug": "pokemon-january-sleep-dec28",
-  "lane": "pokemon",
-  "topic": "pokemon",
-  "topic_name": "Pokémon",
-  "etype": "release",
-  "key": "pokemon|release|january-sleep",
-  "title": "Pokémon Sleep: New Moon Day (January 2027)",
-  "h1": "Pokémon release news: where to get it and how to prepare",
-  "desc": "Pokémon Sleep: New Moon Day (January 2027): the sources, a little Pokémon history, and friendly tips for players.",
-  "lead": [
-   "Pokémon GO Hub reported “Pokémon Sleep: New Moon Day (January 2027)” on 26 Dec 2026. Nintendo has not posted about it on its official channels yet, so the linked sources below are the place to read the details.",
-   "Pokémon fans are talking about “Pokémon Sleep: New Moon Day (January 2027)”, reported by Pokémon GO Hub on 26 Dec 2026. Every source is linked below, together with a little history and friendly tips."
-  ],
-  "quick": [
-   "What: Pokémon Sleep: New Moon Day (January 2027) (Pokémon GO Hub).",
-   "Who is sharing it: 2 outlets.",
-   "First spotted: 26 Dec, 22:23 Oslo time.",
-   "Best next step: where to get it and how to prepare, below."
-  ],
-  "limits": [
-   "Reported by Pokémon GO Hub (2 outlets); awaiting direct confirmation on Nintendo's official page.",
-   "Verified 28 Dec 2026 (Europe/Oslo). Check your regional Nintendo eShop or official Nintendo page for local edition, patch, and release-window details before acting.",
-   "Details not stated in the linked primary source(s) below remain unconfirmed."
-  ],
-  "headlines": [
-   {
-    "title": "Pokémon Sleep: New Moon Day (January 2027)",
-    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNelc3X2xXbS1WSUVyN1h1aHZ4dzV2bjVJOElIclFCbGZ2SU5mRklSSW9CdTlheUdhall6Wm9yWGlwbDdpV0RmTnQ2NWJHWmVpRHJOc2pJdTRkRlJnTWRfclU0VGdvZ2ZIajl0bmJKcXZpZnAwczhKRGl2N0w0OGJ0SkVB?oc=5",
-    "outlet": "Pokémon GO Hub",
-    "dt": "2026-12-26T21:23:27+00:00"
-   },
-   {
-    "title": "Pokémon Day 2027 Collection Preorders Drop Under $30 on TCGplayer",
-    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVUY2bk1zb3V2bGZpQVI5U2YyRFZEelNzRXR2R09RMzNTb29aTkFILVRxSmhESmNsYUZZc05ubV94cG5VLXJUV3FEMHlxUnBpTEh3emxwTmhDMHIzU2JKdUtXdXd0ZE1faDNDSTRod1pFWGdPTEJDLXNXakx0cUkzc19kR19mZ0x0MGF4UHU5OHZnTnJXNDFCTElJVGU4UWFHcEc1RFFYVEM0akdQeFE?oc=5",
-    "outlet": "Joseph Writer Anderson",
-    "dt": "2026-12-28T06:41:21+00:00"
-   }
-  ],
-  "then_now": [
-   "In 1996, Pokémon Red and Blue arrived on Game Boy. Today, Pokémon Sleep: New Moon Day (January 2027) carries the same spark. A small start and a big family, and both are loved.",
-   "Then, a single screenshot could keep a whole school talking for a week. Now the whole community is sharing this story together, across 2 outlets.",
-   "Want to feel the then and the now yourself? Pokémon Pokopia (2026) is playable today: Native Nintendo Switch 2 release."
-  ],
-  "tips": [
-   {
-    "h": "Check the eShop page",
-    "p": "The game's Nintendo eShop page shows the release date, file size, languages and age rating, which is handy for families."
-   },
-   {
-    "h": "Pre-purchase and pre-load",
-    "p": "Many eShop games can be bought before launch and downloaded early, so they are ready the moment the clock strikes."
-   },
-   {
-    "h": "Free up space",
-    "p": "Look in System Settings > Data Management before launch day so the download never has to wait."
-   },
-   {
-    "h": "Start with the basics",
-    "p": "Play the opening hour slowly. Most Nintendo games teach their best tricks gently at the start."
-   }
-  ],
-  "meaning": [
-   "A release means a new adventure is ready to start. A little preparation (space, a pre-load, a free evening) makes day one feel wonderful.",
-   "For Pokémon fans it is a lovely reason to revisit a favourite, try something new, and share the moment with a friend."
-  ],
-  "play_today": [
-   {
-    "fr": "pokemon",
-    "slug": "pokemon-yellow",
-    "title": "Pokémon Yellow",
-    "year": 1998,
-    "why": "First released in 1998 on Game Boy, Pokémon Yellow brings a role-playing adventure full of Pokémon charm. Developed…"
-   },
-   {
-    "fr": "pokemon",
-    "slug": "pokemon-legends-z-a",
-    "title": "Pokémon Legends: Z-A",
-    "year": 2025,
-    "why": "Step into Pokémon Legends: Z-A, a role-playing adventure from Game Freak first released in 2025 on Nintendo Switch…"
-   },
-   {
-    "fr": "pokemon",
-    "slug": "pokemon-champions",
-    "title": "Pokémon Champions",
-    "year": 2026,
-    "why": "Pokémon Champions is a strategy game from The Pokémon Works, first released in 2026 on Nintendo Switch. It is a…"
-   },
-   {
-    "fr": "pokemon",
-    "slug": "pokemon-pokopia",
-    "title": "Pokémon Pokopia",
-    "year": 2026,
-    "why": "Pokémon Pokopia is a simulation game developed by Game Freak and first released in 2026 on Nintendo Switch 2. It…"
-   }
-  ],
-  "faq": [
-   [
-    "What is trending in Pokémon today?",
-    "Pokémon GO Hub shares “Pokémon Sleep: New Moon Day (January 2027)”, and 2 outlets are covering it. Every source is linked on this page."
-   ],
-   [
-    "Where can I play Pokémon games today?",
-    "Pokémon Pokopia is a lovely pick: Native Nintendo Switch 2 release. Our series pages list where every game can be played on Nintendo Switch and Switch 2."
-   ],
-   [
-    "How do I follow Pokémon news?",
-    "Subscribe to the Pokémon trending RSS feed on this site, read Ray's weekly Switch 2 Sunday newsletter, and follow X @RRendalsvik for live reactions."
-   ]
-  ],
-  "video": null,
-  "tags": [
-   "Pokémon",
-   "release news",
-   "Nintendo",
-   "Switch 2",
-   "trending"
-  ],
-  "created": "2026-12-28T08:03:18.785599+00:00",
-  "updated": "2026-12-28T08:03:18.785599+00:00",
-  "score": 63,
-  "peak_score": 63,
-  "short_url": "https://tinyurl.com/rr-pokemon-january-sleep-dec28",
   "style_tag": "positive-heartfelt-juxtaposition-helpful"
  },
  {
