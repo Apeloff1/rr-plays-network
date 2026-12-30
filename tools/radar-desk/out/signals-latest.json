@@ -1,15 +1,65 @@
 {
- "at": "2026-12-30T02:52:08.474202+00:00",
+ "at": "2026-12-30T12:04:23.178022+00:00",
  "errors": [],
  "top": [
+  {
+   "key": "zelda|trailer|discover-shortcut",
+   "topic": "zelda",
+   "etype": "trailer",
+   "score": 65,
+   "parts": {
+    "coverage": 35,
+    "fresh": 12,
+    "official": 0,
+    "video_velocity": 0,
+    "search_trend": 0,
+    "wiki_spike": 0,
+    "x_radar": 0,
+    "topic_heat": 10,
+    "event": 5,
+    "heatmap": 3
+   },
+   "outlets": [
+    "9to5toys",
+    "comic book resources",
+    "final weapon",
+    "happy gamer",
+    "mashable",
+    "otakukart",
+    "techjuice",
+    "x"
+   ],
+   "vph": 0,
+   "trends": [],
+   "heat": {
+    "boost": 0,
+    "weekday": "Wed",
+    "weekday_index": 84,
+    "best_windows_oslo": [
+     "night 00:00-06:00",
+     "afternoon 14:00-18:00"
+    ],
+    "formats": [
+     "media",
+     "x-article"
+    ],
+    "day_topics": [
+     "zelda",
+     "mario",
+     "kirby"
+    ]
+   },
+   "age_h": 7.2,
+   "lead": "Zelda: Ocarina of Time Remake Players Discover a Hidden Hyrule Castle Gate Shortcut That Costs Just 10 Rupees"
+  },
   {
    "key": "pokemon|milestone|downloaded-pokopia",
    "topic": "pokemon",
    "etype": "milestone",
-   "score": 65,
+   "score": 61,
    "parts": {
     "coverage": 35,
-    "fresh": 20,
+    "fresh": 16,
     "official": 0,
     "video_velocity": 0,
     "search_trend": 0,
@@ -50,16 +100,62 @@
      "kirby"
     ]
    },
-   "age_h": 2.9,
+   "age_h": 3.5,
    "lead": "Japan: Pokemon Pokopia was most downloaded Nintendo Switch 2 game in 2026"
   },
   {
-   "key": "pokemon|news|christmas-vancouver",
-   "topic": "pokemon",
-   "etype": "news",
-   "score": 62,
+   "key": "zelda|trailer|revealed-trailer",
+   "topic": "zelda",
+   "etype": "trailer",
+   "score": 54,
    "parts": {
     "coverage": 32,
+    "fresh": 4,
+    "official": 0,
+    "video_velocity": 0,
+    "search_trend": 0,
+    "wiki_spike": 0,
+    "x_radar": 0,
+    "topic_heat": 10,
+    "event": 5,
+    "heatmap": 3
+   },
+   "outlets": [
+    "comicbook.com",
+    "gonintendo",
+    "nintendo wire",
+    "the movie blog"
+   ],
+   "vph": 0,
+   "trends": [],
+   "heat": {
+    "boost": 0,
+    "weekday": "Wed",
+    "weekday_index": 84,
+    "best_windows_oslo": [
+     "night 00:00-06:00",
+     "afternoon 14:00-18:00"
+    ],
+    "formats": [
+     "media",
+     "x-article"
+    ],
+    "day_topics": [
+     "zelda",
+     "mario",
+     "kirby"
+    ]
+   },
+   "age_h": 31.4,
+   "lead": "The Legend of Zelda Movie Trailer Out Now With Major Cast Revealed"
+  },
+  {
+   "key": "pokemon|news|holofoils-valentine",
+   "topic": "pokemon",
+   "etype": "news",
+   "score": 53,
+   "parts": {
+    "coverage": 23,
     "fresh": 20,
     "official": 0,
     "video_velocity": 0,
@@ -71,10 +167,9 @@
     "heatmap": 0
    },
    "outlets": [
-    "cbc",
-    "ctv news",
-    "global news",
-    "thinkpol.ca"
+    "joseph writer anderson",
+    "pokebeach",
+    "thegamer"
    ],
    "vph": 0,
    "trends": [],
@@ -96,122 +191,23 @@
      "kirby"
     ]
    },
-   "age_h": 1.3,
-   "lead": "Thieves cut power, take $300,000 in Pokémon cards from South Vancouver shop on Christmas Day"
-  },
-  {
-   "key": "zelda|trailer|edition-january",
-   "topic": "zelda",
-   "etype": "trailer",
-   "score": 61,
-   "parts": {
-    "coverage": 23,
-    "fresh": 20,
-    "official": 0,
-    "video_velocity": 0,
-    "search_trend": 0,
-    "wiki_spike": 0,
-    "x_radar": 0,
-    "topic_heat": 10,
-    "event": 5,
-    "heatmap": 3
-   },
-   "outlets": [
-    "essential japan",
-    "inkl",
-    "screenrant"
-   ],
-   "vph": 0,
-   "trends": [],
-   "heat": {
-    "boost": 0,
-    "weekday": "Wed",
-    "weekday_index": 84,
-    "best_windows_oslo": [
-     "night 00:00-06:00",
-     "afternoon 14:00-18:00"
-    ],
-    "formats": [
-     "media",
-     "x-article"
-    ],
-    "day_topics": [
-     "zelda",
-     "mario",
-     "kirby"
-    ]
-   },
-   "age_h": 1.9,
-   "lead": "Sold-Out Zelda Switch 2 Edition Gets January 2027 Restock"
-  },
-  {
-   "key": "zelda|anniversary|ocarina-player",
-   "topic": "zelda",
-   "etype": "anniversary",
-   "score": 60,
-   "parts": {
-    "coverage": 35,
-    "fresh": 12,
-    "official": 0,
-    "video_velocity": 0,
-    "search_trend": 0,
-    "wiki_spike": 0,
-    "x_radar": 0,
-    "topic_heat": 10,
-    "event": 0,
-    "heatmap": 3
-   },
-   "outlets": [
-    "9to5toys",
-    "comic book resources",
-    "comicbook.com",
-    "final weapon",
-    "gamesradar+",
-    "gaming age",
-    "happy gamer",
-    "nintendo wire",
-    "otakukart",
-    "screenrant",
-    "techjuice",
-    "x"
-   ],
-   "vph": 0,
-   "trends": [],
-   "heat": {
-    "boost": 0,
-    "weekday": "Wed",
-    "weekday_index": 84,
-    "best_windows_oslo": [
-     "night 00:00-06:00",
-     "afternoon 14:00-18:00"
-    ],
-    "formats": [
-     "media",
-     "x-article"
-    ],
-    "day_topics": [
-     "zelda",
-     "mario",
-     "kirby"
-    ]
-   },
-   "age_h": 8.8,
-   "lead": "Zelda: Ocarina of Time Remake Gets a 4-Player Co-Op Mod!"
+   "age_h": 0.4,
+   "lead": "“Pokemon TCG Valentine’s Box” Cards to Feature New Heart Holofoils, Full Product Details!"
   },
   {
    "key": "metroid|news|spectacular-lenticular",
    "topic": "metroid",
    "etype": "news",
-   "score": 57,
+   "score": 51,
    "parts": {
     "coverage": 35,
-    "fresh": 12,
+    "fresh": 8,
     "official": 0,
     "video_velocity": 0,
     "search_trend": 0,
     "wiki_spike": 0,
     "x_radar": 0,
-    "topic_heat": 10,
+    "topic_heat": 8,
     "event": 0,
     "heatmap": 0
    },
@@ -243,34 +239,30 @@
      "kirby"
     ]
    },
-   "age_h": 9.6,
+   "age_h": 18.8,
    "lead": "Metroid Ravenous will be getting a spectacular lenticular art-card"
   },
   {
-   "key": "switch-2|release|convinced-publisher",
-   "topic": "switch-2",
-   "etype": "release",
-   "score": 56,
+   "key": "pokemon|news|cetoddle-horizons",
+   "topic": "pokemon",
+   "etype": "news",
+   "score": 50,
    "parts": {
-    "coverage": 35,
-    "fresh": 12,
-    "official": 0,
+    "coverage": 5,
+    "fresh": 20,
+    "official": 15,
     "video_velocity": 0,
     "search_trend": 0,
     "wiki_spike": 0,
     "x_radar": 0,
-    "topic_heat": 4,
-    "event": 5,
+    "topic_heat": 10,
+    "event": 0,
     "heatmap": 0
    },
    "outlets": [
-    "ggrecon",
-    "nintendo life",
-    "noobfeed",
-    "opencritic",
-    "shattered.io"
+    "the pokémon company"
    ],
-   "vph": 0,
+   "vph": 332,
    "trends": [],
    "heat": {
     "boost": 0,
@@ -290,17 +282,17 @@
      "kirby"
     ]
    },
-   "age_h": 11.7,
-   "lead": "Switch 2 Game Publisher PM Studios Says It's Convinced \"A Lot\" Of Its Partners To Avoid Game-Key Cards"
+   "age_h": 0.8,
+   "lead": "Cetoddle sledding! | Pokémon Horizons: Season 2 | Official Clip"
   },
   {
-   "key": "zelda|trailer|announces-ganondorf",
-   "topic": "zelda",
-   "etype": "trailer",
-   "score": 54,
+   "key": "pokemon|release|collection-wonderful",
+   "topic": "pokemon",
+   "etype": "release",
+   "score": 49,
    "parts": {
-    "coverage": 32,
-    "fresh": 4,
+    "coverage": 14,
+    "fresh": 20,
     "official": 0,
     "video_velocity": 0,
     "search_trend": 0,
@@ -308,58 +300,11 @@
     "x_radar": 0,
     "topic_heat": 10,
     "event": 5,
-    "heatmap": 3
-   },
-   "outlets": [
-    "newsbreak: local news & alerts",
-    "the movie blog",
-    "wazzuptechph",
-    "yahoo"
-   ],
-   "vph": 0,
-   "trends": [],
-   "heat": {
-    "boost": 0,
-    "weekday": "Wed",
-    "weekday_index": 84,
-    "best_windows_oslo": [
-     "night 00:00-06:00",
-     "afternoon 14:00-18:00"
-    ],
-    "formats": [
-     "media",
-     "x-article"
-    ],
-    "day_topics": [
-     "zelda",
-     "mario",
-     "kirby"
-    ]
-   },
-   "age_h": 30.8,
-   "lead": "Nintendo reveals first trailer for live-action Zelda movie, announces Ganondorf cast"
-  },
-  {
-   "key": "switch-2|update|confirmed-rancher",
-   "topic": "switch-2",
-   "etype": "update",
-   "score": 52,
-   "parts": {
-    "coverage": 23,
-    "fresh": 20,
-    "official": 0,
-    "video_velocity": 0,
-    "search_trend": 0,
-    "wiki_spike": 0,
-    "x_radar": 0,
-    "topic_heat": 4,
-    "event": 5,
     "heatmap": 0
    },
    "outlets": [
-    "nintendo everything",
-    "shattered.io",
-    "vice"
+    "eurogamer.net",
+    "screenrant"
    ],
    "vph": 0,
    "trends": [],
@@ -381,17 +326,17 @@
      "kirby"
     ]
    },
-   "age_h": 1.4,
-   "lead": "Slime Rancher 2 confirmed for Nintendo Switch 2 [update: release date]"
+   "age_h": 1.2,
+   "lead": "Pokémon TCG Wonderful Waters Collection Releases January 2027"
   },
   {
    "key": "pokemon|release|anniversary-collectible",
    "topic": "pokemon",
    "etype": "release",
-   "score": 50,
+   "score": 46,
    "parts": {
     "coverage": 23,
-    "fresh": 12,
+    "fresh": 8,
     "official": 0,
     "video_velocity": 0,
     "search_trend": 0,
@@ -426,56 +371,11 @@
      "kirby"
     ]
    },
-   "age_h": 8.9,
+   "age_h": 18.1,
    "lead": "Pokémon Red & Green Return With 11 New 30th Anniversary Collectible Releases Available Now"
   },
   {
-   "key": "zelda|trailer|everything-breaking",
-   "topic": "zelda",
-   "etype": "trailer",
-   "score": 49,
-   "parts": {
-    "coverage": 23,
-    "fresh": 8,
-    "official": 0,
-    "video_velocity": 0,
-    "search_trend": 0,
-    "wiki_spike": 0,
-    "x_radar": 0,
-    "topic_heat": 10,
-    "event": 5,
-    "heatmap": 3
-   },
-   "outlets": [
-    "film daily",
-    "gonintendo",
-    "nintendo wire"
-   ],
-   "vph": 0,
-   "trends": [],
-   "heat": {
-    "boost": 0,
-    "weekday": "Wed",
-    "weekday_index": 84,
-    "best_windows_oslo": [
-     "night 00:00-06:00",
-     "afternoon 14:00-18:00"
-    ],
-    "formats": [
-     "media",
-     "x-article"
-    ],
-    "day_topics": [
-     "zelda",
-     "mario",
-     "kirby"
-    ]
-   },
-   "age_h": 22.2,
-   "lead": "The Legend of Zelda movie: Breaking down everything seen in the first trailer"
-  },
-  {
-   "key": "pokemon|news|payments-accepts",
+   "key": "pokemon|news|christmas-vancouver",
    "topic": "pokemon",
    "etype": "news",
    "score": 45,
@@ -492,9 +392,9 @@
     "heatmap": 0
    },
    "outlets": [
-    "ink.com",
-    "levelup",
-    "upi"
+    "cbc",
+    "ctv news",
+    "global news"
    ],
    "vph": 0,
    "trends": [],
@@ -516,141 +416,8 @@
      "kirby"
     ]
    },
-   "age_h": 11.0,
-   "lead": "In Mexico, a dentist accepts payments in Pokémon cards!"
-  },
-  {
-   "key": "pokemon|news|announces-giveaway",
-   "topic": "pokemon",
-   "etype": "news",
-   "score": 44,
-   "parts": {
-    "coverage": 14,
-    "fresh": 20,
-    "official": 0,
-    "video_velocity": 0,
-    "search_trend": 0,
-    "wiki_spike": 0,
-    "x_radar": 0,
-    "topic_heat": 10,
-    "event": 0,
-    "heatmap": 0
-   },
-   "outlets": [
-    "gamingbible",
-    "screenrant"
-   ],
-   "vph": 0,
-   "trends": [],
-   "heat": {
-    "boost": 0,
-    "weekday": "Wed",
-    "weekday_index": 84,
-    "best_windows_oslo": [
-     "night 00:00-06:00",
-     "afternoon 14:00-18:00"
-    ],
-    "formats": [
-     "media",
-     "x-article"
-    ],
-    "day_topics": [
-     "zelda",
-     "mario",
-     "kirby"
-    ]
-   },
-   "age_h": 0.9,
-   "lead": "Pokémon TCG Pocket announces amazing free giveaway with 15 booster packs to claim"
-  },
-  {
-   "key": "zelda|news|potential-producer",
-   "topic": "zelda",
-   "etype": "news",
-   "score": 44,
-   "parts": {
-    "coverage": 23,
-    "fresh": 8,
-    "official": 0,
-    "video_velocity": 0,
-    "search_trend": 0,
-    "wiki_spike": 0,
-    "x_radar": 0,
-    "topic_heat": 10,
-    "event": 0,
-    "heatmap": 3
-   },
-   "outlets": [
-    "happy gamer",
-    "nintendo wire",
-    "screenrant"
-   ],
-   "vph": 0,
-   "trends": [],
-   "heat": {
-    "boost": 0,
-    "weekday": "Wed",
-    "weekday_index": 84,
-    "best_windows_oslo": [
-     "night 00:00-06:00",
-     "afternoon 14:00-18:00"
-    ],
-    "formats": [
-     "media",
-     "x-article"
-    ],
-    "day_topics": [
-     "zelda",
-     "mario",
-     "kirby"
-    ]
-   },
-   "age_h": 19.9,
-   "lead": "Zelda Producer Aonuma Says Switch 2 Still Has Untapped Potential"
-  },
-  {
-   "key": "mario|release|releases-january",
-   "topic": "mario",
-   "etype": "release",
-   "score": 44,
-   "parts": {
-    "coverage": 14,
-    "fresh": 12,
-    "official": 0,
-    "video_velocity": 0,
-    "search_trend": 0,
-    "wiki_spike": 0,
-    "x_radar": 0,
-    "topic_heat": 10,
-    "event": 5,
-    "heatmap": 3
-   },
-   "outlets": [
-    "brick fanatics",
-    "gamesradar+"
-   ],
-   "vph": 0,
-   "trends": [],
-   "heat": {
-    "boost": 0,
-    "weekday": "Wed",
-    "weekday_index": 84,
-    "best_windows_oslo": [
-     "night 00:00-06:00",
-     "afternoon 14:00-18:00"
-    ],
-    "formats": [
-     "media",
-     "x-article"
-    ],
-    "day_topics": [
-     "zelda",
-     "mario",
-     "kirby"
-    ]
-   },
-   "age_h": 11.1,
-   "lead": "All new Lego January 2027 releases, from Dune and Star Wars to a Super Mario revamp"
+   "age_h": 9.5,
+   "lead": "$300K in Pokémon cards stolen from Vancouver shop on Christmas Day, police say"
   },
   {
    "key": "pokemon|news|prerelease-evolution",
@@ -693,7 +460,7 @@
      "kirby"
     ]
    },
-   "age_h": 31.7,
+   "age_h": 40.9,
    "lead": "Play at a Pokémon TCG: Mega Evolution—Flowing Fists Prerelease Event"
   },
   {
@@ -716,7 +483,7 @@
    "outlets": [
     "nintendo of america"
    ],
-   "vph": 1711,
+   "vph": 1374,
    "trends": [],
    "heat": {
     "boost": 0,
@@ -736,17 +503,17 @@
      "kirby"
     ]
    },
-   "age_h": 30.9,
+   "age_h": 40.1,
    "lead": "The Lanayru region, home to the Zora and source of Hyrule's water. 🌊"
   },
   {
-   "key": "pokemon|news|verification-herorips",
+   "key": "pokemon|news|payments-accepts",
    "topic": "pokemon",
    "etype": "news",
-   "score": 40,
+   "score": 41,
    "parts": {
-    "coverage": 14,
-    "fresh": 16,
+    "coverage": 23,
+    "fresh": 8,
     "official": 0,
     "video_velocity": 0,
     "search_trend": 0,
@@ -757,8 +524,9 @@
     "heatmap": 0
    },
    "outlets": [
-    "fantasylabs",
-    "rotogrinders"
+    "ink.com",
+    "levelup",
+    "upi"
    ],
    "vph": 0,
    "trends": [],
@@ -780,14 +548,191 @@
      "kirby"
     ]
    },
-   "age_h": 4.7,
-   "lead": "HeroRips Promo Code: Unlock a Free Pokémon Pack After Phone Verification"
+   "age_h": 20.2,
+   "lead": "In Mexico, a dentist accepts payments in Pokémon cards!"
   },
   {
-   "key": "pokemon|dlc|decorations-expansion",
-   "topic": "pokemon",
-   "etype": "dlc",
+   "key": "switch-2|update|dragonsword-awakening",
+   "topic": "switch-2",
+   "etype": "update",
    "score": 40,
+   "parts": {
+    "coverage": 23,
+    "fresh": 8,
+    "official": 0,
+    "video_velocity": 0,
+    "search_trend": 0,
+    "wiki_spike": 0,
+    "x_radar": 0,
+    "topic_heat": 4,
+    "event": 5,
+    "heatmap": 0
+   },
+   "outlets": [
+    "a 90s kid",
+    "gonintendo",
+    "nintendo everything"
+   ],
+   "vph": 0,
+   "trends": [],
+   "heat": {
+    "boost": 0,
+    "weekday": "Wed",
+    "weekday_index": 84,
+    "best_windows_oslo": [
+     "night 00:00-06:00",
+     "afternoon 14:00-18:00"
+    ],
+    "formats": [
+     "media",
+     "x-article"
+    ],
+    "day_topics": [
+     "zelda",
+     "mario",
+     "kirby"
+    ]
+   },
+   "age_h": 14.7,
+   "lead": "DragonSword: Awakening coming to Nintendo [update: Switch 2 confirmed]"
+  },
+  {
+   "key": "mario|release|releases-january",
+   "topic": "mario",
+   "etype": "release",
+   "score": 40,
+   "parts": {
+    "coverage": 14,
+    "fresh": 8,
+    "official": 0,
+    "video_velocity": 0,
+    "search_trend": 0,
+    "wiki_spike": 0,
+    "x_radar": 0,
+    "topic_heat": 10,
+    "event": 5,
+    "heatmap": 3
+   },
+   "outlets": [
+    "brick fanatics",
+    "gamesradar+"
+   ],
+   "vph": 0,
+   "trends": [],
+   "heat": {
+    "boost": 0,
+    "weekday": "Wed",
+    "weekday_index": 84,
+    "best_windows_oslo": [
+     "night 00:00-06:00",
+     "afternoon 14:00-18:00"
+    ],
+    "formats": [
+     "media",
+     "x-article"
+    ],
+    "day_topics": [
+     "zelda",
+     "mario",
+     "kirby"
+    ]
+   },
+   "age_h": 20.3,
+   "lead": "All new Lego January 2027 releases, from Dune and Star Wars to a Super Mario revamp"
+  },
+  {
+   "key": "pokemon|news|announces-giveaway",
+   "topic": "pokemon",
+   "etype": "news",
+   "score": 36,
+   "parts": {
+    "coverage": 14,
+    "fresh": 12,
+    "official": 0,
+    "video_velocity": 0,
+    "search_trend": 0,
+    "wiki_spike": 0,
+    "x_radar": 0,
+    "topic_heat": 10,
+    "event": 0,
+    "heatmap": 0
+   },
+   "outlets": [
+    "gamingbible",
+    "screenrant"
+   ],
+   "vph": 0,
+   "trends": [],
+   "heat": {
+    "boost": 0,
+    "weekday": "Wed",
+    "weekday_index": 84,
+    "best_windows_oslo": [
+     "night 00:00-06:00",
+     "afternoon 14:00-18:00"
+    ],
+    "formats": [
+     "media",
+     "x-article"
+    ],
+    "day_topics": [
+     "zelda",
+     "mario",
+     "kirby"
+    ]
+   },
+   "age_h": 10.1,
+   "lead": "Pokémon TCG Pocket announces amazing free giveaway with 15 booster packs to claim"
+  },
+  {
+   "key": "mario|trailer|theoretical-speedrun",
+   "topic": "mario",
+   "etype": "trailer",
+   "score": 36,
+   "parts": {
+    "coverage": 14,
+    "fresh": 4,
+    "official": 0,
+    "video_velocity": 0,
+    "search_trend": 0,
+    "wiki_spike": 0,
+    "x_radar": 0,
+    "topic_heat": 10,
+    "event": 5,
+    "heatmap": 3
+   },
+   "outlets": [
+    "digg",
+    "newsbreak: local news & alerts"
+   ],
+   "vph": 0,
+   "trends": [],
+   "heat": {
+    "boost": 0,
+    "weekday": "Wed",
+    "weekday_index": 84,
+    "best_windows_oslo": [
+     "night 00:00-06:00",
+     "afternoon 14:00-18:00"
+    ],
+    "formats": [
+     "media",
+     "x-article"
+    ],
+    "day_topics": [
+     "zelda",
+     "mario",
+     "kirby"
+    ]
+   },
+   "age_h": 27.2,
+   "lead": "Niftski breaks Super Mario Bros. speedrun world record, two frames shy of theoretical limit"
+  },
+  {
+   "key": "pokemon|news|inspecting-seller",
+   "topic": "pokemon",
+   "etype": "news",
+   "score": 35,
    "parts": {
     "coverage": 5,
     "fresh": 20,
@@ -797,11 +742,11 @@
     "wiki_spike": 0,
     "x_radar": 0,
     "topic_heat": 10,
-    "event": 5,
+    "event": 0,
     "heatmap": 0
    },
    "outlets": [
-    "bleeding cool news"
+    "联合早报"
    ],
    "vph": 0,
    "trends": [],
@@ -823,17 +768,17 @@
      "kirby"
     ]
    },
-   "age_h": 0.2,
-   "lead": "Pokémon Pokopia Releases Expansion Pass' Dazzling Decorations"
+   "age_h": 2.9,
+   "lead": "Buyer runs off with $1,300 Pokémon card after inspecting it at late-night HDB void deck meet-up, seller says"
   },
   {
-   "key": "mario|news|credits-seconds",
-   "topic": "mario",
+   "key": "pokemon|news|evolutions-released",
+   "topic": "pokemon",
    "etype": "news",
-   "score": 40,
+   "score": 35,
    "parts": {
-    "coverage": 23,
-    "fresh": 4,
+    "coverage": 5,
+    "fresh": 20,
     "official": 0,
     "video_velocity": 0,
     "search_trend": 0,
@@ -841,12 +786,10 @@
     "x_radar": 0,
     "topic_heat": 10,
     "event": 0,
-    "heatmap": 3
+    "heatmap": 0
    },
    "outlets": [
-    "remio",
-    "shiftdelete.net",
-    "thegamer"
+    "eurogamer.net"
    ],
    "vph": 0,
    "trends": [],
@@ -868,17 +811,17 @@
      "kirby"
     ]
    },
-   "age_h": 34.3,
-   "lead": "Super Mario Bros. credits warp found with AI ends game in 57 seconds"
+   "age_h": 1.2,
+   "lead": "Pokémon Go all released Mega Evolutions"
   },
   {
    "key": "switch-2|news|downloaded-reveals",
    "topic": "switch-2",
    "etype": "news",
-   "score": 39,
+   "score": 35,
    "parts": {
     "coverage": 23,
-    "fresh": 12,
+    "fresh": 8,
     "official": 0,
     "video_velocity": 0,
     "search_trend": 0,
@@ -913,16 +856,16 @@
      "kirby"
     ]
    },
-   "age_h": 8.8,
+   "age_h": 18.0,
    "lead": "Nintendo reveals Japan’s most-downloaded Switch 2 and Switch games of 2026"
   },
   {
-   "key": "switch-2|news|steamgrator-jailbroken",
+   "key": "switch-2|release|exclusive-includes",
    "topic": "switch-2",
-   "etype": "news",
-   "score": 39,
+   "etype": "release",
+   "score": 35,
    "parts": {
-    "coverage": 23,
+    "coverage": 14,
     "fresh": 12,
     "official": 0,
     "video_velocity": 0,
@@ -930,13 +873,12 @@
     "wiki_spike": 0,
     "x_radar": 0,
     "topic_heat": 4,
-    "event": 0,
+    "event": 5,
     "heatmap": 0
    },
    "outlets": [
-    "extremetech",
-    "makeuseof",
-    "ubergizmo"
+    "nintendo life",
+    "vice"
    ],
    "vph": 0,
    "trends": [],
@@ -958,17 +900,104 @@
      "kirby"
     ]
    },
-   "age_h": 10.9,
-   "lead": "Steamgrator brings Steam games to jailbroken Nintendo Switch 2 consoles"
+   "age_h": 10.6,
+   "lead": "Slime Rancher 2 Launches For Switch 2 Early Next Month, Includes Nintendo-Exclusive In-Game Toy"
+  },
+  {
+   "key": "zelda|milestone|december-software",
+   "topic": "zelda",
+   "etype": "milestone",
+   "score": 35,
+   "parts": {
+    "coverage": 14,
+    "fresh": 8,
+    "official": 0,
+    "video_velocity": 0,
+    "search_trend": 0,
+    "wiki_spike": 0,
+    "x_radar": 0,
+    "topic_heat": 10,
+    "event": 0,
+    "heatmap": 3
+   },
+   "outlets": [
+    "nintendo everything",
+    "nintendo wire"
+   ],
+   "vph": 0,
+   "trends": [],
+   "heat": {
+    "boost": 0,
+    "weekday": "Wed",
+    "weekday_index": 84,
+    "best_windows_oslo": [
+     "night 00:00-06:00",
+     "afternoon 14:00-18:00"
+    ],
+    "formats": [
+     "media",
+     "x-article"
+    ],
+    "day_topics": [
+     "zelda",
+     "mario",
+     "kirby"
+    ]
+   },
+   "age_h": 18.0,
+   "lead": "UK software sales chart for the week ending December 26, 2026 – Nintendo Switch Sports Resort takes the lead from Zelda"
+  },
+  {
+   "key": "zelda|trailer|anniversary-exclusive",
+   "topic": "zelda",
+   "etype": "trailer",
+   "score": 35,
+   "parts": {
+    "coverage": 5,
+    "fresh": 12,
+    "official": 0,
+    "video_velocity": 0,
+    "search_trend": 0,
+    "wiki_spike": 0,
+    "x_radar": 0,
+    "topic_heat": 10,
+    "event": 5,
+    "heatmap": 3
+   },
+   "outlets": [
+    "essential japan"
+   ],
+   "vph": 0,
+   "trends": [],
+   "heat": {
+    "boost": 0,
+    "weekday": "Wed",
+    "weekday_index": 84,
+    "best_windows_oslo": [
+     "night 00:00-06:00",
+     "afternoon 14:00-18:00"
+    ],
+    "formats": [
+     "media",
+     "x-article"
+    ],
+    "day_topics": [
+     "zelda",
+     "mario",
+     "kirby"
+    ]
+   },
+   "age_h": 11.1,
+   "lead": "Zelda Reveals First Look at 8 Exclusive New 40th Anniversary Releases Arriving January 2027"
   },
   {
    "key": "mario|news|exploit-network",
    "topic": "mario",
    "etype": "news",
-   "score": 39,
+   "score": 35,
    "parts": {
     "coverage": 14,
-    "fresh": 12,
+    "fresh": 8,
     "official": 0,
     "video_velocity": 0,
     "search_trend": 0,
@@ -1002,57 +1031,14 @@
      "kirby"
     ]
    },
-   "age_h": 7.6,
+   "age_h": 16.8,
    "lead": "A Super Mario Bros. Exploit Loads a Neural Network Into the NES Using Only Button Presses"
   },
   {
-   "key": "mario|release|arrives-bowser",
-   "topic": "mario",
+   "key": "switch-2|release|strategy-launch",
+   "topic": "switch-2",
    "etype": "release",
-   "score": 39,
-   "parts": {
-    "coverage": 5,
-    "fresh": 16,
-    "official": 0,
-    "video_velocity": 0,
-    "search_trend": 0,
-    "wiki_spike": 0,
-    "x_radar": 0,
-    "topic_heat": 10,
-    "event": 5,
-    "heatmap": 3
-   },
-   "outlets": [
-    "comic book resources"
-   ],
-   "vph": 0,
-   "trends": [],
-   "heat": {
-    "boost": 0,
-    "weekday": "Wed",
-    "weekday_index": 84,
-    "best_windows_oslo": [
-     "night 00:00-06:00",
-     "afternoon 14:00-18:00"
-    ],
-    "formats": [
-     "media",
-     "x-article"
-    ],
-    "day_topics": [
-     "zelda",
-     "mario",
-     "kirby"
-    ]
-   },
-   "age_h": 5.9,
-   "lead": "New LEGO Mario & Bowser’s Castle Set Arrives in 2027 with 850 Pieces"
-  },
-  {
-   "key": "mario|news|hobbyists-lysenko",
-   "topic": "mario",
-   "etype": "news",
-   "score": 38,
+   "score": 34,
    "parts": {
     "coverage": 5,
     "fresh": 20,
@@ -1061,12 +1047,12 @@
     "search_trend": 0,
     "wiki_spike": 0,
     "x_radar": 0,
-    "topic_heat": 10,
-    "event": 0,
-    "heatmap": 3
+    "topic_heat": 4,
+    "event": 5,
+    "heatmap": 0
    },
    "outlets": [
-    "a 90s kid"
+    "shattered.io"
    ],
    "vph": 0,
    "trends": [],
@@ -1088,29 +1074,29 @@
      "kirby"
     ]
    },
-   "age_h": 1.9,
-   "lead": "Lysenko, hobbyists and Echols push AI-driven ACE in Super Mario Bros."
+   "age_h": 1.2,
+   "lead": "PS6 Launch Strategy: Switch 2 Model, 25M+ Units"
   },
   {
-   "key": "pokemon|news|indicted-japanese",
+   "key": "pokemon|demo|ghibli-studio",
    "topic": "pokemon",
-   "etype": "news",
-   "score": 36,
+   "etype": "demo",
+   "score": 33,
    "parts": {
     "coverage": 14,
-    "fresh": 12,
+    "fresh": 4,
     "official": 0,
     "video_velocity": 0,
     "search_trend": 0,
     "wiki_spike": 0,
     "x_radar": 0,
     "topic_heat": 10,
-    "event": 0,
+    "event": 5,
     "heatmap": 0
    },
    "outlets": [
-    "focus taiwan",
-    "taipei times"
+    "imdb",
+    "screenrant"
    ],
    "vph": 0,
    "trends": [],
@@ -1132,8 +1118,8 @@
      "kirby"
     ]
    },
-   "age_h": 10.9,
-   "lead": "2 Japanese tourists indicted over theft of Pokémon cards in New Taipei"
+   "age_h": 40.5,
+   "lead": "Pokémon Meets Studio Ghibli In New RPG Demo You Can Try Free Now"
   }
  ]
 }
