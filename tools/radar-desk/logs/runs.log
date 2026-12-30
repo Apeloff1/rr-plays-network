@@ -39,3 +39,6 @@
 2026-12-29 22:24 run 13s style=inline signals=815 errors=0 top=66 new=2 refreshed=4 alarms=0 links_synced=2 repo=rendered (no push)
 2026-12-29 22:24   new 66 zelda-stunning-ocarina-dec29 https://tinyurl.com/rr-zelda-stunning-ocarina
 2026-12-29 22:24   new 56 pokemon-anniversary-collectible-dec29 https://tinyurl.com/rr-pokemon-anniversary-dec29
+2026-12-30 03:52 skip pokemon|news|christmas-vancouver (style/safety guard: negative story: Thieves)
+2026-12-30 03:52 run 12s style=inline signals=811 errors=0 top=65 new=1 refreshed=4 alarms=0 links_synced=1 repo=rendered (no push)
+2026-12-30 03:52   new 61 zelda-edition-january-dec30 https://tinyurl.com/rr-zelda-edition-january-dec30
