@@ -1,11 +1,11 @@
 {
- "at": "2026-12-31T01:12:44.443194+00:00",
+ "at": "2026-12-31T09:40:17.231374+00:00",
  "errors": [],
  "top": [
   {
-   "key": "zelda|trailer|digital-ocarina",
+   "key": "zelda|dlc|content-excited",
    "topic": "zelda",
-   "etype": "trailer",
+   "etype": "dlc",
    "score": 66,
    "parts": {
     "coverage": 35,
@@ -21,57 +21,9 @@
    },
    "outlets": [
     "9to5toys",
-    "cnet",
     "comic book resources",
     "final weapon",
-    "nintendo wire",
-    "otakukart",
-    "screenrant",
-    "techjuice"
-   ],
-   "vph": 0,
-   "trends": [],
-   "heat": {
-    "boost": 0,
-    "weekday": "Thu",
-    "weekday_index": 90,
-    "best_windows_oslo": [
-     "night 00:00-06:00",
-     "morning 06:00-11:00"
-    ],
-    "formats": [
-     "media",
-     "x-article"
-    ],
-    "day_topics": [
-     "switch-2",
-     "disgaea",
-     "mario"
-    ]
-   },
-   "age_h": 3.2,
-   "lead": "Zelda: Ocarina of Time Ends 2026 as Nintendo Switch 2's No. 1 Digital Game"
-  },
-  {
-   "key": "pokemon|release|collection-wonderful",
-   "topic": "pokemon",
-   "etype": "release",
-   "score": 58,
-   "parts": {
-    "coverage": 23,
-    "fresh": 20,
-    "official": 0,
-    "video_velocity": 0,
-    "search_trend": 0,
-    "wiki_spike": 0,
-    "x_radar": 0,
-    "topic_heat": 10,
-    "event": 5,
-    "heatmap": 0
-   },
-   "outlets": [
-    "comic book resources",
-    "eurogamer.net",
+    "mashable",
     "screenrant"
    ],
    "vph": 0,
@@ -94,31 +46,30 @@
      "mario"
     ]
    },
-   "age_h": 2.2,
-   "lead": "Pokémon TCG Wonderful Waters Collection Releases January 2027"
+   "age_h": 4.7,
+   "lead": "Zelda: Ocarina Of Time Remake Will Get New Content In 2027, But Don't Get Too Excited"
   },
   {
-   "key": "pokemon|news|payments-accepts",
-   "topic": "pokemon",
-   "etype": "news",
+   "key": "fire-emblem|update|january-banner",
+   "topic": "fire-emblem",
+   "etype": "update",
    "score": 54,
    "parts": {
-    "coverage": 32,
-    "fresh": 12,
+    "coverage": 23,
+    "fresh": 20,
     "official": 0,
     "video_velocity": 0,
     "search_trend": 0,
     "wiki_spike": 0,
     "x_radar": 0,
-    "topic_heat": 10,
-    "event": 0,
+    "topic_heat": 6,
+    "event": 5,
     "heatmap": 0
    },
    "outlets": [
-    "earlygame",
-    "ink.com",
-    "levelup",
-    "upi"
+    "digg",
+    "gamerant",
+    "siliconera"
    ],
    "vph": 0,
    "trends": [],
@@ -140,125 +91,30 @@
      "mario"
     ]
    },
-   "age_h": 10.2,
-   "lead": "In Mexico, a dentist accepts payments in Pokémon cards!"
+   "age_h": 0.5,
+   "lead": "Fire Emblem Heroes New Year’s Banner Debuts on January 1st"
   },
   {
-   "key": "pokemon|milestone|digital-pokopia",
+   "key": "pokemon|news|impressive-milestone",
    "topic": "pokemon",
-   "etype": "milestone",
+   "etype": "news",
    "score": 53,
    "parts": {
-    "coverage": 35,
-    "fresh": 8,
-    "official": 0,
-    "video_velocity": 0,
-    "search_trend": 0,
-    "wiki_spike": 0,
-    "x_radar": 0,
-    "topic_heat": 10,
-    "event": 0,
-    "heatmap": 0
-   },
-   "outlets": [
-    "game news plus",
-    "ggrecon",
-    "niche gamer",
-    "notebookcheck",
-    "otakukart",
-    "yugatech gaming"
-   ],
-   "vph": 0,
-   "trends": [],
-   "heat": {
-    "boost": 0,
-    "weekday": "Thu",
-    "weekday_index": 90,
-    "best_windows_oslo": [
-     "night 00:00-06:00",
-     "morning 06:00-11:00"
-    ],
-    "formats": [
-     "media",
-     "x-article"
-    ],
-    "day_topics": [
-     "switch-2",
-     "disgaea",
-     "mario"
-    ]
-   },
-   "age_h": 16.6,
-   "lead": "Pokémon Pokopia Tops Japan’s 2026 Nintendo Switch 2 Digital Sales Chart"
-  },
-  {
-   "key": "mario|news|exploit-network",
-   "topic": "mario",
-   "etype": "news",
-   "score": 52,
-   "parts": {
     "coverage": 23,
-    "fresh": 16,
+    "fresh": 20,
     "official": 0,
     "video_velocity": 0,
     "search_trend": 0,
     "wiki_spike": 0,
     "x_radar": 0,
     "topic_heat": 10,
-    "event": 0,
-    "heatmap": 3
-   },
-   "outlets": [
-    "hardware busters",
-    "know your meme",
-    "xda"
-   ],
-   "vph": 0,
-   "trends": [],
-   "heat": {
-    "boost": 0,
-    "weekday": "Thu",
-    "weekday_index": 90,
-    "best_windows_oslo": [
-     "night 00:00-06:00",
-     "morning 06:00-11:00"
-    ],
-    "formats": [
-     "media",
-     "x-article"
-    ],
-    "day_topics": [
-     "switch-2",
-     "disgaea",
-     "mario"
-    ]
-   },
-   "age_h": 3.1,
-   "lead": "A Super Mario Bros. Exploit Loads a Neural Network Into the NES Using Only Button Presses"
-  },
-  {
-   "key": "metroid|news|download-ravenous",
-   "topic": "metroid",
-   "etype": "news",
-   "score": 51,
-   "parts": {
-    "coverage": 35,
-    "fresh": 8,
-    "official": 0,
-    "video_velocity": 0,
-    "search_trend": 0,
-    "wiki_spike": 0,
-    "x_radar": 0,
-    "topic_heat": 8,
     "event": 0,
     "heatmap": 0
    },
    "outlets": [
     "gamerant",
-    "nintendo wire",
-    "nintendosoup",
-    "shattered.io",
-    "spiel times"
+    "otakukart",
+    "polygon.com"
    ],
    "vph": 0,
    "trends": [],
@@ -280,150 +136,17 @@
      "mario"
     ]
    },
-   "age_h": 14.9,
-   "lead": "Metroid Ravenous eShop Download Card Comes with Unique Bonus"
-  },
-  {
-   "key": "mario|news|stunning-appears",
-   "topic": "mario",
-   "etype": "news",
-   "score": 48,
-   "parts": {
-    "coverage": 23,
-    "fresh": 12,
-    "official": 0,
-    "video_velocity": 0,
-    "search_trend": 0,
-    "wiki_spike": 0,
-    "x_radar": 0,
-    "topic_heat": 10,
-    "event": 0,
-    "heatmap": 3
-   },
-   "outlets": [
-    "gonintendo",
-    "my nintendo news",
-    "nintendo everything"
-   ],
-   "vph": 0,
-   "trends": [],
-   "heat": {
-    "boost": 0,
-    "weekday": "Thu",
-    "weekday_index": 90,
-    "best_windows_oslo": [
-     "night 00:00-06:00",
-     "morning 06:00-11:00"
-    ],
-    "formats": [
-     "media",
-     "x-article"
-    ],
-    "day_topics": [
-     "switch-2",
-     "disgaea",
-     "mario"
-    ]
-   },
-   "age_h": 6.7,
-   "lead": "Stunning batch of Super Mario Galaxy Movie concept art appears online"
-  },
-  {
-   "key": "pokemon|release|releases-popular",
-   "topic": "pokemon",
-   "etype": "release",
-   "score": 47,
-   "parts": {
-    "coverage": 5,
-    "fresh": 12,
-    "official": 15,
-    "video_velocity": 0,
-    "search_trend": 0,
-    "wiki_spike": 0,
-    "x_radar": 0,
-    "topic_heat": 10,
-    "event": 5,
-    "heatmap": 0
-   },
-   "outlets": [
-    "pokemon.com"
-   ],
-   "vph": 0,
-   "trends": [],
-   "heat": {
-    "boost": 0,
-    "weekday": "Thu",
-    "weekday_index": 90,
-    "best_windows_oslo": [
-     "night 00:00-06:00",
-     "morning 06:00-11:00"
-    ],
-    "formats": [
-     "media",
-     "x-article"
-    ],
-    "day_topics": [
-     "switch-2",
-     "disgaea",
-     "mario"
-    ]
-   },
-   "age_h": 9.2,
-   "lead": "Don’t Miss Out on These Popular 2026 Pokémon Center Releases"
-  },
-  {
-   "key": "pokemon|news|holofoils-valentine",
-   "topic": "pokemon",
-   "etype": "news",
-   "score": 45,
-   "parts": {
-    "coverage": 23,
-    "fresh": 12,
-    "official": 0,
-    "video_velocity": 0,
-    "search_trend": 0,
-    "wiki_spike": 0,
-    "x_radar": 0,
-    "topic_heat": 10,
-    "event": 0,
-    "heatmap": 0
-   },
-   "outlets": [
-    "joseph writer anderson",
-    "pokebeach",
-    "thegamer"
-   ],
-   "vph": 0,
-   "trends": [],
-   "heat": {
-    "boost": 0,
-    "weekday": "Thu",
-    "weekday_index": 90,
-    "best_windows_oslo": [
-     "night 00:00-06:00",
-     "morning 06:00-11:00"
-    ],
-    "formats": [
-     "media",
-     "x-article"
-    ],
-    "day_topics": [
-     "switch-2",
-     "disgaea",
-     "mario"
-    ]
-   },
-   "age_h": 8.9,
-   "lead": "“Pokemon TCG Valentine’s Box” Cards to Feature New Heart Holofoils, Full Product Details!"
+   "age_h": 0.7,
+   "lead": "Pokemon Pokopia Beats Ocarina of Time in Impressive New Milestone"
   },
   {
    "key": "pokemon|news|collectibles-christmas",
    "topic": "pokemon",
    "etype": "news",
-   "score": 45,
+   "score": 53,
    "parts": {
     "coverage": 23,
-    "fresh": 12,
+    "fresh": 20,
     "official": 0,
     "video_velocity": 0,
     "search_trend": 0,
@@ -458,17 +181,17 @@
      "mario"
     ]
    },
-   "age_h": 10.2,
+   "age_h": 3.0,
    "lead": "$300K in Pokémon cards stolen from Vancouver collectibles shop on Christmas Day"
   },
   {
-   "key": "pokemon|dlc|decorations-expansion",
+   "key": "pokemon|release|calendar-january",
    "topic": "pokemon",
-   "etype": "dlc",
-   "score": 45,
+   "etype": "release",
+   "score": 50,
    "parts": {
-    "coverage": 14,
-    "fresh": 16,
+    "coverage": 23,
+    "fresh": 12,
     "official": 0,
     "video_velocity": 0,
     "search_trend": 0,
@@ -479,8 +202,9 @@
     "heatmap": 0
    },
    "outlets": [
-    "bleeding cool news",
-    "imdb"
+    "cardlines",
+    "eurogamer.net",
+    "gamsgo"
    ],
    "vph": 0,
    "trends": [],
@@ -502,14 +226,198 @@
      "mario"
     ]
    },
-   "age_h": 3.1,
-   "lead": "Pokémon Pokopia Releases Expansion Pass' Dazzling Decorations"
+   "age_h": 6.3,
+   "lead": "January 2027 Sports Card and Pokémon Release Calendar"
   },
   {
-   "key": "switch-2|release|disputed-january",
+   "key": "switch-2|update|dragonsword-awakening",
+   "topic": "switch-2",
+   "etype": "update",
+   "score": 49,
+   "parts": {
+    "coverage": 23,
+    "fresh": 4,
+    "official": 0,
+    "video_velocity": 0,
+    "search_trend": 10,
+    "wiki_spike": 0,
+    "x_radar": 0,
+    "topic_heat": 4,
+    "event": 5,
+    "heatmap": 3
+   },
+   "outlets": [
+    "a 90s kid",
+    "gonintendo",
+    "nintendo everything"
+   ],
+   "vph": 0,
+   "trends": [
+    "ubisoft"
+   ],
+   "heat": {
+    "boost": 0,
+    "weekday": "Thu",
+    "weekday_index": 90,
+    "best_windows_oslo": [
+     "night 00:00-06:00",
+     "morning 06:00-11:00"
+    ],
+    "formats": [
+     "media",
+     "x-article"
+    ],
+    "day_topics": [
+     "switch-2",
+     "disgaea",
+     "mario"
+    ]
+   },
+   "age_h": 36.3,
+   "lead": "DragonSword: Awakening coming to Nintendo [update: Switch 2 confirmed]"
+  },
+  {
+   "key": "mario|news|exploit-network",
+   "topic": "mario",
+   "etype": "news",
+   "score": 48,
+   "parts": {
+    "coverage": 23,
+    "fresh": 12,
+    "official": 0,
+    "video_velocity": 0,
+    "search_trend": 0,
+    "wiki_spike": 0,
+    "x_radar": 0,
+    "topic_heat": 10,
+    "event": 0,
+    "heatmap": 3
+   },
+   "outlets": [
+    "hardware busters",
+    "know your meme",
+    "xda"
+   ],
+   "vph": 0,
+   "trends": [],
+   "heat": {
+    "boost": 0,
+    "weekday": "Thu",
+    "weekday_index": 90,
+    "best_windows_oslo": [
+     "night 00:00-06:00",
+     "morning 06:00-11:00"
+    ],
+    "formats": [
+     "media",
+     "x-article"
+    ],
+    "day_topics": [
+     "switch-2",
+     "disgaea",
+     "mario"
+    ]
+   },
+   "age_h": 11.5,
+   "lead": "A Super Mario Bros. Exploit Loads a Neural Network Into the NES Using Only Button Presses"
+  },
+  {
+   "key": "pokemon|milestone|pokopia-charts",
+   "topic": "pokemon",
+   "etype": "milestone",
+   "score": 46,
+   "parts": {
+    "coverage": 32,
+    "fresh": 4,
+    "official": 0,
+    "video_velocity": 0,
+    "search_trend": 0,
+    "wiki_spike": 0,
+    "x_radar": 0,
+    "topic_heat": 10,
+    "event": 0,
+    "heatmap": 0
+   },
+   "outlets": [
+    "ggrecon",
+    "niche gamer",
+    "notebookcheck",
+    "yugatech gaming"
+   ],
+   "vph": 0,
+   "trends": [],
+   "heat": {
+    "boost": 0,
+    "weekday": "Thu",
+    "weekday_index": 90,
+    "best_windows_oslo": [
+     "night 00:00-06:00",
+     "morning 06:00-11:00"
+    ],
+    "formats": [
+     "media",
+     "x-article"
+    ],
+    "day_topics": [
+     "switch-2",
+     "disgaea",
+     "mario"
+    ]
+   },
+   "age_h": 25.1,
+   "lead": "Pokémon Pokopia and Rhythm Heaven Groove top Japan's 2026 eShop charts"
+  },
+  {
+   "key": "switch-2|release|releases-january",
    "topic": "switch-2",
    "etype": "release",
-   "score": 43,
+   "score": 44,
+   "parts": {
+    "coverage": 14,
+    "fresh": 8,
+    "official": 0,
+    "video_velocity": 0,
+    "search_trend": 10,
+    "wiki_spike": 0,
+    "x_radar": 0,
+    "topic_heat": 4,
+    "event": 5,
+    "heatmap": 3
+   },
+   "outlets": [
+    "journalarta",
+    "popped news"
+   ],
+   "vph": 0,
+   "trends": [
+    "ubisoft"
+   ],
+   "heat": {
+    "boost": 0,
+    "weekday": "Thu",
+    "weekday_index": 90,
+    "best_windows_oslo": [
+     "night 00:00-06:00",
+     "morning 06:00-11:00"
+    ],
+    "formats": [
+     "media",
+     "x-article"
+    ],
+    "day_topics": [
+     "switch-2",
+     "disgaea",
+     "mario"
+    ]
+   },
+   "age_h": 17.4,
+   "lead": "January 2027 video game releases: What’s coming to PS5, Xbox, Switch 2 and PC?"
+  },
+  {
+   "key": "mario|news|stunning-appears",
+   "topic": "mario",
+   "etype": "news",
+   "score": 44,
    "parts": {
     "coverage": 23,
     "fresh": 8,
@@ -518,14 +426,14 @@
     "search_trend": 0,
     "wiki_spike": 0,
     "x_radar": 0,
-    "topic_heat": 4,
-    "event": 5,
+    "topic_heat": 10,
+    "event": 0,
     "heatmap": 3
    },
    "outlets": [
-    "karlobag.eu",
-    "shattered.io",
-    "vice"
+    "gonintendo",
+    "my nintendo news",
+    "nintendo everything"
    ],
    "vph": 0,
    "trends": [],
@@ -547,8 +455,8 @@
      "mario"
     ]
    },
-   "age_h": 21.9,
-   "lead": "Slime Rancher 2 Switch 2: January 2027, Date Disputed"
+   "age_h": 15.2,
+   "lead": "Stunning batch of Super Mario Galaxy Movie concept art appears online"
   },
   {
    "key": "pokemon|news|cetoddle-horizons",
@@ -570,7 +478,7 @@
    "outlets": [
     "the pokémon company"
    ],
-   "vph": 1491,
+   "vph": 1120,
    "trends": [],
    "heat": {
     "boost": 0,
@@ -590,18 +498,18 @@
      "mario"
     ]
    },
-   "age_h": 14.0,
+   "age_h": 22.4,
    "lead": "Cetoddle sledding! | Pokémon Horizons: Season 2 | Official Clip"
   },
   {
-   "key": "pokemon|release|anniversary-collectible",
+   "key": "pokemon|release|releases-popular",
    "topic": "pokemon",
    "etype": "release",
-   "score": 42,
+   "score": 43,
    "parts": {
-    "coverage": 23,
-    "fresh": 4,
-    "official": 0,
+    "coverage": 5,
+    "fresh": 8,
+    "official": 15,
     "video_velocity": 0,
     "search_trend": 0,
     "wiki_spike": 0,
@@ -611,8 +519,141 @@
     "heatmap": 0
    },
    "outlets": [
-    "comic book resources",
-    "pokemon-france.com",
+    "pokemon.com"
+   ],
+   "vph": 0,
+   "trends": [],
+   "heat": {
+    "boost": 0,
+    "weekday": "Thu",
+    "weekday_index": 90,
+    "best_windows_oslo": [
+     "night 00:00-06:00",
+     "morning 06:00-11:00"
+    ],
+    "formats": [
+     "media",
+     "x-article"
+    ],
+    "day_topics": [
+     "switch-2",
+     "disgaea",
+     "mario"
+    ]
+   },
+   "age_h": 17.6,
+   "lead": "Don’t Miss Out on These Popular 2026 Pokémon Center Releases"
+  },
+  {
+   "key": "switch-2|sale|replacement-battery",
+   "topic": "switch-2",
+   "etype": "sale",
+   "score": 42,
+   "parts": {
+    "coverage": 5,
+    "fresh": 20,
+    "official": 0,
+    "video_velocity": 0,
+    "search_trend": 10,
+    "wiki_spike": 0,
+    "x_radar": 0,
+    "topic_heat": 4,
+    "event": 0,
+    "heatmap": 3
+   },
+   "outlets": [
+    "technosports media group"
+   ],
+   "vph": 0,
+   "trends": [
+    "ubisoft"
+   ],
+   "heat": {
+    "boost": 0,
+    "weekday": "Thu",
+    "weekday_index": 90,
+    "best_windows_oslo": [
+     "night 00:00-06:00",
+     "morning 06:00-11:00"
+    ],
+    "formats": [
+     "media",
+     "x-article"
+    ],
+    "day_topics": [
+     "switch-2",
+     "disgaea",
+     "mario"
+    ]
+   },
+   "age_h": 1.1,
+   "lead": "Switch 2 Battery Replacement Kits Go on Sale in Europe"
+  },
+  {
+   "key": "pokemon|news|procedures-accepts",
+   "topic": "pokemon",
+   "etype": "news",
+   "score": 41,
+   "parts": {
+    "coverage": 23,
+    "fresh": 8,
+    "official": 0,
+    "video_velocity": 0,
+    "search_trend": 0,
+    "wiki_spike": 0,
+    "x_radar": 0,
+    "topic_heat": 10,
+    "event": 0,
+    "heatmap": 0
+   },
+   "outlets": [
+    "earlygame",
+    "levelup",
+    "upi"
+   ],
+   "vph": 0,
+   "trends": [],
+   "heat": {
+    "boost": 0,
+    "weekday": "Thu",
+    "weekday_index": 90,
+    "best_windows_oslo": [
+     "night 00:00-06:00",
+     "morning 06:00-11:00"
+    ],
+    "formats": [
+     "media",
+     "x-article"
+    ],
+    "day_topics": [
+     "switch-2",
+     "disgaea",
+     "mario"
+    ]
+   },
+   "age_h": 18.7,
+   "lead": "Dentist accepts Pokémon cards as payment for procedures"
+  },
+  {
+   "key": "pokemon|news|holofoils-valentine",
+   "topic": "pokemon",
+   "etype": "news",
+   "score": 41,
+   "parts": {
+    "coverage": 23,
+    "fresh": 8,
+    "official": 0,
+    "video_velocity": 0,
+    "search_trend": 0,
+    "wiki_spike": 0,
+    "x_radar": 0,
+    "topic_heat": 10,
+    "event": 0,
+    "heatmap": 0
+   },
+   "outlets": [
+    "joseph writer anderson",
+    "pokebeach",
     "thegamer"
    ],
    "vph": 0,
@@ -635,11 +676,144 @@
      "mario"
     ]
    },
-   "age_h": 31.2,
-   "lead": "Pokémon Red & Green Return With 11 New 30th Anniversary Collectible Releases Available Now"
+   "age_h": 17.4,
+   "lead": "“Pokemon TCG Valentine’s Box” Cards to Feature New Heart Holofoils, Full Product Details!"
   },
   {
-   "key": "pokemon|release|syndicate-official",
+   "key": "pokemon|release|valentine-january",
+   "topic": "pokemon",
+   "etype": "release",
+   "score": 41,
+   "parts": {
+    "coverage": 14,
+    "fresh": 12,
+    "official": 0,
+    "video_velocity": 0,
+    "search_trend": 0,
+    "wiki_spike": 0,
+    "x_radar": 0,
+    "topic_heat": 10,
+    "event": 5,
+    "heatmap": 0
+   },
+   "outlets": [
+    "haunted attraction network",
+    "joseph writer anderson"
+   ],
+   "vph": 0,
+   "trends": [],
+   "heat": {
+    "boost": 0,
+    "weekday": "Thu",
+    "weekday_index": 90,
+    "best_windows_oslo": [
+     "night 00:00-06:00",
+     "morning 06:00-11:00"
+    ],
+    "formats": [
+     "media",
+     "x-article"
+    ],
+    "day_topics": [
+     "switch-2",
+     "disgaea",
+     "mario"
+    ]
+   },
+   "age_h": 11.9,
+   "lead": "Pokémon Valentine’s Box: $14.99 Price, January 15 Release Date and Where to Buy"
+  },
+  {
+   "key": "switch-2|release|disputed-january",
+   "topic": "switch-2",
+   "etype": "release",
+   "score": 40,
+   "parts": {
+    "coverage": 14,
+    "fresh": 4,
+    "official": 0,
+    "video_velocity": 0,
+    "search_trend": 10,
+    "wiki_spike": 0,
+    "x_radar": 0,
+    "topic_heat": 4,
+    "event": 5,
+    "heatmap": 3
+   },
+   "outlets": [
+    "shattered.io",
+    "vice"
+   ],
+   "vph": 0,
+   "trends": [
+    "ubisoft"
+   ],
+   "heat": {
+    "boost": 0,
+    "weekday": "Thu",
+    "weekday_index": 90,
+    "best_windows_oslo": [
+     "night 00:00-06:00",
+     "morning 06:00-11:00"
+    ],
+    "formats": [
+     "media",
+     "x-article"
+    ],
+    "day_topics": [
+     "switch-2",
+     "disgaea",
+     "mario"
+    ]
+   },
+   "age_h": 32.2,
+   "lead": "Slime Rancher 2 Switch 2: January 2027, Date Disputed"
+  },
+  {
+   "key": "pokemon|direct|charizard-amazon",
+   "topic": "pokemon",
+   "etype": "direct",
+   "score": 40,
+   "parts": {
+    "coverage": 5,
+    "fresh": 20,
+    "official": 0,
+    "video_velocity": 0,
+    "search_trend": 0,
+    "wiki_spike": 0,
+    "x_radar": 0,
+    "topic_heat": 10,
+    "event": 5,
+    "heatmap": 0
+   },
+   "outlets": [
+    "joseph writer anderson"
+   ],
+   "vph": 0,
+   "trends": [],
+   "heat": {
+    "boost": 0,
+    "weekday": "Thu",
+    "weekday_index": 90,
+    "best_windows_oslo": [
+     "night 00:00-06:00",
+     "morning 06:00-11:00"
+    ],
+    "formats": [
+     "media",
+     "x-article"
+    ],
+    "day_topics": [
+     "switch-2",
+     "disgaea",
+     "mario"
+    ]
+   },
+   "age_h": 2.2,
+   "lead": "Pokémon Mega Charizard X ex UPC Drops Direct from Amazon for New Year’s"
+  },
+  {
+   "key": "pokemon|release|collection-valentine",
    "topic": "pokemon",
    "etype": "release",
    "score": 40,
@@ -656,7 +830,7 @@
     "heatmap": 0
    },
    "outlets": [
-    "essential japan"
+    "the express tribune"
    ],
    "vph": 0,
    "trends": [],
@@ -678,51 +852,8 @@
      "mario"
     ]
    },
-   "age_h": 2.5,
-   "lead": "Pokémon Legends: Z-A’s Rust Syndicate Boss Returns With New Official 2027 Release"
-  },
-  {
-   "key": "pokemon|trailer|becoming-trailer",
-   "topic": "pokemon",
-   "etype": "trailer",
-   "score": 40,
-   "parts": {
-    "coverage": 5,
-    "fresh": 20,
-    "official": 0,
-    "video_velocity": 0,
-    "search_trend": 0,
-    "wiki_spike": 0,
-    "x_radar": 0,
-    "topic_heat": 10,
-    "event": 5,
-    "heatmap": 0
-   },
-   "outlets": [
-    "bleeding cool news"
-   ],
-   "vph": 0,
-   "trends": [],
-   "heat": {
-    "boost": 0,
-    "weekday": "Thu",
-    "weekday_index": 90,
-    "best_windows_oslo": [
-     "night 00:00-06:00",
-     "morning 06:00-11:00"
-    ],
-    "formats": [
-     "media",
-     "x-article"
-    ],
-    "day_topics": [
-     "switch-2",
-     "disgaea",
-     "mario"
-    ]
-   },
-   "age_h": 1.4,
-   "lead": "Pokémon: Wild Card: Teaser Trailer Shows TCG Becoming Real"
+   "age_h": 2.2,
+   "lead": "Pokémon Valentine's Day collection resale prices reach $109 ahead of release"
   },
   {
    "key": "mario|trailer|newsupermariobros-nintendods",
@@ -765,20 +896,20 @@
      "mario"
     ]
    },
-   "age_h": 13.6,
-   "lead": "New Super Mario Bros. DS Gameplay Footage: World 8-8 #newsupermariobros #mario #nintendods #gameplay"
+   "age_h": 22.1,
+   "lead": "New Super Mario Bros. DS Gameplay Footage: World 8-Tower 2#newsupermariobros #mario #nintendods #gameplay"
   },
   {
-   "key": "switch-2|update|dragonsword-awakening",
+   "key": "switch-2|release|playstation-battle",
    "topic": "switch-2",
-   "etype": "update",
+   "etype": "release",
    "score": 39,
    "parts": {
-    "coverage": 23,
-    "fresh": 4,
+    "coverage": 5,
+    "fresh": 12,
     "official": 0,
     "video_velocity": 0,
-    "search_trend": 0,
+    "search_trend": 10,
     "wiki_spike": 0,
     "x_radar": 0,
     "topic_heat": 4,
@@ -786,12 +917,12 @@
     "heatmap": 3
    },
    "outlets": [
-    "a 90s kid",
-    "gonintendo",
-    "nintendo everything"
+    "gamegpu"
    ],
    "vph": 0,
-   "trends": [],
+   "trends": [
+    "ubisoft"
+   ],
    "heat": {
     "boost": 0,
     "weekday": "Thu",
@@ -810,29 +941,28 @@
      "mario"
     ]
    },
-   "age_h": 27.9,
-   "lead": "DragonSword: Awakening coming to Nintendo [update: Switch 2 confirmed]"
+   "age_h": 6.9,
+   "lead": "Nintendo Switch 2 OLED could launch after the PlayStation 6 and Xbox Helix battle in 2028"
   },
   {
-   "key": "metroid|release|ravenous-edition",
-   "topic": "metroid",
+   "key": "pokemon|release|scolipede-arrives",
+   "topic": "pokemon",
    "etype": "release",
-   "score": 39,
+   "score": 36,
    "parts": {
-    "coverage": 14,
-    "fresh": 12,
+    "coverage": 5,
+    "fresh": 16,
     "official": 0,
     "video_velocity": 0,
     "search_trend": 0,
     "wiki_spike": 0,
     "x_radar": 0,
-    "topic_heat": 8,
+    "topic_heat": 10,
     "event": 5,
     "heatmap": 0
    },
    "outlets": [
-    "9to5toys",
-    "nintendo life"
+    "gonintendo"
    ],
    "vph": 0,
    "trends": [],
@@ -854,8 +984,8 @@
      "mario"
     ]
    },
-   "age_h": 11.4,
-   "lead": "Where To Pre-Order Metroid Ravenous For Switch 2, The Special Edition & amiibo"
+   "age_h": 5.4,
+   "lead": "Pokémon Masters EX \"Corbeau & Scolipede\" Sync Pair arrives Dec. 31st, 2026"
   },
   {
    "key": "mario|release|releases-january",
@@ -898,33 +1028,80 @@
      "mario"
     ]
    },
-   "age_h": 33.4,
+   "age_h": 41.9,
    "lead": "All new Lego January 2027 releases, from Dune and Star Wars to a Super Mario revamp"
   },
   {
-   "key": "fire-emblem|direct|classes-fortune",
-   "topic": "fire-emblem",
-   "etype": "direct",
-   "score": 36,
+   "key": "switch-2|news|unofficial-support",
+   "topic": "switch-2",
+   "etype": "news",
+   "score": 35,
    "parts": {
-    "coverage": 23,
+    "coverage": 14,
     "fresh": 4,
     "official": 0,
     "video_velocity": 0,
-    "search_trend": 0,
+    "search_trend": 10,
     "wiki_spike": 0,
     "x_radar": 0,
     "topic_heat": 4,
-    "event": 5,
-    "heatmap": 0
+    "event": 0,
+    "heatmap": 3
    },
    "outlets": [
-    "gaming age",
-    "magzter",
-    "tech edition"
+    "ubergizmo",
+    "windows central"
    ],
    "vph": 0,
-   "trends": [],
+   "trends": [
+    "ubisoft"
+   ],
+   "heat": {
+    "boost": 0,
+    "weekday": "Thu",
+    "weekday_index": 90,
+    "best_windows_oslo": [
+     "night 00:00-06:00",
+     "morning 06:00-11:00"
+    ],
+    "formats": [
+     "media",
+     "x-article"
+    ],
+    "day_topics": [
+     "switch-2",
+     "disgaea",
+     "mario"
+    ]
+   },
+   "age_h": 41.7,
+   "lead": "Nintendo Switch 2 gets unofficial Steam client support"
+  },
+  {
+   "key": "switch-2|news|developer-directly",
+   "topic": "switch-2",
+   "etype": "news",
+   "score": 35,
+   "parts": {
+    "coverage": 14,
+    "fresh": 4,
+    "official": 0,
+    "video_velocity": 0,
+    "search_trend": 10,
+    "wiki_spike": 0,
+    "x_radar": 0,
+    "topic_heat": 4,
+    "event": 0,
+    "heatmap": 3
+   },
+   "outlets": [
+    "se7en.ws",
+    "yahoo tech"
+   ],
+   "vph": 0,
+   "trends": [
+    "ubisoft"
+   ],
    "heat": {
     "boost": 0,
     "weekday": "Thu",
@@ -944,179 +1121,7 @@
     ]
    },
    "age_h": 37.5,
-   "lead": "Learn about the story, combat, classes and more in the Fire Emblem: Fortune’s Weave Direct recap"
-  },
-  {
-   "key": "pokemon|news|jirachi-maker",
-   "topic": "pokemon",
-   "etype": "news",
-   "score": 35,
-   "parts": {
-    "coverage": 5,
-    "fresh": 20,
-    "official": 0,
-    "video_velocity": 0,
-    "search_trend": 0,
-    "wiki_spike": 0,
-    "x_radar": 0,
-    "topic_heat": 10,
-    "event": 0,
-    "heatmap": 0
-   },
-   "outlets": [
-    "imdb"
-   ],
-   "vph": 0,
-   "trends": [],
-   "heat": {
-    "boost": 0,
-    "weekday": "Thu",
-    "weekday_index": 90,
-    "best_windows_oslo": [
-     "night 00:00-06:00",
-     "morning 06:00-11:00"
-    ],
-    "formats": [
-     "media",
-     "x-article"
-    ],
-    "day_topics": [
-     "switch-2",
-     "disgaea",
-     "mario"
-    ]
-   },
-   "age_h": 1.2,
-   "lead": "▶️ Pokémon: Jirachi Wish Maker - Pokemon: Jirachi Wish Maker"
-  },
-  {
-   "key": "zelda|news|restock-catch",
-   "topic": "zelda",
-   "etype": "news",
-   "score": 35,
-   "parts": {
-    "coverage": 5,
-    "fresh": 20,
-    "official": 0,
-    "video_velocity": 0,
-    "search_trend": 0,
-    "wiki_spike": 0,
-    "x_radar": 0,
-    "topic_heat": 10,
-    "event": 0,
-    "heatmap": 0
-   },
-   "outlets": [
-    "cnet"
-   ],
-   "vph": 0,
-   "trends": [],
-   "heat": {
-    "boost": 0,
-    "weekday": "Thu",
-    "weekday_index": 90,
-    "best_windows_oslo": [
-     "night 00:00-06:00",
-     "morning 06:00-11:00"
-    ],
-    "formats": [
-     "media",
-     "x-article"
-    ],
-    "day_topics": [
-     "switch-2",
-     "disgaea",
-     "mario"
-    ]
-   },
-   "age_h": 0.7,
-   "lead": "Start Your 2027 Zelda Switch 2 Quest: Here’s Where to Catch a Restock"
-  },
-  {
-   "key": "fire-emblem|dlc|threadbare-expansion",
-   "topic": "fire-emblem",
-   "etype": "dlc",
-   "score": 34,
-   "parts": {
-    "coverage": 5,
-    "fresh": 20,
-    "official": 0,
-    "video_velocity": 0,
-    "search_trend": 0,
-    "wiki_spike": 0,
-    "x_radar": 0,
-    "topic_heat": 4,
-    "event": 5,
-    "heatmap": 0
-   },
-   "outlets": [
-    "cogconnected"
-   ],
-   "vph": 0,
-   "trends": [],
-   "heat": {
-    "boost": 0,
-    "weekday": "Thu",
-    "weekday_index": 90,
-    "best_windows_oslo": [
-     "night 00:00-06:00",
-     "morning 06:00-11:00"
-    ],
-    "formats": [
-     "media",
-     "x-article"
-    ],
-    "day_topics": [
-     "switch-2",
-     "disgaea",
-     "mario"
-    ]
-   },
-   "age_h": 2.5,
-   "lead": "Fire Emblem Fortune’s Weave Expansion Pass Part Two – Still Feeling Threadbare"
-  },
-  {
-   "key": "switch-2|news|players-upgrade",
-   "topic": "switch-2",
-   "etype": "news",
-   "score": 32,
-   "parts": {
-    "coverage": 5,
-    "fresh": 20,
-    "official": 0,
-    "video_velocity": 0,
-    "search_trend": 0,
-    "wiki_spike": 0,
-    "x_radar": 0,
-    "topic_heat": 4,
-    "event": 0,
-    "heatmap": 3
-   },
-   "outlets": [
-    "gamerant"
-   ],
-   "vph": 0,
-   "trends": [],
-   "heat": {
-    "boost": 0,
-    "weekday": "Thu",
-    "weekday_index": 90,
-    "best_windows_oslo": [
-     "night 00:00-06:00",
-     "morning 06:00-11:00"
-    ],
-    "formats": [
-     "media",
-     "x-article"
-    ],
-    "day_topics": [
-     "switch-2",
-     "disgaea",
-     "mario"
-    ]
-   },
-   "age_h": 2.8,
-   "lead": "Switch 2 Players Can Upgrade 29 Games for Free"
+   "lead": "Developer Brings Steam to the Nintendo Switch 2, Running PC Games Directly on the Console"
   }
  ]
 }
