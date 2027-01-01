@@ -1,5 +1,27 @@
 [
  {
+  "title": "Kung-Fu Taikun is this week’s Arcade Archives title for Nintendo Switch 2 and Switch",
+  "url": "https://apeloff1.github.io/rr-plays-network/trending/switch-2/switch-2-archives-arcade-jan01/",
+  "lane": "switch-2",
+  "topic": "Switch 2",
+  "score": 56,
+  "short_url": "https://tinyurl.com/rr-switch-2-archives-arcade",
+  "published": "2027-01-01T07:18:09.709151+00:00",
+  "updated": "2027-01-01T07:18:09.709151+00:00",
+  "official": false
+ },
+ {
+  "title": "Pokémon Go January 2027 event and raid schedule",
+  "url": "https://apeloff1.github.io/rr-plays-network/trending/pokemon/pokemon-schedule-january-jan01/",
+  "lane": "pokemon",
+  "topic": "Pokémon",
+  "score": 57,
+  "short_url": "https://tinyurl.com/rr-pokemon-schedule-january",
+  "published": "2027-01-01T07:18:09.709151+00:00",
+  "updated": "2027-01-01T07:18:09.709151+00:00",
+  "official": false
+ },
+ {
   "title": "Lysenko, hobbyists and Echols push AI-driven ACE in Super Mario Bros.",
   "url": "https://apeloff1.github.io/rr-plays-network/trending/mario/mario-hobbyists-lysenko-jan01/",
   "lane": "mario",
@@ -11,14 +33,14 @@
   "official": false
  },
  {
-  "title": "Pokémon TCG: Valentine’s Box Card List Revealed, Featuring New Heart Holofoils",
+  "title": "“Pokemon TCG Valentine’s Box” Cards to Feature New Heart Holofoils, Full Product Details!",
   "url": "https://apeloff1.github.io/rr-plays-network/trending/pokemon/pokemon-holofoils-valentine-dec31/",
   "lane": "pokemon",
   "topic": "Pokémon",
-  "score": 63,
+  "score": 58,
   "short_url": "https://tinyurl.com/rr-pokemon-holofoils-valentine",
   "published": "2026-12-31T18:02:49.945246+00:00",
-  "updated": "2026-12-31T23:48:01.070263+00:00",
+  "updated": "2026-12-31T18:02:49.945246+00:00",
   "official": false
  },
  {
@@ -1076,27 +1098,5 @@
   "published": "2026-12-17T15:05:17.397413+00:00",
   "updated": "2026-12-18T07:31:39.699772+00:00",
   "official": false
- },
- {
-  "title": "Nintendo Switch Online Releases 3 New SNES Games for December 2026",
-  "url": "https://apeloff1.github.io/rr-plays-network/trending/retro/retro-hidden-online-dec17/",
-  "lane": "retro",
-  "topic": "Nintendo Classics",
-  "score": 58,
-  "short_url": "https://tinyurl.com/rr-retro-hidden-online-dec17",
-  "published": "2026-12-17T13:00:58.390370+00:00",
-  "updated": "2026-12-17T18:35:35.335306+00:00",
-  "official": false
- },
- {
-  "title": "Pokémon TCG Pocket: Legend of the Silver Ocean Expansion Now Available",
-  "url": "https://apeloff1.github.io/rr-plays-network/trending/pokemon/pokemon-available-expansion-dec17/",
-  "lane": "pokemon",
-  "topic": "Pokémon",
-  "score": 77,
-  "short_url": "https://tinyurl.com/rr-pokemon-available-expansion",
-  "published": "2026-12-17T13:00:58.390370+00:00",
-  "updated": "2026-12-17T14:04:55.697805+00:00",
-  "official": true
  }
 ]
