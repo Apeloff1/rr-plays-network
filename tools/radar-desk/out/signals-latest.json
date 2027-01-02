@@ -1,15 +1,66 @@
 {
- "at": "2027-01-01T23:56:16.599985+00:00",
- "errors": [],
+ "at": "2027-01-02T06:49:57.341387+00:00",
+ "errors": [
+  "yt:Nintendo of America:HTTP Error 503: Service Unavailable",
+  "yt:Nintendo:HTTP Error 503: Service Unavailable",
+  "yt:The Pokémon Company:HTTP Error 503: Service Unavailable"
+ ],
  "top": [
   {
-   "key": "pokemon|news|calendar-january",
-   "topic": "pokemon",
-   "etype": "news",
-   "score": 67,
+   "key": "mario|release|starting-eight",
+   "topic": "mario",
+   "etype": "release",
+   "score": 75,
    "parts": {
     "coverage": 35,
     "fresh": 20,
+    "official": 0,
+    "video_velocity": 0,
+    "search_trend": 0,
+    "wiki_spike": 0,
+    "x_radar": 0,
+    "topic_heat": 10,
+    "event": 5,
+    "heatmap": 5
+   },
+   "outlets": [
+    "fullcleared",
+    "gonintendo",
+    "nerdvana media",
+    "nintendosoup",
+    "thegamer"
+   ],
+   "vph": 0,
+   "trends": [],
+   "heat": {
+    "boost": 2,
+    "weekday": "Sat",
+    "weekday_index": 102,
+    "best_windows_oslo": [
+     "night 00:00-06:00",
+     "morning 06:00-11:00"
+    ],
+    "formats": [
+     "media",
+     "x-article"
+    ],
+    "day_topics": [
+     "zelda",
+     "mario",
+     "kirby"
+    ]
+   },
+   "age_h": 2.1,
+   "lead": "Eight New LEGO Super Mario Sets Are Out Now, Starting at $9.99"
+  },
+  {
+   "key": "pokemon|news|spotlight-schedule",
+   "topic": "pokemon",
+   "etype": "news",
+   "score": 59,
+   "parts": {
+    "coverage": 35,
+    "fresh": 12,
     "official": 0,
     "video_velocity": 0,
     "search_trend": 0,
@@ -22,8 +73,8 @@
    "outlets": [
     "cardlines",
     "eurogamer.net",
-    "gamsgo",
     "mmo culture",
+    "pokémon go hub",
     "yahoo tech"
    ],
    "vph": 0,
@@ -46,17 +97,17 @@
      "kirby"
     ]
    },
-   "age_h": 2.4,
-   "lead": "Pokémon GO Events January 2027: Calendar & Top Picks"
+   "age_h": 9.3,
+   "lead": "Pokémon Go January 2027 Spotlight Hour schedule"
   },
   {
    "key": "pokemon|news|ampharosite-celebrate",
    "topic": "pokemon",
    "etype": "news",
-   "score": 62,
+   "score": 58,
    "parts": {
     "coverage": 23,
-    "fresh": 12,
+    "fresh": 8,
     "official": 15,
     "video_velocity": 0,
     "search_trend": 0,
@@ -91,67 +142,20 @@
      "kirby"
     ]
    },
-   "age_h": 9.4,
+   "age_h": 16.3,
    "lead": "Get Ampharos and Ampharosite to Celebrate the New Year in Pokémon Champions"
-  },
-  {
-   "key": "mario|release|minifigures-available",
-   "topic": "mario",
-   "etype": "release",
-   "score": 60,
-   "parts": {
-    "coverage": 14,
-    "fresh": 16,
-    "official": 0,
-    "video_velocity": 0,
-    "search_trend": 10,
-    "wiki_spike": 0,
-    "x_radar": 0,
-    "topic_heat": 10,
-    "event": 5,
-    "heatmap": 5
-   },
-   "outlets": [
-    "fullcleared",
-    "the brothers brick"
-   ],
-   "vph": 0,
-   "trends": [
-    "elijah griffin",
-    "byu football"
-   ],
-   "heat": {
-    "boost": 2,
-    "weekday": "Sat",
-    "weekday_index": 102,
-    "best_windows_oslo": [
-     "night 00:00-06:00",
-     "morning 06:00-11:00"
-    ],
-    "formats": [
-     "media",
-     "x-article"
-    ],
-    "day_topics": [
-     "zelda",
-     "mario",
-     "kirby"
-    ]
-   },
-   "age_h": 6.0,
-   "lead": "Over 100 2027 LEGO sets now available – Star Wars, Mario minifigures, Modular Building Series and more [News]"
   },
   {
    "key": "mario|news|performs-hamlet",
    "topic": "mario",
    "etype": "news",
-   "score": 56,
+   "score": 51,
    "parts": {
-    "coverage": 23,
-    "fresh": 8,
+    "coverage": 32,
+    "fresh": 4,
     "official": 0,
     "video_velocity": 0,
-    "search_trend": 10,
+    "search_trend": 0,
     "wiki_spike": 0,
     "x_radar": 0,
     "topic_heat": 10,
@@ -161,13 +165,11 @@
    "outlets": [
     "a 90s kid",
     "fullcleared",
-    "karlobag.eu"
+    "karlobag.eu",
+    "remio"
    ],
    "vph": 0,
-   "trends": [
-    "elijah griffin",
-    "byu football"
-   ],
+   "trends": [],
    "heat": {
     "boost": 2,
     "weekday": "Sat",
@@ -186,67 +188,20 @@
      "kirby"
     ]
    },
-   "age_h": 19.3,
+   "age_h": 25.1,
    "lead": "Super Mario Bros. performs all five acts of Hamlet in RatNES"
   },
   {
-   "key": "mario|news|released-could",
-   "topic": "mario",
-   "etype": "news",
-   "score": 55,
+   "key": "zelda|release|exclusivity-ocarina",
+   "topic": "zelda",
+   "etype": "release",
+   "score": 50,
    "parts": {
     "coverage": 14,
     "fresh": 16,
     "official": 0,
     "video_velocity": 0,
-    "search_trend": 10,
-    "wiki_spike": 0,
-    "x_radar": 0,
-    "topic_heat": 10,
-    "event": 0,
-    "heatmap": 5
-   },
-   "outlets": [
-    "imdb",
-    "the economic times"
-   ],
-   "vph": 0,
-   "trends": [
-    "elijah griffin",
-    "byu football"
-   ],
-   "heat": {
-    "boost": 2,
-    "weekday": "Sat",
-    "weekday_index": 102,
-    "best_windows_oslo": [
-     "night 00:00-06:00",
-     "morning 06:00-11:00"
-    ],
-    "formats": [
-     "media",
-     "x-article"
-    ],
-    "day_topics": [
-     "zelda",
-     "mario",
-     "kirby"
-    ]
-   },
-   "age_h": 5.3,
-   "lead": "3D Super Mario Nintendo Switch 2: When will the game be released, and what type of it could be?"
-  },
-  {
-   "key": "mario|release|minifigures-celebrates",
-   "topic": "mario",
-   "etype": "release",
-   "score": 51,
-   "parts": {
-    "coverage": 5,
-    "fresh": 16,
-    "official": 0,
-    "video_velocity": 0,
-    "search_trend": 10,
+    "search_trend": 0,
     "wiki_spike": 0,
     "x_radar": 0,
     "topic_heat": 10,
@@ -254,13 +209,11 @@
     "heatmap": 5
    },
    "outlets": [
-    "gonintendo"
+    "mashable",
+    "techjuice"
    ],
    "vph": 0,
-   "trends": [
-    "elijah griffin",
-    "byu football"
-   ],
+   "trends": [],
    "heat": {
     "boost": 2,
     "weekday": "Sat",
@@ -279,20 +232,20 @@
      "kirby"
     ]
    },
-   "age_h": 5.5,
-   "lead": "LEGO celebrates the release of Super Mario minifigures with a new commercial"
+   "age_h": 3.3,
+   "lead": "Zelda: Ocarina of Time Remake Reaches PC on Launch Day as AI Breaks Exclusivity"
   },
   {
-   "key": "mario|news|headline-marvel",
-   "topic": "mario",
+   "key": "zelda|news|franchise-straits",
+   "topic": "zelda",
    "etype": "news",
-   "score": 46,
+   "score": 45,
    "parts": {
-    "coverage": 5,
+    "coverage": 14,
     "fresh": 16,
     "official": 0,
     "video_velocity": 0,
-    "search_trend": 10,
+    "search_trend": 0,
     "wiki_spike": 0,
     "x_radar": 0,
     "topic_heat": 10,
@@ -300,13 +253,11 @@
     "heatmap": 5
    },
    "outlets": [
-    "thegamer"
+    "polygon.com",
+    "se7en.ws"
    ],
    "vph": 0,
-   "trends": [
-    "elijah griffin",
-    "byu football"
-   ],
+   "trends": [],
    "heat": {
     "boost": 2,
     "weekday": "Sat",
@@ -325,256 +276,29 @@
      "kirby"
     ]
    },
-   "age_h": 4.3,
-   "lead": "Mario And Marvel Rivals Headline A Huge Month For New Lego Sets"
+   "age_h": 3.6,
+   "lead": "Zelda: Breath of the Wild saved Nintendo's franchise from 'dire straits'"
   },
   {
-   "key": "mario|news|rosalina-posters",
-   "topic": "mario",
-   "etype": "news",
-   "score": 43,
+   "key": "switch-2|milestone|accessories-dated",
+   "topic": "switch-2",
+   "etype": "milestone",
+   "score": 40,
    "parts": {
     "coverage": 14,
-    "fresh": 4,
-    "official": 0,
-    "video_velocity": 0,
-    "search_trend": 10,
-    "wiki_spike": 0,
-    "x_radar": 0,
-    "topic_heat": 10,
-    "event": 0,
-    "heatmap": 5
-   },
-   "outlets": [
-    "nintendo everything",
-    "toonado.com"
-   ],
-   "vph": 0,
-   "trends": [
-    "elijah griffin",
-    "byu football"
-   ],
-   "heat": {
-    "boost": 2,
-    "weekday": "Sat",
-    "weekday_index": 102,
-    "best_windows_oslo": [
-     "night 00:00-06:00",
-     "morning 06:00-11:00"
-    ],
-    "formats": [
-     "media",
-     "x-article"
-    ],
-    "day_topics": [
-     "zelda",
-     "mario",
-     "kirby"
-    ]
-   },
-   "age_h": 40.3,
-   "lead": "THE SUPER MARIO GALAXY MOVIE Posters Reveal New Looks At Bowser, Rosalina, Yoshi, And More"
-  },
-  {
-   "key": "pokemon|update|development-official",
-   "topic": "pokemon",
-   "etype": "update",
-   "score": 42,
-   "parts": {
-    "coverage": 5,
     "fresh": 20,
     "official": 0,
     "video_velocity": 0,
     "search_trend": 0,
     "wiki_spike": 0,
     "x_radar": 0,
-    "topic_heat": 10,
-    "event": 5,
-    "heatmap": 2
-   },
-   "outlets": [
-    "comic book resources"
-   ],
-   "vph": 0,
-   "trends": [],
-   "heat": {
-    "boost": 2,
-    "weekday": "Sat",
-    "weekday_index": 102,
-    "best_windows_oslo": [
-     "night 00:00-06:00",
-     "morning 06:00-11:00"
-    ],
-    "formats": [
-     "media",
-     "x-article"
-    ],
-    "day_topics": [
-     "zelda",
-     "mario",
-     "kirby"
-    ]
-   },
-   "age_h": 2.1,
-   "lead": "Pokémon Winds & Waves Gets Official Development Update Ahead of 2027 Release"
-  },
-  {
-   "key": "mario|news|apple-super",
-   "topic": "mario",
-   "etype": "news",
-   "score": 42,
-   "parts": {
-    "coverage": 5,
-    "fresh": 12,
-    "official": 0,
-    "video_velocity": 0,
-    "search_trend": 10,
-    "wiki_spike": 0,
-    "x_radar": 0,
-    "topic_heat": 10,
-    "event": 0,
-    "heatmap": 5
-   },
-   "outlets": [
-    "howl.link"
-   ],
-   "vph": 0,
-   "trends": [
-    "elijah griffin",
-    "byu football"
-   ],
-   "heat": {
-    "boost": 2,
-    "weekday": "Sat",
-    "weekday_index": 102,
-    "best_windows_oslo": [
-     "night 00:00-06:00",
-     "morning 06:00-11:00"
-    ],
-    "formats": [
-     "media",
-     "x-article"
-    ],
-    "day_topics": [
-     "zelda",
-     "mario",
-     "kirby"
-    ]
-   },
-   "age_h": 6.9,
-   "lead": "⭐ Super Mario 64 - Bad Apple: Hole in the Wall"
-  },
-  {
-   "key": "mario|news|experimental-exceedingly",
-   "topic": "mario",
-   "etype": "news",
-   "score": 42,
-   "parts": {
-    "coverage": 5,
-    "fresh": 12,
-    "official": 0,
-    "video_velocity": 0,
-    "search_trend": 10,
-    "wiki_spike": 0,
-    "x_radar": 0,
-    "topic_heat": 10,
-    "event": 0,
-    "heatmap": 5
-   },
-   "outlets": [
-    "know your meme"
-   ],
-   "vph": 0,
-   "trends": [
-    "elijah griffin",
-    "byu football"
-   ],
-   "heat": {
-    "boost": 2,
-    "weekday": "Sat",
-    "weekday_index": 102,
-    "best_windows_oslo": [
-     "night 00:00-06:00",
-     "morning 06:00-11:00"
-    ],
-    "formats": [
-     "media",
-     "x-article"
-    ],
-    "day_topics": [
-     "zelda",
-     "mario",
-     "kirby"
-    ]
-   },
-   "age_h": 6.5,
-   "lead": "Experimental post: Telekinetic Coffee Mario & Luigi: Superstar Saga contains an exceedingly bizarre ..."
-  },
-  {
-   "key": "mega-man|release|screenshot-override",
-   "topic": "mega-man",
-   "etype": "release",
-   "score": 42,
-   "parts": {
-    "coverage": 23,
-    "fresh": 12,
-    "official": 0,
-    "video_velocity": 0,
-    "search_trend": 0,
-    "wiki_spike": 0,
-    "x_radar": 0,
-    "topic_heat": 0,
-    "event": 5,
-    "heatmap": 2
-   },
-   "outlets": [
-    "gamespew",
-    "video games chronicle",
-    "xbox achievements"
-   ],
-   "vph": 0,
-   "trends": [],
-   "heat": {
-    "boost": 2,
-    "weekday": "Sat",
-    "weekday_index": 102,
-    "best_windows_oslo": [
-     "night 00:00-06:00",
-     "morning 06:00-11:00"
-    ],
-    "formats": [
-     "media",
-     "x-article"
-    ],
-    "day_topics": [
-     "zelda",
-     "mario",
-     "kirby"
-    ]
-   },
-   "age_h": 7.0,
-   "lead": "Mega Man: Dual Override Screenshot Gallery - Page 4"
-  },
-  {
-   "key": "switch-2|release|attributes-cartridges",
-   "topic": "switch-2",
-   "etype": "release",
-   "score": 41,
-   "parts": {
-    "coverage": 14,
-    "fresh": 16,
-    "official": 0,
-    "video_velocity": 0,
-    "search_trend": 0,
-    "wiki_spike": 0,
-    "x_radar": 0,
     "topic_heat": 4,
-    "event": 5,
+    "event": 0,
     "heatmap": 2
    },
    "outlets": [
     "gonintendo",
-    "nintendo everything"
+    "shattered.io"
    ],
    "vph": 0,
    "trends": [],
@@ -596,8 +320,8 @@
      "kirby"
     ]
    },
-   "age_h": 5.9,
-   "lead": "PM Studios attributes Nintendo Switch to company’s growth, vows to always release Switch 2 games on full cartridges"
+   "age_h": 0.7,
+   "lead": "Switch 2 Jan-Feb 2027: 6 Games Dated, 0 Accessories"
   },
   {
    "key": "zelda|news|restocks-start",
@@ -639,75 +363,28 @@
      "kirby"
     ]
    },
-   "age_h": 0.4,
+   "age_h": 1.3,
    "lead": "Start the Year With a Zelda Switch 2: Here’s Where to Watch for Restocks"
   },
   {
-   "key": "mario|update|update-super",
+   "key": "mario|news|argument-assisted",
    "topic": "mario",
-   "etype": "update",
-   "score": 39,
+   "etype": "news",
+   "score": 40,
    "parts": {
     "coverage": 5,
-    "fresh": 4,
+    "fresh": 20,
     "official": 0,
     "video_velocity": 0,
-    "search_trend": 10,
+    "search_trend": 0,
     "wiki_spike": 0,
     "x_radar": 0,
     "topic_heat": 10,
-    "event": 5,
+    "event": 0,
     "heatmap": 5
    },
    "outlets": [
-    "gamerant"
-   ],
-   "vph": 0,
-   "trends": [
-    "elijah griffin",
-    "byu football"
-   ],
-   "heat": {
-    "boost": 2,
-    "weekday": "Sat",
-    "weekday_index": 102,
-    "best_windows_oslo": [
-     "night 00:00-06:00",
-     "morning 06:00-11:00"
-    ],
-    "formats": [
-     "media",
-     "x-article"
-    ],
-    "day_topics": [
-     "zelda",
-     "mario",
-     "kirby"
-    ]
-   },
-   "age_h": 31.6,
-   "lead": "3D Super Mario on Switch 2 Gets New Update"
-  },
-  {
-   "key": "pokemon|milestone|visitors-million",
-   "topic": "pokemon",
-   "etype": "milestone",
-   "score": 38,
-   "parts": {
-    "coverage": 14,
-    "fresh": 12,
-    "official": 0,
-    "video_velocity": 0,
-    "search_trend": 0,
-    "wiki_spike": 0,
-    "x_radar": 0,
-    "topic_heat": 10,
-    "event": 0,
-    "heatmap": 2
-   },
-   "outlets": [
-    "pokemon-france.com",
-    "sada elbalad english"
+    "digg"
    ],
    "vph": 0,
    "trends": [],
@@ -729,108 +406,63 @@
      "kirby"
     ]
    },
-   "age_h": 9.3,
-   "lead": "Pokémon × Kogei hits one million visitors, Taipei is next"
+   "age_h": 2.6,
+   "lead": "Mario’s claimed AI-assisted TAS takes a shortcut into a ‘cheating’ argument"
   },
   {
-   "key": "pokemon|news|valentine-revealed",
-   "topic": "pokemon",
+   "key": "mario|news|widescreen-android",
+   "topic": "mario",
    "etype": "news",
-   "score": 38,
-   "parts": {
-    "coverage": 14,
-    "fresh": 12,
-    "official": 0,
-    "video_velocity": 0,
-    "search_trend": 0,
-    "wiki_spike": 0,
-    "x_radar": 0,
-    "topic_heat": 10,
-    "event": 0,
-    "heatmap": 2
-   },
-   "outlets": [
-    "pokemon-france.com",
-    "sole retriever"
-   ],
-   "vph": 0,
-   "trends": [],
-   "heat": {
-    "boost": 2,
-    "weekday": "Sat",
-    "weekday_index": 102,
-    "best_windows_oslo": [
-     "night 00:00-06:00",
-     "morning 06:00-11:00"
-    ],
-    "formats": [
-     "media",
-     "x-article"
-    ],
-    "day_topics": [
-     "zelda",
-     "mario",
-     "kirby"
-    ]
-   },
-   "age_h": 9.5,
-   "lead": "Pokémon TCG Valentine's Day 2027 Set Revealed with Heart-Shaped Holo Cards"
-  },
-  {
-   "key": "pokemon|news|performances-featured",
-   "topic": "pokemon",
-   "etype": "news",
-   "score": 38,
-   "parts": {
-    "coverage": 14,
-    "fresh": 12,
-    "official": 0,
-    "video_velocity": 0,
-    "search_trend": 0,
-    "wiki_spike": 0,
-    "x_radar": 0,
-    "topic_heat": 10,
-    "event": 0,
-    "heatmap": 2
-   },
-   "outlets": [
-    "gonintendo",
-    "pokemon-france.com"
-   ],
-   "vph": 0,
-   "trends": [],
-   "heat": {
-    "boost": 2,
-    "weekday": "Sat",
-    "weekday_index": 102,
-    "best_windows_oslo": [
-     "night 00:00-06:00",
-     "morning 06:00-11:00"
-    ],
-    "formats": [
-     "media",
-     "x-article"
-    ],
-    "day_topics": [
-     "zelda",
-     "mario",
-     "kirby"
-    ]
-   },
-   "age_h": 9.9,
-   "lead": "Mario and Pokémon performances featured as part of NHK Kohaku's new year’s special"
-  },
-  {
-   "key": "nintendo-direct|direct|happening-reveals",
-   "topic": "nintendo-direct",
-   "etype": "direct",
-   "score": 38,
+   "score": 40,
    "parts": {
     "coverage": 5,
-    "fresh": 16,
+    "fresh": 20,
     "official": 0,
     "video_velocity": 0,
-    "search_trend": 10,
+    "search_trend": 0,
+    "wiki_spike": 0,
+    "x_radar": 0,
+    "topic_heat": 10,
+    "event": 0,
+    "heatmap": 5
+   },
+   "outlets": [
+    "notebookcheck"
+   ],
+   "vph": 0,
+   "trends": [],
+   "heat": {
+    "boost": 2,
+    "weekday": "Sat",
+    "weekday_index": 102,
+    "best_windows_oslo": [
+     "night 00:00-06:00",
+     "morning 06:00-11:00"
+    ],
+    "formats": [
+     "media",
+     "x-article"
+    ],
+    "day_topics": [
+     "zelda",
+     "mario",
+     "kirby"
+    ]
+   },
+   "age_h": 1.1,
+   "lead": "Free Yoshi's Island port brings widescreen and up to 240 fps to PC, Mac, and Android"
+  },
+  {
+   "key": "mega-man|release|screenshot-override",
+   "topic": "mega-man",
+   "etype": "release",
+   "score": 38,
+   "parts": {
+    "coverage": 23,
+    "fresh": 8,
+    "official": 0,
+    "video_velocity": 0,
+    "search_trend": 0,
     "wiki_spike": 0,
     "x_radar": 0,
     "topic_heat": 0,
@@ -838,98 +470,9 @@
     "heatmap": 2
    },
    "outlets": [
-    "comicbook.com"
-   ],
-   "vph": 0,
-   "trends": [
-    "royaume-uni"
-   ],
-   "heat": {
-    "boost": 2,
-    "weekday": "Sat",
-    "weekday_index": 102,
-    "best_windows_oslo": [
-     "night 00:00-06:00",
-     "morning 06:00-11:00"
-    ],
-    "formats": [
-     "media",
-     "x-article"
-    ],
-    "day_topics": [
-     "zelda",
-     "mario",
-     "kirby"
-    ]
-   },
-   "age_h": 3.6,
-   "lead": "Nintendo Report Reveals When First Nintendo Direct of 2027 Is Happening"
-  },
-  {
-   "key": "mario|news|details-surface",
-   "topic": "mario",
-   "etype": "news",
-   "score": 38,
-   "parts": {
-    "coverage": 5,
-    "fresh": 8,
-    "official": 0,
-    "video_velocity": 0,
-    "search_trend": 10,
-    "wiki_spike": 0,
-    "x_radar": 0,
-    "topic_heat": 10,
-    "event": 0,
-    "heatmap": 5
-   },
-   "outlets": [
-    "www.explosion.com"
-   ],
-   "vph": 0,
-   "trends": [
-    "elijah griffin",
-    "byu football"
-   ],
-   "heat": {
-    "boost": 2,
-    "weekday": "Sat",
-    "weekday_index": 102,
-    "best_windows_oslo": [
-     "night 00:00-06:00",
-     "morning 06:00-11:00"
-    ],
-    "formats": [
-     "media",
-     "x-article"
-    ],
-    "day_topics": [
-     "zelda",
-     "mario",
-     "kirby"
-    ]
-   },
-   "age_h": 14.6,
-   "lead": "New 3D Super Mario and Switch 2 Lineup Details Surface"
-  },
-  {
-   "key": "pokemon|news|auction-glaceon",
-   "topic": "pokemon",
-   "etype": "news",
-   "score": 37,
-   "parts": {
-    "coverage": 5,
-    "fresh": 20,
-    "official": 0,
-    "video_velocity": 0,
-    "search_trend": 0,
-    "wiki_spike": 0,
-    "x_radar": 0,
-    "topic_heat": 10,
-    "event": 0,
-    "heatmap": 2
-   },
-   "outlets": [
-    "comicbook.com"
+    "gamespew",
+    "video games chronicle",
+    "xbox achievements"
    ],
    "vph": 0,
    "trends": [],
@@ -951,11 +494,11 @@
      "kirby"
     ]
    },
-   "age_h": 2.8,
-   "lead": "One of Only 10 PSA 10 Glaceon LV.X Pokémon Cards Pulls in $528,000 at Auction"
+   "age_h": 13.9,
+   "lead": "Mega Man: Dual Override Screenshot Gallery - Page 4"
   },
   {
-   "key": "pokemon|news|officially-confirmed",
+   "key": "pokemon|news|ending-cards",
    "topic": "pokemon",
    "etype": "news",
    "score": 37,
@@ -972,7 +515,7 @@
     "heatmap": 2
    },
    "outlets": [
-    "screenrant"
+    "buttondown"
    ],
    "vph": 0,
    "trends": [],
@@ -994,8 +537,51 @@
      "kirby"
     ]
    },
-   "age_h": 0.9,
-   "lead": "New $695 Pokémon Statue Officially Confirmed For 2027"
+   "age_h": 2.9,
+   "lead": "Pokémon cards fell 1.35% this week — week ending Jan 1, 2027"
+  },
+  {
+   "key": "pokemon|news|business-simeone",
+   "topic": "pokemon",
+   "etype": "news",
+   "score": 37,
+   "parts": {
+    "coverage": 5,
+    "fresh": 20,
+    "official": 0,
+    "video_velocity": 0,
+    "search_trend": 0,
+    "wiki_spike": 0,
+    "x_radar": 0,
+    "topic_heat": 10,
+    "event": 0,
+    "heatmap": 2
+   },
+   "outlets": [
+    "懂球帝"
+   ],
+   "vph": 0,
+   "trends": [],
+   "heat": {
+    "boost": 2,
+    "weekday": "Sat",
+    "weekday_index": 102,
+    "best_windows_oslo": [
+     "night 00:00-06:00",
+     "morning 06:00-11:00"
+    ],
+    "formats": [
+     "media",
+     "x-article"
+    ],
+    "day_topics": [
+     "zelda",
+     "mario",
+     "kirby"
+    ]
+   },
+   "age_h": 1.5,
+   "lead": "Diego Simeone's three sons turn Pokémon card hobby into a business"
   },
   {
    "key": "pokemon|news|celebration-master",
@@ -1037,30 +623,31 @@
      "kirby"
     ]
    },
-   "age_h": 0.1,
+   "age_h": 1.0,
    "lead": "Here’s What a Pokémon 30th Celebration Master Set Costs"
   },
   {
-   "key": "pokemon|news|pokemon30-trainers",
-   "topic": "pokemon",
+   "key": "mario|news|released-could",
+   "topic": "mario",
    "etype": "news",
-   "score": 36,
+   "score": 37,
    "parts": {
-    "coverage": 5,
-    "fresh": 4,
-    "official": 15,
+    "coverage": 14,
+    "fresh": 8,
+    "official": 0,
     "video_velocity": 0,
     "search_trend": 0,
     "wiki_spike": 0,
     "x_radar": 0,
     "topic_heat": 10,
     "event": 0,
-    "heatmap": 2
+    "heatmap": 5
    },
    "outlets": [
-    "the pokémon company"
+    "imdb",
+    "the economic times"
    ],
-   "vph": 530,
+   "vph": 0,
    "trends": [],
    "heat": {
     "boost": 2,
@@ -1080,8 +667,8 @@
      "kirby"
     ]
    },
-   "age_h": 30.9,
-   "lead": "Are you ready to party, Trainers? 🪩 Gotta Catch 'Em All! (Remix) #Pokemon30"
+   "age_h": 12.2,
+   "lead": "3D Super Mario Nintendo Switch 2: When will the game be released, and what type of it could be?"
   },
   {
    "key": "pokemon|news|trading-gifts",
@@ -1123,8 +710,399 @@
      "kirby"
     ]
    },
-   "age_h": 30.9,
+   "age_h": 37.8,
    "lead": "Get New Year’s Gifts in Pokémon Trading Card Game Live"
+  },
+  {
+   "key": "zelda|news|shrinking-audience",
+   "topic": "zelda",
+   "etype": "news",
+   "score": 36,
+   "parts": {
+    "coverage": 5,
+    "fresh": 16,
+    "official": 0,
+    "video_velocity": 0,
+    "search_trend": 0,
+    "wiki_spike": 0,
+    "x_radar": 0,
+    "topic_heat": 10,
+    "event": 0,
+    "heatmap": 5
+   },
+   "outlets": [
+    "a 90s kid"
+   ],
+   "vph": 0,
+   "trends": [],
+   "heat": {
+    "boost": 2,
+    "weekday": "Sat",
+    "weekday_index": 102,
+    "best_windows_oslo": [
+     "night 00:00-06:00",
+     "morning 06:00-11:00"
+    ],
+    "formats": [
+     "media",
+     "x-article"
+    ],
+    "day_topics": [
+     "zelda",
+     "mario",
+     "kirby"
+    ]
+   },
+   "age_h": 3.0,
+   "lead": "Kit Ellis Says Nintendo Saw Zelda Audience Shrinking Before Breath of the Wild"
+  },
+  {
+   "key": "mario|news|officially-platformer",
+   "topic": "mario",
+   "etype": "news",
+   "score": 36,
+   "parts": {
+    "coverage": 5,
+    "fresh": 16,
+    "official": 0,
+    "video_velocity": 0,
+    "search_trend": 0,
+    "wiki_spike": 0,
+    "x_radar": 0,
+    "topic_heat": 10,
+    "event": 0,
+    "heatmap": 5
+   },
+   "outlets": [
+    "polygon.com"
+   ],
+   "vph": 0,
+   "trends": [],
+   "heat": {
+    "boost": 2,
+    "weekday": "Sat",
+    "weekday_index": 102,
+    "best_windows_oslo": [
+     "night 00:00-06:00",
+     "morning 06:00-11:00"
+    ],
+    "formats": [
+     "media",
+     "x-article"
+    ],
+    "day_topics": [
+     "zelda",
+     "mario",
+     "kirby"
+    ]
+   },
+   "age_h": 3.7,
+   "lead": "Nintendo Switch Officially Gets a New 3D Platformer Rival to Mario In 3 Weeks"
+  },
+  {
+   "key": "mario|news|caffeinated-delicious",
+   "topic": "mario",
+   "etype": "news",
+   "score": 36,
+   "parts": {
+    "coverage": 5,
+    "fresh": 16,
+    "official": 0,
+    "video_velocity": 0,
+    "search_trend": 0,
+    "wiki_spike": 0,
+    "x_radar": 0,
+    "topic_heat": 10,
+    "event": 0,
+    "heatmap": 5
+   },
+   "outlets": [
+    "saiga nak"
+   ],
+   "vph": 0,
+   "trends": [],
+   "heat": {
+    "boost": 2,
+    "weekday": "Sat",
+    "weekday_index": 102,
+    "best_windows_oslo": [
+     "night 00:00-06:00",
+     "morning 06:00-11:00"
+    ],
+    "formats": [
+     "media",
+     "x-article"
+    ],
+    "day_topics": [
+     "zelda",
+     "mario",
+     "kirby"
+    ]
+   },
+   "age_h": 3.7,
+   "lead": "How About a Tasty Buff!? Reviewing the Caffeinated Gum Black Black Delicious Buff (Tropical Peach) Pouch"
+  },
+  {
+   "key": "pokemon|milestone|visitors-million",
+   "topic": "pokemon",
+   "etype": "milestone",
+   "score": 34,
+   "parts": {
+    "coverage": 14,
+    "fresh": 8,
+    "official": 0,
+    "video_velocity": 0,
+    "search_trend": 0,
+    "wiki_spike": 0,
+    "x_radar": 0,
+    "topic_heat": 10,
+    "event": 0,
+    "heatmap": 2
+   },
+   "outlets": [
+    "pokemon-france.com",
+    "sada elbalad english"
+   ],
+   "vph": 0,
+   "trends": [],
+   "heat": {
+    "boost": 2,
+    "weekday": "Sat",
+    "weekday_index": 102,
+    "best_windows_oslo": [
+     "night 00:00-06:00",
+     "morning 06:00-11:00"
+    ],
+    "formats": [
+     "media",
+     "x-article"
+    ],
+    "day_topics": [
+     "zelda",
+     "mario",
+     "kirby"
+    ]
+   },
+   "age_h": 16.2,
+   "lead": "Pokémon × Kogei hits one million visitors, Taipei is next"
+  },
+  {
+   "key": "pokemon|news|valentine-revealed",
+   "topic": "pokemon",
+   "etype": "news",
+   "score": 34,
+   "parts": {
+    "coverage": 14,
+    "fresh": 8,
+    "official": 0,
+    "video_velocity": 0,
+    "search_trend": 0,
+    "wiki_spike": 0,
+    "x_radar": 0,
+    "topic_heat": 10,
+    "event": 0,
+    "heatmap": 2
+   },
+   "outlets": [
+    "pokemon-france.com",
+    "sole retriever"
+   ],
+   "vph": 0,
+   "trends": [],
+   "heat": {
+    "boost": 2,
+    "weekday": "Sat",
+    "weekday_index": 102,
+    "best_windows_oslo": [
+     "night 00:00-06:00",
+     "morning 06:00-11:00"
+    ],
+    "formats": [
+     "media",
+     "x-article"
+    ],
+    "day_topics": [
+     "zelda",
+     "mario",
+     "kirby"
+    ]
+   },
+   "age_h": 16.4,
+   "lead": "Pokémon TCG Valentine's Day 2027 Set Revealed with Heart-Shaped Holo Cards"
+  },
+  {
+   "key": "pokemon|news|performances-featured",
+   "topic": "pokemon",
+   "etype": "news",
+   "score": 34,
+   "parts": {
+    "coverage": 14,
+    "fresh": 8,
+    "official": 0,
+    "video_velocity": 0,
+    "search_trend": 0,
+    "wiki_spike": 0,
+    "x_radar": 0,
+    "topic_heat": 10,
+    "event": 0,
+    "heatmap": 2
+   },
+   "outlets": [
+    "gonintendo",
+    "pokemon-france.com"
+   ],
+   "vph": 0,
+   "trends": [],
+   "heat": {
+    "boost": 2,
+    "weekday": "Sat",
+    "weekday_index": 102,
+    "best_windows_oslo": [
+     "night 00:00-06:00",
+     "morning 06:00-11:00"
+    ],
+    "formats": [
+     "media",
+     "x-article"
+    ],
+    "day_topics": [
+     "zelda",
+     "mario",
+     "kirby"
+    ]
+   },
+   "age_h": 16.8,
+   "lead": "Mario and Pokémon performances featured as part of NHK Kohaku's new year’s special"
+  },
+  {
+   "key": "pokemon|news|sleep-2027",
+   "topic": "pokemon",
+   "etype": "news",
+   "score": 34,
+   "parts": {
+    "coverage": 14,
+    "fresh": 8,
+    "official": 0,
+    "video_velocity": 0,
+    "search_trend": 0,
+    "wiki_spike": 0,
+    "x_radar": 0,
+    "topic_heat": 10,
+    "event": 0,
+    "heatmap": 2
+   },
+   "outlets": [
+    "pokémon go hub",
+    "the bristol edition"
+   ],
+   "vph": 0,
+   "trends": [],
+   "heat": {
+    "boost": 2,
+    "weekday": "Sat",
+    "weekday_index": 102,
+    "best_windows_oslo": [
+     "night 00:00-06:00",
+     "morning 06:00-11:00"
+    ],
+    "formats": [
+     "media",
+     "x-article"
+    ],
+    "day_topics": [
+     "zelda",
+     "mario",
+     "kirby"
+    ]
+   },
+   "age_h": 19.8,
+   "lead": "Pokémon Sleep: New Year’s 2027 Gift"
+  },
+  {
+   "key": "pokemon|update|development-official",
+   "topic": "pokemon",
+   "etype": "update",
+   "score": 34,
+   "parts": {
+    "coverage": 5,
+    "fresh": 12,
+    "official": 0,
+    "video_velocity": 0,
+    "search_trend": 0,
+    "wiki_spike": 0,
+    "x_radar": 0,
+    "topic_heat": 10,
+    "event": 5,
+    "heatmap": 2
+   },
+   "outlets": [
+    "comic book resources"
+   ],
+   "vph": 0,
+   "trends": [],
+   "heat": {
+    "boost": 2,
+    "weekday": "Sat",
+    "weekday_index": 102,
+    "best_windows_oslo": [
+     "night 00:00-06:00",
+     "morning 06:00-11:00"
+    ],
+    "formats": [
+     "media",
+     "x-article"
+    ],
+    "day_topics": [
+     "zelda",
+     "mario",
+     "kirby"
+    ]
+   },
+   "age_h": 9.0,
+   "lead": "Pokémon Winds & Waves Gets Official Development Update Ahead of 2027 Release"
+  },
+  {
+   "key": "pokemon|news|winds",
+   "topic": "pokemon",
+   "etype": "news",
+   "score": 33,
+   "parts": {
+    "coverage": 5,
+    "fresh": 16,
+    "official": 0,
+    "video_velocity": 0,
+    "search_trend": 0,
+    "wiki_spike": 0,
+    "x_radar": 0,
+    "topic_heat": 10,
+    "event": 0,
+    "heatmap": 2
+   },
+   "outlets": [
+    "ign brasil"
+   ],
+   "vph": 0,
+   "trends": [],
+   "heat": {
+    "boost": 2,
+    "weekday": "Sat",
+    "weekday_index": 102,
+    "best_windows_oslo": [
+     "night 00:00-06:00",
+     "morning 06:00-11:00"
+    ],
+    "formats": [
+     "media",
+     "x-article"
+    ],
+    "day_topics": [
+     "zelda",
+     "mario",
+     "kirby"
+    ]
+   },
+   "age_h": 4.5,
+   "lead": "Pokemon Winds"
   }
  ]
 }

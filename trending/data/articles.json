@@ -1,5 +1,261 @@
 [
  {
+  "slug": "pokemon-schedule-january-jan01",
+  "lane": "pokemon",
+  "topic": "pokemon",
+  "topic_name": "Pokémon",
+  "etype": "news",
+  "key": "pokemon|news|schedule-january",
+  "title": "Pokémon Go January 2027 event and raid schedule",
+  "h1": "Pokémon news: what it means and how to jump in",
+  "desc": "Pokémon Go January 2027 event and raid schedule: the sources, a little Pokémon history, and friendly tips for players.",
+  "lead": [
+   "Eurogamer.net reported “Pokémon Go January 2027 event and raid schedule” on 30 Dec 2026. Nintendo has not posted about it on its official channels yet, so the linked sources below are the place to read the details.",
+   "Pokémon fans are talking about “Pokémon Go January 2027 event and raid schedule”, reported by Eurogamer.net on 30 Dec 2026. Every source is linked below, together with a little history and friendly tips."
+  ],
+  "quick": [
+   "What: Pokémon Go January 2027 event and raid schedule (Eurogamer.net).",
+   "Who is sharing it: 3 outlets.",
+   "First spotted: 30 Dec, 11:55 Oslo time.",
+   "Best next step: what it means and how to jump in, below."
+  ],
+  "limits": [
+   "Reported by Eurogamer.net (3 outlets); awaiting direct confirmation on Nintendo's official page.",
+   "Verified 1 Jan 2027 (Europe/Oslo). Check your regional Nintendo eShop or official Nintendo page for local edition, patch, and release-window details before acting.",
+   "Details not stated in the linked primary source(s) below remain unconfirmed."
+  ],
+  "headlines": [
+   {
+    "title": "Pokémon Go January 2027 event and raid schedule",
+    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE0zTjN1dWhYVHItcHRRV1BPZnltOGhPT0RBc1ZwVTBpeVU1UFN6QkMzOWR3b0MwOXNsV3U4ZkJZQ19ESkVmWjJjZW1WS2NLZmJvc05fODFOSG9NcG1UYUhYWFFGZGtNZ3RkYXJ1Z19oZmxVcFc3el96Yw?oc=5",
+    "outlet": "Eurogamer.net",
+    "dt": "2026-12-30T10:55:00+00:00"
+   },
+   {
+    "title": "Pokémon TCG Pocket January 2027 Premium Pass Lineup & Missions",
+    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNbjl2b216X2Ewc2FkT1ZFQ2c0R1VTdjRNMmFoZzhKdW9pTmtEZFFxcWJEa2YtRmgtOWhUYXhZMGRzZGx5UldNNUpwaHpRX0V4YmlPbnc0STF3RkdhV1ZJN09lVE1yNzBPX2lVN0dLVzBiZDRNaXo5VmFRekpYR2xpbUhNcVVTaHU2SHRNencxOHhjVTZISThpVHhYN0ZqTjJ4el9nMQ?oc=5",
+    "outlet": "Pokémon GO Hub",
+    "dt": "2027-01-01T06:22:24+00:00"
+   },
+   {
+    "title": "Pokémon GO Events January 2027: Calendar & Top Picks",
+    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE43bHVqXzVxN2xtckFtMk9feDdBWldYT1FtZjZ6TF9pcGN3NmhKcWlSWlFjdnk2NjlWMHl3bXBBd3pacFo0U0o4Y0lsaE1uT09oY2dDV3pSblA?oc=5",
+    "outlet": "GamsGo",
+    "dt": "2026-12-31T03:25:08+00:00"
+   }
+  ],
+  "then_now": [
+   "In 1996, Pokémon Red and Blue arrived on Game Boy. Today, Pokémon Go January 2027 event and raid schedule carries the same spark. A small start and a big family, and both are loved.",
+   "Then, news like this travelled by magazine and playground chat. Now 3 outlets are sharing it within hours, and you can catch up in a minute right here.",
+   "Want to feel the then and the now yourself? Pokémon Champions (2026) is playable today: Native Nintendo Switch release."
+  ],
+  "tips": [
+   {
+    "h": "Read the original story",
+    "p": "Each headline on this page links straight to its source, so you get the details first-hand."
+   },
+   {
+    "h": "Follow the topic",
+    "p": "Subscribe to this lane's RSS feed and new stories land in your reader the moment they are explained here."
+   },
+   {
+    "h": "See where to play",
+    "p": "Our series pages show where each game can be played today on Nintendo Switch and Switch 2."
+   },
+   {
+    "h": "Talk about it live",
+    "p": "Ray reacts to Nintendo news live on X @RRendalsvik, and friendly questions are always welcome."
+   }
+  ],
+  "meaning": [
+   "Fresh news means more to look forward to. The headlines below link to every original source.",
+   "For Pokémon fans it is a lovely reason to revisit a favourite, try something new, and share the moment with a friend."
+  ],
+  "play_today": [
+   {
+    "fr": "pokemon",
+    "slug": "pokemon-yellow",
+    "title": "Pokémon Yellow",
+    "year": 1998,
+    "why": "First released in 1998 on Game Boy, Pokémon Yellow brings a role-playing adventure full of Pokémon charm. Developed…"
+   },
+   {
+    "fr": "pokemon",
+    "slug": "pokemon-legends-z-a",
+    "title": "Pokémon Legends: Z-A",
+    "year": 2025,
+    "why": "Step into Pokémon Legends: Z-A, a role-playing adventure from Game Freak first released in 2025 on Nintendo Switch…"
+   },
+   {
+    "fr": "pokemon",
+    "slug": "pokemon-champions",
+    "title": "Pokémon Champions",
+    "year": 2026,
+    "why": "Pokémon Champions is a strategy game from The Pokémon Works, first released in 2026 on Nintendo Switch. It is a…"
+   },
+   {
+    "fr": "pokemon",
+    "slug": "pokemon-pokopia",
+    "title": "Pokémon Pokopia",
+    "year": 2026,
+    "why": "Pokémon Pokopia is a simulation game developed by Game Freak and first released in 2026 on Nintendo Switch 2. It…"
+   }
+  ],
+  "faq": [
+   [
+    "What is trending in Pokémon today?",
+    "Eurogamer.net shares “Pokémon Go January 2027 event and raid schedule”, and 3 outlets are covering it. Every source is linked on this page."
+   ],
+   [
+    "Where can I play Pokémon games today?",
+    "Pokémon Pokopia is a lovely pick: Native Nintendo Switch 2 release. Our series pages list where every game can be played on Nintendo Switch and Switch 2."
+   ],
+   [
+    "How do I follow Pokémon news?",
+    "Subscribe to the Pokémon trending RSS feed on this site, read Ray's weekly Switch 2 Sunday newsletter, and follow X @RRendalsvik for live reactions."
+   ]
+  ],
+  "video": null,
+  "tags": [
+   "Pokémon",
+   "news",
+   "Nintendo",
+   "Switch 2",
+   "trending"
+  ],
+  "created": "2027-01-01T07:18:09.709151+00:00",
+  "updated": "2027-01-01T07:18:09.709151+00:00",
+  "score": 57,
+  "peak_score": 57,
+  "short_url": "https://tinyurl.com/rr-pokemon-schedule-january",
+  "style_tag": "positive-heartfelt-juxtaposition-helpful"
+ },
+ {
+  "slug": "mario-minifigures-available-jan02",
+  "lane": "mario",
+  "topic": "mario",
+  "topic_name": "Mario",
+  "etype": "release",
+  "key": "mario|release|minifigures-available",
+  "title": "Over 100 2027 LEGO sets now available – Star Wars, Mario minifigures, Modular Building Series and more [News]",
+  "h1": "Mario release news: where to get it and how to prepare",
+  "desc": "Mario news: the sources, a little history, and friendly tips for players.",
+  "lead": [
+   "The Brothers Brick reported “Over 100 2027 LEGO sets now available – Star Wars, Mario minifigures, Modular Building Series and more [News]” on 1 Jan 2027. Nintendo has not posted about it on its official channels yet, so the linked sources below are the place to read the details.",
+   "Mario fans are talking about “Over 100 2027 LEGO sets now available – Star Wars, Mario minifigures, Modular Building Series and more [News]”, reported by The Brothers Brick on 1 Jan 2027. Every source is linked below, together with a little history and friendly tips."
+  ],
+  "quick": [
+   "What: Over 100 2027 LEGO sets now available – Star Wars, Mario minifigures, Modular Building Series and more [News] (The Brothers Brick).",
+   "Who is sharing it: 2 outlets.",
+   "First spotted: 1 Jan, 06:00 Oslo time.",
+   "Best next step: where to get it and how to prepare, below."
+  ],
+  "limits": [
+   "Reported by The Brothers Brick (2 outlets); awaiting direct confirmation on Nintendo's official page.",
+   "Verified 2 Jan 2027 (Europe/Oslo). Check your regional Nintendo eShop or official Nintendo page for local edition, patch, and release-window details before acting.",
+   "Details not stated in the linked primary source(s) below remain unconfirmed."
+  ],
+  "headlines": [
+   {
+    "title": "Over 100 2027 LEGO sets now available – Star Wars, Mario minifigures, Modular Building Series and more [News]",
+    "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQMGxsV1ZGS21EUmFVZm5zMXZPZkYyS0Mydi1oOXZYNEM3X0VwSzdpMEVVRS1hLWZ2VE42VGJ1NFpoWTlwS3hKa1FiTE95dmxfLXI5Q3FJSjYtVEY1Mk5zcklVY1p1dldBTGltRV80RmdxSUtnN0w2aDQyb1BrRVVRWGNIVmZ2V05OZHZ5dzVyYWpMYmpXc1VXekJPaTJQZU5zUVBpVk5FT18yU1RnQ08yYnN4b01Eb2QyVjdPaV9tREQwZDUwS2tQakd0Y2xUVmo4cFdfQUF0RXpKNFk0NWM00gHkAUFVX3lxTE1MRTFtTVpLLWlJNkpUeS1OR29Beks2WHBoSnpJM1VTNE1Oc2t3X3p0RE82emJ4cDlMOEhKTzBocy1jVFZXMUxNS1ZGN2JoWkdMRzI2ODBHcXNYTTkxR3hYbmstTXZRWjdvV0JtQ0d6Vlg3Y1NkRjhUTUtUbktNUXdYa24yUGh5cDVUenRnQ2R1NlNqZnh1ZWNEdTROcHZlODFXYkNUUU5xM2FLSU9HQVAzQ0lmdnowZVhrVjR1eTRHRnhEVVVsVDhKcWM1SEZGU2ctRDNTZGJBQzMxN1Y4VDR2U1AyRQ?oc=5",
+    "outlet": "The Brothers Brick",
+    "dt": "2027-01-01T05:00:19+00:00"
+   },
+   {
+    "title": "Eight New LEGO Super Mario Sets Are Out Now, Starting at $9.99",
+    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPWmxJQlM3NkNvRHNacnBna2tGaWpKem9VZ3djd2tFMHVmaFEzRVVSR18zcEJPZDNhRXB3a19KZUtYWlRvZWZya2lHaVc3MGg4ZlA1MVNPeDF1WTZtbkkxcGJIUHV6eFZRTHNOVmRIb0ZzeUlESGtNWW1zcDJXbFFrcWNGZm15Z2ZXaFpNbGVOaktnMEt0SWc?oc=5",
+    "outlet": "FullCleared",
+    "dt": "2027-01-01T17:59:06+00:00"
+   }
+  ],
+  "then_now": [
+   "In 1983, Mario Bros. arrived on Arcade. Today, Over 100 2027 LEGO sets now available – Star Wars, Mario minifigures, Modular Building Series and more [News] carries the same spark. A small start and a big family, and both are loved.",
+   "Then, news like this travelled by magazine and playground chat. Now 2 outlets are sharing it within hours, and you can catch up in a minute right here.",
+   "Want to feel the then and the now yourself? Wario Land 4 (2001) is playable today: Nintendo Classics (Game Boy Advance library) on Nintendo Switch / Switch 2 via Nintendo Switch Online + Expansion Pack."
+  ],
+  "tips": [
+   {
+    "h": "Check the eShop page",
+    "p": "The game's Nintendo eShop page shows the release date, file size, languages and age rating, which is handy for families."
+   },
+   {
+    "h": "Pre-purchase and pre-load",
+    "p": "Many eShop games can be bought before launch and downloaded early, so they are ready the moment the clock strikes."
+   },
+   {
+    "h": "Free up space",
+    "p": "Look in System Settings > Data Management before launch day so the download never has to wait."
+   },
+   {
+    "h": "Start with the basics",
+    "p": "Play the opening hour slowly. Most Nintendo games teach their best tricks gently at the start."
+   }
+  ],
+  "meaning": [
+   "A release means a new adventure is ready to start. A little preparation (space, a pre-load, a free evening) makes day one feel wonderful.",
+   "For Mario fans it is a lovely reason to revisit a favourite, try something new, and share the moment with a friend."
+  ],
+  "play_today": [
+   {
+    "fr": "mario",
+    "slug": "mario-bros",
+    "title": "Mario Bros.",
+    "year": 1983,
+    "why": "Mario Bros. is a platformer from Nintendo R&D1, first released in 1983 in arcades. It is a bright, welcoming stop on…"
+   },
+   {
+    "fr": "mario",
+    "slug": "mario-kart-world",
+    "title": "Mario Kart World",
+    "year": 2025,
+    "why": "Step into Mario Kart World, a kart racing game from Nintendo EPD first released in 2025 on Nintendo Switch 2, and…"
+   },
+   {
+    "fr": "mario",
+    "slug": "mario-tennis-fever",
+    "title": "Mario Tennis Fever",
+    "year": 2026,
+    "why": "From its 2026 debut on Nintendo Switch 2, Mario Tennis Fever has been a sports game that fans of Mario love to…"
+   },
+   {
+    "fr": "mario",
+    "slug": "yoshi-and-the-mysterious-book",
+    "title": "Yoshi and the Mysterious Book",
+    "year": 2026,
+    "why": "First released in 2026 on Nintendo Switch 2, Yoshi and the Mysterious Book brings a platformer full of Mario charm.…"
+   }
+  ],
+  "faq": [
+   [
+    "What is trending in Mario today?",
+    "The Brothers Brick shares “Over 100 2027 LEGO sets now available – Star Wars, Mario minifigures, Modular Building Series and more [News]”, and 2 outlets are covering it. Every source is linked on this page."
+   ],
+   [
+    "Where can I play Mario games today?",
+    "Mario Paint is a lovely pick: Nintendo Classics (SNES library) on Nintendo Switch / Switch 2 via Nintendo Switch Online. Our series pages list where every game can be played on Nintendo Switch and Switch 2."
+   ],
+   [
+    "How do I follow Mario news?",
+    "Subscribe to the Mario trending RSS feed on this site, read Ray's weekly Switch 2 Sunday newsletter, and follow X @RRendalsvik for live reactions."
+   ]
+  ],
+  "video": null,
+  "tags": [
+   "Mario",
+   "release news",
+   "Nintendo",
+   "Switch 2",
+   "trending"
+  ],
+  "created": "2027-01-01T23:56:16.599985+00:00",
+  "updated": "2027-01-01T23:56:16.599985+00:00",
+  "score": 60,
+  "peak_score": 60,
+  "short_url": "https://tinyurl.com/rr-mario-minifigures-available",
+  "style_tag": "positive-heartfelt-juxtaposition-helpful"
+ },
+ {
   "slug": "mario-released-could-jan02",
   "lane": "mario",
   "topic": "mario",
@@ -253,262 +509,6 @@
   "score": 56,
   "peak_score": 56,
   "short_url": "https://tinyurl.com/rr-mario-hobbyists-lysenko",
-  "style_tag": "positive-heartfelt-juxtaposition-helpful"
- },
- {
-  "slug": "mario-minifigures-available-jan02",
-  "lane": "mario",
-  "topic": "mario",
-  "topic_name": "Mario",
-  "etype": "release",
-  "key": "mario|release|minifigures-available",
-  "title": "Over 100 2027 LEGO sets now available – Star Wars, Mario minifigures, Modular Building Series and more [News]",
-  "h1": "Mario release news: where to get it and how to prepare",
-  "desc": "Mario news: the sources, a little history, and friendly tips for players.",
-  "lead": [
-   "The Brothers Brick reported “Over 100 2027 LEGO sets now available – Star Wars, Mario minifigures, Modular Building Series and more [News]” on 1 Jan 2027. Nintendo has not posted about it on its official channels yet, so the linked sources below are the place to read the details.",
-   "Mario fans are talking about “Over 100 2027 LEGO sets now available – Star Wars, Mario minifigures, Modular Building Series and more [News]”, reported by The Brothers Brick on 1 Jan 2027. Every source is linked below, together with a little history and friendly tips."
-  ],
-  "quick": [
-   "What: Over 100 2027 LEGO sets now available – Star Wars, Mario minifigures, Modular Building Series and more [News] (The Brothers Brick).",
-   "Who is sharing it: 2 outlets.",
-   "First spotted: 1 Jan, 06:00 Oslo time.",
-   "Best next step: where to get it and how to prepare, below."
-  ],
-  "limits": [
-   "Reported by The Brothers Brick (2 outlets); awaiting direct confirmation on Nintendo's official page.",
-   "Verified 2 Jan 2027 (Europe/Oslo). Check your regional Nintendo eShop or official Nintendo page for local edition, patch, and release-window details before acting.",
-   "Details not stated in the linked primary source(s) below remain unconfirmed."
-  ],
-  "headlines": [
-   {
-    "title": "Over 100 2027 LEGO sets now available – Star Wars, Mario minifigures, Modular Building Series and more [News]",
-    "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQMGxsV1ZGS21EUmFVZm5zMXZPZkYyS0Mydi1oOXZYNEM3X0VwSzdpMEVVRS1hLWZ2VE42VGJ1NFpoWTlwS3hKa1FiTE95dmxfLXI5Q3FJSjYtVEY1Mk5zcklVY1p1dldBTGltRV80RmdxSUtnN0w2aDQyb1BrRVVRWGNIVmZ2V05OZHZ5dzVyYWpMYmpXc1VXekJPaTJQZU5zUVBpVk5FT18yU1RnQ08yYnN4b01Eb2QyVjdPaV9tREQwZDUwS2tQakd0Y2xUVmo4cFdfQUF0RXpKNFk0NWM00gHkAUFVX3lxTE1MRTFtTVpLLWlJNkpUeS1OR29Beks2WHBoSnpJM1VTNE1Oc2t3X3p0RE82emJ4cDlMOEhKTzBocy1jVFZXMUxNS1ZGN2JoWkdMRzI2ODBHcXNYTTkxR3hYbmstTXZRWjdvV0JtQ0d6Vlg3Y1NkRjhUTUtUbktNUXdYa24yUGh5cDVUenRnQ2R1NlNqZnh1ZWNEdTROcHZlODFXYkNUUU5xM2FLSU9HQVAzQ0lmdnowZVhrVjR1eTRHRnhEVVVsVDhKcWM1SEZGU2ctRDNTZGJBQzMxN1Y4VDR2U1AyRQ?oc=5",
-    "outlet": "The Brothers Brick",
-    "dt": "2027-01-01T05:00:19+00:00"
-   },
-   {
-    "title": "Eight New LEGO Super Mario Sets Are Out Now, Starting at $9.99",
-    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPWmxJQlM3NkNvRHNacnBna2tGaWpKem9VZ3djd2tFMHVmaFEzRVVSR18zcEJPZDNhRXB3a19KZUtYWlRvZWZya2lHaVc3MGg4ZlA1MVNPeDF1WTZtbkkxcGJIUHV6eFZRTHNOVmRIb0ZzeUlESGtNWW1zcDJXbFFrcWNGZm15Z2ZXaFpNbGVOaktnMEt0SWc?oc=5",
-    "outlet": "FullCleared",
-    "dt": "2027-01-01T17:59:06+00:00"
-   }
-  ],
-  "then_now": [
-   "In 1983, Mario Bros. arrived on Arcade. Today, Over 100 2027 LEGO sets now available – Star Wars, Mario minifigures, Modular Building Series and more [News] carries the same spark. A small start and a big family, and both are loved.",
-   "Then, news like this travelled by magazine and playground chat. Now 2 outlets are sharing it within hours, and you can catch up in a minute right here.",
-   "Want to feel the then and the now yourself? Wario Land 4 (2001) is playable today: Nintendo Classics (Game Boy Advance library) on Nintendo Switch / Switch 2 via Nintendo Switch Online + Expansion Pack."
-  ],
-  "tips": [
-   {
-    "h": "Check the eShop page",
-    "p": "The game's Nintendo eShop page shows the release date, file size, languages and age rating, which is handy for families."
-   },
-   {
-    "h": "Pre-purchase and pre-load",
-    "p": "Many eShop games can be bought before launch and downloaded early, so they are ready the moment the clock strikes."
-   },
-   {
-    "h": "Free up space",
-    "p": "Look in System Settings > Data Management before launch day so the download never has to wait."
-   },
-   {
-    "h": "Start with the basics",
-    "p": "Play the opening hour slowly. Most Nintendo games teach their best tricks gently at the start."
-   }
-  ],
-  "meaning": [
-   "A release means a new adventure is ready to start. A little preparation (space, a pre-load, a free evening) makes day one feel wonderful.",
-   "For Mario fans it is a lovely reason to revisit a favourite, try something new, and share the moment with a friend."
-  ],
-  "play_today": [
-   {
-    "fr": "mario",
-    "slug": "mario-bros",
-    "title": "Mario Bros.",
-    "year": 1983,
-    "why": "Mario Bros. is a platformer from Nintendo R&D1, first released in 1983 in arcades. It is a bright, welcoming stop on…"
-   },
-   {
-    "fr": "mario",
-    "slug": "mario-kart-world",
-    "title": "Mario Kart World",
-    "year": 2025,
-    "why": "Step into Mario Kart World, a kart racing game from Nintendo EPD first released in 2025 on Nintendo Switch 2, and…"
-   },
-   {
-    "fr": "mario",
-    "slug": "mario-tennis-fever",
-    "title": "Mario Tennis Fever",
-    "year": 2026,
-    "why": "From its 2026 debut on Nintendo Switch 2, Mario Tennis Fever has been a sports game that fans of Mario love to…"
-   },
-   {
-    "fr": "mario",
-    "slug": "yoshi-and-the-mysterious-book",
-    "title": "Yoshi and the Mysterious Book",
-    "year": 2026,
-    "why": "First released in 2026 on Nintendo Switch 2, Yoshi and the Mysterious Book brings a platformer full of Mario charm.…"
-   }
-  ],
-  "faq": [
-   [
-    "What is trending in Mario today?",
-    "The Brothers Brick shares “Over 100 2027 LEGO sets now available – Star Wars, Mario minifigures, Modular Building Series and more [News]”, and 2 outlets are covering it. Every source is linked on this page."
-   ],
-   [
-    "Where can I play Mario games today?",
-    "Mario Paint is a lovely pick: Nintendo Classics (SNES library) on Nintendo Switch / Switch 2 via Nintendo Switch Online. Our series pages list where every game can be played on Nintendo Switch and Switch 2."
-   ],
-   [
-    "How do I follow Mario news?",
-    "Subscribe to the Mario trending RSS feed on this site, read Ray's weekly Switch 2 Sunday newsletter, and follow X @RRendalsvik for live reactions."
-   ]
-  ],
-  "video": null,
-  "tags": [
-   "Mario",
-   "release news",
-   "Nintendo",
-   "Switch 2",
-   "trending"
-  ],
-  "created": "2027-01-01T23:56:16.599985+00:00",
-  "updated": "2027-01-01T23:56:16.599985+00:00",
-  "score": 60,
-  "peak_score": 60,
-  "short_url": "https://tinyurl.com/rr-mario-minifigures-available",
-  "style_tag": "positive-heartfelt-juxtaposition-helpful"
- },
- {
-  "slug": "pokemon-schedule-january-jan01",
-  "lane": "pokemon",
-  "topic": "pokemon",
-  "topic_name": "Pokémon",
-  "etype": "news",
-  "key": "pokemon|news|schedule-january",
-  "title": "Pokémon Go January 2027 event and raid schedule",
-  "h1": "Pokémon news: what it means and how to jump in",
-  "desc": "Pokémon Go January 2027 event and raid schedule: the sources, a little Pokémon history, and friendly tips for players.",
-  "lead": [
-   "Eurogamer.net reported “Pokémon Go January 2027 event and raid schedule” on 30 Dec 2026. Nintendo has not posted about it on its official channels yet, so the linked sources below are the place to read the details.",
-   "Pokémon fans are talking about “Pokémon Go January 2027 event and raid schedule”, reported by Eurogamer.net on 30 Dec 2026. Every source is linked below, together with a little history and friendly tips."
-  ],
-  "quick": [
-   "What: Pokémon Go January 2027 event and raid schedule (Eurogamer.net).",
-   "Who is sharing it: 3 outlets.",
-   "First spotted: 30 Dec, 11:55 Oslo time.",
-   "Best next step: what it means and how to jump in, below."
-  ],
-  "limits": [
-   "Reported by Eurogamer.net (3 outlets); awaiting direct confirmation on Nintendo's official page.",
-   "Verified 1 Jan 2027 (Europe/Oslo). Check your regional Nintendo eShop or official Nintendo page for local edition, patch, and release-window details before acting.",
-   "Details not stated in the linked primary source(s) below remain unconfirmed."
-  ],
-  "headlines": [
-   {
-    "title": "Pokémon Go January 2027 event and raid schedule",
-    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE0zTjN1dWhYVHItcHRRV1BPZnltOGhPT0RBc1ZwVTBpeVU1UFN6QkMzOWR3b0MwOXNsV3U4ZkJZQ19ESkVmWjJjZW1WS2NLZmJvc05fODFOSG9NcG1UYUhYWFFGZGtNZ3RkYXJ1Z19oZmxVcFc3el96Yw?oc=5",
-    "outlet": "Eurogamer.net",
-    "dt": "2026-12-30T10:55:00+00:00"
-   },
-   {
-    "title": "Pokémon TCG Pocket January 2027 Premium Pass Lineup & Missions",
-    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNbjl2b216X2Ewc2FkT1ZFQ2c0R1VTdjRNMmFoZzhKdW9pTmtEZFFxcWJEa2YtRmgtOWhUYXhZMGRzZGx5UldNNUpwaHpRX0V4YmlPbnc0STF3RkdhV1ZJN09lVE1yNzBPX2lVN0dLVzBiZDRNaXo5VmFRekpYR2xpbUhNcVVTaHU2SHRNencxOHhjVTZISThpVHhYN0ZqTjJ4el9nMQ?oc=5",
-    "outlet": "Pokémon GO Hub",
-    "dt": "2027-01-01T06:22:24+00:00"
-   },
-   {
-    "title": "Pokémon GO Events January 2027: Calendar & Top Picks",
-    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE43bHVqXzVxN2xtckFtMk9feDdBWldYT1FtZjZ6TF9pcGN3NmhKcWlSWlFjdnk2NjlWMHl3bXBBd3pacFo0U0o4Y0lsaE1uT09oY2dDV3pSblA?oc=5",
-    "outlet": "GamsGo",
-    "dt": "2026-12-31T03:25:08+00:00"
-   }
-  ],
-  "then_now": [
-   "In 1996, Pokémon Red and Blue arrived on Game Boy. Today, Pokémon Go January 2027 event and raid schedule carries the same spark. A small start and a big family, and both are loved.",
-   "Then, news like this travelled by magazine and playground chat. Now 3 outlets are sharing it within hours, and you can catch up in a minute right here.",
-   "Want to feel the then and the now yourself? Pokémon Champions (2026) is playable today: Native Nintendo Switch release."
-  ],
-  "tips": [
-   {
-    "h": "Read the original story",
-    "p": "Each headline on this page links straight to its source, so you get the details first-hand."
-   },
-   {
-    "h": "Follow the topic",
-    "p": "Subscribe to this lane's RSS feed and new stories land in your reader the moment they are explained here."
-   },
-   {
-    "h": "See where to play",
-    "p": "Our series pages show where each game can be played today on Nintendo Switch and Switch 2."
-   },
-   {
-    "h": "Talk about it live",
-    "p": "Ray reacts to Nintendo news live on X @RRendalsvik, and friendly questions are always welcome."
-   }
-  ],
-  "meaning": [
-   "Fresh news means more to look forward to. The headlines below link to every original source.",
-   "For Pokémon fans it is a lovely reason to revisit a favourite, try something new, and share the moment with a friend."
-  ],
-  "play_today": [
-   {
-    "fr": "pokemon",
-    "slug": "pokemon-yellow",
-    "title": "Pokémon Yellow",
-    "year": 1998,
-    "why": "First released in 1998 on Game Boy, Pokémon Yellow brings a role-playing adventure full of Pokémon charm. Developed…"
-   },
-   {
-    "fr": "pokemon",
-    "slug": "pokemon-legends-z-a",
-    "title": "Pokémon Legends: Z-A",
-    "year": 2025,
-    "why": "Step into Pokémon Legends: Z-A, a role-playing adventure from Game Freak first released in 2025 on Nintendo Switch…"
-   },
-   {
-    "fr": "pokemon",
-    "slug": "pokemon-champions",
-    "title": "Pokémon Champions",
-    "year": 2026,
-    "why": "Pokémon Champions is a strategy game from The Pokémon Works, first released in 2026 on Nintendo Switch. It is a…"
-   },
-   {
-    "fr": "pokemon",
-    "slug": "pokemon-pokopia",
-    "title": "Pokémon Pokopia",
-    "year": 2026,
-    "why": "Pokémon Pokopia is a simulation game developed by Game Freak and first released in 2026 on Nintendo Switch 2. It…"
-   }
-  ],
-  "faq": [
-   [
-    "What is trending in Pokémon today?",
-    "Eurogamer.net shares “Pokémon Go January 2027 event and raid schedule”, and 3 outlets are covering it. Every source is linked on this page."
-   ],
-   [
-    "Where can I play Pokémon games today?",
-    "Pokémon Pokopia is a lovely pick: Native Nintendo Switch 2 release. Our series pages list where every game can be played on Nintendo Switch and Switch 2."
-   ],
-   [
-    "How do I follow Pokémon news?",
-    "Subscribe to the Pokémon trending RSS feed on this site, read Ray's weekly Switch 2 Sunday newsletter, and follow X @RRendalsvik for live reactions."
-   ]
-  ],
-  "video": null,
-  "tags": [
-   "Pokémon",
-   "news",
-   "Nintendo",
-   "Switch 2",
-   "trending"
-  ],
-  "created": "2027-01-01T07:18:09.709151+00:00",
-  "updated": "2027-01-01T07:18:09.709151+00:00",
-  "score": 57,
-  "peak_score": 57,
-  "short_url": "https://tinyurl.com/rr-pokemon-schedule-january",
   "style_tag": "positive-heartfelt-juxtaposition-helpful"
  },
  {
